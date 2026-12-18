@@ -25,12 +25,13 @@ jobs:
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: python3 scripts/fetch_and_summarize.py
+             python3 scripts/fetch_upcoming.py
 
       - name: Commit and push updated news
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/news.json data/seen.json docs/data/news.json
+          git add data/news.json data/seen.json docs/data/news.json data/upcoming.json docs/data/upcoming.json
           if git diff --staged --quiet; then
             echo "No changes to commit."
           else
