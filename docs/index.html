@@ -27,7 +27,17 @@
   </header>
 
   <main class="container">
-    <section class="stats-grid" aria-label="สรุปภาพรวม">
+    <nav class="mode-switcher" aria-label="สลับระบบ">
+      <button id="modeNewsBtn" class="mode-btn active" data-mode="news" type="button">
+        📰 ข่าว &amp; ประเด็นไลฟ์ <span id="modeNewsCount" class="mode-count">0</span>
+      </button>
+      <button id="modeUpcomingBtn" class="mode-btn" data-mode="upcoming" type="button">
+        🚀 เรดาร์เกมออกใหม่ (Upcoming) <span id="modeUpcomingCount" class="mode-count">0</span>
+      </button>
+    </nav>
+
+    <div id="newsView">
+      <section class="stats-grid" aria-label="สรุปภาพรวม">
       <div class="stat-card">
         <span class="stat-label">ข่าวทั้งหมด</span>
         <strong id="statTotal" class="stat-value">0</strong>
@@ -90,7 +100,59 @@
       <button id="resetFilters" class="btn-link" type="button">ล้างตัวกรอง</button>
     </div>
 
-    <section id="articlesList" class="articles-grid" aria-live="polite"></section>
+      <section id="articlesList" class="articles-grid" aria-live="polite"></section>
+    </div>
+
+    <div id="upcomingView" hidden>
+      <section class="stats-grid" aria-label="สรุปเรดาร์เกมออกใหม่">
+        <div class="stat-card">
+          <span class="stat-label">เกมในเรดาร์ทั้งหมด</span>
+          <strong id="upStatTotal" class="stat-value">0</strong>
+        </div>
+        <div class="stat-card stat-hot">
+          <span class="stat-label">Crowdfunding (Kickstarter)</span>
+          <strong id="upStatCrowd" class="stat-value">0</strong>
+        </div>
+        <div class="stat-card stat-done">
+          <span class="stat-label">ประกาศจากค่ายเกม</span>
+          <strong id="upStatPub" class="stat-value">0</strong>
+        </div>
+        <div class="stat-card stat-pinned">
+          <span class="stat-label">ปักหมุดติดตาม</span>
+          <strong id="upStatPinned" class="stat-value">0</strong>
+        </div>
+      </section>
+
+      <section class="controls-panel" aria-label="ตัวกรองเกมออกใหม่">
+        <div class="category-tabs" id="upcomingChannelTabs">
+          <button class="tab active" data-channel="ALL" type="button">ทั้งหมด</button>
+          <button class="tab" data-channel="Crowdfunding" type="button">🚀 Crowdfunding</button>
+          <button class="tab" data-channel="Publisher" type="button">🏢 ค่ายเกมประกาศ</button>
+          <button class="tab" data-channel="Release News" type="button">📢 ข่าวเกมออกใหม่</button>
+        </div>
+
+        <div class="filters-row upcoming-filters-row">
+          <input id="upSearchInput" class="input search-input" type="search" placeholder="ค้นหาชื่อเกม, ค่ายเกม, Kickstarter..." />
+
+          <select id="upQueueFilter" class="select" aria-label="กรองตามสถานะติดตาม">
+            <option value="ACTIVE">เกมทั้งหมด (ซ่อนที่ข้ามแล้ว)</option>
+            <option value="PINNED">⭐ ปักหมุดติดตาม</option>
+            <option value="HIDDEN">🙈 เกมที่ซ่อนไว้</option>
+          </select>
+
+          <select id="upSourceFilter" class="select" aria-label="กรองตามแหล่งข้อมูล">
+            <option value="ALL">ทุกแหล่งข้อมูล</option>
+          </select>
+        </div>
+      </section>
+
+      <div class="results-meta">
+        <span id="upResultsCount">แสดง 0 รายการ</span>
+        <button id="upResetFilters" class="btn-link" type="button">ล้างตัวกรอง</button>
+      </div>
+
+      <section id="upcomingList" class="articles-grid" aria-live="polite"></section>
+    </div>
   </main>
 
   <div id="toast" class="toast" role="status" aria-live="polite"></div>

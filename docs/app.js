@@ -1,5 +1,6 @@
 (() => {
   const STORAGE_KEY = "bg_news_intel_state_v1";
+  const UPCOMING_STORAGE_KEY = "bg_upcoming_radar_state_v1";
   const THEME_KEY = "bg_news_intel_theme_v1";
 
   const CATEGORY_META = {
@@ -10,13 +11,28 @@
     "Design & Culture": { emoji: "🧠", cls: "cat-culture" },
   };
 
+  const CHANNEL_META = {
+    Crowdfunding: { emoji: "🚀", cls: "cat-hot" },
+    Publisher: { emoji: "🏢", cls: "cat-industry" },
+    "Release News": { emoji: "📢", cls: "cat-release" },
+  };
+
   let allArticles = [];
+  let allUpcoming = [];
   let activeCategory = "ALL";
-  let userState = loadState();
+  let activeChannel = "ALL";
+  let userState = loadJsonStorage(STORAGE_KEY);
+  let upcomingState = loadJsonStorage(UPCOMING_STORAGE_KEY);
 
   const el = {
     lastUpdated: document.getElementById("lastUpdated"),
     themeToggle: document.getElementById("themeToggle"),
+    modeNewsBtn: document.getElementById("modeNewsBtn"),
+    modeUpcomingBtn: document.getElementById("modeUpcomingBtn"),
+    modeNewsCount: document.getElementById("modeNewsCount"),
+    modeUpcomingCount: document.getElementById("modeUpcomingCount"),
+    newsView: document.getElementById("newsView"),
+    upcomingView: document.getElementById("upcomingView"),
     statTotal: document.getElementById("statTotal"),
     statHot: document.getElementById("statHot"),
     statPinned: document.getElementById("statPinned"),
@@ -30,12 +46,23 @@
     resultsCount: document.getElementById("resultsCount"),
     resetFilters: document.getElementById("resetFilters"),
     articlesList: document.getElementById("articlesList"),
+    upStatTotal: document.getElementById("upStatTotal"),
+    upStatCrowd: document.getElementById("upStatCrowd"),
+    upStatPub: document.getElementById("upStatPub"),
+    upStatPinned: document.getElementById("upStatPinned"),
+    upcomingChannelTabs: document.getElementById("upcomingChannelTabs"),
+    upSearchInput: document.getElementById("upSearchInput"),
+    upQueueFilter: document.getElementById("upQueueFilter"),
+    upSourceFilter: document.getElementById("upSourceFilter"),
+    upResultsCount: document.getElementById("upResultsCount"),
+    upResetFilters: document.getElementById("upResetFilters"),
+    upcomingList: document.getElementById("upcomingList"),
     toast: document.getElementById("toast"),
   };
 
-  function loadState() {
+  function loadJsonStorage(key) {
     try {
-      return JSON.parse(localStorage.getItem(STORAGE_KEY) || "{}");
+      return JSON.parse(localStorage.getItem(key) || "{}");
     } catch {
       return {};
     }
@@ -43,6 +70,10 @@
 
   function saveState() {
     localStorage.setItem(STORAGE_KEY, JSON.stringify(userState));
+  }
+
+  function saveUpcomingState() {
+    localStorage.setItem(UPCOMING_STORAGE_KEY, JSON.stringify(upcomingState));
   }
 
   function getStatus(id) {
@@ -272,7 +303,189 @@
     });
   }
 
+  function getUpcomingStatus(id) {
+    return upcomingState[id] || { pinned: false, hidden: false };
+  }
+
+  function toggleUpcomingStatus(id, field) {
+    const current = getUpcomingStatus(id);
+    current[field] = !current[field];
+    if (field === "hidden" && current.hidden) {
+      current.pinned = false;
+    }
+    upcomingState[id] = current;
+    saveUpcomingState();
+    updateUpcomingStats();
+    renderUpcoming();
+  }
+
+  function buildUpcomingPrompt(item) {
+    return [
+      `ช่วยค้นหาข้อมูลเพิ่มเติม แปล และสรุปจุดเด่นของบอร์ดเกมออกใหม่นี้ให้หน่อยครับ:`,
+      ``,
+      `ชื่อเรื่อง/เกม: ${item.title}`,
+      `ช่องทาง: ${item.channel} (${item.source_name})`,
+      `ลิงก์: ${item.url}`,
+      `รายละเอียดเบื้องต้น: ${item.snippet || "-"}`,
+      ``,
+      `สิ่งที่อยากได้:`,
+      `1. เกมนี้เกี่ยวกับอะไร ระบบการเล่นหลักคืออะไร (สรุปสั้นๆ 3-4 ข้อ)`,
+      `2. จุดขายหรือความน่าสนใจสำหรับผู้เล่นไทย`,
+      `3. แคปชันสั้นๆ สำหรับโพสต์แนะนำเกมใหม่บนเพจ Facebook`,
+    ].join("\n");
+  }
+
+  function updateUpcomingStats() {
+    el.upStatTotal.textContent = allUpcoming.length;
+    el.upStatCrowd.textContent = allUpcoming.filter((i) => i.channel === "Crowdfunding").length;
+    el.upStatPub.textContent = allUpcoming.filter((i) => i.channel === "Publisher").length;
+    el.upStatPinned.textContent = allUpcoming.filter((i) => getUpcomingStatus(i.id).pinned).length;
+    el.modeUpcomingCount.textContent = allUpcoming.length;
+  }
+
+  function populateUpcomingSources() {
+    const names = [...new Set(allUpcoming.map((i) => i.source_name).filter(Boolean))].sort();
+    el.upSourceFilter.innerHTML =
+      `<option value="ALL">ทุกแหล่งข้อมูล (${names.length})</option>` +
+      names.map((n) => `<option value="${escapeHtml(n)}">${escapeHtml(n)}</option>`).join("");
+  }
+
+  function getFilteredUpcoming() {
+    const q = el.upSearchInput.value.trim().toLowerCase();
+    const queue = el.upQueueFilter.value;
+    const src = el.upSourceFilter.value;
+
+    const list = allUpcoming.filter((i) => {
+      const st = getUpcomingStatus(i.id);
+      if (queue === "ACTIVE" && st.hidden) return false;
+      if (queue === "PINNED" && !st.pinned) return false;
+      if (queue === "HIDDEN" && !st.hidden) return false;
+      if (activeChannel !== "ALL" && i.channel !== activeChannel) return false;
+      if (src !== "ALL" && i.source_name !== src) return false;
+      if (q) {
+        const hay = `${i.title} ${i.snippet} ${i.source_name} ${i.channel}`.toLowerCase();
+        if (!hay.includes(q)) return false;
+      }
+      return true;
+    });
+
+    list.sort((a, b) => {
+      const pa = getUpcomingStatus(a.id).pinned ? 1 : 0;
+      const pb = getUpcomingStatus(b.id).pinned ? 1 : 0;
+      if (queue !== "HIDDEN" && pa !== pb) return pb - pa;
+      return String(b.published_at || "").localeCompare(String(a.published_at || ""));
+    });
+
+    return list;
+  }
+
+  function renderUpcoming() {
+    const items = getFilteredUpcoming();
+    el.upResultsCount.textContent = `แสดง ${items.length} จาก ${allUpcoming.length} รายการ`;
+
+    if (!items.length) {
+      el.upcomingList.innerHTML = `
+        <div class="empty-state">
+          <p>ไม่พบเกมตามเงื่อนไขที่เลือก ลองเปลี่ยนตัวกรองหรือล้างคำค้นหาครับ</p>
+        </div>
+      `;
+      return;
+    }
+
+    el.upcomingList.innerHTML = items
+      .map((i) => {
+        const meta = CHANNEL_META[i.channel] || { emoji: "🎲", cls: "cat-release" };
+        const st = getUpcomingStatus(i.id);
+        return `
+          <article class="card ${st.pinned ? "is-pinned" : ""}" data-id="${escapeHtml(i.id)}">
+            <div class="card-top">
+              <div class="meta-left">
+                <span class="badge ${meta.cls}">${meta.emoji} ${escapeHtml(i.channel)}</span>
+                <span class="source-meta">${escapeHtml(i.source_name)} · ${escapeHtml(formatThaiDate(i.published_at))}</span>
+              </div>
+            </div>
+            <h2 class="card-title">${escapeHtml(i.title)}</h2>
+            ${i.snippet ? `<p class="up-snippet">${escapeHtml(i.snippet)}</p>` : ""}
+            <div class="card-actions">
+              <button class="btn ${st.pinned ? "btn-active-pin" : ""}" data-action="pin" type="button">
+                ${st.pinned ? "⭐ ติดตามแล้ว" : "☆ ติดตามเกมนี้"}
+              </button>
+              <button class="btn" data-action="hide" type="button">
+                ${st.hidden ? "เลิกซ่อน" : "ซ่อน"}
+              </button>
+              <button class="btn btn-primary" data-action="copy" type="button">
+                คัดลอก Prompt ไป AGY
+              </button>
+              <a class="btn" href="${escapeHtml(i.url)}" target="_blank" rel="noopener noreferrer">
+                ดูรายละเอียด ↗
+              </a>
+            </div>
+          </article>
+        `;
+      })
+      .join("");
+  }
+
+  function setMode(mode) {
+    const isNews = mode === "news";
+    el.newsView.hidden = !isNews;
+    el.upcomingView.hidden = isNews;
+    el.modeNewsBtn.classList.toggle("active", isNews);
+    el.modeUpcomingBtn.classList.toggle("active", !isNews);
+  }
+
   function bindEvents() {
+    el.modeNewsBtn.addEventListener("click", () => setMode("news"));
+    el.modeUpcomingBtn.addEventListener("click", () => setMode("upcoming"));
+
+    el.upcomingChannelTabs.addEventListener("click", (e) => {
+      const btn = e.target.closest(".tab");
+      if (!btn) return;
+      el.upcomingChannelTabs.querySelectorAll(".tab").forEach((t) => t.classList.remove("active"));
+      btn.classList.add("active");
+      activeChannel = btn.dataset.channel;
+      renderUpcoming();
+    });
+
+    [el.upSearchInput, el.upQueueFilter, el.upSourceFilter].forEach((node) => {
+      node.addEventListener("input", renderUpcoming);
+      node.addEventListener("change", renderUpcoming);
+    });
+
+    el.upResetFilters.addEventListener("click", () => {
+      activeChannel = "ALL";
+      el.upcomingChannelTabs.querySelectorAll(".tab").forEach((t) => t.classList.toggle("active", t.dataset.channel === "ALL"));
+      el.upSearchInput.value = "";
+      el.upQueueFilter.value = "ACTIVE";
+      el.upSourceFilter.value = "ALL";
+      renderUpcoming();
+    });
+
+    el.upcomingList.addEventListener("click", async (e) => {
+      const btn = e.target.closest("button[data-action]");
+      if (!btn) return;
+      const card = btn.closest(".card");
+      const id = card?.dataset.id;
+      const action = btn.dataset.action;
+      if (!id) return;
+
+      if (action === "pin") {
+        toggleUpcomingStatus(id, "pinned");
+        showToast("อัปเดตการติดตามเกมแล้ว");
+      } else if (action === "hide") {
+        toggleUpcomingStatus(id, "hidden");
+        showToast("อัปเดตการซ่อนเกมแล้ว");
+      } else if (action === "copy") {
+        const item = allUpcoming.find((i) => i.id === id);
+        if (!item) return;
+        try {
+          await navigator.clipboard.writeText(buildUpcomingPrompt(item));
+          showToast("คัดลอก Prompt เกมใหม่แล้ว! นำไปวางใน AGY ได้เลย");
+        } catch {
+          showToast("คัดลอกไม่สำเร็จ กรุณาอนุญาตสิทธิ์ Clipboard");
+        }
+      }
+    });
     el.categoryTabs.addEventListener("click", (e) => {
       const btn = e.target.closest(".tab");
       if (!btn) return;
@@ -337,6 +550,7 @@
       if (!resp.ok) throw new Error("HTTP " + resp.status);
       const data = await resp.json();
       allArticles = Array.isArray(data.articles) ? data.articles : [];
+      el.modeNewsCount.textContent = allArticles.length;
       el.lastUpdated.textContent = data.updated_at
         ? `อัปเดตล่าสุด: ${formatThaiDate(data.updated_at)} น.`
         : "ยังไม่มีข้อมูลอัปเดต";
@@ -351,6 +565,19 @@
           <p>รันคำสั่ง <code>python3 -m http.server 8000 --directory docs</code> แล้วเปิด <code>http://localhost:8000</code></p>
         </div>
       `;
+    }
+
+    try {
+      const upResp = await fetch("data/upcoming.json?v=" + Date.now());
+      if (upResp.ok) {
+        const upData = await upResp.json();
+        allUpcoming = Array.isArray(upData.items) ? upData.items : [];
+        populateUpcomingSources();
+        updateUpcomingStats();
+        renderUpcoming();
+      }
+    } catch {
+      // upcoming.json optional until first run
     }
   }
 

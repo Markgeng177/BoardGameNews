@@ -1,0 +1,74 @@
+{
+  "sources": [
+    {
+      "id": "kicktraq-latest",
+      "name": "Kicktraq Latest (Kickstarter)",
+      "url": "https://www.kicktraq.com/categories/games/tabletop%20games/latest.rss",
+      "channel": "Crowdfunding",
+      "enabled": true
+    },
+    {
+      "id": "kicktraq-hot",
+      "name": "Kicktraq Hot (Kickstarter)",
+      "url": "https://www.kicktraq.com/categories/games/tabletop%20games/hot.rss",
+      "channel": "Crowdfunding",
+      "enabled": true
+    },
+    {
+      "id": "tabletop-gaming-news",
+      "name": "Tabletop Gaming News",
+      "url": "https://www.tabletopgamingnews.com/feed/",
+      "channel": "Release News",
+      "enabled": true
+    },
+    {
+      "id": "cmon",
+      "name": "CMON",
+      "url": "https://www.cmon.com/feed/",
+      "channel": "Publisher",
+      "enabled": true
+    },
+    {
+      "id": "aeg",
+      "name": "AEG (Alderac)",
+      "url": "https://www.alderac.com/feed/",
+      "channel": "Publisher",
+      "enabled": true
+    },
+    {
+      "id": "direwolf",
+      "name": "Dire Wolf Digital",
+      "url": "https://www.direwolfdigital.com/news/feed/",
+      "channel": "Publisher",
+      "enabled": true
+    },
+    {
+      "id": "leder-games",
+      "name": "Leder Games",
+      "url": "https://ledergames.com/blogs/news.atom",
+      "channel": "Publisher",
+      "enabled": true
+    },
+    {
+      "id": "restoration-games",
+      "name": "Restoration Games",
+      "url": "https://www.restorationgames.com/feed/",
+      "channel": "Publisher",
+      "enabled": true
+    },
+    {
+      "id": "pandasaurus",
+      "name": "Pandasaurus Games",
+      "url": "https://pandasaurusgames.com/blogs/news.atom",
+      "channel": "Publisher",
+      "enabled": true
+    },
+    {
+      "id": "arcane-wonders",
+      "name": "Arcane Wonders",
+      "url": "https://www.arcanewonders.com/feed/",
+      "channel": "Publisher",
+      "enabled": true
+    }
+  ]
+}
