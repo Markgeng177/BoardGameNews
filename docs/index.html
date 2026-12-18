@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="th" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Board Game News Intelligence — ศูนย์คัดข่าวและประเด็นไลฟ์</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <div class="brand">
+        <div class="brand-icon" aria-hidden="true">BG</div>
+        <div>
+          <h1>Board Game News Intelligence</h1>
+          <p class="subtitle">รวมข่าว ประเด็นถกเถียง และมุมชวนคุยสำหรับทำคอนเทนต์และไลฟ์</p>
+        </div>
+      </div>
+      <div class="topbar-actions">
+        <span id="lastUpdated" class="updated-pill">กำลังโหลดข้อมูล...</span>
+        <button id="themeToggle" class="btn btn-ghost" type="button" title="สลับโหมดสี">สลับธีม</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="stats-grid" aria-label="สรุปภาพรวม">
+      <div class="stat-card">
+        <span class="stat-label">ข่าวทั้งหมด</span>
+        <strong id="statTotal" class="stat-value">0</strong>
+      </div>
+      <div class="stat-card stat-hot">
+        <span class="stat-label">ประเด็นเด็ด (Score ≥ 8)</span>
+        <strong id="statHot" class="stat-value">0</strong>
+      </div>
+      <div class="stat-card stat-pinned">
+        <span class="stat-label">ปักหมุดไว้ทำไลฟ์</span>
+        <strong id="statPinned" class="stat-value">0</strong>
+      </div>
+      <div class="stat-card stat-done">
+        <span class="stat-label">ทำคอนเทนต์แล้ว</span>
+        <strong id="statDone" class="stat-value">0</strong>
+      </div>
+    </section>
+
+    <section class="controls-panel" aria-label="ตัวกรองข่าว">
+      <div class="category-tabs" id="categoryTabs">
+        <button class="tab active" data-category="ALL" type="button">ทั้งหมด</button>
+        <button class="tab" data-category="Hot Debate" type="button">🔥 Hot Debate</button>
+        <button class="tab" data-category="Drama & Controversy" type="button">⚠️ Drama &amp; Controversy</button>
+        <button class="tab" data-category="Industry & Business" type="button">💰 Industry &amp; Business</button>
+        <button class="tab" data-category="New Release & Hype" type="button">🎲 New Release &amp; Hype</button>
+        <button class="tab" data-category="Design & Culture" type="button">🧠 Design &amp; Culture</button>
+      </div>
+
+      <div class="filters-row">
+        <input id="searchInput" class="input search-input" type="search" placeholder="ค้นหาพาดหัว, ประเด็น, ชื่อเกม, แท็ก..." />
+
+        <select id="queueFilter" class="select" aria-label="กรองตามสถานะ">
+          <option value="ACTIVE">ข่าวปกติ (ซ่อนที่ข้ามแล้ว)</option>
+          <option value="PINNED">⭐ ปักหมุดไว้ทำไลฟ์</option>
+          <option value="UNREAD">ยังไม่ทำคอนเทนต์</option>
+          <option value="DONE">✅ ทำคอนเทนต์แล้ว</option>
+          <option value="HIDDEN">🙈 ข่าวที่ซ่อนไว้</option>
+        </select>
+
+        <select id="sourceFilter" class="select" aria-label="กรองตามแหล่งข่าว">
+          <option value="ALL">ทุกแหล่งข่าว</option>
+        </select>
+
+        <select id="minScoreFilter" class="select" aria-label="คะแนนขั้นต่ำ">
+          <option value="0">ทุกคะแนน</option>
+          <option value="8">Score ≥ 8 (เด็ดมาก)</option>
+          <option value="7">Score ≥ 7 (น่าสนใจ)</option>
+          <option value="6">Score ≥ 6</option>
+        </select>
+
+        <select id="sortSelect" class="select" aria-label="เรียงลำดับ">
+          <option value="score">เรียงตามคะแนนสูงสุด</option>
+          <option value="newest">เรียงตามเวลาล่าสุด</option>
+        </select>
+      </div>
+    </section>
+
+    <div class="results-meta">
+      <span id="resultsCount">แสดง 0 รายการ</span>
+      <button id="resetFilters" class="btn-link" type="button">ล้างตัวกรอง</button>
+    </div>
+
+    <section id="articlesList" class="articles-grid" aria-live="polite"></section>
+  </main>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>

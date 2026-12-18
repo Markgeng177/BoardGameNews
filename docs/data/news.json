@@ -1,0 +1,424 @@
+{
+  "updated_at": "2026-12-18T08:30:39.930199+00:00",
+  "total_sources": 12,
+  "articles": [
+    {
+      "id": "c2c352ab9aa0",
+      "title_th": "รีวิว Fox Grove: ชุมชนสัตว์ป่าแสนอบอุ่นผลงานจาก Queen Games",
+      "original_title": "Dale Yu: Review of Fox Grove",
+      "category": "New Release & Hype",
+      "score": 5,
+      "score_reason": "เป็นรีวิวเกมใหม่ตามรอบปกติ เหมาะกับคน0ที่กำลังมองหาเกมครอบครัวเล่นเพลินๆ แต่ยังไม่มีประเด็นดราม่าหรือจุดถกเถียงให้ขยายความมาก",
+      "summary_bullets": [
+        "เป็นผลงานการออกแบบของ Frank Thyben จัดจำหน่ายโดย Queen Games สำหรับผู้เล่น 2-4 คน",
+        "ใช้เวลาเล่นสั้นกระชับเพียง 30-45 นาที เหมาะกับผู้เล่นอายุ 10 ปีขึ้นไป",
+        "ธีมเกี่ยวกับชุมชนสัตว์ป่าและผืนป่าอันลึกลับ"
+      ],
+      "talking_points": [
+        "ใครเคยลองเกมจากค่าย Queen Games แนวนี้บ้าง ระบบการเล่นเป็นอย่างไร?",
+        "ชอบเกมธีมสัตว์ป่าแนวสดใสแบบนี้กันไหม?"
+      ],
+      "tags": [
+        "Fox Grove",
+        "Queen Games",
+        "Board Game Review"
+      ],
+      "source_id": "opinionated-gamers",
+      "source_name": "Opinionated Gamers",
+      "url": "https://opinionatedgamers.com/2026/12/18/dale-yu-review-of-fox-grove/",
+      "published_at": "2026-12-18T05:15:08+00:00",
+      "fetched_at": "2026-12-18T08:30:39.930067+00:00"
+    },
+    {
+      "id": "53706b1cf69b",
+      "title_th": "Richard Garfield เสนอให้ BGG เลิกใช้ระบบ 'คะแนนและอันดับรวม' แล้วเปลี่ยนมาใช้ระบบ Citizen Critic",
+      "original_title": "Citizen Critic",
+      "category": "Hot Debate",
+      "score": 10,
+      "score_reason": "เขียนโดย Richard Garfield (ผู้สร้าง Magic: The Gathering) วิจารณ์หัวใจหลักของ BGG Rating โดยตรง เปิดไลฟ์ถกเถียงได้ยาวและคนเล่นบอร์ดเกมทุกคนมีความเห็นแน่นอน",
+      "summary_bullets": [
+        "Richard Garfield มองว่าตัวเลขคะแนนรวมและ Ranking บน BGG บีบอัดความชอบที่หลากหลายให้เหลือตัวเลขเดียวที่ไร้ความหมาย",
+        "ระบบอันดับรวมกลายเป็น 'เป้าหมาย' ที่ค่ายเกมพยายามออกแบบเอาใจมากกว่าจะช่วยให้ผู้เล่นหาเกมที่ตรงรสนิยมจริงๆ",
+        "เขาเสนอแนวคิด 'Citizen Critic' ให้ผู้เล่นจัดกลุ่มรีวิวตามสไตล์ที่สนใจ (เช่น สาย Euro, สายปาร์ตี้, สายเล่น 5 รอบก่อนรีวิว) แล้วกด Subscribe กลุ่มที่ตรงใจแทน",
+        "เสนอให้นำคะแนนรวม BGG ออกจากแบนเนอร์หลัก หรือทำให้เป็นแบบ Opt-in เพื่อเปิดพื้นที่ให้เกมหลากหลายแนวเติบโต"
+      ],
+      "talking_points": [
+        "เวลาคุณตัดสินใจซื้อบอร์ดเกม คุณเชื่อคะแนน/อันดับ BGG มากแค่ไหน? เคยพลาดเพราะคะแนนสูงหรือเจอเกมดีที่คะแนนต่ำไหม?",
+        "ถ้า BGG ยกเลิก Top 100 Ranking จริงๆ วงการบอร์ดเกมจะดีขึ้นหรือแย่ลง?",
+        "ในไทยถ้ามีระบบกลุ่มรีวิวแยกสาย (เช่น สายหนัก สายปาร์ตี้ สายครอบครัว) คุณจะกดตามสายไหน?"
+      ],
+      "tags": [
+        "BGG",
+        "Richard Garfield",
+        "Rating System",
+        "Debate"
+      ],
+      "source_id": "bgg-news-blog",
+      "source_name": "BoardGameGeek News",
+      "url": "https://boardgamegeek.com/blog/1/blogpost/194299/citizen-critic",
+      "published_at": "2026-12-17T15:00:02+00:00",
+      "fetched_at": "2026-12-18T08:25:00+00:00"
+    },
+    {
+      "id": "7b40faa6d17b",
+      "title_th": "รีวิว Planet Bee: ภารกิจกอบกู้โลกของเหล่าผึ้งน้อยจาก Cranio Creations",
+      "original_title": "Dale Yu: Review of Planet Bee",
+      "category": "New Release & Hype",
+      "score": 5,
+      "score_reason": "เป็นบทความรีวิวเกมยูโรขนาดกลางจากดีไซเนอร์ชื่อดัง เหมาะกับสายเก๊กสมองแต่วิเคราะห์เชิงลึกยังไม่กว้างพอสำหรับไลฟ์ใหญ่",
+      "summary_bullets": [
+        "ผลงานจากดูโอดีไซเนอร์ระดับท็อป Simone Luciani และ Andrea Mainini ภายใต้ค่าย Cranio Creations",
+        "ผู้เล่นรับบทเป็นผู้บุกเบิกทำภารกิจสำคัญในการพัฒนาอาณาจักรผึ้ง",
+        "รองรับผู้เล่น 2-4 คน ใช้เวลาประมาณ 30 นาที เหมาะกับเด็กโตและผู้ใหญ่ (10+)"
+      ],
+      "talking_points": [
+        "การร่วมมือกันของ Simone Luciani มักจะการันตีความเคี่ยวของระบบเกม ใครคาดหวังความลึกจากเกมนี้บ้าง?",
+        "ชอบเกมบอร์ดเกมธีมแมลงหรือธรรมชาติค่ายนี้เป็นพิเศษไหม?"
+      ],
+      "tags": [
+        "Planet Bee",
+        "Cranio Creations",
+        "Simone Luciani"
+      ],
+      "source_id": "opinionated-gamers",
+      "source_name": "Opinionated Gamers",
+      "url": "https://opinionatedgamers.com/2026/12/17/dale-yu-review-of-planet-bee/",
+      "published_at": "2026-12-17T07:59:27+00:00",
+      "fetched_at": "2026-12-18T08:30:39.930067+00:00"
+    },
+    {
+      "id": "379eb6b878c6",
+      "title_th": "อัปเดตเกมออกใหม่: Parks Europe ภาคใหม่เพิ่มความลึกเชิงกลยุทธ์ และ The Trial of the Forest",
+      "original_title": "New Years Nightmare were the Trial of the Parks Almighty",
+      "category": "New Release & Hype",
+      "score": 7,
+      "score_reason": "Parks เป็นเกมยอดนิยมในไทย การออกภาค Parks Europe ที่เพิ่มความลึกให้สาย Strategy เป็นข่าวเกมใหม่ที่คนเล่นน่าจะสนใจ",
+      "summary_bullets": [
+        "Keymaster Games เปิดตัว Parks Europe โดยนักออกแบบคนเดิม (Henry Audubon) พาไปเดินป่าในอุทยานแห่งชาติยุโรป เล่นได้ 1-5 คน (40-60 นาที)",
+        "ภาคนี้ปรับเพิ่มความลึกให้ถูกใจสาย Strategy มากขึ้น แต่ยังคงความลื่นไหลของเกมต้นฉบับไว้",
+        "Rebel Studio เปิดตัว The Trial of the Forest เกมผจญภัยเชิงกลยุทธ์แนว Cozy ใช้ Multi-use Cards สร้างเรื่องราวของตัวเอง (2-4 คน)"
+      ],
+      "talking_points": [
+        "แฟนๆ เกม Parks คิดว่าภาค Europe ที่เพิ่มความซับซ้อนขึ้นจะน่าเล่นกว่าภาคแรกไหม?",
+        "คุณชอบเกมแนว Cozy ที่ภาพสวยเล่นสบาย หรือชอบเกมที่ต้องบีบสมองหนักๆ มากกว่า?"
+      ],
+      "tags": [
+        "Parks Europe",
+        "New Release",
+        "Keymaster",
+        "Cozy Game"
+      ],
+      "source_id": "bgg-news-blog",
+      "source_name": "BoardGameGeek News",
+      "url": "https://boardgamegeek.com/blog/1/blogpost/194880/new-years-nightmare-were-the-trial-of-the-parks-al",
+      "published_at": "2026-12-16T17:00:02+00:00",
+      "fetched_at": "2026-12-18T08:25:00+00:00"
+    },
+    {
+      "id": "55f376b0ea30",
+      "title_th": "รีวิว Scopette: เมื่อเกมไพ่คลาสสิกสัญชาติอิตาลีถูกนำมาตีความใหม่โดย Pandasaurus",
+      "original_title": "Dale Yu: Review of Scopette",
+      "category": "New Release & Hype",
+      "score": 6,
+      "score_reason": "น่าสนใจตรงที่เป็นการนำเกมไพ่ดั้งเดิมมาปรับกลไกให้เข้ายุคสมัย เหมาะกับสายชอบเกมปาร์ตี้หรือเกมไพ่พกพา",
+      "summary_bullets": [
+        "ดัดแปลงมาจากเกมไพ่ดั้งเดิมของอิตาลีที่ชื่อ Scopa โดยสำนักพิมพ์ Pandasaurus",
+        "เกมเร็ว ใช้เวลาเล่นเพียง 15 นาที และรองรับผู้เล่นได้มากถึง 2-6 คน",
+        "จุดเด่นคือระบบคอมโบการรวมไพ่และการจับกินไพ่ที่ฉับไวและชาญฉลาดขึ้น"
+      ],
+      "talking_points": [
+        "ใครชอบเล่นเกมไพ่คลาสสิกที่เอามาใส่กิมมิคสมัยใหม่แบบนี้บ้าง?",
+        "เกมแนวเล่นจบไว 15 นาทีแบบนี้ มีเกมไหนในดวงใจที่พกไปเล่นบ่อยที่สุด?"
+      ],
+      "tags": [
+        "Scopette",
+        "Pandasaurus",
+        "Card Game"
+      ],
+      "source_id": "opinionated-gamers",
+      "source_name": "Opinionated Gamers",
+      "url": "https://opinionatedgamers.com/2026/12/16/dale-yu-review-of-scopette/",
+      "published_at": "2026-12-16T06:49:31+00:00",
+      "fetched_at": "2026-12-18T08:30:39.930067+00:00"
+    },
+    {
+      "id": "f1b2302c6c09",
+      "title_th": "Stonemaier Games เปิดตัวไอคอน 'Human Made' บนกล่องเกม การันตีไม่ใช้ AI พร้อมไอคอนเกมไม่พึ่งภาษา",
+      "original_title": "New Icons for Game Boxes: “Human Made” and “Language Independent”",
+      "category": "Hot Debate",
+      "score": 9,
+      "score_reason": "ประเด็น Generative AI ในวงการบอร์ดเกมกำลังร้อนแรงมาก การที่ค่ายดังอย่าง Stonemaier ออกตรา 'Human Made' แจกฟรีให้ค่ายอื่นใช้ด้วย เป็นหัวข้อที่ชวนคุยได้ทั้งเรื่องจริยธรรมและตลาดผู้เล่นไทย",
+      "summary_bullets": [
+        "Stonemaier Games เปิดตัวไอคอน 'Human Made' สำหรับพิมพ์บนกล่องเกมเพื่อยืนยันว่าทั้งภาพประกอบ เนื้อหา และงานออกแบบทำโดยมนุษย์ 100% ไม่ใช้ Generative AI",
+        "ทางค่ายเปิดให้ Publisher รายอื่นนำไอคอนนี้ไปใช้ได้ฟรี แต่ย้ำว่าอย่าเพิ่งเหมารวมว่ากล่องที่ไม่มีไอคอนนี้แปลว่าใช้ AI (เพราะเกมรุ่นเก่าก่อนปี 2025 ยังไม่ได้พิมพ์)",
+        "นอกจากนี้ยังแนะนำไอคอน 'Language Independent' เพื่อช่วยผู้เล่นทั่วโลกดูออกทันทีว่าตัวเกมและอุปกรณ์ไม่มีตัวหนังสือ (แค่แปลคู่มือก็เล่นได้เลย)",
+        "Jamey Stegmaier แนะนำให้เกมที่เน้นไอคอนควรมีการ์ดอ้างอิง (Reference Card) คู่ไปด้วยเพื่อความเข้าใจง่าย"
+      ],
+      "talking_points": [
+        "คุณซีเรียสไหมถ้าบอร์ดเกมใช้ภาพจาก AI? ตรา 'Human Made' จะมีผลต่อการตัดสินใจซื้อของคุณหรือไม่?",
+        "สำหรับคนเล่นบอร์ดเกมในไทย ไอคอน 'Language Independent' ช่วยให้ตัดสินใจซื้อเกมนอกง่ายขึ้นแค่ไหน?"
+      ],
+      "tags": [
+        "AI Art",
+        "Stonemaier",
+        "Human Made",
+        "Design"
+      ],
+      "source_id": "stonemaier",
+      "source_name": "Stonemaier Games Blog",
+      "url": "https://stonemaiergames.com/new-icons-for-game-boxes-human-made-and-language-independent/",
+      "published_at": "2026-12-14T16:21:16+00:00",
+      "fetched_at": "2026-12-18T08:25:00+00:00"
+    },
+    {
+      "id": "f575a245e4a1",
+      "title_th": "รีวิว Greylune เกมกลยุทธ์ผสม Worker Placement กับการผจญภัยโดยผู้สร้าง Caylus",
+      "original_title": "Opinionated Gamers: Review of Greylune",
+      "category": "Design & Culture",
+      "score": 5,
+      "score_reason": "รีวิวเกมใหม่ของ William Attia (ผู้สร้าง Caylus) ค่าย Pandasaurus เหมาะกับสาย Euro ที่ติดตามผลงานดีไซเนอร์ระดับตำนาน",
+      "summary_bullets": [
+        "Greylune ออกแบบโดย William Attia และจัดจำหน่ายโดย Pandasaurus Games เล่นได้ 2-4 คน ใช้เวลา 45-90 นาที",
+        "ตัวเกมนำระบบ Worker Placement มาผสมผสานกับธีมการผจญภัยเชิงกลยุทธ์",
+        "รีวิวจาก Opinionated Gamers ชี้ให้เห็นมุมมองการออกแบบที่น่าสนใจสำหรับคอเกม Euro"
+      ],
+      "talking_points": [
+        "คุณเป็นสายตามซื้อเกมจากชื่อ 'นักออกแบบ (Designer)' หรือดูจากธีมและรีวิวเป็นหลัก?"
+      ],
+      "tags": [
+        "Greylune",
+        "William Attia",
+        "Review",
+        "Worker Placement"
+      ],
+      "source_id": "opinionated-gamers",
+      "source_name": "Opinionated Gamers",
+      "url": "https://opinionatedgamers.com/2026/12/14/opinionated-gamers-review-of-greylune/",
+      "published_at": "2026-12-14T06:25:28+00:00",
+      "fetched_at": "2026-12-18T08:25:00+00:00"
+    },
+    {
+      "id": "0475bd5b1666",
+      "title_th": "Designer Diary: Melodies — เบื้องหลังแรงบันดาลใจจากความฝันนักดนตรีสู่การออกแบบบอร์ดเกม",
+      "original_title": "Designer Diary: Melodies",
+      "category": "Design & Culture",
+      "score": 6,
+      "score_reason": "บทความเล่าเรื่องส่วนตัวและแรงบันดาลใจของนักออกแบบ เหมาะกับคอนเทนต์สายเล่าเรื่องเบาๆ หรือคนที่สนใจเบื้องหลังการสร้างเกม",
+      "summary_bullets": [
+        "Thomas Dagenais-Lespérance เล่าเบื้องหลัง 'ทำไม' เขาถึงสร้างเกม Melodies แทนที่จะเล่าแค่กลไกการออกแบบ",
+        "แรงบันดาลใจมาจากวัยรุ่นที่เล่นดนตรีในวงแจ๊สของพ่อและเคยเรียนแต่งเพลงในมหาวิทยาลัย ก่อนพบว่าเส้นทางนักดนตรีอาชีพไม่ได้เป็นอย่างที่ฝัน",
+        "การออกแบบบอร์ดเกม Melodies จึงเป็นการถ่ายทอดความหลงใหลในดนตรีผ่านสื่อที่เขาถนัดที่สุด"
+      ],
+      "talking_points": [
+        "บอร์ดเกมไหนที่คุณรู้สึกว่า 'สัมผัสได้ถึงแพชชันส่วนตัวของคนออกแบบ' มากที่สุด?",
+        "คุณชอบอ่าน/ฟังเบื้องหลัง Designer Diary ก่อนเล่นเกมไหม?"
+      ],
+      "tags": [
+        "Designer Diary",
+        "Melodies",
+        "Game Design"
+      ],
+      "source_id": "bgg-news-blog",
+      "source_name": "BoardGameGeek News",
+      "url": "https://boardgamegeek.com/blog/1/blogpost/193673/designer-diary-melodies",
+      "published_at": "2026-12-11T15:00:01+00:00",
+      "fetched_at": "2026-12-18T08:25:00+00:00"
+    },
+    {
+      "id": "55c6db5c7db3",
+      "title_th": "Chaosium ยกเลิกแคมเปญ Old Ones Origins มูลค่า $770,000 หลังนักออกแบบถูกตัดสินคดีร้ายแรง",
+      "original_title": "Chaosium scraps $770,000 Old Ones Origins crowdfund following designer’s conviction for child sex offences",
+      "category": "Drama & Controversy",
+      "score": 9,
+      "score_reason": "ข่าวใหญ่สะเทือนวงการ Crowdfunding มูลค่ากว่า 26 ล้านบาท และเป็นกรณีศึกษาสำคัญเรื่องการจัดการวิกฤตของค่ายเกมและปัญหาการคืนเงิน Backer",
+      "summary_bullets": [
+        "Chaosium ประกาศยุบโปรเจกต์ Old Ones Origins (รีเมกของ Forbidden Stars) ที่ระดมทุนบน Gamefound ไปกว่า $770,000 หลังนักออกแบบ Samuel Bailey ถูกตัดสินว่ามีความผิดในคดีล่วงละเมิดเด็ก",
+        "ค่ายเกมระบุว่านักออกแบบปกปิดเรื่องคดีความตอนเซ็นสัญญาในปี 2024 และขณะนี้ได้ยกเลิกสัญญาพร้อมฟ้องเรียกเงินค่าจ้างคืนแล้ว",
+        "แม้ค่ายเคยพยายามทำเกมต่อโดยตัดชื่อนักออกแบบออก แต่ยอดขอคืนเงินพุ่งสูงมากจนไม่สามารถเดินหน้าต่อในเชิงพาณิชย์ได้",
+        "Chaosium ประกาศคืนเงินเต็มจำนวนให้ Backer เกือบ 3,000 คน โดยจะทยอยคืนเดือนละประมาณ 25% จนครบภายในสิ้นเดือนมีนาคมปีหน้า"
+      ],
+      "talking_points": [
+        "คุณมองว่าการตัดสินใจยุบโปรเจกต์และทยอยคืนเงิน 100% ของ Chaosium รับผิดชอบได้ดีพอไหม?",
+        "ประเด็น 'แยกผลงานออกจากตัวบุคคล' ใช้ได้กับวงการบอร์ดเกมหรือไม่ เมื่อเกิดเคสร้ายแรงแบบนี้?"
+      ],
+      "tags": [
+        "Chaosium",
+        "Gamefound",
+        "Crowdfunding",
+        "Controversy"
+      ],
+      "source_id": "boardgamewire",
+      "source_name": "BoardGameWire",
+      "url": "https://boardgamewire.com/index.php/2026/12/11/chaosium-scraps-770000-old-ones-origins-crowdfund-following-designers-conviction-for-child-sex-offences/",
+      "published_at": "2026-12-11T11:14:05+00:00",
+      "fetched_at": "2026-12-18T08:25:00+00:00"
+    },
+    {
+      "id": "b5e0443b57a7",
+      "title_th": "เกมใหม่น่าจับตา: Pulitzer เกม Worker Placement ธีมนักข่าวสืบสวนยุค 70s และ StarDriven: Gateway",
+      "original_title": "The Wee Folk were Star Driven to win the Pulitzer For the Gods!",
+      "category": "New Release & Hype",
+      "score": 7,
+      "score_reason": "Pulitzer มีธีมนักข่าวสืบสวนคดี Watergate ที่แปลกใหม่มาก เหมาะหยิบมาพูดถึงเรื่องธีมแหวกแนวในบอร์ดเกมยุคใหม่",
+      "summary_bullets": [
+        "25th Century Games นำ Pulitzer เข้าตลาดสหรัฐฯ เป็นเกม Worker Placement ที่ซ่อนค่าพลังของคนงานไว้จนกว่าจะถึงตอนเปิดผล",
+        "ธีมเกมให้ผู้เล่นรับบททีมนักข่าวสืบสวนอเมริกันยุค 1970s ทำข่าวดังอย่างสงครามเวียดนามและคดี Watergate เพื่อชิงชื่อเสียงและยอดขาย",
+        "Rock Manor Games เปิดตัว StarDriven: Gateway เกมผจญภัยอวกาศจากผู้สร้าง Set a Watch ที่เล่นได้ทั้งแบบแข่งกัน, Co-op และ Solo"
+      ],
+      "talking_points": [
+        "บอร์ดเกมธีมแปลกๆ แบบนักข่าวสืบสวนหรือเหตุการณ์ประวัติศาสตร์จริง ดึงดูดให้คุณอยากลองเล่นมากกว่าธีมแฟนตาซี/ไซไฟไหม?",
+        "เกมที่รองรับทั้ง Competitive, Co-op และ Solo ในกล่องเดียว ปกติคุณคิดว่าทำได้ดีทุกโหมดจริงหรือเปล่า?"
+      ],
+      "tags": [
+        "Pulitzer",
+        "StarDriven",
+        "Worker Placement",
+        "New Release"
+      ],
+      "source_id": "bgg-news-blog",
+      "source_name": "BoardGameGeek News",
+      "url": "https://boardgamegeek.com/blog/1/blogpost/194454/the-wee-folk-were-star-driven-to-win-the-pulitzer",
+      "published_at": "2026-12-09T17:00:02+00:00",
+      "fetched_at": "2026-12-18T08:25:00+00:00"
+    },
+    {
+      "id": "2b6ead480cb8",
+      "title_th": "เบื้องหลัง YUBIBO: บอร์ดเกมทัชใจที่พัฒนาจากคำถามว่า \"เราจะเล่นด้วยกันได้อย่างไร\" กับผู้พิการทางการมองเห็นและได้ยิน",
+      "original_title": "Designer Diary: Before Words, Our Hands Were Already Talking | YUBIBO",
+      "category": "Design & Culture",
+      "score": 8,
+      "score_reason": "เป็นเรื่องราวเบื้องหลังการออกแบบที่มี Inspiration ลึกซึ้งและกินใจ เหมาะแก่การทำคอนเทนต์ชื่นชมวงการและการออกแบบเกมเพื่อทุกคน",
+      "summary_bullets": [
+        "YUBIBO ถูกเปรียบเปรยว่าเป็นเกม Twister สำหรับนิ้วมือ ที่ผู้เล่นต้องร่วมมือกันประคองแท่งไม้ไม่ให้ร่วง",
+        "ไอเดียเริ่มต้นมาจากปี 2018 เมื่อดีไซน์เนอร์ได้พบกับเพื่อนที่พิการทางการมองเห็นและได้ยิน จนเกิดคำถามว่าจะเล่นเกมด้วยกันได้อย่างไร",
+        "ตัวเกมประสบความสำเร็จระดับโลก คว้ารางวัลจากเวทีใหญ่รวมถึงรางวัล Best Family Game จากงาน BIGF ในกรุงเทพฯ"
+      ],
+      "talking_points": [
+        "คุณคิดว่าบอร์ดเกมควรมีบทบาทในการเชื่อมโยงผู้คนที่มีความต้องการพิเศษเข้าด้วยกันมากแค่ไหน?",
+        "ใครเคยลองเล่นเกมแนว Physical/Dexterity แบบนี้บ้าง มันตื่นเต้นและสร้างเสียงหัวfเราะในวงเหล้าหรือวงปาร์ตี้ได้ดีขนาดไหน?"
+      ],
+      "tags": [
+        "YUBIBO",
+        "Game Design",
+        "Accessible Gaming",
+        "Jelly Jelly Games"
+      ],
+      "source_id": "bgg-news-blog",
+      "source_name": "BoardGameGeek News",
+      "url": "https://boardgamegeek.com/blog/1/blogpost/191078/designer-diary-before-words-our-hands-were-already",
+      "published_at": "2026-12-08T15:00:02+00:00",
+      "fetched_at": "2026-12-18T08:30:39.930067+00:00"
+    },
+    {
+      "id": "878e3c3ad6fb",
+      "title_th": "Asmodee เดินหน้าไล่ซื้อค่ายต่อ! เข้าซื้อ Cocktail Games เจ้าของเกมฮิต Bomb Busters และ Trio",
+      "original_title": "Asmodee continues acquisitions push with €10m-revenue Bomb Busters, Trio publisher Cocktail Games",
+      "category": "Industry & Business",
+      "score": 8,
+      "score_reason": "ข่าว M&A ใหญ่ของยักษ์ใหญ่ Asmodee กับค่ายเกมปาร์ตี้/แฟมิลี่ที่กำลังมาแรงสุดๆ อย่าง Bomb Busters (Spiel des Jahres) และ Trio ที่คนไทยรู้จักดี",
+      "summary_bullets": [
+        "Asmodee เข้าซื้อกิจการ Cocktail Games ค่ายเกมฝรั่งเศสที่มีพนักงานเพียง 6 คน แต่ทำยอดขายสูงถึง 10 ล้านยูโรต่อปีจากเกมฮิตอย่าง Bomb Busters, Trio และ Top Ten",
+        "ดีลนี้เป็นส่วนหนึ่งของแผนซื้อกิจการกว่า 20 เป้าหมายของ Asmodee เพื่อเพิ่มสัดส่วนเกมที่ค่ายเป็นเจ้าของเอง (หลังรายได้กว่า 72% มาจากการจัดจำหน่ายให้ค่ายอื่น)",
+        "Cocktail Games มีอัตรากำไรสูงกว่าค่าเฉลี่ยของกลุ่ม Asmodee จากกลยุทธ์คัดเกมออกขายเพียงไม่กี่เกมต่อปีแต่เน้นคุณภาพ"
+      ],
+      "talking_points": [
+        "การที่ Asmodee ไล่ซื้อค่ายอินดี้ที่ประสบความสำเร็จมากขึ้นเรื่อยๆ ส่งผลดี (หาง่าย/แปลไทยง่ายขึ้น) หรือผลเสีย (การผูกขาด/ราคาแพงขึ้น) ต่อผู้เล่น?",
+        "เกมของ Cocktail Games อย่าง Trio หรือ Bomb Busters คุณชอบเกมไหนที่สุด?"
+      ],
+      "tags": [
+        "Asmodee",
+        "Cocktail Games",
+        "Bomb Busters",
+        "M&A"
+      ],
+      "source_id": "boardgamewire",
+      "source_name": "BoardGameWire",
+      "url": "https://boardgamewire.com/index.php/2026/12/03/asmodee-continues-acquisitions-push-with-e10m-revenue-bomb-busters-trio-publisher-cocktail-games/",
+      "published_at": "2026-12-03T13:11:36+00:00",
+      "fetched_at": "2026-12-18T08:25:00+00:00"
+    },
+    {
+      "id": "f8f079374ea3",
+      "title_th": "Take Time กวาดรางวัล Gouden Ludo 2026 ตอกย้ำกระแสเกม Co-op ทำยอดขายทะลุ 325,000 กล่องในไม่ถึงปี",
+      "original_title": "Asmodee hit Take Time continues 2026 awards run with Gouden Ludo win, Bomb Busters and Men-Nefer also triumph",
+      "category": "New Release & Hype",
+      "score": 8,
+      "score_reason": "รวมเกมที่ได้รางวัลใหญ่ฝั่งยุโรปปี 2026 (Take Time, Bomb Busters, Men-Nefer) เหมาะมากสำหรับทำลิสต์แนะนำเกมน่าจับตา",
+      "summary_bullets": [
+        "Take Time เกมการ์ด Co-op ของ Asmodee คว้ารางวัล Gouden Ludo (Family Game) ต่อยอดจากรางวัลในเนเธอร์แลนด์ สวิตเซอร์แลนด์ และออสเตรีย",
+        "ตัวเกมทำยอดขายไปแล้วกว่า 325,000 กล่องภายในเวลาไม่ถึง 1 ปี และต้องสั่งพิมพ์เพิ่มเฉพาะในเยอรมนีอีก 30,000 กล่อง",
+        "ด้าน Bomb Busters คว้ารางวัลหมวดใหม่ 'Hobby Game' ส่วน Men-Nefer ชนะในสาย Expert Game"
+      ],
+      "talking_points": [
+        "ปี 2026 เทรนด์เกม Co-op เล่นง่ายแต่กดดัน (อย่าง Take Time และ Bomb Busters) มาแรงมาก คุณชอบเกม Co-op แนวไหน?",
+        "รางวัลฝั่งยุโรปอย่าง Spiel des Jahres หรือ Gouden Ludo มีผลต่อการเลือกซื้อเกมของคุณแค่ไหน?"
+      ],
+      "tags": [
+        "Take Time",
+        "Bomb Busters",
+        "Awards",
+        "Co-op"
+      ],
+      "source_id": "boardgamewire",
+      "source_name": "BoardGameWire",
+      "url": "https://boardgamewire.com/index.php/2026/11/25/asmodee-hit-take-time-continues-2026-awards-run-with-gouden-ludo-win-bomb-busters-and-men-nefer-also-triumph/",
+      "published_at": "2026-11-25T10:00:00+00:00",
+      "fetched_at": "2026-12-18T08:25:00+00:00"
+    },
+    {
+      "id": "70bbde148a73",
+      "title_th": "สรุปไฮไลต์วงการจากงาน PAX Unplugged 2026: เสวนาคนทำเกม เวิร์กชอป และพื้นที่เทสต์เกมอิสระ",
+      "original_title": "PAX Unplugged 2026: This year’s best talks, panels and networking events for board game industry professionals",
+      "category": "Industry & Business",
+      "score": 6,
+      "score_reason": "ภาพรวมงาน PAX Unplugged 2026 ฝั่งคนทำอุตสาหกรรมเกม เหมาะสำหรับอัปเดตเทรนด์การทำเกมอิสระและการ Pitch ค่ายเกม",
+      "summary_bullets": [
+        "งาน PAX Unplugged 2026 ที่ฟิลาเดลเฟียรวมทั้งนักออกแบบ ค่ายเกม และศิลปินมาร่วมเสวนาตลอด 3 วัน (4-6 ธ.ค.)",
+        "หัวข้อเด่นครอบคลุมตั้งแต่การย้ายสายงานมาทำบอร์ดเกม, การจ้างศิลปินวาดภาพ, ไปจนถึงการ Pitch เกมให้ค่าย",
+        "มีโซน Unpub เปิดพื้นที่ให้นักออกแบบอิสระนำ Prototype มาเทสต์กับผู้เล่นจริง และพูดถึงช่องทางขายเกมนอกเหนือจาก Crowdfunding"
+      ],
+      "talking_points": [
+        "ถ้าเทียบกับวงการนักออกแบบบอร์ดเกมไทย ตอนนี้คุณมองว่าโอกาสของค่ายอินดี้ไทยเป็นอย่างไรบ้าง?",
+        "คุณชอบไปลองเล่นเกม Prototype ที่ยังไม่ออกขายในงานแฟร์บอร์ดเกมไหม?"
+      ],
+      "tags": [
+        "PAX Unplugged",
+        "Industry",
+        "Playtesting"
+      ],
+      "source_id": "boardgamewire",
+      "source_name": "BoardGameWire",
+      "url": "https://boardgamewire.com/index.php/2026/11/24/pax-unplugged-2026-this-years-best-talks-panels-and-networking-events-for-board-game-industry-professionals/",
+      "published_at": "2026-11-24T15:16:58+00:00",
+      "fetched_at": "2026-12-18T08:25:00+00:00"
+    },
+    {
+      "id": "36dd525f6ede",
+      "title_th": "มัดรวมรายชื่อบอร์ดเกมออกใหม่และโปรเจกต์ระดมทุนน่าสนใจจากซีรีส์ Board Games Direct",
+      "original_title": "Board Games Direct – ALL The Shorts",
+      "category": "New Release & Hype",
+      "score": 6,
+      "score_reason": "เป็นลิสต์รายชื่อเกมและลิงก์โปรเจกต์ที่ยาว เหมาะกับการหยิบเกมเด่นๆ มาป้ายยาต่อมากกว่าจะเอาเนื้อหาทั้งหมดไปคุยตรงๆ",
+      "summary_bullets": [
+        "รวบรวมวิดีโอ Shorts แนะนำบอร์ดเกมออกใหม่และเกมที่กำลังจะมาในช่วงปี 2025-2026 จากช่อง Shut Up & Sit Down",
+        "มีเกมหลากหลายแนวทั้งแนวผู้เล่นเดี่ยว, เกมกระชับเวลาสั้นๆ ไปจนถึงเกมกล่องใหญ่",
+        "ครอบคลุมทั้งเกมที่วางจำหน่ายแล้วและเกมที่เตรียมขึ้นแคมเปญบน Kickstarter และ BackerKit"
+      ],
+      "talking_points": [
+        "ในลิสต์ยาวเหยียดนี้ มีเกมไหนที่เพื่อนๆ เล็งไว้หรือแบิน (Back) ไปแล้วบ้าง?",
+        "ช่วงนี้มีเกมแนวไหนที่เพื่อนๆ รู้สึกว่าออกมาเยอะจนตามเก็บไม่ไหวแล้ว?"
+      ],
+      "tags": [
+        "New Releases",
+        "Kickstarter",
+        "BackerKit",
+        "Board Games Direct"
+      ],
+      "source_id": "susd",
+      "source_name": "Shut Up & Sit Down",
+      "url": "https://www.shutupandsitdown.com/board-games-direct-all-the-shorts/",
+      "published_at": "2025-08-18T23:39:19+00:00",
+      "fetched_at": "2026-12-18T08:30:39.930067+00:00"
+    }
+  ]
+}

@@ -1,0 +1,112 @@
+{
+  "sources": [
+    {
+      "id": "bgg-news-blog",
+      "name": "BoardGameGeek News",
+      "url": "https://boardgamegeek.com/rss/blog/1",
+      "format": "rss",
+      "type": "editorial",
+      "priority": 10,
+      "enabled": true
+    },
+    {
+      "id": "boardgamewire",
+      "name": "BoardGameWire",
+      "url": "https://boardgamewire.com/index.php/feed/",
+      "format": "rss",
+      "type": "industry",
+      "priority": 10,
+      "enabled": true
+    },
+    {
+      "id": "reddit-boardgames",
+      "name": "Reddit r/boardgames",
+      "url": "https://api.pullpush.io/reddit/search/submission/?subreddit=boardgames&sort=desc&sort_type=created_utc&size=15",
+      "format": "pullpush_json",
+      "type": "community",
+      "priority": 9,
+      "enabled": true
+    },
+    {
+      "id": "stonemaier",
+      "name": "Stonemaier Games Blog",
+      "url": "https://stonemaiergames.com/feed/",
+      "format": "rss",
+      "type": "editorial",
+      "priority": 9,
+      "enabled": true
+    },
+    {
+      "id": "space-biff",
+      "name": "Space-Biff!",
+      "url": "https://spacebiff.com/feed/",
+      "format": "rss",
+      "type": "editorial",
+      "priority": 9,
+      "enabled": true
+    },
+    {
+      "id": "susd",
+      "name": "Shut Up & Sit Down",
+      "url": "https://www.shutupandsitdown.com/feed/",
+      "format": "rss",
+      "type": "editorial",
+      "priority": 8,
+      "enabled": true
+    },
+    {
+      "id": "dicetower",
+      "name": "The Dice Tower",
+      "url": "https://www.dicetower.com/rss.xml",
+      "format": "rss",
+      "type": "news",
+      "priority": 8,
+      "enabled": true
+    },
+    {
+      "id": "boardgamequest",
+      "name": "Board Game Quest",
+      "url": "https://www.boardgamequest.com/feed/",
+      "format": "rss",
+      "type": "news",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "opinionated-gamers",
+      "name": "Opinionated Gamers",
+      "url": "https://opinionatedgamers.com/feed/",
+      "format": "rss",
+      "type": "editorial",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "meeple-mountain",
+      "name": "Meeple Mountain",
+      "url": "https://www.meeplemountain.com/feed/",
+      "format": "rss",
+      "type": "editorial",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "wargamer",
+      "name": "Wargamer",
+      "url": "https://www.wargamer.com/feed",
+      "format": "rss",
+      "type": "news",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "tabletop-gaming",
+      "name": "Tabletop Gaming",
+      "url": "https://www.tabletopgaming.co.uk/feed/",
+      "format": "rss",
+      "type": "news",
+      "priority": 7,
+      "enabled": true
+    }
+  ]
+}
