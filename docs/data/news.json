@@ -1,7 +1,62 @@
 {
-  "updated_at": "2026-12-18T08:47:10.228344+00:00",
+  "updated_at": "2026-12-18T13:59:02.416349+00:00",
   "total_sources": 12,
   "articles": [
+    {
+      "id": "5d635087c620",
+      "title_th": "ชมย้อนหลังไลฟ์เล่นเกม Almighty จากงาน Winter Spectacular",
+      "original_title": "Almighty Live Play",
+      "category": "New Release & Hype",
+      "score": 5,
+      "score_reason": "เป็นวิดีโอรีเล่นเกมตามรอบปกติ เหมาะกับแฟนคลับช่องและคนที่สนใจตัวเกมนั้นๆ เป็นการเฉพาะ",
+      "summary_bullets": [
+        "วิดีโอบันทึกการเล่นเกม (Live Play) จากรายการพิเศษ Winter Spectacular",
+        "เป็นการโชว์ระบบการเล่นและบรรยากาศการเล่นจริงของเกม Almighty",
+        "เหมาะสำหรับผู้ที่ต้องการดูภาพรวมการเล่นก่อนตัดสินใจซื้อหรือสนับสนุนเกม"
+      ],
+      "talking_points": [
+        "มีใครได้ลองติดตามการเล่นเกม Almighty ในช่วง Winter Spectacular นี้บ้างหรือยัง?",
+        "ชอบดูคลิปแนว Live Play แบบยาวๆ เพื่อดูฟีลลิ่งการเล่น หรือชอบดูแบบสรุปสั้นๆ มากกว่ากัน?"
+      ],
+      "tags": [
+        "Live Play",
+        "Almighty",
+        "Gameplay"
+      ],
+      "source_id": "dicetower",
+      "source_name": "The Dice Tower",
+      "url": "https://dicetower.com/video/almighty-live-play-0",
+      "published_at": "2026-12-18T13:11:13+00:00",
+      "fetched_at": "2026-12-18T13:58:05.816644+00:00"
+    },
+    {
+      "id": "57349d7e8e1c",
+      "title_th": "ย้อนรอยความกังวล: ทำไม AI Art ถึงเป็นกล่องแพนดอร่าของวงการบอร์ดเกมและ TTRPG",
+      "original_title": "From the archives: For RPG creators, \"AI art is a Pandora's box that will never be shut\"",
+      "category": "Hot Debate",
+      "score": 9,
+      "score_reason": "เป็นประเด็นอ่อนไหวและถกเถียงกันข้ามปีเกี่ยวกับจริยธรรมงานศิลปะในบอร์ดเกมที่คนพร้อมแสดงความเห็นกันเพียบ",
+      "summary_bullets": [
+        "เทคโนโลยีใหม่อย่าง AI Art เข้ามาดิสรัปต์วงการบอร์ดเกมและ TTRPG ต่างจากกระแส NFT หรือ Blockchain ที่ชุมชนเคยปฏิเสธไปได้",
+        "ครีเอเตอร์สาย RPG มองว่า AI Art เปรียบเสมือนกล่องแพนดอร่าที่ถูกเปิดออกแล้ว และจะไม่มีวันปิดลงได้อีก",
+        "แม้บอร์ดเกมจะเป็นสื่ออนาล็อกที่เน้นความสัมพันธ์ แต่วัฒนธรรมและเทคโนโลยีใหม่ก็พยายามรุกรานเข้ามาเรื่อยๆ"
+      ],
+      "talking_points": [
+        "คุณรับได้ไหมถ้าบอร์ดเกมหรือคู่มือ RPG ที่คุณซื้อใช้รูปภาพจาก AI 100%?",
+        "ในฐานะผู้บริโภค เราควรมีเกณฑ์แบ่งแยกระหว่างงานศิลปะจากมนุษย์กับ AI ในบอร์ดเกมอย่างไรดี?"
+      ],
+      "tags": [
+        "AI Art",
+        "TTRPG",
+        "Hot Debate",
+        "Game Design"
+      ],
+      "source_id": "wargamer",
+      "source_name": "Wargamer",
+      "url": "https://www.wargamer.com/tabletop-rpgs-ai-art",
+      "published_at": "2026-12-18T11:16:58+00:00",
+      "fetched_at": "2026-12-18T13:58:05.816644+00:00"
+    },
     {
       "id": "c2c352ab9aa0",
       "title_th": "รีวิว Fox Grove: ชุมชนสัตว์ป่าแสนอบอุ่นผลงานจาก Queen Games",
@@ -30,6 +85,87 @@
       "fetched_at": "2026-12-18T08:30:39.930067+00:00"
     },
     {
+      "id": "1f60a57e6712",
+      "title_th": "รีวิวเกมเพลง 'Odéon' จาก The Dice Tower: เล่นง่าย สนุกและได้ฟีลบรรเลงดนตรี",
+      "original_title": "Odéon Review - Bach to Basics & Easy to Handel",
+      "category": "New Release & Hype",
+      "score": 6,
+      "score_reason": "เป็นรีวิวเกมใหม่ตามรอบปกติ เหมาะสำหรับคนมองหาเกมธีมดนตรีแต่วิเคราะห์เชิงลึกยังมีจำกัด",
+      "summary_bullets": [
+        "Zee Garcia จาก The Dice Tower มารีวิวเกมธีมดนตรี Odéon",
+        "ตัวเกมเน้นการทำคะแนนเสียงปรบมือและการจัดการธีมคลาสสิก",
+        "จัดอยู่ในกลุ่มเกมที่เข้าใจง่ายและเข้าถึงได้ไม่ยาก"
+      ],
+      "talking_points": [
+        "คุณชอบบอร์ดเกมที่มาพร้อมธีมดนตรีหรือศิลปะแค่ไหน?",
+        "มีเกมธีมดนตรีเกมไหนในดวงใจที่อยากแนะนำบ้างไหม?"
+      ],
+      "tags": [
+        "The Dice Tower",
+        "Odéon",
+        "Board Game Review"
+      ],
+      "source_id": "dicetower",
+      "source_name": "The Dice Tower",
+      "url": "https://dicetower.com/video/odeon-review-bach-basics-easy-handel",
+      "published_at": "2026-12-17T19:11:06+00:00",
+      "fetched_at": "2026-12-18T13:57:54.659322+00:00"
+    },
+    {
+      "id": "f6f7d2b3c84f",
+      "title_th": "การ์ด Griselbrand ใน MTG พุ่งกระโดด 650% หลังหลุดแบนสาย Commander",
+      "original_title": "Iconic MTG card spikes 650% as Commander players drive prices sky-high",
+      "category": "Hot Debate",
+      "score": 8,
+      "score_reason": "เป็นข่าวเศรษฐกิจการ์ดเกมที่ร้อนแรงมาก สะท้อนอิทธิพลของฟอร์แมต Commander ได้เป็นอย่างดี",
+      "summary_bullets": [
+        "การ์ด Griselbrand ราคาพุ่งจากประมาณ 7.30 ดอลลาร์ ไปแตะที่ 55-65 ดอลลาร์",
+        "กระแสนี้เกิดขึ้นทันทีหลังจากตัวการ์ดถูกปลดแบนเมื่อต้นสัปดาห์ที่ผ่านมา",
+        "ผู้เล่นสาย Commander แห่ซื้อสะสมดันราคาให้พุ่งสูงขึ้นอย่างต่อเนื่อง"
+      ],
+      "talking_points": [
+        "การปลดแบนการ์ดใบเดียวส่งผลกระทบต่อตลาด Meta และกระเป๋าตังค์ผู้เล่นมากแค่ไหน?",
+        "คุณเคยซื้อการ์ดสะสมที่ราคาพุ่งสูงขึ้นหลายเท่าตัวหลังจากซื้อไหม?"
+      ],
+      "tags": [
+        "MTG",
+        "Card Game",
+        "Market"
+      ],
+      "source_id": "wargamer",
+      "source_name": "Wargamer",
+      "url": "https://www.wargamer.com/magic-the-gathering/griselbrand-price-spike",
+      "published_at": "2026-12-17T17:35:27+00:00",
+      "fetched_at": "2026-12-18T13:59:02.416307+00:00"
+    },
+    {
+      "id": "e9d667709714",
+      "title_th": "เปิดโผชุดเลโก้ที่แพงที่สุดตลอดกาล ทั้งรุ่นเก่าและรุ่นฮิตปัจจุบัน",
+      "original_title": "The most expensive Lego sets of all time",
+      "category": "Design & Culture",
+      "score": 5,
+      "score_reason": "เป็นเรื่องราวน่ารู้ของฝั่งของสะสม (Lego) แต่เชื่อมโยงกับบอร์ดเกมน้อยไปนิด",
+      "summary_bullets": [
+        "ชุดเลโก้หายากมีมูลค่าพุ่งสูงถึงหลักพันดอลลาร์ในสภาพสมบูรณ์",
+        "ไม่ใช่แค่เลโก้ตกรุ่นเท่านั้น แต่ชุดที่ยังวางขายอยู่ก็มีราคาสูงลิ่วเช่นกัน",
+        "ตลาดของสะสมระดับพรีเมียมยังคงมีฐานลูกค้ากระเป๋าหนักคอยซัพพอร์ตเสมอ"
+      ],
+      "talking_points": [
+        "บอร์ดเกมตัวไหนในกรุของคุณที่ตอนนี้ราคาพุ่งไปไกลจนไม่กล้าแกะเล่นแล้ว?",
+        "ระหว่างบอร์ดเกม Collector Edition กับเลโก้ชุดใหญ่ คุณเลือกเปย์ให้อะไรมากกว่ากัน?"
+      ],
+      "tags": [
+        "Lego",
+        "Collector",
+        "Hobby"
+      ],
+      "source_id": "wargamer",
+      "source_name": "Wargamer",
+      "url": "https://www.wargamer.com/most-expensive-lego-sets",
+      "published_at": "2026-12-17T17:19:13+00:00",
+      "fetched_at": "2026-12-18T13:59:02.416307+00:00"
+    },
+    {
       "id": "552db5fc2f75",
       "title_th": "ขุมทรัพย์ที่ไม่ได้ไปต่อ: เผยการ์ด MTG ธีม Star Trek ที่ถูกยกเลิกแต่ซ่อนคอมโบสุดโหดไว้",
       "original_title": "This canceled MTG Star Trek card is an infinite combo monster",
@@ -55,6 +191,33 @@
       "url": "https://www.wargamer.com/magic-the-gathering/data-combo",
       "published_at": "2026-12-17T16:27:16+00:00",
       "fetched_at": "2026-12-18T08:46:56.872531+00:00"
+    },
+    {
+      "id": "e6f9345a655e",
+      "title_th": "รีวิว Spooky Tower จาก The Dice Tower: เกมนี้มีดีพอก출ดึงดูดหรือควรปล่อยผ่าน",
+      "original_title": "Spooky Tower Review: Giving Up the Ghost",
+      "category": "New Release & Hype",
+      "score": 6,
+      "score_reason": "เป็นคลิปรีวิวเกมออกใหม่ตามมาตรฐาน เหมาะสำหรับคนหาข้อมูลเกมปาร์ตี้หรือเกมตีธีม",
+      "summary_bullets": [
+        "Tom Vasel และ Chris Yi จาก The Dice Tower มาร่วมรีวิวเกม Spooky Tower",
+        "เจาะลึกองค์ประกอบและระบบการเล่นว่ามีความน่าสนใจตามชื่อธีมผีๆ หรือไม่",
+        "ให้ความเห็นตรงไปตรงมาว่าเกมนี้คุ้มค่าที่จะหามาเล่นหรือไม่"
+      ],
+      "talking_points": [
+        "ใครชอบบอร์ดเกมแนวธีมสยองขวัญหรือบ้านผีสิง (Spooky) เป็นพิเศษบ้าง?",
+        "ปกติเวลาจะซื้อเกมใหม่ตามรีวิวของคุณ Tom Vasel เชื่อถือคะแนนรีวิวแค่ไหน?"
+      ],
+      "tags": [
+        "Review",
+        "The Dice Tower",
+        "Spooky Tower"
+      ],
+      "source_id": "dicetower",
+      "source_name": "The Dice Tower",
+      "url": "https://dicetower.com/video/spooky-tower-review-giving-ghost",
+      "published_at": "2026-12-17T16:11:05+00:00",
+      "fetched_at": "2026-12-18T13:58:05.816644+00:00"
     },
     {
       "id": "53706b1cf69b",
@@ -113,6 +276,114 @@
       "url": "https://www.wargamer.com/disney-lorcana/new-tcg-at-ravensburger",
       "published_at": "2026-12-17T14:29:35+00:00",
       "fetched_at": "2026-12-18T08:46:56.872531+00:00"
+    },
+    {
+      "id": "9cb56fcaafe4",
+      "title_th": "เปลี่ยนบอร์ดเกมแก้ขัดช่วงปีใหม่ ให้กลายเป็นงานอดิเรกตลอดชีวิตได้อย่างไร?",
+      "original_title": "How to Turn Casual Christmas Gaming into a Lifelong Hobby",
+      "category": "New Release & Hype",
+      "score": 8,
+      "score_reason": "ประเด็นนี้น่าเอามาคุยเรื่องการดึงคนนอกวงการ (Mainstream) ให้เข้ามาอินกับบอร์ดเกมจริงจัง",
+      "summary_bullets": [
+        "ช่วงเทศกาลคริสต์มาส มักมีคนนอกวงการเดินเลือกซื้อเกมกล่องแรกเพื่อหากิจกรรมกระชับความสัมพันธ์",
+        "ความต้องการหลักคือการหาทางออกจากการติดจอ และสร้างปฏิสัมพันธ์ร่วมกันในครอบครัว",
+        "โจทย์สำคัญคือทำอย่างไรให้เกมปาร์ตี้ผิวเผิน กลายเป็นประตูสู่การเป็นบอร์ดเกมเมอร์ตัวจริง"
+      ],
+      "talking_points": [
+        "เกมอะไรที่คุณแนะนำให้คนที่ไม่เคยเล่นบอร์ดเกมเลย เพื่อดึงเขาเข้าวงการในวันหยุดยาว?",
+        "บอร์ดเกมกล่องแรกในชีวิตที่คุณซื้อเพราะอยากเล่นกับครอบครัวหรือแฟนคือเกมอะไร?"
+      ],
+      "tags": [
+        "Hobby",
+        "Family Game",
+        "Community"
+      ],
+      "source_id": "meeple-mountain",
+      "source_name": "Meeple Mountain",
+      "url": "https://www.meeplemountain.com/articles/how-to-turn-casual-christmas-gaming-into-a-lifelong-hobby/",
+      "published_at": "2026-12-17T14:00:57+00:00",
+      "fetched_at": "2026-12-18T13:59:02.416307+00:00"
+    },
+    {
+      "id": "6391780e39a9",
+      "title_th": "ส่องความงดงามของ Tidal Blades 2: Rise of the Unfolders ฉบับรีวิว",
+      "original_title": "Tidal Blades 2: Rise of the Unfolders Review",
+      "category": "New Release & Hype",
+      "score": 6,
+      "score_reason": "เป็นการพูดถึงรีวิวเกมเฉพาะเจาะจง เหมาะกับคนชอบเสพงานภาพและเกมแนวแคมเปญ",
+      "summary_bullets": [
+        "จักรวาลของ Tidal Blades ขึ้นชื่อเรื่องงานภาพและสีสันที่มีเอกลักษณ์ดึงดูดใจผู้เล่น",
+        "ผู้เล่นหลายคนยอมเทรดหรือตามหาเวอร์ชัน Deluxe ของภาคแรกมาครอบครอง",
+        "ภาคต่ออย่าง Rise of the Unfolders สานต่อความคาดหวังของแฟนๆ ที่ชอบงานโปรดักชันอลังการ"
+      ],
+      "talking_points": [
+        "มีบอร์ดเกมเกมไหนบ้างที่คุณยอมซื้อหรือเทรดมาครอบครอง เพียงเพราะงานภาพสวยสะดุดตาอย่างเดียว?",
+        "ความสวยงามของComponents และ Artwork มีผลต่อการตัดสินใจซื้อเกมของคุณมากแค่ไหน?"
+      ],
+      "tags": [
+        "Review",
+        "Kickstarter",
+        "Tidal Blades"
+      ],
+      "source_id": "boardgamequest",
+      "source_name": "Board Game Quest",
+      "url": "https://www.boardgamequest.com/tidal-blades-2-rise-of-the-unfolders-review/",
+      "published_at": "2026-12-17T13:43:17+00:00",
+      "fetched_at": "2026-12-18T13:59:02.416307+00:00"
+    },
+    {
+      "id": "ce55118259bf",
+      "title_th": "บันทึกการเล่น Avatar: The Last Airbender - HIT! จากงาน Winter Spectacular",
+      "original_title": "Avatar: The Last Airbender - HIT! Live Play",
+      "category": "New Release & Hype",
+      "score": 6,
+      "score_reason": "เกมจากIPดังอย่าง Avatar ย่อมมีความสนใจจากแฟนๆ แต่นี่เป็นเพียงวิดีโอเพลย์ลอยด์ทั่วไป",
+      "summary_bullets": [
+        "วิดีโอไลฟ์เพลย์ของบอร์ดเกม Avatar: The Last Airbender – Hit!",
+        "บันทึกการเล่นพิเศษจากอีเวนต์ Winter Spectacular",
+        "แสดงกลไกการเล่นและปฏิสัมพันธ์ของผู้เล่นในบรรยากาศผ่อนคลาย"
+      ],
+      "talking_points": [
+        "ใครเป็นแฟนซีรีส์ Avatar: The Last Airbender และรอเล่นเวอร์ชันบอร์ดเกมนี้อยู่บ้าง?",
+        "เกมแนว IP สตูดิโอใหญ่ๆ แบบนี้ มักจะทำออกมาสนุกหรือขายแค่ชื่อแฟนคลับในมุมมองของคุณ?"
+      ],
+      "tags": [
+        "Avatar",
+        "Live Play",
+        "Themed Games"
+      ],
+      "source_id": "dicetower",
+      "source_name": "The Dice Tower",
+      "url": "https://dicetower.com/video/avatar-last-airbender-hit-live-play",
+      "published_at": "2026-12-17T13:10:59+00:00",
+      "fetched_at": "2026-12-18T13:58:05.816644+00:00"
+    },
+    {
+      "id": "c3909b75796d",
+      "title_th": "ย้อนชมความสนุก River Valley Jewelcraft ในช่วงไลฟ์พิเศษ Winter Spectacular",
+      "original_title": "River Valley Jewelcraft Live Play",
+      "category": "New Release & Hype",
+      "score": 5,
+      "score_reason": "เป็นวิดีโอเพลย์ลอยด์เกมเฉพาะกลุ่มที่ไม่มีประเด็นถกเถียงในวงกว้าง เหมาะกับผู้สนใจเกมนี้โดยตรง",
+      "summary_bullets": [
+        "วิดีโอบันทึกการเล่นเกม River Valley Jewelcraft จาก The Dice Tower",
+        "เป็นส่วนหนึ่งของช่วงพิเศษ Winter Spectacular Live Play",
+        "เน้นโชว์วิธีการเล่นและบรรยากาศการจับคู่หรือสร้างสรรค์ตามธีมเกม"
+      ],
+      "talking_points": [
+        "ชอบเกมแนวสร้างสิ่งของหรือจัดการทรัพยากรเบาๆ แบบนี้ไหม?",
+        "มีเกมแนว Jewelcraft หรือแนวคราฟต์ไอเทมเกมไหนในดวงใจที่แนะนำกันบ้าง?"
+      ],
+      "tags": [
+        "Live Play",
+        "River Valley Jewelcraft",
+        "Tabletop"
+      ],
+      "source_id": "dicetower",
+      "source_name": "The Dice Tower",
+      "url": "https://dicetower.com/video/river-valley-jewelcraft-live-play",
+      "published_at": "2026-12-17T13:10:59+00:00",
+      "fetched_at": "2026-12-18T13:58:05.816644+00:00"
     },
     {
       "id": "28fa273020df",
@@ -337,6 +608,33 @@
       "fetched_at": "2026-12-18T08:47:10.228291+00:00"
     },
     {
+      "id": "0ce570ab8ab6",
+      "title_th": "เก็บบรรยากาศเยี่ยมชมสำนักงาน Devir ในบาร์เซโลนา กับซีรีส์ 'A Day in the Office'",
+      "original_title": "A Day in the Office with...Devir",
+      "category": "Design & Culture",
+      "score": 6,
+      "score_reason": "เป็นบทความเบื้องหลังการทำงานของสำนักพิมพ์ที่อ่านเพลิน แต่อาจไม่ค่อยมีประเด็นให้ถกเถียงมากนัก",
+      "summary_bullets": [
+        "Justin Bell เริ่มต้นซีรีส์ใหม่ 'A Day in the Office' พาชมสำนักพิมพ์บอร์ดเกมทั่วโลก",
+        "บอกเล่าประสบการณ์การเดินทางทำงานสลับกับการแวะเยี่ยมเยียนสำนักงาน Devir ที่บาร์เซโลนา",
+        "สะท้อนมุมมองวัฒนธรรมการทำงานและการพบปะพูดคุยกับทีมงานเบื้องหลังสำนักพิมพ์ระดับโลก"
+      ],
+      "talking_points": [
+        "ถ้าคุณมีโอกาสไปเยี่ยมสำนักงานสำนักพิมพ์บอร์ดเกมระดับโลกสักแห่ง คุณอยากไปที่ไหน?",
+        "เบื้องหลังการทำงานของสำนักพิมพ์ค่ายไหนที่คุณอยากรู้มากที่สุด?"
+      ],
+      "tags": [
+        "Devir",
+        "BoardGameGeek",
+        "Publisher Profile"
+      ],
+      "source_id": "bgg-news-blog",
+      "source_name": "BoardGameGeek News",
+      "url": "https://boardgamegeek.com/blog/1/blogpost/194818/a-day-in-the-office-withdevir",
+      "published_at": "2026-12-14T07:00:02+00:00",
+      "fetched_at": "2026-12-18T13:57:54.659322+00:00"
+    },
+    {
       "id": "f575a245e4a1",
       "title_th": "รีวิว Greylune เกมกลยุทธ์ผสม Worker Placement กับการผจญภัยโดยผู้สร้าง Caylus",
       "original_title": "Opinionated Gamers: Review of Greylune",
@@ -559,6 +857,33 @@
       "fetched_at": "2026-12-18T08:25:00+00:00"
     },
     {
+      "id": "f4ed98cdd0a6",
+      "title_th": "พาทัวร์บอร์ดเกมศิลปะนอกกระแสที่ ‘ไม่มีวันวางขาย’ ในงาน PAX Unplugged",
+      "original_title": "Don’t Buy These Games",
+      "category": "Design & Culture",
+      "score": 7,
+      "score_reason": "เป็นมุมมองเชิงศิลปะที่น่าสนใจและแหวกแนวจากกระแสซื้อขายบอร์ดเกมทั่วไป แต่เจาะกลุ่มเฉพาะทางนิดหน่อย",
+      "summary_bullets": [
+        "งาน showcase 'These Games Are Not For Sale' จัดขึ้นเพื่อนำเสนอเกมที่ไม่ทำมาขายและไม่มีวันวางแผง",
+        "มองบอร์ดเกมในฐานะชิ้นงานศิลปะ (artistic artifacts) มากกว่าสินค้าเพื่อการบริโภค",
+        "รวบรวมผลงานไอเดียแปลกใหม่ครึ่งโหลที่สร้างสรรค์โดยนักออกแบบอิสระ"
+      ],
+      "talking_points": [
+        "ถ้าบอร์ดเกมไม่มีวันวางขายและเล่นได้แค่ในงานอีเวนต์ คุณยังจะสนใจมันอยู่ไหม?",
+        "คุณคิดว่าบอร์ดเกมควรถูกมองเป็นแค่งานศิลปะที่จับต้องได้ หรือจำเป็นต้องผลิตมาเพื่อขายให้คนทั่วไปเล่น?"
+      ],
+      "tags": [
+        "PAX Unplugged",
+        "Indie Game",
+        "Board Game Art"
+      ],
+      "source_id": "space-biff",
+      "source_name": "Space-Biff!",
+      "url": "https://spacebiff.com/2026/12/09/tganfs/",
+      "published_at": "2026-12-09T14:47:31+00:00",
+      "fetched_at": "2026-12-18T13:58:51.537421+00:00"
+    },
+    {
       "id": "5c8acd175977",
       "title_th": "PAX Unplugged ทุบสถิติผู้เข้าร่วมงานสูงสุดเป็นประวัติการณ์ เตรียมขยายจัดเพิ่มที่ฮิวสตัน",
       "original_title": "PAX Unplugged hits record attendance, exhibitor numbers ahead of Houston expansion",
@@ -640,6 +965,87 @@
       "url": "https://stonemaiergames.com/5-insights-from-our-2026-demographic-survey/",
       "published_at": "2026-12-07T16:35:48+00:00",
       "fetched_at": "2026-12-18T08:46:45.217561+00:00"
+    },
+    {
+      "id": "d1b79bb08085",
+      "title_th": "บรรยากาศงาน PAX Unplugged เปรียบเทียบความต่างระหว่างงานมหกรรมซื้อเกม กับงานรวมพลคนรักการเล่น",
+      "original_title": "Joy to the World (of PAXU)",
+      "category": "Design & Culture",
+      "score": 7,
+      "score_reason": "สะท้อนมุมมองและวัฒนธรรมคอมมูนิตี้งานบอร์ดเกมได้อย่างน่าสนใจ เทียบระหว่างงานสายซื้ออย่าง Essen กับงานสายเล่นอย่าง PAXU",
+      "summary_bullets": [
+        "ผู้เขียนแชร์ประสบการณ์ร่วมงาน PAX Unplugged ที่ฟิลาเดลเฟียหลังเว้นวรรคไปนาน",
+        "ความเห็นจากผู้เข้าร่วมงานระบุว่า งาน SPIEL Essen เน้นความโกลาหลและแย่งกันซื้อเกมกลับบ้าน",
+        "ในทางกลับกัน PAX Unplugged ให้บรรยากาศที่ผ่อนคลายกว่า คนยิ้มแย้มมากกว่า และเน้นการมานั่งเล่นเกมร่วมกัน"
+      ],
+      "talking_points": [
+        "ถ้าให้เลือกไปงานบอร์ดเกมระดับโลกสักครั้งระหว่างงานสายช้อปปิ้งแบบ Essen กับงานสายปาร์ตี้เล่นเกมแบบ PAXU คุณจะเลือกไปงานไหน?",
+        "เสน่ห์ของงานคอนเวนชันบอร์ดเกมในมุมมองของคุณควรเน้นการซื้อของใหม่หรือเน้นพื้นที่นั่งเล่น?"
+      ],
+      "tags": [
+        "PAX Unplugged",
+        "Board Game Convention",
+        "SPIEL Essen"
+      ],
+      "source_id": "bgg-news-blog",
+      "source_name": "BoardGameGeek News",
+      "url": "https://boardgamegeek.com/blog/1/blogpost/194531/joy-to-the-world-of-paxu",
+      "published_at": "2026-12-07T07:00:01+00:00",
+      "fetched_at": "2026-12-18T13:57:18.608183+00:00"
+    },
+    {
+      "id": "77d27ab332c7",
+      "title_th": "Designer Diary: เจาะลึกเบื้องหลัง Agent Black เกมปาร์ตี้บลัฟฟิ่งที่ตั้งใจทำโดยไม่ต้องง้อแผ่นจดโพย",
+      "original_title": "Designer Diary: Agent Black",
+      "category": "Design & Culture",
+      "score": 6,
+      "score_reason": "เป็นบทความเจาะลึกการออกแบบเกมแนว Deduction ที่แก้ Pain Point ได้น่าสนใจ สำหรับสายดีไซน์และคนชอบเกมแนวนี้",
+      "summary_bullets": [
+        "Agent Black เป็นเกมปาร์ตี้แนว Deduction ตีธีมสายลับ 2-6 คน ที่ต้องสืบหาตัวตนลับของกันและกัน",
+        "โจทย์หลักในการออกแบบของดีไซเนอร์คือ การสร้างเกมแนวสืบสวนที่ 'ไม่ต้องใช้กระดาษจด (Deduction Sheet)'",
+        "การตัดกระดาษจดออกช่วยแก้ปัญหาเรื่องความสิ้นเปลืองกระดาษและความยุ่งยากของผู้เล่นในระยะยาว"
+      ],
+      "talking_points": [
+        "สำหรับเกมแนว Deduction การไม่มีแผ่นกระดาษให้จด ทำให้เกมสนุกขึ้นหรือท้าทายความจำจนปวดหัวเกินไป?",
+        "คุณชอบเกมแนวบลัฟฟิ่งหรือสืบสวนที่ต้องจดข้อมูลยิบย่อย หรือชอบแบบจำง่ายๆ มากกว่ากัน?"
+      ],
+      "tags": [
+        "Designer Diary",
+        "Deduction Game",
+        "Party Game"
+      ],
+      "source_id": "bgg-news-blog",
+      "source_name": "BoardGameGeek News",
+      "url": "https://boardgamegeek.com/blog/1/blogpost/191156/designer-diary-agent-black",
+      "published_at": "2026-12-06T18:00:02+00:00",
+      "fetched_at": "2026-12-18T13:57:18.608183+00:00"
+    },
+    {
+      "id": "df5e116bad95",
+      "title_th": "เบื้องหลังความสำเร็จ Designer Diary ของ Fly Away จากเกมเมอร์สายวิดีโอสู่ผู้สร้างบอร์ดเกมขายหมดเกลี้ยงที่ Essen",
+      "original_title": "Designer Diary: Fly Away",
+      "category": "Design & Culture",
+      "score": 6,
+      "score_reason": "เป็นบทความบันทึกเบื้องหลังการออกแบบที่สร้างแรงบันดาลใจ แต่อาจไม่ได้สร้างประเด็นถกเถียงในวงกว้าง",
+      "summary_bullets": [
+        "Aaron Kempkes ผู้สร้าง Fly Away แชร์เส้นทางจากคนเล่นวิดีโอเกมสู่การเป็นดีไซเนอร์บอร์ดเกม",
+        "จุดเริ่มต้นความชอบบอร์ดเกมมาจากน้องสาวที่ชวนเล่น Scrabble ในคืนส่งท้ายปีเก่า",
+        "ตัวเกมประสบความสำเร็จจนขายหมดเกลี้ยงในงาน SPIEL Essen ปีล่าสุด"
+      ],
+      "talking_points": [
+        "คุณมีเกมตัวไหนที่จุดประกายให้ก้าวเข้ามาสู่วงการบอร์ดเกมเหมือนผู้สร้างคนนี้บ้าง?",
+        "คิดว่าจุดเปลี่ยนจากคนเล่นเกมทั่วไปสู่การเป็นดีไซเนอร์บอร์ดเกมมันยากแค่ไหน?"
+      ],
+      "tags": [
+        "Designer Diary",
+        "HUCH",
+        "SPIEL Essen"
+      ],
+      "source_id": "bgg-news-blog",
+      "source_name": "BoardGameGeek News",
+      "url": "https://boardgamegeek.com/blog/1/blogpost/194092/designer-diary-fly-away",
+      "published_at": "2026-12-04T15:00:02+00:00",
+      "fetched_at": "2026-12-18T13:57:18.608183+00:00"
     },
     {
       "id": "149e14bccf78",
@@ -725,6 +1131,33 @@
       "fetched_at": "2026-12-18T08:25:00+00:00"
     },
     {
+      "id": "b39f286f6a7e",
+      "title_th": "รีวิว Neon Hope: เกมแคมเปญแนวคอร์ปอเรชั่นที่ให้ฟีลซีรีส์สืบสวนยุค 2000s สุดชิล",
+      "original_title": "Neon-Blue Sky",
+      "category": "New Release & Hype",
+      "score": 7,
+      "score_reason": "รีวิวเกมน่าสนใจที่ให้มุมมองการเปรียบเทียบธีมกับซีรีส์ทีวีเก่าได้อย่างมีเอกลักษณ์",
+      "summary_bullets": [
+        "Neon Hope เป็นบอร์ดเกมแคมเปญธีมองค์กรร้ายปะทะนักเคลื่อนไหว แนวเดียวกับ Arkham Horror LCG",
+        "ให้บรรยากาศแบบซีรีส์โทรทัศน์ยุคกลางปี 2000s ที่ตัวละครต้องเจออุปสรรคแต่ไม่เครียดจนเกินไป",
+        "โทนเรื่องมีความสบายๆ (cozy) ผิดคาดสำหรับเกมแนวไซเบอร์พังก์"
+      ],
+      "talking_points": [
+        "ชอบเล่นเกมแคมเปญที่เนื้อเรื่องดาร์กสมจริง หรือชอบแบบสบายๆ ชิลๆ มากกว่ากัน?",
+        "คิดว่าบอร์ดเกมแนวแคมเปญควรมีความกดดันสูงเพื่อให้ผู้เล่นอิน หรือมีพื้นที่ให้หายใจแบบนี้ดีกว่า?"
+      ],
+      "tags": [
+        "Neon Hope",
+        "Campaign Game",
+        "Cozy Games"
+      ],
+      "source_id": "space-biff",
+      "source_name": "Space-Biff!",
+      "url": "https://spacebiff.com/2026/12/02/neon-hope/",
+      "published_at": "2026-12-03T01:41:07+00:00",
+      "fetched_at": "2026-12-18T13:58:51.537421+00:00"
+    },
+    {
       "id": "bf33c0180b86",
       "title_th": "Tom Brewster อำลา Shut Up & Sit Down เตรียมเปิดช่องใหม่ 'Trusty Store'",
       "original_title": "Tom Brewster leaves Shut Up & Sit Down after disagreement over business direction, unveils new channel Trusty Store",
@@ -753,6 +1186,33 @@
       "fetched_at": "2026-12-18T08:46:37.053579+00:00"
     },
     {
+      "id": "380739e3dda5",
+      "title_th": "เจาะลึก Primrose: เกมอินดี้ฟอร์มยักษ์สเกลจักรวาลจากงาน PAX Unplugged",
+      "original_title": "Primrose Saves the Cosmos",
+      "category": "New Release & Hype",
+      "score": 8,
+      "score_reason": "ไฮไลต์เกมอินดี้ฟอร์มใหญ่ที่น่าจับตามอง เหมาะสำหรับคนที่ชอบความแปลกใหม่และโปรดัก션อลังการ",
+      "summary_bullets": [
+        "Primrose ผลงานจาก Randy Reiman เป็นเกมอินดี้ที่มีความทะเยอทะยานและโปรดักชั่นจัดเต็ม",
+        "ผสมผสานกลไกสไตล์ match-three เข้ากับสเกลเนื้อหาในระดับจักรวาล",
+        "ฉีกภาพจำเกมอินดี้ทั่วไปที่มักจะใช้วัสดุดิบๆ หรือทำมือแบบเรียบง่าย"
+      ],
+      "talking_points": [
+        "เกมอินดี้ที่โปรดักชั่นอลังการเทียบเท่าค่ายใหญ่ กับเกมอินดี้วัสดุดิบๆ ทำมือ แบบไหนมีเสน่ห์ดึงดูดใจคุณมากกว่ากัน?",
+        "ใครเคยลองเล่นเกมแนว match-three ในรูปแบบบอร์ดเกมบ้าง มันเวิร์กไหม?"
+      ],
+      "tags": [
+        "Primrose",
+        "Indie Games",
+        "PAX Unplugged"
+      ],
+      "source_id": "space-biff",
+      "source_name": "Space-Biff!",
+      "url": "https://spacebiff.com/2026/12/01/primrose/",
+      "published_at": "2026-12-01T21:24:20+00:00",
+      "fetched_at": "2026-12-18T13:58:51.537421+00:00"
+    },
+    {
       "id": "be47ebfdeba2",
       "title_th": "ส่องความสร้างสรรค์บอร์ดเกมอินดี้ในงาน PAX Unplugged",
       "original_title": "Sculpted Fruit Sharks",
@@ -778,6 +1238,33 @@
       "url": "https://spacebiff.com/2026/11/30/chummy-sculpt-juxtafruit/",
       "published_at": "2026-12-01T00:25:29+00:00",
       "fetched_at": "2026-12-18T08:46:45.217561+00:00"
+    },
+    {
+      "id": "a3951c1b1269",
+      "title_th": "Lunarpunk Games บุกตลาดอินดี้ ส่งเกมแนวแปลก 5 เกมลงตลาดมืดเที่ยงคืน",
+      "original_title": "Indie Midnight",
+      "category": "New Release & Hype",
+      "score": 7,
+      "score_reason": "น่าสนใจสำหรับการแนะนำเกมอินดี้แนวแปลกใหม่และครีเอทีฟที่ฉีกแนวจากบอร์ดเกมทั่วไป",
+      "summary_bullets": [
+        "Lunarpunk Games ค่ายเกมขนาดเล็กปล่อยเกมอินดี้สุดเพี้ยนและน่าสนใจ 5 เกมรวด",
+        "ทุกเกมรองรับผู้เล่นสูงสุด 6 คน และออกแบบโดยดีไซน์เนอร์ที่แตกต่างกัน",
+        "Space-Biff! ทำรีวิวสั้นๆ เผยความแปลกใหม่และน่าติดตามของไลน์อัปนี้"
+      ],
+      "talking_points": [
+        "คุณชอบบอร์ดเกมแนวอินดี้แปลกๆ ที่มีกิมมิคเฉพาะตัวขนาดไหน?",
+        "คิดว่าตลาดเกมขนาดเล็กแบบนี้จะสู้ค่ายใหญ่อย่าง AllPlay หรือ Bitewing ได้ไหม?"
+      ],
+      "tags": [
+        "Indie Games",
+        "Lunarpunk",
+        "Board Game Design"
+      ],
+      "source_id": "space-biff",
+      "source_name": "Space-Biff!",
+      "url": "https://spacebiff.com/2026/11/26/lunarpunk-midnight/",
+      "published_at": "2026-11-26T19:23:42+00:00",
+      "fetched_at": "2026-12-18T13:57:54.659322+00:00"
     },
     {
       "id": "79f6ed28a136",
@@ -862,6 +1349,33 @@
       "fetched_at": "2026-12-18T08:25:00+00:00"
     },
     {
+      "id": "641ed2ec5793",
+      "title_th": "Community Cats: เกมโซลิแทร์จำลองภารกิจจัดการแมวจรจัดจากงานอินดี้",
+      "original_title": "Trap, Neuter, Rub Tummy",
+      "category": "New Release & Hype",
+      "score": 7,
+      "score_reason": "เป็นเกมโซลิแทร์ที่มีธีมแปลกและสะท้อนปัญหาสังคมจริงได้อย่างน่าสนใจ",
+      "summary_bullets": [
+        "Community Cats เป็นเกมโซลิแทร์ (เล่นคนเดียว) ออกแบบโดย Manda Shafer สำหรับงาน Indie Games Night Market",
+        "หยิบยกประเด็นปัญหาแมวจรจัดและโครงการจับ-ทำหมัน-ปล่อยคืน (TNR) มาทำเป็นกลไกเกม",
+        "สะท้อนภาพระบบนิเวศและพฤติกรรมของแมวในอาณานิคมต่างๆ ผ่านการเล่นคนเดียว"
+      ],
+      "talking_points": [
+        "สนใจบอร์ดเกมที่หยิบประเด็นปัญหาสังคมรอบตัวหรือเรื่องสัตว์จรจัดมาทำเป็นเกมไหม?",
+        "ใครชอบเล่นเกมโซลิแทร์ (Solo Game) แนวจำลองสถานการณ์แบบนี้บ้าง?"
+      ],
+      "tags": [
+        "Solo Game",
+        "Indie Game",
+        "Theme"
+      ],
+      "source_id": "space-biff",
+      "source_name": "Space-Biff!",
+      "url": "https://spacebiff.com/2026/11/24/community-cats/",
+      "published_at": "2026-11-25T04:00:12+00:00",
+      "fetched_at": "2026-12-18T13:58:51.537421+00:00"
+    },
+    {
       "id": "70bbde148a73",
       "title_th": "สรุปไฮไลต์วงการจากงาน PAX Unplugged 2026: เสวนาคนทำเกม เวิร์กชอป และพื้นที่เทสต์เกมอิสระ",
       "original_title": "PAX Unplugged 2026: This year’s best talks, panels and networking events for board game industry professionals",
@@ -887,6 +1401,168 @@
       "url": "https://boardgamewire.com/index.php/2026/11/24/pax-unplugged-2026-this-years-best-talks-panels-and-networking-events-for-board-game-industry-professionals/",
       "published_at": "2026-11-24T15:16:58+00:00",
       "fetched_at": "2026-12-18T08:25:00+00:00"
+    },
+    {
+      "id": "e5c08b3c5a4e",
+      "title_th": "เก็็บบรรยากาศงาน SDHistCon 2026: สวรรค์ของคนรักบอร์ดเกมประวัติศาสตร์",
+      "original_title": "After Action: SDHistCon 2026",
+      "category": "Design & Culture",
+      "score": 7,
+      "score_reason": "สรุปบรรยากาศงานคอนเวนชันเฉพาะทางที่สาย Wargame และ Historical Board Game ชื่นชอบ",
+      "summary_bullets": [
+        "SDHistCon ถือเป็นงานคอนเวนชันบอร์ดเกมประวัติศาสตร์ระดับท็อปที่คนรัก Wargame ห้ามพลาด",
+        "มีกิจกรรมไฮไลต์อย่าง Skunkworks ที่เปิดพื้นที่ให้ดีไซน์เนอร์นำโปรโตไทป์มาพิทช์แข่งกับเวลา",
+        "บรรยากาศงานอบอุ่นเป็นกันเอง มีโซนแลกเปลี่ยนไอเดียระหว่างผู้เล่นและสำนักพิมพ์"
+      ],
+      "talking_points": [
+        "ใครเป็นสายบอร์ดเกมประวัติศาสตร์หรือ Wargame บ้าง งานนี้มีเกมไหนอยู่ในดวงใจ?",
+        "คิดว่าอีเวนต์เฉพาะกลุ่ม (Niche Convention) แบบนี้มีเสน่ห์กว่างานเกมใหญ่ๆ ทั่วไปอย่างไร?"
+      ],
+      "tags": [
+        "SDHistCon",
+        "Historical Board Game",
+        "Convention"
+      ],
+      "source_id": "space-biff",
+      "source_name": "Space-Biff!",
+      "url": "https://spacebiff.com/2026/11/23/sdhistcon-2026/",
+      "published_at": "2026-11-24T02:07:47+00:00",
+      "fetched_at": "2026-12-18T13:58:51.537421+00:00"
+    },
+    {
+      "id": "d6c66c77217f",
+      "title_th": "ถอดบทเรียนธุรกิจบอร์ดเกมจาก Raj Shamani: ครองตลาดเล็กอย่างไรให้ปัง",
+      "original_title": "From a Single Store to 23 Million Subscribers",
+      "category": "Industry & Business",
+      "score": 7,
+      "score_reason": "มีแนวคิดทางธุรกิจและกรณีศึกษาที่น่าสนใจ เหมาะนำมาปรับใช้กับสำนักพิมพ์บอร์ดเกมอินดี้",
+      "summary_bullets": [
+        "เน้นสร้างยอดขายให้เป็นอันดับหนึ่งในตลาดเฉพาะกลุ่มหรือร้านค้ารายย่อยก่อนขยายสเกล",
+        "พลังของฐานแฟนคลับช่วยผลักดันให้ร้านค้าปลีกท้องถิ่นยอมรับและนำสินค้ามาวางขาย",
+        "การแก้ปัญหาใกล้ตัวเพื่อสร้างการมองเห็นแบรนด์อย่างชาญฉลาดและคุ้มค่า"
+      ],
+      "talking_points": [
+        "สำนักพิมพ์บอร์ดเกมไทยควรเริ่มเจาะตลาดเฉพาะกลุ่ม (Niche Market) ก่อนขยายไปตลาดกระแสหลักอย่างไรดี?",
+        "คุณเคยเดินไปบอกร้านบอร์ดเกมประจำให้เอาเกมที่คุณอยากเล่นเข้ามาขายบ้างไหม?"
+      ],
+      "tags": [
+        "Industry",
+        "Business",
+        "Publisher"
+      ],
+      "source_id": "stonemaier",
+      "source_name": "Stonemaier Games Blog",
+      "url": "https://stonemaiergames.com/from-a-single-store-to-23-million-subscribers/",
+      "published_at": "2026-11-23T21:06:27+00:00",
+      "fetched_at": "2026-12-18T13:59:02.416307+00:00"
+    },
+    {
+      "id": "0ed590392152",
+      "title_th": "Steamforged Games อ่วมขาดทุน 8.6 ล้านปอนด์ ผู้ตรวจสอบบัญชีห่วงสภาพคล่อง ด้านสำนักพิมพ์อื่นเผยหมดความเชื่อใจ",
+      "original_title": "Steamforged seeks outside investment after £8.6m loss, with auditors ‘unable to determine’ whether it can meet liabilities",
+      "category": "Industry & Business",
+      "score": 10,
+      "score_reason": "เป็นข่าวใหญ่วิกฤตทางการเงินของสำนักพิมพ์ชื่อดังที่กระทบโปรเจกต์ระดมทุนและมีความเสี่ยงสูงมาก เหมาะสำหรับทำคอนเทนต์ชวนคุยยาว",
+      "summary_bullets": [
+        "Steamforged เผยตัวเลขขาดทุนประจำปีสูงถึง 8.6 ล้านปอนด์ และหนี้สินรวมพุ่งแตะ 13.6 ล้านปอนด์",
+        "ผู้ตรวจสอบบัญชีออกคำเตือนความเสี่ยงเรื่องความสามารถในการชำระหนี้และการดำเนินธุรกิจต่อ (Going Concern)",
+        "Feuerland Spiele (ผู้พิมพ์ Terra Mystica) ออกโรงประกาศว่าสูญเสียความเชื่อใจจากปัญหายืดเยื้อของแคมเปญระดมทุน"
+      ],
+      "talking_points": [
+        "จากข่าววิกฤตของ Steamforged สมาชิกมองว่าความเสี่ยงในการสนับสนุนโปรเจกต์ Crowdfunding ตอนนี้สูงเกินไปหรือยัง?",
+        "ถ้าคุณมีโปรเจกต์ค้างส่งกับสำนักพิมพ์ที่กำลังจะล้มละลาย แบบนี้ควรจัดการอย่างไรดี?"
+      ],
+      "tags": [
+        "Steamforged Games",
+        "Crowdfunding",
+        "Industry News"
+      ],
+      "source_id": "boardgamewire",
+      "source_name": "BoardGameWire",
+      "url": "https://boardgamewire.com/index.php/2026/11/23/steamforged-seeks-outside-investment-after-8-6m-loss-with-auditors-unable-to-determine-whether-it-can-meet-liabilities/",
+      "published_at": "2026-11-23T17:39:11+00:00",
+      "fetched_at": "2026-12-18T13:57:18.608183+00:00"
+    },
+    {
+      "id": "af9b5bba2e61",
+      "title_th": "TIGER เกมอินดี้สุดอาร์ต: พาผู้เล่นหลงป่ามืดและลุ้นระทึกกับการเอาชีวิตรอด",
+      "original_title": "Thy Fearful Symmetry",
+      "category": "New Release & Hype",
+      "score": 7,
+      "score_reason": "เกมน่าสนใจในแง่ของการใช้วัสดุแปลกตาและไอเดียการออกแบบสายอินดี้ที่ชวนตื่นเต้น",
+      "summary_bullets": [
+        "TIGER ผลงานอินดี้จาก Sarah Rowan ที่สร้างจากกิ่งไม้ ดินเหนียว และสักหลาด",
+        "จำลองสถานการณ์ผู้เล่นที่ต้องคลำทางในป่ามืดและหนีเสือจากในยามวิกาล",
+        "สะท้อนความกล้าทดลองทำเกมด้วยส่วนประกอบน้อยชิ้นแต่สร้างอารมณ์ร่วมสูง"
+      ],
+      "talking_points": [
+        "คุณชอบบอร์ดเกมที่ใช้วัสดุแปลกๆ นอกเหนือจากพลาสติกและกระดาษแข็งไหม?",
+        "เกมแนวเอาชีวิตรอดที่บรรยากาศกดดันมากๆ ตอบโจทย์วงเล่นของคุณหรือเปล่า?"
+      ],
+      "tags": [
+        "Indie Games",
+        "Space-Biff",
+        "Component Design"
+      ],
+      "source_id": "space-biff",
+      "source_name": "Space-Biff!",
+      "url": "https://spacebiff.com/2026/11/19/tiger/",
+      "published_at": "2026-11-20T00:35:08+00:00",
+      "fetched_at": "2026-12-18T13:57:54.659322+00:00"
+    },
+    {
+      "id": "4edd4cd344f8",
+      "title_th": "Stonemaier Games ปล่อยเวอร์ชันรีไอเดีย Namiji พร้อมรวมภาคเสริมเข้ากล่องหลักโดยไม่เพิ่มราคา",
+      "original_title": "Namiji Is Here!",
+      "category": "New Release & Hype",
+      "score": 7,
+      "score_reason": "เป็นข่าวการเข้าซื้อและรีแบรนด์เกมดังจากสำนักพิมพ์ใหญ่ พร้อมแนวทางการทำสินค้าที่เป็นประโยชน์ต่อผู้บริโภค",
+      "summary_bullets": [
+        "Stonemaier Games ส่ง Namiji ลงตลาดรีเทลโซนอเมริกาเหนือและสหราชอาณาจักรอย่างเป็นทางการ",
+        "หลังจากได้ลิขสิทธิ์ตระกูล Tokaido ทั้งหมด ทางค่ายได้ปรับปรุงคู่มือและทำ Reference Card ให้ผู้เล่นทุกคน",
+        "เนื้อหาจากภาคเสริมถูกรวมเข้ามาในกล่องหลักอย่างไร้รอยต่อโดยไม่มีการปรับราคาเพิ่ม"
+      ],
+      "talking_points": [
+        "การที่สำนักพิมพ์ใหญ่ซื้อลิขสิทธิ์เกมเก่ามาทำใหม่และรวมภาคเสริมในราคาเดิม เป็นกลยุทธ์ที่คุณอยากสนับสนุนไหม?",
+        "ระหว่างซีรีส์ Tokaido กับ Namiji เกมไหนตอบโจทย์แนวทางชิลล์ๆ ของคุณมากกว่ากัน?"
+      ],
+      "tags": [
+        "Stonemaier Games",
+        "Namiji",
+        "Board Game Release"
+      ],
+      "source_id": "stonemaier",
+      "source_name": "Stonemaier Games Blog",
+      "url": "https://stonemaiergames.com/namiji-is-here/",
+      "published_at": "2026-11-19T15:14:36+00:00",
+      "fetched_at": "2026-12-18T13:57:18.608183+00:00"
+    },
+    {
+      "id": "f34e32ebf89f",
+      "title_th": "Stonemaier Games เผยบทเรียนปี 2026 พร้อมอัปเดตโปรเจกต์ Red Rising ฉบับภาพยนตร์และดิจิทัล",
+      "original_title": "Top Lessons Learned from Our 2026 Releases",
+      "category": "Industry & Business",
+      "score": 9,
+      "score_reason": "เป็นบทความจากค่ายใหญ่ที่ให้มุมมองธุรกิจและการผลิตที่ดีเยี่ยมแถมมีข่าวใหญ่เรื่อง Red Rising",
+      "summary_bullets": [
+        "Stonemaier สรุปบทเรียนการออกแบบและการตลาดจากผลิตภัณฑ์ในปี 2026",
+        "เปิดตัวเกมและส่วนเสริมหลากหลายแนวในปีนี้ เช่น Wingspan Pocket, Braided Skies และ Namiji",
+        "เผยข่าวใหญ่ว่า Red Rising กำลังจะมีเวอร์ชันดิจิทัล, ภาพยนตร์จากผู้กำกับ The Hunger Games และเกมใหม่ในจักรเดิม"
+      ],
+      "talking_points": [
+        "ประทับใจเกมไหนของ Stonemaier ในปี 2026 มากที่สุด?",
+        "ตื่นเต้นไหมที่ Red Rising จะถูกนำไปทำเป็นภาพยนตร์และเวอร์ชันดิจิทัล?"
+      ],
+      "tags": [
+        "Stonemaier Games",
+        "Red Rising",
+        "Industry News"
+      ],
+      "source_id": "stonemaier",
+      "source_name": "Stonemaier Games Blog",
+      "url": "https://stonemaiergames.com/top-lessons-learned-from-our-2026-releases/",
+      "published_at": "2026-11-16T16:58:20+00:00",
+      "fetched_at": "2026-12-18T13:57:54.659322+00:00"
     },
     {
       "id": "d06f3c634cad",
