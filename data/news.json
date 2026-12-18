@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T08:30:39.930199+00:00",
+  "updated_at": "2026-12-18T08:47:10.228344+00:00",
   "total_sources": 12,
   "articles": [
     {
@@ -30,6 +30,33 @@
       "fetched_at": "2026-12-18T08:30:39.930067+00:00"
     },
     {
+      "id": "552db5fc2f75",
+      "title_th": "ขุมทรัพย์ที่ไม่ได้ไปต่อ: เผยการ์ด MTG ธีม Star Trek ที่ถูกยกเลิกแต่ซ่อนคอมโบสุดโหดไว้",
+      "original_title": "This canceled MTG Star Trek card is an infinite combo monster",
+      "category": "New Release & Hype",
+      "score": 7,
+      "score_reason": "เป็นเรื่องราวเบื้องหลังที่น่าสนใจของวงการ TCG และมีประเด็นเรื่องการ์ดคอมโบหลุดออกมาให้แฟนๆ ได้ฮือฮา",
+      "summary_bullets": [
+        "พบการ์ด Magic: The Gathering ธีม Star Trek ที่ไม่เคยถูกปล่อยออกมา ปรากฏตัวบนฐานข้อมูล Gatherer อย่างเป็นทางการ",
+        "คาดว่าการ์ดเหล่านี้มาจากชุด Beginner Box ที่ต้องถูกยกเลิกการผลิตเนื่องจากปัญหาซัพพลายเชนและการขนส่ง",
+        "มีการ์ดระดับ Rare สีฟ้าหลายใบที่ถูกพูดถึงว่ามีความสามารถโดดเด่นและสามารถสร้างคอมโบแบบอนันต์ได้"
+      ],
+      "talking_points": [
+        "ถ้า MTG มีการครอสโอเวอร์กับ Star Trek จริงๆ คิดว่าจะเวิร์กและดึงดูดแฟนๆ ได้มากแค่ไหน?",
+        "เคยเสียดายโปรเจกต์บอร์ดเกมหรือการ์ดเกมไหนที่ประกาศแล้วถูกยกเลิกกลางคันบ้างไหม?"
+      ],
+      "tags": [
+        "MTG",
+        "Star Trek",
+        "TCG"
+      ],
+      "source_id": "wargamer",
+      "source_name": "Wargamer",
+      "url": "https://www.wargamer.com/magic-the-gathering/data-combo",
+      "published_at": "2026-12-17T16:27:16+00:00",
+      "fetched_at": "2026-12-18T08:46:56.872531+00:00"
+    },
+    {
       "id": "53706b1cf69b",
       "title_th": "Richard Garfield เสนอให้ BGG เลิกใช้ระบบ 'คะแนนและอันดับรวม' แล้วเปลี่ยนมาใช้ระบบ Citizen Critic",
       "original_title": "Citizen Critic",
@@ -58,6 +85,62 @@
       "url": "https://boardgamegeek.com/blog/1/blogpost/194299/citizen-critic",
       "published_at": "2026-12-17T15:00:02+00:00",
       "fetched_at": "2026-12-18T08:25:00+00:00"
+    },
+    {
+      "id": "de69da53bb0c",
+      "title_th": "Ravensburger ขยับตัวอีกครั้ง! ทีมสร้าง Disney Lorcana เตรียมพัฒนา TCG ใหม่จาก IP ลับ",
+      "original_title": "Disney Lorcana creator reveals a mysterious new TCG",
+      "category": "Industry & Business",
+      "score": 8,
+      "score_reason": "เป็นข่าวใหญ่ในวงการธุรกิจ TCG เพราะสตูดิโอที่สร้างความสำเร็จให้ Lorcana กำลังจะทำโปรเจกต์ยักษ์ตัวใหม่ น่าติดตามมาก",
+      "summary_bullets": [
+        "ประกาศรับสมัครงานตำแหน่ง Senior Product and Game Experience Designer จาก Ravensburger US Careers Portal",
+        "สตูดิโอ TCG ของ Ravensburger เตรียมเริ่มต้นพัฒนาเกมการ์ดเทรดดิ้ง (TCG) เกมใหม่",
+        "โปรเจกต์นี้จะใช้ IP (Intellectual Property) ใหม่ที่ยังไม่เคยถูกเปิดเผยมาก่อน โดยจะเริ่มตั้งแต่ขั้นตอนคอนเซปต์จนถึงระบบเกมเต็มรูปแบบ"
+      ],
+      "talking_points": [
+        "หลังจากความสำเร็จของ Disney Lorcana คิดว่า Ravensburger จะหยิบ IP ไหนมาทำเป็น TCG เกมถัดไป?",
+        "ตลาด TCG ตอนนี้แข่งขันกันดุเดือดมาก IP แบบไหนที่จะสู้กับ Lorcana หรือ Pokémon ได้?"
+      ],
+      "tags": [
+        "Ravensburger",
+        "TCG",
+        "Disney Lorcana",
+        "Industry News"
+      ],
+      "source_id": "wargamer",
+      "source_name": "Wargamer",
+      "url": "https://www.wargamer.com/disney-lorcana/new-tcg-at-ravensburger",
+      "published_at": "2026-12-17T14:29:35+00:00",
+      "fetched_at": "2026-12-18T08:46:56.872531+00:00"
+    },
+    {
+      "id": "28fa273020df",
+      "title_th": "เจาะลึกที่มา: ทำไม Middle-earth ถึงต้องมีเวอร์ชัน D&D และความเกี่ยวพันกับ Free League",
+      "original_title": "From the archives: Why Lord of the Rings D&D exists, according to its designer",
+      "category": "Design & Culture",
+      "score": 6,
+      "score_reason": "เป็นบทความย้อนประวัติศาสตร์ที่น่าสนใจสำหรับสาย Tabletop RPG แต่อาจเป็นข้อมูลเชิงลึกเฉพาะกลุ่มเกินไปหน่อย",
+      "summary_bullets": [
+        "ย้อนรอยอิทธิพลของ The Lord of the Rings ที่มีต่อวงการ Tabletop RPG ตั้งแต่ยุคที่ Tolkien Estate เคยฟ้องร้อง D&D",
+        "ปัจจุบันโลกมิดเดิลเอิร์ธมีระบบ RPG 2 แบบที่เป็นทางการ ได้แก่ The Lord of the Rings Roleplaying (พอร์ตลง D&D 5e) และ The One Ring 2e",
+        "ทั้งสองเกมพิมพ์จำหน่ายโดย Free League และมีดีไซน์เนอร์คนเดียวกันคือ Francesco Nepitello"
+      ],
+      "talking_points": [
+        "คุณชอบระบบ RPG ดั้งเดิมอย่าง The One Ring หรือชอบแบบที่พอร์ตมาเล่นบนกฎ D&D 5e มากกว่ากัน?",
+        "คิดว่าระบบกฎของ D&D 5e เหมาะกับการนำมาเล่าเรื่องแฟนตาซีแบบ Lord of the Rings แค่ไหน?"
+      ],
+      "tags": [
+        "D&D",
+        "Lord of the Rings",
+        "RPG",
+        "Free League"
+      ],
+      "source_id": "wargamer",
+      "source_name": "Wargamer",
+      "url": "https://www.wargamer.com/lord-of-the-rings-roleplaying/designer-interview",
+      "published_at": "2026-12-17T11:55:11+00:00",
+      "fetched_at": "2026-12-18T08:46:56.872531+00:00"
     },
     {
       "id": "7b40faa6d17b",
@@ -115,6 +198,34 @@
       "fetched_at": "2026-12-18T08:25:00+00:00"
     },
     {
+      "id": "80db1e257cb2",
+      "title_th": "รีวิวเกม Gaudi จาก Devir: เกมยูโรสร้างสรรค์ผลงานสถาปนิกชื่อดังที่ต้องใช้เวลาจับจุด",
+      "original_title": "Gaudi Game Review",
+      "category": "New Release & Hype",
+      "score": 6,
+      "score_reason": "เป็นรีวิวเกมใหม่ที่น่าสนใจสำหรับสายยูโร แต่วิเคราะห์เจาะจงแค่ตัวเกมเดี่ยวๆ ยังไม่เกิดกระแสวงกว้าง",
+      "summary_bullets": [
+        "ผลงานเกมใหม่จาก Dani Garcia ค่าย Devir มีกำหนดวางจำหน่ายปี 2026",
+        "ผู้เล่นต้องเดินทางผ่านชีวิตและผลงานของ Antoni Gaudi สถาปนิกชาวสเปนผู้สร้าง Sagrada Familia",
+        "ระบบการเล่นผสมผสานการบริหารการ์ดและการเก็บกระเบื้อง Trencadis บนกระดานแอคชั่นวงกลม",
+        "ช่วงแรกอาจดูแมคคานิกทั่วไปและน่าเบื่อ แต่ระบบการคิดคะแนนเชิงลึกช่วยกู้สถานการณ์ไว้ได้"
+      ],
+      "talking_points": [
+        "คุณคิดว่าเกมแนวประวัติศาสตร์สถาปนิกแบบนี้ ดึงดูดให้คุณอยากลองเล่นมากแค่ไหน?",
+        "เกมที่ช่วงแรกน่าเบื่อแต่มาสนุกตอนท้าย คุ้มค่าที่จะหยิบมาเล่นซ้ำไหมสำหรับคุณ?"
+      ],
+      "tags": [
+        "Gaudi",
+        "Devir",
+        "Board Game Review"
+      ],
+      "source_id": "meeple-mountain",
+      "source_name": "Meeple Mountain",
+      "url": "https://www.meeplemountain.com/reviews/gaudi/",
+      "published_at": "2026-12-16T14:00:38+00:00",
+      "fetched_at": "2026-12-18T08:47:10.228291+00:00"
+    },
+    {
       "id": "55f376b0ea30",
       "title_th": "รีวิว Scopette: เมื่อเกมไพ่คลาสสิกสัญชาติอิตาลีถูกนำมาตีความใหม่โดย Pandasaurus",
       "original_title": "Dale Yu: Review of Scopette",
@@ -140,6 +251,33 @@
       "url": "https://opinionatedgamers.com/2026/12/16/dale-yu-review-of-scopette/",
       "published_at": "2026-12-16T06:49:31+00:00",
       "fetched_at": "2026-12-18T08:30:39.930067+00:00"
+    },
+    {
+      "id": "3a3eadd1b9d4",
+      "title_th": "ทำความรู้จัก Chubby Bear Salmon Gobble เกมทอยเต๋าปลาแซลมอนสุดน่ารัก",
+      "original_title": "Rotund Ursid Fish Guzzle",
+      "category": "New Release & Hype",
+      "score": 6,
+      "score_reason": "เป็นบอร์ดเกมอินดี้แนว Press-your-luck ที่ธีมน่าสนใจและดีไซน์เต๋าปลาแซลมอนแปลกตา เหมาะกับการหยิบมาแนะนำสั้นๆ",
+      "summary_bullets": [
+        "ได้แรงบันดาลใจจาก Fat Bear Week การแข่งขันนับน้ำหนักหมีประจำปีของอุทยานแห่งชาติ Katmai",
+        "จุดเด่นคือลูกเต๋าปลาแซลมอนคัสตอมสามขนาดตั้งแต่ d4 ถึง d8 ที่ออกแบบมาโดยเฉพาะ",
+        "เป็นเกมแนว Press-your-luck ที่เล่นสนุกและจบลงด้วยการเขมือบปลาแซลมอนทั้งหมด"
+      ],
+      "talking_points": [
+        "คุณชอบบอร์ดเกมที่ใช้ส่วนประกอบแปลกๆ อย่างลูกเต๋าคัสตอมรูปปลาแบบนี้ไหม?",
+        "คิดว่าธีมสัตว์อ้วนท้วนสมบูรณ์แบบนี้เหมาะจะเอามาทำเป็นเกมแนวไหนอีก?"
+      ],
+      "tags": [
+        "Dice Game",
+        "Indie Game",
+        "Theme"
+      ],
+      "source_id": "space-biff",
+      "source_name": "Space-Biff!",
+      "url": "https://spacebiff.com/2026/12/15/chubby-bear-salmon-gobble/",
+      "published_at": "2026-12-15T19:34:20+00:00",
+      "fetched_at": "2026-12-18T08:46:45.217561+00:00"
     },
     {
       "id": "f1b2302c6c09",
@@ -171,6 +309,34 @@
       "fetched_at": "2026-12-18T08:25:00+00:00"
     },
     {
+      "id": "a257d33381f0",
+      "title_th": "Everdell ขยายจักรวาลครั้งใหญ่! ประกาศส่ง 3 เกมใหม่ลงตลาดรีเทลปี 2027",
+      "original_title": "Everdell Journeys, Courage and Gather hit retail in 2027",
+      "category": "New Release & Hype",
+      "score": 8,
+      "score_reason": "Everdell เป็นแฟรนไชส์ยอดฮิต การประกาศออกเกมภาคแยกและภาคเสริมถึง 3 ตัวรวดในปี 2027 เป็นที่น่าจับตามองของแฟนๆ",
+      "summary_bullets": [
+        "Tycoon Games เตรียมส่ง 3 เกมใหม่ในจักรวาล Everdell ลงตลาดรีเทลในปี 2027 หลังระดมทุนสำเร็จ",
+        "Everdell Gather (Q2 2027) เกมการ์ดขนาดกะทัดรัด เล่นไว เหมาะเป็นทางเข้าสู่โลกป่าไม้",
+        "Everdell Journeys (Q3 2027) เกมแนว Card-drafting ผจญภัยสำรวจนอกแผนที่",
+        "Everdell Courage ภาคเสริมรองรับผู้เล่นสูงสุด 10 คน เพิ่มโหมดโซโล่และระบบแข่งขันกับ Rival"
+      ],
+      "talking_points": [
+        "ในบรรดา 3 ตัวใหม่นี้ ตัวไหนที่คุณสนใจอยากลองมากที่สุด?",
+        "คิดว่าการที่ Everdell ออกเกมย่อยและภาคเสริมเยอะขนาดนี้ จะทำให้ซีรีส์นี้น่าติดตามหรือน่าเบื่อเกินไป?"
+      ],
+      "tags": [
+        "Everdell",
+        "Tycoon Games",
+        "Crowdfunding"
+      ],
+      "source_id": "tabletop-gaming",
+      "source_name": "Tabletop Gaming",
+      "url": "https://www.tabletopgaming.co.uk/news/everdell-journeys-courage-gather-retail-release-2027/",
+      "published_at": "2026-12-14T15:57:00+00:00",
+      "fetched_at": "2026-12-18T08:47:10.228291+00:00"
+    },
+    {
       "id": "f575a245e4a1",
       "title_th": "รีวิว Greylune เกมกลยุทธ์ผสม Worker Placement กับการผจญภัยโดยผู้สร้าง Caylus",
       "original_title": "Opinionated Gamers: Review of Greylune",
@@ -196,6 +362,89 @@
       "url": "https://opinionatedgamers.com/2026/12/14/opinionated-gamers-review-of-greylune/",
       "published_at": "2026-12-14T06:25:28+00:00",
       "fetched_at": "2026-12-18T08:25:00+00:00"
+    },
+    {
+      "id": "d30dcc068061",
+      "title_th": "ไอเดียสุดกาว! ใช้ 'กล้วย' เป็น Expansion เสริมพลังเกมกระดานด้วยแอปพลิเคชัน",
+      "original_title": "Design Diary: An Edible Expansion for Light Speed: Arena",
+      "category": "New Release & Hype",
+      "score": 6,
+      "score_reason": "เป็นข่าวเบาสองที่น่าสนใจและสร้างสรรค์ในการผสมผสานวัตถุรอบตัวเข้ากับเกมไฮบริด แต่อาจไม่ใช่ประเด็นใหญ่ระดับเปลี่ยนวงการ",
+      "summary_bullets": [
+        "Light Speed: Arena เกมแนว Real-time tile placement ที่ใช้แอปพลิเคชันช่วยคำนวณผลการเล่น",
+        "ไอเดียเริ่มต้นจากการใช้ส้อมจิ้มอาหาร ก่อนจะเปลี่ยนมาเป็น 'กล้วย' (The Space Banana) ในการปลดล็อกกฎพิเศษผ่านแอป",
+        "สะท้อนให้เห็นแนวทางการขยายขอบเขตของเกมกระดานแบบไฮบริดที่สามารถตรวจจับสิ่งของในชีวิตประจำวันบนโต๊ะได้"
+      ],
+      "talking_points": [
+        "ถ้าคุณสามารถใช้สิ่งของแปลกๆ บนโต๊ะอาหารมาเป็นอุปกรณ์เสริมในบอร์ดเกมได้ คุณจะหยิบอะไรมาเล่น?",
+        "เกมไฮบริดที่ใช้มือถือร่วมกับกระดานแบบนี้ เป็นอนาคตที่น่าสนใจหรือแค่ลูกเล่นชั่วคราว?"
+      ],
+      "tags": [
+        "Light Speed Arena",
+        "Hybrid Game",
+        "Board Game Design"
+      ],
+      "source_id": "bgg-news-blog",
+      "source_name": "BoardGameGeek News",
+      "url": "https://boardgamegeek.com/blog/1/blogpost/191121/design-diary-an-edible-expansion-for-light-speed-a",
+      "published_at": "2026-12-13T15:00:02+00:00",
+      "fetched_at": "2026-12-18T08:46:37.053579+00:00"
+    },
+    {
+      "id": "1e6a33b0aa96",
+      "title_th": "Crafty Games เผยเบื้องหลัง 'Ostia: Mariner Edition' อัปเกรดความพรีเมียมแต่โนพังระบบเดิม",
+      "original_title": "Developer Diary - Ostia: Mariner Edition",
+      "category": "Design & Culture",
+      "score": 6,
+      "score_reason": "เป็น Developer Diary ที่ดีสำหรับแฟนเกมแนวปรับปรุง Component แต่เนื้อหาเฉพาะเจาะจงเกินไปสำหรับวงกว้าง",
+      "summary_bullets": [
+        "Crafty Games แจกแจงเบื้องหลังการพัฒนา Ostia: Mariner Edition สำหรับตลาด NA และยุโรป",
+        "ยืนยันว่าไม่มีการปรับเปลี่ยนกฎหรือเกมเพลย์ใดๆ จากต้นฉบับ เพื่อรักษาความสมบูรณ์ของเกมระดับมาสเตอร์พีซ",
+        "เน้นอัปเกรด Component และปรับปรุงคำศัพท์ (Terminology) ให้เข้าใจง่ายขึ้น",
+        "เพิ่มการ์ดอ้างอิงขนาดจัมโบ้ (Reference Cards) ช่วยให้ผู้เล่นใหม่ตัดสินใจหน้ากระดานได้ง่ายขึ้น"
+      ],
+      "talking_points": [
+        "คุณชอบเวอร์ชันรีอดิชันที่ปรับปรุงแค่ Component โดยไม่แก้กฎเลย หรืออยากให้แก้บาลานซ์เก่าๆ ด้วย?",
+        "การ์ดสรุปแอคชั่นขนาดใหญ่มีความจำเป็นแค่ไหนกับเกมยูโรที่มีความซับซ้อนสูง?"
+      ],
+      "tags": [
+        "Ostia",
+        "Crafty Games",
+        "Component Upgrade"
+      ],
+      "source_id": "bgg-news-blog",
+      "source_name": "BoardGameGeek News",
+      "url": "https://boardgamegeek.com/blog/1/blogpost/191638/developer-diary-ostia-mariner-edition",
+      "published_at": "2026-12-12T15:00:01+00:00",
+      "fetched_at": "2026-12-18T08:47:10.228291+00:00"
+    },
+    {
+      "id": "ca99bed5da2a",
+      "title_th": "รีวิว Making Monsters: เมื่อการปลุกชีพสัตว์ประหลาดมาในรูปแบบกระดานหมุน Lazy Susan",
+      "original_title": "Making Monsters Game Review",
+      "category": "New Release & Hype",
+      "score": 6,
+      "score_reason": "รีวิวเกมแนวธีมแปลกใหม่และใช้อุปกรณ์น่าสนใจ แต่อาจจะยังไม่ใช่กระแสหลักที่คนพูดถึงกันหนาแน่น",
+      "summary_bullets": [
+        "Making Monsters เกมจากผลงานของ Jonathan Gilmour-Long และ David Gordon ออกในปี 2006",
+        "ธีมการสร้างสัตว์ประหลาดสไตล์ Frankenstein แต่เปลี่ยนมาใช้กระดานหมุนแบบ Lazy Susan",
+        "ผู้เล่นต้องเก็บชิ้นส่วน เช่น Rot, Limbs, Stitches และ Spikes จากถุงเพื่อประกอบร่าง",
+        "ระบบการเลือก Order Token กำหนดจำนวนชิ้นส่วนและเปิดโอกาสให้ทำ Super Action ร่วมกันได้"
+      ],
+      "talking_points": [
+        "คุณชอบบอร์ดเกมที่ใช้อุปกรณ์แปลกๆ เช่น กระดานหมุน แบบนี้ไหม?",
+        "ธีม Frankenstein หรือการทดลองสยองขวัญ เหมาะกับบอร์ดเกมแนวไหนมากที่สุด?"
+      ],
+      "tags": [
+        "Making Monsters",
+        "Meeple Mountain",
+        "Board Game Review"
+      ],
+      "source_id": "meeple-mountain",
+      "source_name": "Meeple Mountain",
+      "url": "https://www.meeplemountain.com/reviews/making-monsters/",
+      "published_at": "2026-12-12T14:00:13+00:00",
+      "fetched_at": "2026-12-18T08:47:10.228291+00:00"
     },
     {
       "id": "0475bd5b1666",
@@ -254,6 +503,34 @@
       "fetched_at": "2026-12-18T08:25:00+00:00"
     },
     {
+      "id": "0e5c596fff92",
+      "title_th": "Hachette เดินเกมรุกซื้อหุ้นใหญ่ Game Park ลุยตลาดบอร์ดเกมออนไลน์ตามรอย Asmodee",
+      "original_title": "Hachette follows Asmodee into online board gaming with deal for majority stake in Game Park",
+      "category": "Industry & Business",
+      "score": 8,
+      "score_reason": "เป็นความเคลื่อนไหวทางธุรกิจครั้งใหญ่ของสำนักพิมพ์ยักษ์ใหญ่ที่สะท้อนทิศทางวงการบอร์ดเกมยุคดิจิทัล",
+      "summary_bullets": [
+        "Hachette สำนักพิมพ์ยักษ์ใหญ่จากฝรั่งเศส เข้าซื้อหุ้นส่วนใหญ่ใน Game Park แพลตฟอร์มเล่นบอร์ดเกมออนไลน์",
+        "ตามรอย Asmodee ที่เคยซื้อ Board Game Arena จนเติบโตขึ้นอย่างก้าวกระโดดในช่วงหลายปีที่ผ่านมา",
+        "มุ่งเป้าขยายแคตตาล็อกเกม พัฒนาฟีเจอร์ใหม่ และผลักดันเกมดังอย่าง Faraway และ It’s a Wonderful World สู่โลกดิจิทัล"
+      ],
+      "talking_points": [
+        "การที่สำนักพิมพ์หันมาลุยแพลตฟอร์มออนไลน์เองแบบนี้ จะส่งผลดีหรือผลเสียต่อร้านค้าและบอร์ดเกมแบบ Physical?",
+        "ระหว่าง Board Game Arena กับ Game Park คุณชอบใช้งานแพลตฟอร์มไหนมากกว่ากัน?"
+      ],
+      "tags": [
+        "Hachette",
+        "Game Park",
+        "Board Game Arena",
+        "Digital Board Game"
+      ],
+      "source_id": "boardgamewire",
+      "source_name": "BoardGameWire",
+      "url": "https://boardgamewire.com/index.php/2026/12/10/hachette-follows-asmodee-into-online-board-gaming-with-deal-for-majority-stake-in-game-park/",
+      "published_at": "2026-12-10T11:14:31+00:00",
+      "fetched_at": "2026-12-18T08:46:37.053579+00:00"
+    },
+    {
       "id": "b5e0443b57a7",
       "title_th": "เกมใหม่น่าจับตา: Pulitzer เกม Worker Placement ธีมนักข่าวสืบสวนยุค 70s และ StarDriven: Gateway",
       "original_title": "The Wee Folk were Star Driven to win the Pulitzer For the Gods!",
@@ -280,6 +557,34 @@
       "url": "https://boardgamegeek.com/blog/1/blogpost/194454/the-wee-folk-were-star-driven-to-win-the-pulitzer",
       "published_at": "2026-12-09T17:00:02+00:00",
       "fetched_at": "2026-12-18T08:25:00+00:00"
+    },
+    {
+      "id": "5c8acd175977",
+      "title_th": "PAX Unplugged ทุบสถิติผู้เข้าร่วมงานสูงสุดเป็นประวัติการณ์ เตรียมขยายจัดเพิ่มที่ฮิวสตัน",
+      "original_title": "PAX Unplugged hits record attendance, exhibitor numbers ahead of Houston expansion",
+      "category": "Industry & Business",
+      "score": 8,
+      "score_reason": "สะท้อนภาพรวมและสุขภาพของอุตสาหกรรมบอร์ดเกมที่ดีโตวันโตคืน เหมาะหยิบมาเล่าให้ฟังในไลฟ์สรุปเทรนด์",
+      "summary_bullets": [
+        "งานมหกรรมบอร์ดเกม PAX Unplugged ที่ฟิลาเดลเฟีย ทำสถิติผู้เข้าร่วมงานและบูธจัดแสดงเพิ่มขึ้นสองหลัก",
+        "ผู้จัดงานปรับเลย์เอาต์ฮอลล์ใหม่ ให้ทุกบูธติดทางเดินอย่างน้อยสองฝั่ง ช่วยเพิ่มยอดผู้เข้าชมและความลื่นไหล",
+        "ค่ายเกมใหญ่เผยว่าเป้าหมายหลักของการมางานคือการขยายฐานผู้เล่นใหม่และพบปะคอมมูนิตี้ มากกว่าเน้นขายของ",
+        "ความสำเร็จนี้ทำให้ผู้จัดเตรียมขยายงานจัดเพิ่มอีกแห่งที่เมืองฮิวสตันในอนาคต"
+      ],
+      "talking_points": [
+        "ใครเคยไปงานบอร์ดเกมต่างประเทศบ้าง บรรยากาศต่างจากงานในไทยไหม?",
+        "คุณคิดว่าในยุคที่คนซื้อของออนไลน์กันหมด งานคอนเวนชันบอร์ดเกมยังจำเป็นอยู่ไหมสำหรับคุณ?"
+      ],
+      "tags": [
+        "PAX Unplugged",
+        "Industry Trend",
+        "Convention"
+      ],
+      "source_id": "boardgamewire",
+      "source_name": "BoardGameWire",
+      "url": "https://boardgamewire.com/index.php/2026/12/09/pax-unplugged-hits-record-attendance-exhibitor-numbers-ahead-of-houston-expansion/",
+      "published_at": "2026-12-09T12:10:32+00:00",
+      "fetched_at": "2026-12-18T08:47:10.228291+00:00"
     },
     {
       "id": "2b6ead480cb8",
@@ -310,6 +615,88 @@
       "fetched_at": "2026-12-18T08:30:39.930067+00:00"
     },
     {
+      "id": "01a33b80b7d9",
+      "title_th": "เปิดผลสำรวจ Stonemaier 2026: คนอยากสนับสนุนร้านค้าท้องถิ่น แต่ติดนิสัยช้อปออนไลน์",
+      "original_title": "5 Insights from Our 2026 Demographic Survey",
+      "category": "Industry & Business",
+      "score": 8,
+      "score_reason": "สะท้อนพฤติกรรมผู้บริโภคในวงการบอร์ดเกมได้อย่างน่าสนใจ ระหว่างความตั้งใจสนับสนุนร้านเกมกับความสะดวกของ Crowdfunding",
+      "summary_bullets": [
+        "ผลสำรวจจากผู้ติดตาม Stonemaier Games กว่า 9,000 คน ชี้ให้เห็นเทรนด์พฤติกรรมการซื้อเกม",
+        "ผู้เล่น 33% อยากสนับสนุนและซื้อเกมจากร้านค้าบอร์ดเกมท้องถิ่น (Local Game Store) มากขึ้น",
+        "แต่ในความเป็นจริง การซื้อผ่านระบบ Crowdfunding และช่องทางออนไลน์ยังคงครองส่วนแบ่งสูงถึง 58%"
+      ],
+      "talking_points": [
+        "คุณมักจะซื้อบอร์ดเกมจากช่องทางไหนมากที่สุดระหว่างร้านค้าท้องถิ่นหรือเว็บระดมทุน?",
+        "คิดว่าอะไรคืออุปสรรคสำคัญที่ทำให้คนยังติดการซื้อเกมออนไลน์มากกว่าร้านบอร์ดเกมใกล้บ้าน?"
+      ],
+      "tags": [
+        "Industry Trends",
+        "Retail",
+        "Stonemaier Games"
+      ],
+      "source_id": "stonemaier",
+      "source_name": "Stonemaier Games Blog",
+      "url": "https://stonemaiergames.com/5-insights-from-our-2026-demographic-survey/",
+      "published_at": "2026-12-07T16:35:48+00:00",
+      "fetched_at": "2026-12-18T08:46:45.217561+00:00"
+    },
+    {
+      "id": "149e14bccf78",
+      "title_th": "ดราม่ากล่องบอร์ดเกมกับซองใส่การ์ด: เมื่อ Inset ไม่รองรับการ Sleev",
+      "original_title": "Card Sleeves: Let’s Talk About How We Talk About This Divisive Topic",
+      "category": "Hot Debate",
+      "score": 9,
+      "score_reason": "เป็นปัญหาคลาสสิกที่เกมเมอร์ทุกคนต้องเจอและถกเถียงกันตลอดระหว่างความคุ้มทุนของค่ายเกมกับความต้องการของแฟนๆ",
+      "summary_bullets": [
+        "ประเด็นร้อนจากคอมเมนต์ผู้เล่นที่ผิดหวังเพราะกล่องและถาดใส่วัสดุ (Insert) ไม่รองรับการใส่ซองการ์ด",
+        "มุมมองสำนักพิมพ์: การทำกล่องเผื่อซองการ์ดอาจทำให้กล่องใหญ่ขึ้นและราคาสูงขึ้นสำหรับทุกคน",
+        "ค่ายเกมพยายามออกแบบให้รองรับการใส่ซองเมื่อจำเป็น แต่ต้องดูความคุ้มค่าและความถี่ในการสับการ์ดด้วย"
+      ],
+      "talking_points": [
+        "คุณเป็นสายใส่ซองการ์ดทุกเกมหรือไม่ และเคยเจอariปัญหาใส่ซองแล้วปิดฝากล่องไม่สนิทไหม?",
+        "คิดว่าค่ายเกมควรบังคับทำ Insert เผื่อการใส่ซองการ์ดเป็นมาตรฐานกลางเลยหรือเปล่า?"
+      ],
+      "tags": [
+        "Card Sleeves",
+        "Publisher",
+        "Board Game Design"
+      ],
+      "source_id": "stonemaier",
+      "source_name": "Stonemaier Games Blog",
+      "url": "https://stonemaiergames.com/card-sleeves-lets-talk-about-how-we-talk-about-this-divisive-topic/",
+      "published_at": "2026-12-03T16:26:13+00:00",
+      "fetched_at": "2026-12-18T08:46:45.217561+00:00"
+    },
+    {
+      "id": "b10287fcb92e",
+      "title_th": "Wizards of the Coast ประกาศซื้อกิจการ Hero Forge เชื่อมต่อ D&D Beyond กับโมเดลจิ๋ว",
+      "original_title": "Wizards of the Coast buys Hero Forge",
+      "category": "Industry & Business",
+      "score": 9,
+      "score_reason": "เป็นดีลใหญ่ระดับสะเทือนวงการ RPG ที่เชื่อมโยงเครื่องมือสร้างตัวละครยอดฮิตเข้ากับค่ายเกมยักษ์ใหญ่อย่างลงตัว",
+      "summary_bullets": [
+        "Wizards of the Coast (WotC) เข้าซื้อกิจการ Sky Castle Studios ผู้สร้าง Hero Forge แพลตฟอร์มออกแบบ Miniatures 3D ชื่อดัง",
+        "มีแผนเชื่อมโยงตัวละครจาก D&D Beyond เข้ากับการพิมพ์โมเดลจิ๋ว เพื่อใช้งานบนโต๊ะเกมได้สะดวกยิ่งขึ้น",
+        "ดีลนี้คาดว่าจะเสร็จสิ้นสมบูรณ์ในช่วงไตรมาสแรกของปี 2027 โดยทีมงานเดิมยังคงดำเนินงานต่อไป"
+      ],
+      "talking_points": [
+        "การที่ D&D เข้ามาคุมแพลตฟอร์มสร้างโมเดลเอง จะทำให้ผู้เล่นมีอิสระมากขึ้นหรือมีข้อจำกัดเรื่องลิขสิทธิ์?",
+        "ใครเคยใช้ Hero Forge ออกแบบตัวละครสำหรับเล่นแคมเปญบ้าง ประสบการณ์เป็นอย่างไร?"
+      ],
+      "tags": [
+        "Wizards of the Coast",
+        "Hero Forge",
+        "Dungeons & Dragons",
+        "Miniatures"
+      ],
+      "source_id": "tabletop-gaming",
+      "source_name": "Tabletop Gaming",
+      "url": "https://www.tabletopgaming.co.uk/news/wizards-of-the-coast-buys-hero-forge/",
+      "published_at": "2026-12-03T15:08:14+00:00",
+      "fetched_at": "2026-12-18T08:46:37.053579+00:00"
+    },
+    {
       "id": "878e3c3ad6fb",
       "title_th": "Asmodee เดินหน้าไล่ซื้อค่ายต่อ! เข้าซื้อ Cocktail Games เจ้าของเกมฮิต Bomb Busters และ Trio",
       "original_title": "Asmodee continues acquisitions push with €10m-revenue Bomb Busters, Trio publisher Cocktail Games",
@@ -336,6 +723,115 @@
       "url": "https://boardgamewire.com/index.php/2026/12/03/asmodee-continues-acquisitions-push-with-e10m-revenue-bomb-busters-trio-publisher-cocktail-games/",
       "published_at": "2026-12-03T13:11:36+00:00",
       "fetched_at": "2026-12-18T08:25:00+00:00"
+    },
+    {
+      "id": "bf33c0180b86",
+      "title_th": "Tom Brewster อำลา Shut Up & Sit Down เตรียมเปิดช่องใหม่ 'Trusty Store'",
+      "original_title": "Tom Brewster leaves Shut Up & Sit Down after disagreement over business direction, unveils new channel Trusty Store",
+      "category": "Drama & Controversy",
+      "score": 8,
+      "score_reason": "ดราม่าการลาออกของรีวิวเวอร์ชื่อดังและปมขัดแย้งทิศทางธุรกิจ เป็นประเด็นที่คนในวงการสื่อบอร์ดเกมให้ความสนใจสูง",
+      "summary_bullets": [
+        "Tom Brewster รีวิวเวอร์แถวหน้าประกาศลาออกจาก Shut Up & Sit Down (SU&SD) หลังทำงานร่วมกันมา 6 ปี",
+        "เผยสาเหตุมาจากความขัดแย้งเรื่องทิศทางธุรกิจและขาดอิสระในการควบคุมในฐานะบรรณาธิการ",
+        "เตรียมลุยโปรเจกต์ใหม่ผ่าน Patreon ในชื่อ 'Trusty Store' เน้นรีวิวเชิงลึกเฉพาะเกมที่คัดมาแล้วว่าห้ามพลาด"
+      ],
+      "talking_points": [
+        "การที่ครีเอเตอร์สายรีวิวแยกตัวออกมาทำช่องทางอิสระของตัวเอง สะท้อนปัญหาอะไรในวงการสื่อบอร์ดเกมยุคนี้?",
+        "คุณคาดหวังอะไรกับช่องรีวิวใหม่อย่าง Trusty Store ของ Tom Brewster?"
+      ],
+      "tags": [
+        "Shut Up & Sit Down",
+        "Tom Brewster",
+        "Board Game Review",
+        "Patreon"
+      ],
+      "source_id": "boardgamewire",
+      "source_name": "BoardGameWire",
+      "url": "https://boardgamewire.com/index.php/2026/12/02/tom-brewster-leaves-shut-up-sit-down-after-disagreement-over-business-direction-unveils-new-channel-trusty-store/",
+      "published_at": "2026-12-02T15:59:10+00:00",
+      "fetched_at": "2026-12-18T08:46:37.053579+00:00"
+    },
+    {
+      "id": "be47ebfdeba2",
+      "title_th": "ส่องความสร้างสรรค์บอร์ดเกมอินดี้ในงาน PAX Unplugged",
+      "original_title": "Sculpted Fruit Sharks",
+      "category": "New Release & Hype",
+      "score": 7,
+      "score_reason": "แนะนำเกมนอกกระแสจากงาน convention ใหญ่ ช่วยเปิดมุมมองไอเดียการออกแบบใหม่ๆ ในวงการ",
+      "summary_bullets": [
+        "สำรวจรายชื่อบอร์ดเกมอินดี้ที่น่าสนใจในงาน Indie Games Night Market ที่งาน PAX Unplugged",
+        "เกมอินดี้มักเป็นแหล่งรวมความคิดสร้างสรรค์และนวัตกรรมใหม่ๆ ที่แตกต่างจากเกมกระแสหลัก",
+        "การออกแบบส่วนใหญ่เป็นการต่อยอดและปรับปรุงจากเกมดังในอดีต (Iterative design)"
+      ],
+      "talking_points": [
+        "ใครเคยลองเล่นเกมอินดี้แปลกๆ จากงาน convention บ้าง มีเกมไหนแนะนำไหม?",
+        "คุณชอบเกมแนวเซฟโซนที่คุ้นเคย หรือชอบลองเกมอินดี้แนวคิดใหม่ๆ มากกว่ากัน?"
+      ],
+      "tags": [
+        "PAX Unplugged",
+        "Indie Games",
+        "Design"
+      ],
+      "source_id": "space-biff",
+      "source_name": "Space-Biff!",
+      "url": "https://spacebiff.com/2026/11/30/chummy-sculpt-juxtafruit/",
+      "published_at": "2026-12-01T00:25:29+00:00",
+      "fetched_at": "2026-12-18T08:46:45.217561+00:00"
+    },
+    {
+      "id": "79f6ed28a136",
+      "title_th": "Stonemaier Games เผยรายชื่อผลงานปี 2026 และเบื้องหลังความสำเร็จ",
+      "original_title": "27 Types of People for Whom I’m Thankful (Stonemaier Games 2026)",
+      "category": "Industry & Business",
+      "score": 6,
+      "score_reason": "เป็นการสรุปภาพรวมและรายชื่อเกมออกใหม่ของค่ายดัง เหมาะสำหรับทำคอนเทนต์อัปเดตวงการประจำปี",
+      "summary_bullets": [
+        "บทความขอบคุณผู้สนับสนุนและทีมงานของ Stonemaier Games ประจำปี 2026",
+        "รวบรวมรายชื่อเกมและภาคเสริมที่ออกในปีนี้ เช่น Braided Skies, Namiji และ Wingspan Pocket",
+        "ระบบ Stonemaier Champions ช่วยพยุงความยั่งยืนของค่ายผ่านการซื้อสินค้าโดยตรงจากแฟนๆ"
+      ],
+      "talking_points": [
+        "ในปี 2026 นี้ มีเกมตัวไหนของค่าย Stonemaier ที่คุณได้ลองเล่นหรือประทับใจเป็นพิเศษบ้าง?",
+        "คิดว่าโมเดลการสร้างกลุ่มแฟนคลับผู้สนับสนุนหลัก (Champions) สำคัญแค่ไหนสำหรับสำนักพิมพ์ยุคนี้?"
+      ],
+      "tags": [
+        "Stonemaier Games",
+        "Publisher",
+        "2026 Releases"
+      ],
+      "source_id": "stonemaier",
+      "source_name": "Stonemaier Games Blog",
+      "url": "https://stonemaiergames.com/27-types-of-people-for-whom-im-thankful-stonemaier-games-2026/",
+      "published_at": "2026-11-26T14:14:13+00:00",
+      "fetched_at": "2026-12-18T08:46:45.217561+00:00"
+    },
+    {
+      "id": "57e70af2b18b",
+      "title_th": "GAMA วิกฤตหนัก! บอร์ดบริหารลาออกเกือบครึ่งภายในเวลาไม่ถึงเดือน เร่งกู้ความเชื่อมั่นสมาชิก",
+      "original_title": "GAMA pledges to rebuild member confidence after almost half its board resigns in less than a month",
+      "category": "Industry & Business",
+      "score": 8,
+      "score_reason": "วิกฤตภายในองค์กรระดับโลกของวงการบอร์ดเกมที่ส่งผลกระทบต่อภาพรวมอุตสาหกรรมและน่าติดตามการแก้ปัญหา",
+      "summary_bullets": [
+        "องค์กรการค้าบอร์ดเกม GAMA เผชิญมรสุมใหญ่ หลังประธาน เลขาธิการ และคณะกรรมการรวม 5 คนลาออกภายในเวลาไม่ถึงเดือน",
+        "การลาออกเกิดขึ้นต่อเนื่องระหว่างการประชุมประจำปีที่บัลติมอร์ สร้างแรงกดดันให้องค์กรที่ยังหาตัวผู้บริหารถาวรไม่ได้",
+        "บอร์ดบริหารต้องแต่งตั้งอดีตประธาน Eric Price กลับมารับตำแหน่งเดิม เพื่อเร่งฟื้นฟูความเชื่อมั่นของสมาชิก"
+      ],
+      "talking_points": [
+        "เหตุการณ์บอร์ดบริหารลาออกยกแผงแบบนี้ จะส่งผลกระทบต่ออีเวนต์ใหญ่ในวงการบอร์ดเกมแค่ไหน?",
+        "องค์กรกลางอย่าง GAMA ยังมีความจำเป็นแค่ไหนในยุคที่อุตสาหกรรมบอร์ดเกมเติบโตแบบไร้พรมแดน?"
+      ],
+      "tags": [
+        "GAMA",
+        "Industry News",
+        "Board Game Business"
+      ],
+      "source_id": "boardgamewire",
+      "source_name": "BoardGameWire",
+      "url": "https://boardgamewire.com/index.php/2026/11/25/gama-pledges-to-rebuild-member-confidence-after-almost-half-its-board-resigns-in-less-than-a-month/",
+      "published_at": "2026-11-25T13:36:16+00:00",
+      "fetched_at": "2026-12-18T08:46:37.053579+00:00"
     },
     {
       "id": "f8f079374ea3",
@@ -391,6 +887,60 @@
       "url": "https://boardgamewire.com/index.php/2026/11/24/pax-unplugged-2026-this-years-best-talks-panels-and-networking-events-for-board-game-industry-professionals/",
       "published_at": "2026-11-24T15:16:58+00:00",
       "fetched_at": "2026-12-18T08:25:00+00:00"
+    },
+    {
+      "id": "d06f3c634cad",
+      "title_th": "ชีวิตสายชาบูบอร์ดเกม: ทำไมต้องไปงาน Essen เอง ในเมื่อรอให้เพื่อนไปแบกมาให้เล่นทีหลังก็ได้",
+      "original_title": "Missin' Essen (again)",
+      "category": "Design & Culture",
+      "score": 6,
+      "score_reason": "เป็นบทความเล่าเรื่องเชิงอารมณ์ขันและสะท้อนพฤติกรรมเกมเมอร์สายรอชิมลางที่ตรงใจหลายคน แต่ประเด็นไม่กว้างพอจะถกเถียงกันได้ลึกซึ้ง",
+      "summary_bullets": [
+        "ผู้เขียนมักจะพลาดงาน Spiel at Essen มาตลอด 20 ปี และอาศัยเพื่อนฝูงเป็นหน่วยกล้าตายไปซื้อเกมใหม่กลับมา",
+        "กลยุทธ์คือรอให้คนอื่นช่วยกรองเกมฮิต และแก้กฎที่อาจจะเข้าใจผิดกันก่อน ค่อยไปตามเก็บเกมเด็ดในงานคอนเวนชันท้องถิ่นอย่าง MidCon",
+        "แม้ปีนี้จะมีแผนเดินทางที่สะดวก แต่สุดท้ายก็ไม่ได้ไป และฝากความหวังไว้ว่าเกมที่คนอื่นซื้อมาจะไม่ไปกองอยู่ในโซน Bring & Buy"
+      ],
+      "talking_points": [
+        "คุณเป็นสายลุยงานใหญ่เพื่อซื้อเกมก่อนใคร หรือสายชิลรอเพื่อนหิ้วกลับมาแล้วค่อยขอลองเล่น?",
+        "เคยซื้อเกมตามกระแสงาน Essen มาแล้วพบว่ากฎที่ร้านอธิบายมามันผิดเพี้ยนบ้างไหม?"
+      ],
+      "tags": [
+        "Essen Spiel",
+        "Board Game Convention",
+        "MidCon"
+      ],
+      "source_id": "reddit-boardgames",
+      "source_name": "Reddit r/boardgames",
+      "url": "https://www.reddit.com/r/boardgames/comments/1x50sws/missin_essen_again/",
+      "published_at": "2026-10-13T16:09:19+00:00",
+      "fetched_at": "2026-12-18T08:46:56.872531+00:00"
+    },
+    {
+      "id": "5927bb01a219",
+      "title_th": "รีวิวโต๊ะบอร์ดเกม BoxKing: คุ้มค่าเงินหรือแพงเกินไปถ้าเอามาใช้แค่นั่งจิบกาแฟ?",
+      "original_title": "Gaming Coffee Table by BoxKing! | Honest Review of a Table Sent to Me.",
+      "category": "New Release & Hype",
+      "score": 5,
+      "score_reason": "เป็นรีวิวอุปกรณ์เฉพาะกลุ่มจากยูทูบเบอร์และได้สินค้าฟรีมาทดลอง เหมาะกับคนกำลังหาซื้อโต๊ะเล่นเกม แต่อาจไม่ค่อยมีประเด็นให้ถกเถียงในวงกว้าง",
+      "summary_bullets": [
+        "Ethan จากช่อง Cardboard Crash Course ได้รีวิวโต๊ะกาแฟสำหรับเล่นบอร์ดเกมจากแบรนด์ BoxKing ที่ได้รับมาฟรีพร้อมลิงก์ Affiliate",
+        "ภาพรวมรีวิวออกมาในเชิงบวก คุณภาพดี ไม่มีจุดบกพร่องใหญ่โต",
+        "ข้อสังเกตสำคัญคือราคาสูงค่อนข้างมาก หากจะนำมาใช้เป็นแค่โต๊ะกาแฟธรรมดาในชีวิตประจำวัน"
+      ],
+      "talking_points": [
+        "ใครเคยใช้โต๊ะบอร์ดเกมเฉพาะทางบ้าง มันคุ้มค่าเงินกว่าโต๊ะกินข้าวหรือโต๊ะญี่ปุ่นทั่วไปแค่ไหน?",
+        "งบประมาณในใจสำหรับการซื้อโต๊ะเล่นเกมอยู่ที่ประมาณเท่าไหร่?"
+      ],
+      "tags": [
+        "Gaming Table",
+        "Board Game Accessories",
+        "Review"
+      ],
+      "source_id": "reddit-boardgames",
+      "source_name": "Reddit r/boardgames",
+      "url": "https://www.reddit.com/r/boardgames/comments/1x4y5ws/gaming_coffee_table_by_boxking_honest_review_of_a/",
+      "published_at": "2026-10-13T14:29:11+00:00",
+      "fetched_at": "2026-12-18T08:46:56.872531+00:00"
     },
     {
       "id": "36dd525f6ede",
