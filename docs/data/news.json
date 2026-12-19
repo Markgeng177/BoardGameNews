@@ -1,7 +1,34 @@
 {
-  "updated_at": "2026-12-19T18:51:34.110625+00:00",
-  "total_sources": 12,
+  "updated_at": "2026-12-19T19:20:16.169841+00:00",
+  "total_sources": 16,
   "articles": [
+    {
+      "id": "6f801ecfcb04",
+      "title_th": "JAMS! เกมแนวพังก์แบนด์ชุลมุนที่จะพาคุณไปทัวร์คอนเสิร์ตแรกแบบปั่นๆ",
+      "original_title": "JAMS!, a Game of Fast-Paced Punk Band Chaos",
+      "category": "New Release & Hype",
+      "score": 6,
+      "score_reason": "เป็นเกมอินดี้ขนาดเล็กที่ไอเดียธีมพังก์แบนด์น่าสนใจ แต่เฉพาะกลุ่มเกินกว่าจะเป็นประเด็นใหญ่",
+      "summary_bullets": [
+        "ผู้เล่นรับบทเป็นสมาชิกวงดนตรีพังก์ที่ต้องออกทัวร์คอนเสิร์ตแรก พร้อมปัญหาชวนปวดหัวมากมาย",
+        "ขับเคลื่อนด้วยระบบ Havoc Engine ที่เน้นความต่อเนื่องของการกระทำและอีเวนต์สุดอลหม่าน",
+        "ในเล่มมาพร้อมกฎครบถ้วน ตัวละครสำเร็จรูป 5 แบบ และสถานการณ์ทัวร์คอนเสิร์ต 8 สไตล์ เล่นได้ทันทีโดยไม่ต้องเตรียมตัวเยอะ"
+      ],
+      "talking_points": [
+        "ถ้าคุณต้องตั้งวงดนตรีเฉพาะกิจกับเพื่อนร่วมโต๊ะบอร์ดเกม วงของคุณจะพังไม่เป็นท่าตั้งแต่เพลงแรกเลยไหม?",
+        "ใครชอบเล่น TTRPG ระบบเบาๆ เน้นความฮาและความชุลมุน น่าลองหยิบมาเล่นดูสักตั้ง"
+      ],
+      "tags": [
+        "TTRPG",
+        "Indie Game",
+        "Punk"
+      ],
+      "source_id": "rascal-news",
+      "source_name": "Rascal News",
+      "url": "https://www.rascal.news/jams-a-game-of-fast-paced-punk-band-chaos/",
+      "published_at": "2026-12-19T15:36:56+00:00",
+      "fetched_at": "2026-12-19T19:19:24.347840+00:00"
+    },
     {
       "id": "cf8ac4133f39",
       "title_th": "เบื้องหลังความสำเร็จ: สตูดิโอวิดีโอเกมอินดี้ชื่อดัง Amanita Design กระโดดลุยทำบอร์ดเกม Pilgrims",
@@ -115,6 +142,114 @@
       "fetched_at": "2026-12-19T15:53:29.795302+00:00"
     },
     {
+      "id": "2fc3073edfb5",
+      "title_th": "Vamp'd American Reinforcements ส่วนเสริมใหม่ให้แวมไพร์อเมริกันไปถีบนาซี",
+      "original_title": "Play as Star-Spanged Vampires Feeding on Nazis.",
+      "category": "New Release & Hype",
+      "score": 7,
+      "score_reason": "ต่อยอดจากบอร์ดเกมฮิต Eat the Reich ด้วยธีมกวนๆ ที่คนชอบความสะใจน่าจะสนใจ",
+      "summary_bullets": [
+        "เป็นส่วนเสริมความยาว 15 หน้าสำหรับเกม TTRPG สุดเดือด 'Eat the Reich'",
+        "เพิ่มตัวละครแวมไพร์ธีมฮีโร่อเมริกัน 4 แบบ เช่น The Captain และ The Hellion",
+        "มาพร้อมวิธีการเล่นแบบใหม่และคลังแสงอาวุธ 'Basterd’s Box' สำหรับถล่มปารีสที่ถูกนาซียึดครอง"
+      ],
+      "talking_points": [
+        "แนวคิดเอาแวมไพร์มาตบนาซีในยุคสงครามโลกครั้งที่ 2 ฟังดูหลุดโลกแต่ก็น่าสนุกดี ทุกคนคิดว่าไง?",
+        "ใครเคยเล่น Eat the Reich แล้วบ้าง ส่วนเสริมนี้เติมเต็มความมันส์ได้มากแค่ไหน?"
+      ],
+      "tags": [
+        "TTRPG",
+        "Expansion",
+        "Eat the Reich"
+      ],
+      "source_id": "rascal-news",
+      "source_name": "Rascal News",
+      "url": "https://www.rascal.news/play-as-star-spanged-vampires-feeding-on-nazis/",
+      "published_at": "2026-12-19T01:00:00+00:00",
+      "fetched_at": "2026-12-19T19:19:24.347840+00:00"
+    },
+    {
+      "id": "d1c04cd3fce9",
+      "title_th": "States of Myth แผนที่อินเทอร์แอกทีฟรวมตำนานพื้นบ้านอเมริกา 200+ เรื่องสำหรับสาย RPG",
+      "original_title": "States of Myth: A Free Atlas of 200+ American Myths",
+      "category": "Design & Culture",
+      "score": 7,
+      "score_reason": "เป็นเครื่องมือและข้อมูลอ้างอิงชั้นดีสำหรับคนทำเกมและ Game Master ในการหาไอเดียเจ๋งๆ",
+      "summary_bullets": [
+        "คลังข้อมูลดิจิทัลฟรีที่รวบรวมตำนานพื้นบ้าน เรื่องเล่า และความเชื่อของอเมริกาไว้กว่า 247 เรื่อง",
+        "มีการแบ่งหมวดหมู่ทั้งสัตว์ประหลาด (Cryptids), คดีดัง, ตำนานท้องถิ่น ไปจนถึงประวัติศาสตร์บอร์ดเกม",
+        "ช่วยให้ Game Master สามารถหยิบเรื่องเล่าเหล่านี้ไปต่อยอดสร้างบรรยากาศในแคมเปญ TTRPG ได้อย่างง่ายดาย"
+      ],
+      "talking_points": [
+        "ปกติเวลาออกแบบแคมเปญหรือเนื้อเรื่อง RPG พวกเราชอบหยิบตำนานพื้นบ้านของประเทศไหนมาใช้กันบ้าง?",
+        "คิดว่าตำนานไทยเรื่องไหน ถ้าเอามาทำเป็นบอร์ดเกมหรือ TTRPG แล้วจะปังที่สุด?"
+      ],
+      "tags": [
+        "RPG",
+        "Worldbuilding",
+        "Folklore"
+      ],
+      "source_id": "rascal-news",
+      "source_name": "Rascal News",
+      "url": "https://www.rascal.news/states-of-myth-a-free-atlas-of-200-american-myths/",
+      "published_at": "2026-12-18T23:00:00+00:00",
+      "fetched_at": "2026-12-19T19:19:24.347840+00:00"
+    },
+    {
+      "id": "bd86ea097906",
+      "title_th": "อาร์เจนตินาเตรียมเป็นเจ้าภาพงานวิชาการบอร์ดเกมระดับโลก RPG Colloquium ปี 2027",
+      "original_title": "La Plata to host the 11th International Colloquium on Role-Playing Game Studies",
+      "category": "Design & Culture",
+      "score": 6,
+      "score_reason": "เป็นข่าวความเคลื่อนไหวในแวดวงวิชาการและการศึกษาเกี่ยวกับบอร์ดเกม ซึ่งน่าสนใจสำหรับสายลึก",
+      "summary_bullets": [
+        "มหาวิทยาลัยแห่งชาติลาพลาตา (UNLP) ประเทศอาร์เจนตินา ถูกเลือกให้จัดงานสัมมนาวิชาการ RPG Studies ครั้งที่ 11",
+        "กำหนดจัดขึ้นในช่วงเดือนกันยายน 2027 ทั้งแบบออนไซต์และออนไลน์",
+        "สานต่อประเด็นจากปีก่อนหน้าในการสำรวจบทบาทของเกมสวมบทบาท (RPG) ในฐานะงานศิลปะและการศึกษา"
+      ],
+      "talking_points": [
+        "การมองบอร์ดเกมและ TTRPG ให้เป็น 'งานศิลปะ' ในเชิงวิชาการ มันช่วยยกระดับวงการเราได้มากน้อยแค่ไหน?",
+        "ใครเคยใช้บอร์ดเกมหรือ RPG เป็นสื่อกลางในการสอนหนังสือหรือเวิร์กชอปบ้าง มาแชร์กัน"
+      ],
+      "tags": [
+        "Academic",
+        "RPG Studies",
+        "Culture"
+      ],
+      "source_id": "rascal-news",
+      "source_name": "Rascal News",
+      "url": "https://www.rascal.news/la-plata-to-host-the-11th-international-colloquium-on-role-playing-game-studies/",
+      "published_at": "2026-12-18T21:00:00+00:00",
+      "fetched_at": "2026-12-19T19:19:24.347840+00:00"
+    },
+    {
+      "id": "cd10ce6d26a9",
+      "title_th": "3 Day Millionaires เกมกระดาษเล่าชีวิตชาวประมงอังกฤษยุค 60s ที่มีเวลาใช้เงินแค่ 3 วัน",
+      "original_title": "3 Day Millionaires: A TTRPG About The Trawlermen of Hull",
+      "category": "New Release & Hype",
+      "score": 7,
+      "score_reason": "ธีมประวัติศาสตร์ท้องถิ่นมีความจัดจ้านและดราม่าเข้มข้น เหมาะกับการหยิบมาเล่าให้คนฟังอิน",
+      "summary_bullets": [
+        "TTRPG แนวประวัติศาสตร์ยุค 1960 ในเมืองท่า Kingston Upon Hull ประเทศอังกฤษ",
+        "จำลองชีวิตชาวประมงที่ต้องเผชิญความตายในทะเลน้ำแข็งนาน 3 สัปดาห์ และมีเวลาแค่ 3 วันบนฝั่งในการผลาญเงินและใช้ชีวิตให้คุ้มค่า",
+        "มีแผนจะเปิดระดมทุนบน Kickstarter เดือนกุมภาพันธ์ 2027 พร้อมสมทบทุนให้การกุศลท้องถิ่น"
+      ],
+      "talking_points": [
+        "ถ้าคุณหาเงินมาได้ด้วยความเสี่ยงตายแล้วมีเวลาใช้แค่ 3 วันก่อนกลับไปเสี่ยงใหม่ คุณจะเอาเงินไปทำอะไรก่อน?",
+        "เกมที่หยิบเอาชีวิตแรงงานหรืออาชีพเฉพาะกลุ่มมาทำเป็นเนื้อเรื่องแบบนี้ น่าสนใจกว่าแฟนตาซีจ๋าๆ ไหม?"
+      ],
+      "tags": [
+        "TTRPG",
+        "Kickstarter",
+        "History"
+      ],
+      "source_id": "rascal-news",
+      "source_name": "Rascal News",
+      "url": "https://www.rascal.news/3-day-millionaires-a-ttrpg-about-the-trawlermen-of-hull/",
+      "published_at": "2026-12-18T19:00:00+00:00",
+      "fetched_at": "2026-12-19T19:19:24.347840+00:00"
+    },
+    {
       "id": "41d79b11c8e2",
       "title_th": "The Legend of Vox Machina ซีซั่น 5 เปรยเปลี่ยนฉากจบของแคมเปญแรก Critical Role",
       "original_title": "The Legend of Vox Machina changes the ending of Critical Role's Campaign One",
@@ -195,6 +330,33 @@
       "url": "https://www.wargamer.com/warhammer-40k/astartes-2",
       "published_at": "2026-12-18T17:00:46+00:00",
       "fetched_at": "2026-12-19T06:10:35.755790+00:00"
+    },
+    {
+      "id": "30583fbbbf9b",
+      "title_th": "Ed Greenwood ปลุกชีพ Forgotten Realms อีกครั้งด้วย Sourcebook ใหม่ \"Guide to the Dalelands\"",
+      "original_title": "Ed Greenwood and Mythmakers Bring the Dalelands to Life in Guide to the Dalelands, a New Forgotten Realms Sourcebook",
+      "category": "New Release & Hype",
+      "score": 6,
+      "score_reason": "เป็นข่าวอัปเดตที่ดีสำหรับแฟนคลับ D&D สายคลาสสิก แต่อาจเฉพาะกลุ่มเกินไปสำหรับวงการบอร์ดเกมทั่วไป",
+      "summary_bullets": [
+        "Ed Greenwood ผู้สร้าง Forgotten Realms ร่วมมือกับ Mythmakers ปล่อยซอร์สบุ๊กใหม่ภายใต้ไลน์ RealmsBound",
+        "\"Guide to the Dalelands\" ความยาว 282 หน้า เจาะลึกดินแดนเดลส์ในไทม์ไลน์ 1501 DR พร้อมแฟรกชันใหม่",
+        "รองรับทั้งรูปแบบพรีเมียมฮาร์ดคอย์, PDF และบนแพลตฟอร์มเสมือนอย่าง Roll20"
+      ],
+      "talking_points": [
+        "ใครที่เป็นแฟนตัวยงของ Forgotten Realms และเคยอินกับเรื่องราวในอดีตบ้าง?",
+        "คิดอย่างไรกับการที่เกม RPG ยุคใหม่หันมาเจาะลึกรายละเอียดพื้นที่เฉพาะกลุ่ม (Lore-heavy) แบบนี้?"
+      ],
+      "tags": [
+        "D&D",
+        "RPG",
+        "Forgotten Realms"
+      ],
+      "source_id": "rascal-news",
+      "source_name": "Rascal News",
+      "url": "https://www.rascal.news/ed-greenwood-new-forgotten-realms-sourcebook/",
+      "published_at": "2026-12-18T17:00:00+00:00",
+      "fetched_at": "2026-12-19T19:19:35.605631+00:00"
     },
     {
       "id": "7abac2c3134b",
@@ -360,6 +522,62 @@
       "url": "https://boardgamegeek.com/blog/1/blogpost/194639/designer-diary-paleolino",
       "published_at": "2026-12-18T15:00:02+00:00",
       "fetched_at": "2026-12-19T05:43:04.689946+00:00"
+    },
+    {
+      "id": "8cae4849dddb",
+      "title_th": "รีวิวเกม TTRPG แนวลับเฉพาะ Lacuna กับความตั้งใจที่จะปกป้องผู้เล่นจากสปอยล์",
+      "original_title": "You Cannot Read This Review of Lacuna",
+      "category": "Design & Culture",
+      "score": 7,
+      "score_reason": "เป็นบทความรีวิวแนวทดลองที่แหวกแนวและตั้งคำถามกับการเขียนรีวิวเกมแบบเดิมๆ น่าสนใจสำหรับสายเสพงานเขียน",
+      "summary_bullets": [
+        "เป็นหนึ่งในบทความชนะเลิศจาก Writing Jam ของ Quinns ที่นำเสนอรูปแบบการรีวิวเกม TTRPG แบบปกปิดข้อมูล",
+        "รีวิวนี้จงใจไม่เปิดเผยเมคานิกส์หรือวิธีเล่น เพื่อรักษาความลับและบรรยากาศความไม่รู้ของผู้เล่น",
+        "พูดถึงเกม Lacuna (2011) เกมสืบสวนแนวนัวร์จิตวิทยาใน Blue City ที่ตัวละครมีความชัดเจนทางดราม่าสูง"
+      ],
+      "talking_points": [
+        "สำหรับบอร์ดเกมแนวสืบสวนหรือ Legacy คุณชอบอ่านรีวิวแบบเจาะลึกระบบ หรือชอบแบบโนสปอยล์เพื่อไปลุยเอง?",
+        "คิดว่าการรีวิวเกมโดยไม่บอกกฎหรือเมคานิกส์เลยแบบนี้ เวิร์กสำหรับการตัดสินใจซื้อไหม?"
+      ],
+      "tags": [
+        "Lacuna",
+        "TTRPG",
+        "Review",
+        "Quinns Quest"
+      ],
+      "source_id": "rascal-news",
+      "source_name": "Rascal News",
+      "url": "https://www.rascal.news/lacuna-review-2/",
+      "published_at": "2026-12-18T15:00:00+00:00",
+      "fetched_at": "2026-12-19T19:19:16.813869+00:00"
+    },
+    {
+      "id": "a4f105df229b",
+      "title_th": "Hod Publishing สรุปผลงานปี 2026 พร้อมลุยตลาด Foundry VTT และโปรเจกต์ใหม่ปี 2027",
+      "original_title": "Hod Publishing - 2026 review and 2027 plans",
+      "category": "Industry & Business",
+      "score": 6,
+      "score_reason": "เป็นข่าวประชาสัมพันธ์ผลประกอบการและแผนงานของสำนักพิมพ์เฉพาะทาง เหมาะกับการอัปเดตทิศทางตลาด Virtual Tabletop",
+      "summary_bullets": [
+        "ในปี 2026 Hod Publishing ปล่อยผลิตภัณฑ์ใหม่ 23 รายการ และร่วมมือกับพาร์ทเนอร์ใน 8 โปรเจกต์ Kickstarter",
+        "ขยายตลาด Digital Tabletop นำระบบเกมดังอย่าง Blade Runner, Invincible และ Coriolis ลงบน Foundry VTT",
+        "วางแผนลุยโปรเจกต์ใหม่ในปี 2027 โดยประเดิมด้วย Shadowdark adventures จาก Menagerie Press ในเดือนมกราคมนี้"
+      ],
+      "talking_points": [
+        "สายบอร์ดเกมออนไลน์หรือคนเล่น TTRPG มีใครใช้ Foundry VTT ในการเล่นกลุ่มบ้างไหม?",
+        "คิดว่ากระแสการเล่นบอร์ดเกมผ่านแพลตฟอร์ม Virtual Tabletop เติบโตขึ้นแค่ไหนในปัจจุบัน?"
+      ],
+      "tags": [
+        "Hod Publishing",
+        "Foundry VTT",
+        "TTRPG",
+        "Kickstarter"
+      ],
+      "source_id": "rascal-news",
+      "source_name": "Rascal News",
+      "url": "https://www.rascal.news/hod-publishing-2026-review-and-2027-plans/",
+      "published_at": "2026-12-18T15:00:00+00:00",
+      "fetched_at": "2026-12-19T19:19:16.813869+00:00"
     },
     {
       "id": "2a985be1ba0c",
@@ -549,6 +767,33 @@
       "fetched_at": "2026-12-19T05:43:12.306193+00:00"
     },
     {
+      "id": "661a5ea2dcaf",
+      "title_th": "Zero Angels: Foundation พรีเควลมินิซีรีส์ TTRPG แนวเมชาสุดดาร์กปล่อยตอนแรกแล้ว",
+      "original_title": "Zero Angels: Foundation - A Girl Frame Actual Play",
+      "category": "New Release & Hype",
+      "score": 5,
+      "score_reason": "เหมาะกับผู้ติดตามพอดแคสต์หรือสาย TTRPG เฉพาะกลุ่ม แต่อาจไม่ค่อยเชื่อมโยงกับบอร์ดเกมกระแสหลัก",
+      "summary_bullets": [
+        "Zero Angels ปล่อยตอนแรกของมินิซีรีส์พรีเควล \"Foundation\" บนทุกแพลตฟอร์มพอดแคสต์",
+        "เนื้อหาเรท 18+ เซ็ตฉากในปี 2187 เล่าเรื่องราวก่อนซีซั่น 1 48 ปี ภายใต้ระบบ Girl Frame (Powered-by-the-Apocalypse)",
+        "ผลิตโดยกลุ่มนักเล่าเรื่อง Bad Rep ที่เน้นการเล่าเรื่องเชิงอารมณ์และการแสดงออกที่เข้มข้น"
+      ],
+      "talking_points": [
+        "มีใครชอบเสพเนื้อหา TTRPG ในรูปแบบ Actual Play พอดแคสต์กันบ้าง?",
+        "แนวคิดเกม TTRPG ที่เน้นประเด็นหนักหน่วงและดาร์ก (เช่น อำนาจ การควบคุม) น่าสนใจขนาดไหนสำหรับการเล่นจริง?"
+      ],
+      "tags": [
+        "TTRPG",
+        "Actual Play",
+        "Podcast"
+      ],
+      "source_id": "rascal-news",
+      "source_name": "Rascal News",
+      "url": "https://www.rascal.news/zero-angels-foundation-a-girl-frame-actual-play/",
+      "published_at": "2026-12-18T13:00:00+00:00",
+      "fetched_at": "2026-12-19T19:19:35.605631+00:00"
+    },
+    {
       "id": "142c2512a322",
       "title_th": "MTG ออกการ์ดโปรโมพิเศษ Doctor Doom แต่ต้องไปดูหนัง Avengers Doomsday ในโรงภาพยนตร์",
       "original_title": "There's an exclusive MTG Marvel card, but unfortunately you have to see Avengers Doomsday to get it",
@@ -687,6 +932,60 @@
       "fetched_at": "2026-12-18T13:58:05.816644+00:00"
     },
     {
+      "id": "94892572b49d",
+      "title_th": "ท้าทายความคิดสร้างสรรค์กับ \"60-word RPG Jam\" อีเวนต์ทำเกมสวมบทบาทภายใน 60 คำ",
+      "original_title": "60-word RPG Jam",
+      "category": "New Release & Hype",
+      "score": 7,
+      "score_reason": "เป็นประเด็นที่น่าสนใจและสร้างแรงบันดาลใจให้คนอยากลองออกแบบเกมขนาดจิ๋ว เหมาะเอามาแชร์ชวนคุย",
+      "summary_bullets": [
+        "อีเวนต์ 60-word RPG Jam เป็นส่วนหนึ่งของซีรีส์เกมแยมจำกัดจำนวนคำที่เป็นทวีคูณของ 12",
+        "ผู้เข้าร่วมต้องออกแบบกฎและระบบเกม RPG ให้จบภายในความยาวไม่เกิน 60 คำเท่านั้น",
+        "จัดขึ้นตลอดเดือนมกราคม 2027 เพื่อจำกัดขอบเขตไม่ให้โปรเจกต์บานปลายและกระตุ้นให้ทุกคนสร้างเกมได้ง่ายขึ้น"
+      ],
+      "talking_points": [
+        "ถ้าคุณมีโควตาแค่ 60 คำในการออกแบบบอร์ดเกมหรือ RPG สักเกม จะเลือกทำระบบอะไร?",
+        "คิดว่าข้อจำกัดเรื่องคำน้อยๆ แบบนี้ช่วยปลดล็อกความคิดสร้างสรรค์ หรือทำให้เกมพังยากขึ้นกันแน่?"
+      ],
+      "tags": [
+        "Game Jam",
+        "RPG",
+        "Design"
+      ],
+      "source_id": "rascal-news",
+      "source_name": "Rascal News",
+      "url": "https://www.rascal.news/60-word-rpg-jam/",
+      "published_at": "2026-12-18T11:00:00+00:00",
+      "fetched_at": "2026-12-19T19:19:35.605631+00:00"
+    },
+    {
+      "id": "a8de0eedd118",
+      "title_th": "Monte Cook Games สนับสนุนสตรีมการกุศล \"These Hills and Hollers\" แนวสยองขวัญยุค 1920",
+      "original_title": "\"These Hills and Hollers\" takes players to the end of the line",
+      "category": "Design & Culture",
+      "score": 6,
+      "score_reason": "เป็นกิจกรรมที่ดีและมีการผสมผสานประเด็นเรื่องสุขภาพจิตในวงการเกม แต่เนื้อหาค่อนข้างเฉพาะเจาะจงทางฝั่งสตรีม",
+      "summary_bullets": [
+        "ซีรีส์ TTRPG สตรีมสด \"These Hills and Hollers\" ได้ฤกษ์ฉายบนช่อง The Bad Ideas ของ Twitch",
+        "ได้แรงบันดาลใจจาก Old Gods of Appalachia พาผู้เล่นดำดิ่งสู่ชนบทเพนซิลวาเนียปี 1920 แนวสยองขวัญและลึกลับ",
+        "รายได้จากสตรีมมอบให้ \"Take This\" องค์กรการกุศลด้านสุขภาพจิตสำหรับคอมมูนิตี้เกมเมอร์"
+      ],
+      "talking_points": [
+        "คุณคิดว่าประเด็นเรื่องสุขภาพจิตในกลุ่มคนทำเกมและคอมมูนิตี้บอร์ดเกมบ้านเราเป็นสิ่งที่ควรถูกพูดถึงมากกว่านี้ไหม?",
+        "ใครชอบแนวคิดการเอา TTRPG มาผสานกับเรื่องเล่าพื้นบ้าน (Folklore Horror) แบบนี้บ้าง?"
+      ],
+      "tags": [
+        "TTRPG",
+        "Mental Health",
+        "Streaming"
+      ],
+      "source_id": "rascal-news",
+      "source_name": "Rascal News",
+      "url": "https://www.rascal.news/these-hills-and-hollers-takes-players-to-the-end-of-the-line/",
+      "published_at": "2026-12-18T06:42:02+00:00",
+      "fetched_at": "2026-12-19T19:19:35.605631+00:00"
+    },
+    {
       "id": "c2c352ab9aa0",
       "title_th": "รีวิว Fox Grove: ชุมชนสัตว์ป่าแสนอบอุ่นผลงานจาก Queen Games",
       "original_title": "Dale Yu: Review of Fox Grove",
@@ -712,6 +1011,33 @@
       "url": "https://opinionatedgamers.com/2026/12/18/dale-yu-review-of-fox-grove/",
       "published_at": "2026-12-18T05:15:08+00:00",
       "fetched_at": "2026-12-18T08:30:39.930067+00:00"
+    },
+    {
+      "id": "5c72d5689b83",
+      "title_th": "SUSD เปิดใจเล่าเรื่องราวเบื้องหลังและความท้าทายในวาระส่งท้ายปี",
+      "original_title": "A Turbo-Candid Christmas Update",
+      "category": "Design & Culture",
+      "score": 6,
+      "score_reason": "เป็นอัปเดตส่วนตัวของสื่อเจ้าดัง เหมาะกับกลุ่มแฟนคลับเหนียวแน่นที่ติดตามคอมมูนิตี้ของพวกเขา",
+      "summary_bullets": [
+        "Matt จากช่อง Shut Up & Sit Down ออกมาพูดคุยถึงช่วงเวลาหลายปีที่ผ่านมาที่ค่อนข้างท้าทาย",
+        "อัปเดตทิศทางและอนาคตข้างหน้าของทีมงาน SUSD",
+        "เปิดช่องทางให้แฟนๆ ร่วมสนับสนุนรายการและช่องทางพอดแคสต์ต่างๆ"
+      ],
+      "talking_points": [
+        "คุณติดตามคอนเทนต์บอร์ดเกมของช่อง SUSD มานานแค่ไหนแล้ว?",
+        "คิดว่าวงการสื่อรีวิวบอร์ดเกมในช่วงนี้มีความเปลี่ยนแปลงไปอย่างไรบ้าง?"
+      ],
+      "tags": [
+        "SUSD",
+        "Community",
+        "Podcast"
+      ],
+      "source_id": "susd",
+      "source_name": "Shut Up & Sit Down (YouTube)",
+      "url": "https://www.youtube.com/watch?v=zQJCurqC77Y",
+      "published_at": "2026-12-17T21:47:38+00:00",
+      "fetched_at": "2026-12-19T19:20:09.100694+00:00"
     },
     {
       "id": "da7c7e9bcbcf",
@@ -1209,6 +1535,34 @@
       "fetched_at": "2026-12-18T08:25:00+00:00"
     },
     {
+      "id": "e085cb0e204f",
+      "title_th": "เมื่อ Quinns ขอลาวงการรีวิว หลังโดนแฟนคลับแยผลงานเขียนสุดจี๊ดใน Writing Jam",
+      "original_title": "Big wizards don't cry: a 7-part review of 7 Part Pact",
+      "category": "Drama & Controversy",
+      "score": 8,
+      "score_reason": "เป็นบทความรีวิวแนวทดลองที่มีสีสันและเรื่องเล่าส่วนตัวสะเทือนอารมณ์จาก Quinns สื่อชื่อดัง ทำให้คนสนใจอ่านและแชร์ได้ง่าย",
+      "summary_bullets": [
+        "ผลงานจาก Writing Jam ที่คัดเลือกโดย Quintin Smith (Quinns) ร่วมกับช่อง Quinns Quest",
+        "Quinns ออกมาบ่นแกมหยอกว่าผู้เข้าร่วมประกวดเขียนบทความได้ดีเกินหน้าเกินตาจนเขาไม่อยากทำอาชีพนี้แล้ว",
+        "เนื้อหามีการเล่าเรื่องเชิงอัตชีวประวัติและการวิจารณ์เกม 7 Part Pact ในมุมมองที่แปลกใหม่และลึกซึ้ง"
+      ],
+      "talking_points": [
+        "เคยมีประสบการณ์ตลกๆ หรือเรื่องสะเทือนใจวัยเด็กที่โยงกับบอร์ดเกมหรือการเล่นเกมแบบบทความนี้ไหม?",
+        "คิดว่างานเขียนรีวิวบอร์ดเกมที่ดีควรใส่ความเป็นส่วนตัว (Personal touch) มากแค่ไหน?"
+      ],
+      "tags": [
+        "Quinns Quest",
+        "Review",
+        "7 Part Pact",
+        "Writing Jam"
+      ],
+      "source_id": "rascal-news",
+      "source_name": "Rascal News",
+      "url": "https://www.rascal.news/big-wizards-dont-cry-a-7-part-review-of-7-part-pact/",
+      "published_at": "2026-12-16T15:48:59+00:00",
+      "fetched_at": "2026-12-19T19:19:16.813869+00:00"
+    },
+    {
       "id": "8ac93ad22139",
       "title_th": "สรุปกระแสบอร์ดเกมปลายปี 2026 จากทีมงาน Opinionated Gamers (พาร์ท L ถึง R)",
       "original_title": "2026 Opinionated Gamers Quick Takes – Part 3 of 4 – L to R",
@@ -1344,6 +1698,33 @@
       "url": "https://spacebiff.com/2026/12/15/chubby-bear-salmon-gobble/",
       "published_at": "2026-12-15T19:34:20+00:00",
       "fetched_at": "2026-12-18T08:46:45.217561+00:00"
+    },
+    {
+      "id": "cf16fc7f6469",
+      "title_th": "รีวิว Entropy บอร์ดเกมทรงกลมชวนลิ้มลองจาก Board & Dice",
+      "original_title": "Entropy Review – In space, nobody can hear you think",
+      "category": "New Release & Hype",
+      "score": 6,
+      "score_reason": "รีวิวเกมใหม่จากค่ายดังที่มีดีไซน์บอร์ดเกมแปลกตา น่าสนใจสำหรับคนชอบเสาะหาเกมแปลกๆ",
+      "summary_bullets": [
+        "Board & Dice ส่งเกม Entropy บอร์ดเกมที่ดีไซน์ทรงกลมคล้ายจานทาปาสมาให้รีวิว",
+        "ตัวเกมให้ความรู้สึกเหมือนมีตัวเลือกมากมายละลานตาบนโต๊ะอาหาร ให้ผู้เล่นหยิบโน่นผสมนี่",
+        "ได้รับเสียงชื่นชมในแง่ของดีไซน์การนำเสนอที่แปลกตาและชวนดึงดูด"
+      ],
+      "talking_points": [
+        "คุณชอบบอร์ดเกมที่มีดีไซน์อุปกรณ์แปลกๆ (เช่น กระดานกลมหรือทรงแปลกตา) แค่ไหน?",
+        "มีเกมไหนของค่าย Board & Dice ที่คุณชื่นชอบเป็นพิเศษไหม?"
+      ],
+      "tags": [
+        "Entropy",
+        "Board and Dice",
+        "Review"
+      ],
+      "source_id": "punchboard",
+      "source_name": "Punchboard",
+      "url": "https://punchboard.co.uk/entropy-board-game-review/",
+      "published_at": "2026-12-15T16:55:35+00:00",
+      "fetched_at": "2026-12-19T19:20:16.169798+00:00"
     },
     {
       "id": "57242a99d95f",
@@ -1974,6 +2355,33 @@
       "fetched_at": "2026-12-19T05:43:33.934457+00:00"
     },
     {
+      "id": "7669fa78d160",
+      "title_th": "รีวิว StarDriven: Gateway – Invasion ส่วนเสริมที่ยกระดับเกมหลักให้สมบูรณ์ขึ้น",
+      "original_title": "Fracking the Stars – A StarDriven: Gateway – Invasion Review",
+      "category": "New Release & Hype",
+      "score": 6,
+      "score_reason": "น่าสนใจสำหรับแฟนเกมแนวไซไฟและระบบผสมผสาน แต่เฉพาะกลุ่มไปนิดสำหรับคนทั่วไป",
+      "summary_bullets": [
+        "Invasion คือ Expansion ที่ช่วยรีคอนเท็กต์และเติมเต็มเกมหลัก StarDriven: Gateway",
+        "เกมหลักผสมผสานระหว่างแนวผจญภัยและ Euro-style เข้าด้วยกันอย่างลงตัว",
+        "ส่วนเสริมนี้ไม่ได้เปลี่ยนเกมจนพลิกฟ้าคว่ำแผ่นดิน แต่ทำให้รากฐานแน่นขึ้น"
+      ],
+      "talking_points": [
+        "ส่วนเสริม (Expansion) แบบไหนที่คุณคิดว่าจำเป็นต้องมีตั้งแต่ซื้อเกมแรก?",
+        "ใครเคยเล่น StarDriven: Gateway แล้วบ้าง มารีวิวสั้นๆ กัน"
+      ],
+      "tags": [
+        "Expansion",
+        "StarDriven",
+        "Review"
+      ],
+      "source_id": "player-elimination",
+      "source_name": "Player Elimination",
+      "url": "https://playerelimination.com/2026/12/10/frakking-the-stars-a-stardriven-gateway-invasion-review/",
+      "published_at": "2026-12-10T14:00:00+00:00",
+      "fetched_at": "2026-12-19T19:20:02.299434+00:00"
+    },
+    {
       "id": "02db741208e5",
       "title_th": "รีวิว Disney Lorcana: Hyperia City ภาคเสริมใหม่ธีม Coco ส่งท้ายปี 2026",
       "original_title": "Disney Lorcana Hyperia City Review",
@@ -2276,6 +2684,33 @@
       "fetched_at": "2026-12-18T08:46:45.217561+00:00"
     },
     {
+      "id": "079f4c778e84",
+      "title_th": "รีวิว Braided Skies: ยูโรเกมระดับกลางจาก Stonemaier Games ที่ฝ่าวงล้อมความจำเจ",
+      "original_title": "Braided Skies Review – Cloud 9?",
+      "category": "New Release & Hype",
+      "score": 7,
+      "score_reason": "เกมน่าสนใจจากค่ายใหญ่ Stonemaier ที่มักจะมีกระแสพูดถึงในหมู่คนเล่นบอร์ดเกมเสมอ",
+      "summary_bullets": [
+        "Braided Skies เป็นยูโรเกมน้ำหนักปานกลางจากค่าย Stonemaier Games",
+        "ผู้รีวิวออกตัวว่ามักจะเบื่อกับยูโรเกมกลางๆ ที่แปะธีมทั่วไป แต่เรื่องนี้มีจุดเด่นที่น่าสนใจ",
+        "พิสูจน์ให้เห็นว่าเกมไม่จำเป็นต้องแปลกใหม่ทุกด้าน แต่ถ้ารวมกันแล้วลงตัวก็สามารถโดดเด่นได้"
+      ],
+      "talking_points": [
+        "คุณคาดหวังอะไรจากยูโรเกมระดับกลางของค่าย Stonemaier Games?",
+        "เกมแนว Eurogame แบบไหนที่จะทำให้คุณรู้สึกว้าวได้ตั้งแต่ครั้งแรกที่ลอง?"
+      ],
+      "tags": [
+        "Braided Skies",
+        "Stonemaier Games",
+        "Eurogame"
+      ],
+      "source_id": "punchboard",
+      "source_name": "Punchboard",
+      "url": "https://punchboard.co.uk/braided-skies-review/",
+      "published_at": "2026-12-07T13:16:02+00:00",
+      "fetched_at": "2026-12-19T19:19:43.109561+00:00"
+    },
+    {
       "id": "d1b79bb08085",
       "title_th": "บรรยากาศงาน PAX Unplugged เปรียบเทียบความต่างระหว่างงานมหกรรมซื้อเกม กับงานรวมพลคนรักการเล่น",
       "original_title": "Joy to the World (of PAXU)",
@@ -2436,6 +2871,33 @@
       "url": "https://boardgamegeek.com/blog/1/blogpost/194092/designer-diary-fly-away",
       "published_at": "2026-12-04T15:00:02+00:00",
       "fetched_at": "2026-12-18T13:57:18.608183+00:00"
+    },
+    {
+      "id": "10b4b347075d",
+      "title_th": "ชี้เป้าของขวัญวันหยุด! สรุปรายชื่อบอร์ดเกมน่าซื้อจาก Shut Up & Sit Down ประจำปี",
+      "original_title": "2026 Board Game Gift Guide (SU&SD)",
+      "category": "New Release & Hype",
+      "score": 8,
+      "score_reason": "ไกด์แนะนำเกมจากช่องดังอย่าง SUSD เป็นแหล่งข้อมูลชั้นดีสำหรับคนหาซื้อเกมและทำคอนเทนต์ป้ายยา",
+      "summary_bullets": [
+        "รวบรวมลิสต์บอร์ดเกมน่าซื้อเป็นของขวัญจากช่องรีวิวชื่อดัง Shut Up & Sit Down",
+        "มีทั้งเกมแนว Trick-taker, เกมแนว Legacy และยูโรเกมตัวเต็งหลายกล่อง",
+        "รวมเกมเด่นอย่าง Regicide Legacy, Dune Imperium: Uprising และอื่นๆ อีกเพียบ"
+      ],
+      "talking_points": [
+        "ในลิสต์แนะนำของ SUSD ปีนี้ มีเกมไหนบ้างที่คุณเคยเล่นแล้วเห็นตรงกัน หรือเกมไหนที่คุณเล็งไว้?",
+        "ถ้าให้เลือกบอร์ดเกมกล่องเดียวเป็นของขวัญให้เพื่อนในปีนี้ คุณจะเลือกเกมอะไร?"
+      ],
+      "tags": [
+        "SUSD",
+        "Gift Guide",
+        "Board Game Recommendations"
+      ],
+      "source_id": "susd",
+      "source_name": "Shut Up & Sit Down (YouTube)",
+      "url": "https://www.youtube.com/watch?v=3glZDrRaaPM",
+      "published_at": "2026-12-03T17:13:07+00:00",
+      "fetched_at": "2026-12-19T19:19:43.109561+00:00"
     },
     {
       "id": "149e14bccf78",
@@ -2741,6 +3203,33 @@
       "fetched_at": "2026-12-19T06:10:35.755790+00:00"
     },
     {
+      "id": "9d1b6221a668",
+      "title_th": "เบื้องหลังบอร์ดเกมโปรด: ทำไมค่ายเล็กๆ ถึงเป็นหัวใจสำคัญของวงการ",
+      "original_title": "Your Favourite Games Come from Small Businesses: Board Game Publishers to Support This Small Business Saturday",
+      "category": "Industry & Business",
+      "score": 7,
+      "score_reason": "เป็นบทความที่ช่วยกระตุ้นให้คอมมูนิตี้ตระหนักและสนับสนุนค่ายเกมอินดี้ ซึ่งเหมาะทำคอนเทนต์ชวนคุยเรื่องค่ายในดวงใจ",
+      "summary_bullets": [
+        "ไขความเข้าใจผิดที่ว่าบอร์ดเกมส่วนใหญ่มาจากบริษัทใหญ่ไร้หน้าตา",
+        "ร่วมฉลอง Small Business Saturday ด้วยการสนับสนุน Publisher ขนาดเล็ก",
+        "เบื้องหลังการทำงานและปัญหาของค่ายเกมอินดี้ที่แฟนๆ ควรรู้"
+      ],
+      "talking_points": [
+        "บอร์ดเกมค่ายเล็กค่ายไหนที่คุณประทับใจที่สุด และเพราะอะไร?",
+        "คุณคิดว่าความท้าทายที่สุดของ Publisher อิสระในปัจจุบันคืออะไร?"
+      ],
+      "tags": [
+        "Board Game Industry",
+        "Publisher",
+        "Small Business"
+      ],
+      "source_id": "tabletop-bellhop",
+      "source_name": "Tabletop Bellhop",
+      "url": "https://tabletopbellhop.com/gaming-advice/small-business-saturday/",
+      "published_at": "2026-11-28T06:59:55+00:00",
+      "fetched_at": "2026-12-19T19:20:02.299434+00:00"
+    },
+    {
       "id": "a3951c1b1269",
       "title_th": "Lunarpunk Games บุกตลาดอินดี้ ส่งเกมแนวแปลก 5 เกมลงตลาดมืดเที่ยงคืน",
       "original_title": "Indie Midnight",
@@ -3040,6 +3529,33 @@
       "fetched_at": "2026-12-18T13:57:54.659322+00:00"
     },
     {
+      "id": "d60449b89ecc",
+      "title_th": "พาไปส่อง Phoenix: New Horizon เกมยูโรดินแดนหลังหายนะที่มาพร้อมวิศวกรสุดน่ารัก",
+      "original_title": "Into the Euro Apocalypse - Phoenix New Horizon",
+      "category": "New Release & Hype",
+      "score": 7,
+      "score_reason": "เป็นการรีวิวเกมแนว Eurogame ผสมผสานธีมที่ตัดกันอย่างลงตัวระหว่างโลกพังทลายกับคาแรคเตอร์ตัวละครน่ารัก",
+      "summary_bullets": [
+        "SUSD พาสำรวจเกม Phoenix: New Horizon ในธีมดินแดนหลังหายนะนีออนเรืองแสง",
+        "ระบบเกมเน้นการวางคน (Worker Placement) และคุมพื้นที่ (Area Control)",
+        "มีความตัดกันอย่างน่ารักระหว่างความดาร์กของฉากหลังกับตัวละครวิศวกรตัวจิ๋วสุดคิ้วท์"
+      ],
+      "talking_points": [
+        "ชอบไหมเวลารวมเกมแนวซีเรียส ยูโรจ๋าๆ เข้ากับธีมหรือภาพตัวละครน่ารักๆ?",
+        "เกมแนว Worker Placement ผสม Area Control เรื่องไหนคือที่สุดในใจคุณ?"
+      ],
+      "tags": [
+        "Phoenix New Horizon",
+        "Eurogame",
+        "Worker Placement"
+      ],
+      "source_id": "susd",
+      "source_name": "Shut Up & Sit Down (YouTube)",
+      "url": "https://www.youtube.com/watch?v=gjv1QFZxUFw",
+      "published_at": "2026-11-19T20:56:06+00:00",
+      "fetched_at": "2026-12-19T19:20:09.100694+00:00"
+    },
+    {
       "id": "4edd4cd344f8",
       "title_th": "Stonemaier Games ปล่อยเวอร์ชันรีไอเดีย Namiji พร้อมรวมภาคเสริมเข้ากล่องหลักโดยไม่เพิ่มราคา",
       "original_title": "Namiji Is Here!",
@@ -3067,6 +3583,33 @@
       "fetched_at": "2026-12-18T13:57:18.608183+00:00"
     },
     {
+      "id": "a616ac482e04",
+      "title_th": "ช็อกวงการ! CMYK รีแบรนด์เกมคลาสสิก 30 ปี Condottiere เป็นชื่อใหม่ \"Hilt\"",
+      "original_title": "Bleeding Magenta – A Hilt Review",
+      "category": "Hot Debate",
+      "score": 8,
+      "score_reason": "การเปลี่ยนชื่อเกมคลาสสิกอายุกว่า 30 ปีเป็นประเด็นที่ถกเถียงกันในกลุ่มบอร์ดเกมเมอร์สายเก๋าได้ดี",
+      "summary_bullets": [
+        "บอร์ดเกมคลาสสิกแนวประวัติศาสตร์อย่าง Condottiere ที่อยู่มาเกือบ 30 ปี ถูกรีแบรนด์ใหม่โดยสำนักพิมพ์ CMYK",
+        "ชื่อใหม่คือ \"Hilt\" พร้อมปรับภาพลักษณ์ให้มีความทันสมัยและจัดจ้านขึ้นแบบป้ายนีออน",
+        "สร้างเสียงฮือฮาและคำถามในคอมมูนิตี้ว่าทำไมถึงต้องเปลี่ยนชื่อเกมระดับตำนานที่แฟนๆ คุ้นเคย"
+      ],
+      "talking_points": [
+        "ถ้าเกมคลาสสิกที่คุณรักมานานจู่ๆ เปลี่ยนชื่อและปรับลุคใหม่หมด คุณรู้สึกเห็นด้วยหรือเสียดายของเก่า?",
+        "การรีแบรนด์แบบนี้ช่วยดึงดูดผู้เล่นหน้าใหม่ได้จริง หรือเป็นการทำลายฐานแฟนคลับเดิมกันแน่?"
+      ],
+      "tags": [
+        "Condottiere",
+        "CMYK",
+        "Rebrand"
+      ],
+      "source_id": "player-elimination",
+      "source_name": "Player Elimination",
+      "url": "https://playerelimination.com/2026/11/17/bleeding-magenta-a-hilt-review/",
+      "published_at": "2026-11-17T15:01:39+00:00",
+      "fetched_at": "2026-12-19T19:19:35.605631+00:00"
+    },
+    {
       "id": "f34e32ebf89f",
       "title_th": "Stonemaier Games เผยบทเรียนปี 2026 พร้อมอัปเดตโปรเจกต์ Red Rising ฉบับภาพยนตร์และดิจิทัล",
       "original_title": "Top Lessons Learned from Our 2026 Releases",
@@ -3092,6 +3635,222 @@
       "url": "https://stonemaiergames.com/top-lessons-learned-from-our-2026-releases/",
       "published_at": "2026-11-16T16:58:20+00:00",
       "fetched_at": "2026-12-18T13:57:54.659322+00:00"
+    },
+    {
+      "id": "979cc9079d28",
+      "title_th": "วิเคราะห์เจาะลึก: สองขั้วความสนุกของบอร์ดเกมแนวผจญภัย (Adventure Games)",
+      "original_title": "Race to Adventure – A StarDriven: Gateway Review",
+      "category": "Design & Culture",
+      "score": 8,
+      "score_reason": "บทความวิเคราะห์เจาะลึกกลไกการออกแบบเกมที่ดีมาก เหมาะเอาไปตั้งประเด็นคุยกับคนชอบเสพเนื้อหาดีไซน์เกม",
+      "summary_bullets": [
+        "แบ่งบอร์ดเกมผจญภัยออกเป็น 2 แนวทางหลักตามการออกแบบ",
+        "แนวแรกเน้นความสมจริงและเรื่องราวคาดเดาไม่ได้แบบ Dungeon Degenerates",
+        "แนวสองเน้นระบบพัซเซิลและเนื้อเรื่องวางโครงสร้างไว้ชัดเจนแบบ Legends of Andor"
+      ],
+      "talking_points": [
+        "คุณชอบเกมผจญภัยแนวความบังเอิญสมจริง หรือแนวพัซเซิลวางแผนเคลียร์เควสต์มากกว่ากัน?",
+        "เกมแนว Adventure เรื่องไหนที่คุณยกให้เป็นที่หนึ่งในดวงใจ?"
+      ],
+      "tags": [
+        "Game Design",
+        "Adventure Game",
+        "Analysis"
+      ],
+      "source_id": "player-elimination",
+      "source_name": "Player Elimination",
+      "url": "https://playerelimination.com/2026/11/16/race-to-adventure-a-stardriven-gateway-review/",
+      "published_at": "2026-11-16T14:16:59+00:00",
+      "fetched_at": "2026-12-19T19:20:02.299434+00:00"
+    },
+    {
+      "id": "0aca5a8e3b4e",
+      "title_th": "Memoir ’44 ติดโผ 100 บอร์ดเกมยอดเยี่ยมตลอดกาลจาก SU&SD",
+      "original_title": "The 100 Best Games: MEMOIR ’44!",
+      "category": "New Release & Hype",
+      "score": 6,
+      "score_reason": "เป็นคอนเทนต์รีวิวและจัดอันดับเกมดังจากช่องใหญ่ เหมาะกับการหยิบมาคุยเบาๆ แต่ไม่ได้เป็นประเด็นถกเถียงใหม่",
+      "summary_bullets": [
+        "Shut Up & Sit Down เพิ่ม Memoir ’44 เข้าไปในลิสต์ Top 100 บอร์ดเกมยอดเยี่ยม",
+        "ชูจุดเด่นของเกมแนวสงครามคลาสสิกที่ยังคงเล่นสนุกและมีความคลาสสิกในตัว",
+        "กระตุ้นให้แฟนๆ ย้อนกลับมาพูดถึงความทรงจำและเสน่ห์ของระบบเกมนี้"
+      ],
+      "talking_points": [
+        "ใครเคยเล่น Memoir '44 บ้าง คิดว่าสมควรติด Top 100 บอร์ดเกมตลอดกาลไหม?",
+        "เกมแนวสงคราม (Wargame) แบบบล็อกหรือการ์ดไดรฟ์เรื่องไหนที่คุณชอบที่สุด?"
+      ],
+      "tags": [
+        "Memoir 44",
+        "SUSD",
+        "Top 100"
+      ],
+      "source_id": "susd",
+      "source_name": "Shut Up & Sit Down (YouTube)",
+      "url": "https://www.youtube.com/watch?v=Pwup2wA-OzI",
+      "published_at": "2026-11-12T18:20:17+00:00",
+      "fetched_at": "2026-12-19T19:20:16.169798+00:00"
+    },
+    {
+      "id": "fbae09f5f8ed",
+      "title_th": "รีวิวเกม Robo Run: เกมแนวใหม่ที่ได้รับอิทธิพลจากเทรนด์ฮิต",
+      "original_title": "Ground Team – A Robo Run Review",
+      "category": "New Release & Hype",
+      "score": 6,
+      "score_reason": "เป็นรีวิวเกมใหม่ที่น่าสนใจสำหรับคนชอบเกมแนวตามเทรนด์ แต่อาจจะยังไม่แมสพอที่จะเป็นประเด็นใหญ่",
+      "summary_bullets": [
+        "Robo Run เป็นเกมล่าสุดที่ได้รับแรงบันดาลใจจากความสำเร็จของเกมฮิตรุ่นพี่",
+        "บทความพูดถึงกระแสการเติบโตของเกมแนวใหม่ๆ ที่แตกแขนงมาจากเกมดัง",
+        "เหมาะสำหรับผู้เล่นที่กำลังมองหาเกมแนวใหม่ๆ มาลองเล่นเสริมตู้"
+      ],
+      "talking_points": [
+        "คุณคิดว่าเกมที่ได้แรงบันดาลใจมาจากเกมฮิตรุ่นพี่ มักจะทำได้ดีเท่าต้นฉบับไหม?",
+        "ช่วงนี้มีเกมแนวไหนบ้างที่คุณรู้สึกว่าออกมาล้นตลาดเกินไป?"
+      ],
+      "tags": [
+        "Robo Run",
+        "Review",
+        "New Release"
+      ],
+      "source_id": "player-elimination",
+      "source_name": "Player Elimination",
+      "url": "https://playerelimination.com/2026/11/12/ground-team-a-robo-run-review/",
+      "published_at": "2026-11-12T14:50:28+00:00",
+      "fetched_at": "2026-12-19T19:19:43.109561+00:00"
+    },
+    {
+      "id": "5d31bbe68f42",
+      "title_th": "Magical Athlete: Second Wind การกลับมาของเกมวิ่งแข่งสุดคลาสสิกที่ยอดเยี่ยมกว่าเดิม",
+      "original_title": "Going for Speed – A Magical Athlete: Second Wind Review",
+      "category": "New Release & Hype",
+      "score": 6,
+      "score_reason": "เป็นการรีวิวเกมเก่าที่ถูกนำมารีเมคใหม่โดย CMYK ซึ่งน่าสนใจสำหรับแฟนบอร์ดเกมสายเก๋า",
+      "summary_bullets": [
+        "Magical Athlete ฉบับปี 2003 ของ Takashi Ishida ถูกปัดฝุ่นใหม่โดย CMYK",
+        "เวอร์ชัน Second Wind ทำออกมาได้ดีกว่าฉบับเดิมของ Z-Man อย่างเห็นได้ชัด",
+        "ยกระดับงานภาพและคุณภาพการผลิตให้ทันสมัยและน่าเล่นขึ้นมาก"
+      ],
+      "talking_points": [
+        "เกมเก่าคลาสสิกเกมไหนที่คุณอยากให้ค่ายปัจจุบันหยิบมารีเมคใหม่มากที่สุด?",
+        "งานภาพ (Production) มีผลต่อการตัดสินใจซื้อเกมรีเมคแค่ไหน?"
+      ],
+      "tags": [
+        "Magical Athlete",
+        "CMYK",
+        "Remake"
+      ],
+      "source_id": "player-elimination",
+      "source_name": "Player Elimination",
+      "url": "https://playerelimination.com/2026/11/10/a-magical-athlete-second-wind-review/",
+      "published_at": "2026-11-10T14:00:00+00:00",
+      "fetched_at": "2026-12-19T19:20:02.299434+00:00"
+    },
+    {
+      "id": "b5b2d1561a05",
+      "title_th": "รีวิว Yokai Pagoda: เกมการ์ดธีมภูตผีที่แข่งขันกันดุเดือดและเล่นสนุกขึ้นเรื่อยๆ",
+      "original_title": "Yokai Pagoda Review – Creature feature",
+      "category": "New Release & Hype",
+      "score": 5,
+      "score_reason": "เป็นรีวิวเกมการ์ดทั่วไป เหมาะกับคนหากame ใหม่ๆ เล่น แต่ประเด็นไม่กว้างพอจะเปิดถกเถียงในไลฟ์",
+      "summary_bullets": [
+        "Yokai Pagoda เป็นเกมการ์ดธีมสัตว์ประหลาดและภูตผีญี่ปุ่น",
+        "ระบบการเล่นอาจไม่ได้แปลกใหม่มาก แต่มีความคอมแพกต์สูง",
+        "ตัวเกมมีความเข้มข้น แข่งขันกันสูง และยิ่งเล่นซ้ำยิ่งสนุกขึ้น"
+      ],
+      "talking_points": [
+        "คุณชอบเกมการ์ดแนวแข่งขันกันดุเดือด (High Competition) แค่ไหน?",
+        "ธีมภูตผีโยไกมีผลต่อการตัดสินใจซื้อเกมของคุณไหม?"
+      ],
+      "tags": [
+        "Card Game",
+        "Review",
+        "Yokai Pagoda"
+      ],
+      "source_id": "punchboard",
+      "source_name": "Punchboard",
+      "url": "https://punchboard.co.uk/yokai-pagoda-review/",
+      "published_at": "2026-11-03T19:56:14+00:00",
+      "fetched_at": "2026-12-19T19:20:02.299434+00:00"
+    },
+    {
+      "id": "f27cb3740d23",
+      "title_th": "SU&SD ชวนย้อนรอยความสนุกกับเกมคลาสสิก Great Western Trail",
+      "original_title": "Great Western Trials & Tribulations: SU&SD play COWS",
+      "category": "New Release & Hype",
+      "score": 6,
+      "score_reason": "เป็นการหยิบเกมดังระดับตำนานมารีวิวหรือเล่นให้ดูอีกครั้ง เหมาะกับแฟนคลับสายยูโรเกม",
+      "summary_bullets": [
+        "ทีมงาน Shut Up & Sit Down กลับมาหยิบเกมยูโรสุดคลาสสิก Great Western Trail มารีวิวและเล่นให้ชมแบบจัดเต็ม",
+        "ตอกย้ำความยอดเยี่ยมของระบบบริหารจัดการและธีมการต้อนวัวที่ยังคงคลาสสิก",
+        "เป็นการแนะนำเกมดีๆ ให้ผู้เล่นรุ่นใหม่ได้รู้จัก"
+      ],
+      "talking_points": [
+        "ระหว่าง Great Western Trail ภาคแรกกับภาคอื่นๆ คุณชอบเวอร์ชันไหนมากที่สุด?",
+        "คิดว่าระบบ Deck-building ผสมการเดินช่องตารางของเกมนี้ยังถือว่าสดใหม่ในยุคนี้ไหม?"
+      ],
+      "tags": [
+        "Great Western Trail",
+        "Eurogame",
+        "SUSD"
+      ],
+      "source_id": "susd",
+      "source_name": "Shut Up & Sit Down (YouTube)",
+      "url": "https://www.youtube.com/watch?v=0lhlf5AlsbU",
+      "published_at": "2026-10-29T18:56:19+00:00",
+      "fetched_at": "2026-12-19T19:20:16.169798+00:00"
+    },
+    {
+      "id": "be7943d62400",
+      "title_th": "รีวิว Blood Rage: Valhalla กับความทรงจำสุดเดือดบนโต๊ะบอร์ดเกม",
+      "original_title": "Scream Bloody Gore – A Blood Rage: Valhalla Review",
+      "category": "New Release & Hype",
+      "score": 6,
+      "score_reason": "เป็นบทความรีวิวเกมดังแนวตลกขบขันและเฉพาะกลุ่ม เหมาะสำหรับแฟนเกมซีรีส์นี้แต่ไม่ค่อยมีประเด็นถกเถียงใหม่ๆ",
+      "summary_bullets": [
+        "บทความบอกเล่าความประทับใจแรกที่มีต่อเกม Blood Rage: Valhalla",
+        "เปรียบเทียบความทรงจำในการเล่นบอร์ดเกมว่าฝังใจเหมือนเหตุการณ์สำคัญในชีวิต",
+        "สะท้อนอารมณ์ความสนุกและความเดือดของการต่อสู้ในเกม"
+      ],
+      "talking_points": [
+        "บอร์ดเกมเกมไหนที่คุณเล่นแล้วจำความรู้สึกครั้งแรกได้แม่นที่สุด?",
+        "ใครเป็นแฟนซีรีส์ Blood Rage เข้ามาแชร์ความประทับใจกันหน่อย"
+      ],
+      "tags": [
+        "Blood Rage",
+        "Review",
+        "Thematic"
+      ],
+      "source_id": "player-elimination",
+      "source_name": "Player Elimination",
+      "url": "https://playerelimination.com/2026/10/29/scream-bloody-gore-a-blood-rage-valhalla-review/",
+      "published_at": "2026-10-29T13:00:00+00:00",
+      "fetched_at": "2026-12-19T19:20:09.100694+00:00"
+    },
+    {
+      "id": "682fbef55ed2",
+      "title_th": "แกะกล่องลองเล่น Wavelength ฉบับย่อส่วนแบบ Card-based จากสำนักพิมพ์ CMYK",
+      "original_title": "This Doesn’t go to 11 – A Wavelength 1-10 Review",
+      "category": "New Release & Hype",
+      "score": 7,
+      "score_reason": "หยิบปาร์ตี้เกมชื่อดังมาย่อส่วนเป็นเวอร์ชันการ์ด น่าสนใจและน่าติดตามว่าระบบจะยังสนุกเหมือนเดิมไหม",
+      "summary_bullets": [
+        "Wavelength คือปาร์ตี้เกมระดับท็อปที่มีจุดเด่นเรื่องการสื่อสารและหน้าปัดสเปกตรัม",
+        "CMYK สำนักพิมพ์ผู้ผลิต ได้เข็นเวอร์ชันการ์ดเกมขนาดกะทัดรัดออกมา",
+        "ชวนจับตาดูว่าการย่อส่วนเกมแนวทายใจนี้ ให้ผลลัพธ์ออกมาเป็นอย่างไร"
+      ],
+      "talking_points": [
+        "ถ้า Wavelength ถูกตัดหน้าปัดพลาสติกเอกลักษณ์ออกแล้วเปลี่ยนเป็นระบบการ์ด จะยังน่าเล่นสำหรับคุณไหม?",
+        "มีปาร์ตี้เกมเกมไหนอีกบ้างที่คุณอยากเห็นมันถูกย่อส่วนพกพาสะดวก?"
+      ],
+      "tags": [
+        "Wavelength",
+        "Party Game",
+        "CMYK"
+      ],
+      "source_id": "player-elimination",
+      "source_name": "Player Elimination",
+      "url": "https://playerelimination.com/2026/10/27/a-wavelength-1-10-review/",
+      "published_at": "2026-10-27T13:00:00+00:00",
+      "fetched_at": "2026-12-19T19:19:43.109561+00:00"
     },
     {
       "id": "7ac6f9ee1b14",
@@ -3412,6 +4171,197 @@
       "url": "https://www.reddit.com/r/boardgames/comments/1x4v66e/i_finally_updated_my_7_wonders_score_sheet/",
       "published_at": "2026-10-13T12:22:11+00:00",
       "fetched_at": "2026-12-19T06:09:54.012143+00:00"
+    },
+    {
+      "id": "f591fc18d16e",
+      "title_th": "หลอกตาว่าเกมชิว? รีวิว Abroad บอร์ดเกมท่องเที่ยวไซส์กลางที่ซ่อนความดุ",
+      "original_title": "Euro Trip – An Abroad Review",
+      "category": "New Release & Hype",
+      "score": 7,
+      "score_reason": "น่าสนใจตรงที่รีวิวพลิกความคาดหมายจากเกมแนวเที่ยวชิวๆ กลายเป็นเกมแนว tableau builder ที่มีความแน่นและท้าทาย",
+      "summary_bullets": [
+        "ภายนอกเกม Abroad ดูเหมือนเกมแนวท่องเที่ยวสบายๆ คล้าย Parks หรือ Trekking the World",
+        "เนื้อแท้ของเกมมีความหนักแน่นระดับ mid-weight และไม่ได้โคซี่อย่างที่คิด",
+        "ระบบการเล่นมีความใกล้เคียงกับแนว tableau builder สมัยใหม่ที่กำลังได้รับความนิยม"
+      ],
+      "talking_points": [
+        "คุณชอบเกมแนวภาพสวยธีมใสๆ แต่ระบบโหดหินแบบนี้ไหม?",
+        "มีเกมไหนอีกบ้างที่หน้าตาดูเป็นมิตรแต่เล่นจริงแล้วปวดหัว?"
+      ],
+      "tags": [
+        "Abroad",
+        "Tableau Builder",
+        "Review"
+      ],
+      "source_id": "player-elimination",
+      "source_name": "Player Elimination",
+      "url": "https://playerelimination.com/2026/10/12/an-abroad-review/",
+      "published_at": "2026-10-12T13:00:00+00:00",
+      "fetched_at": "2026-12-19T19:20:09.100694+00:00"
+    },
+    {
+      "id": "aeedf5ab7320",
+      "title_th": "Matt จาก SU&SD พาชมเกมโปรดปี 2026: Yotei กับเรื่องราวของมันฝรั่ง",
+      "original_title": "Yotei: Making Bad Deals with Beautiful Potatoes",
+      "category": "New Release & Hype",
+      "score": 5,
+      "score_reason": "เป็นคลิปแนะนำเกมโปรดทั่วไปของครีเอเตอร์ ยังไม่มีประเด็นที่สร้างอิมแพกต์มากนัก",
+      "summary_bullets": [
+        "Matt พาไปทำความรู้จักกับ Yotei หนึ่งในเกมโปรดจากปี 2026 ของเขา",
+        "รีวิวสไตล์สนุกสนานตามเอกลักษณ์ของ SU&SD ที่มีกิมมิคเรื่องมันฝรั่ง",
+        "แนะนำเกมทางเลือกสำหรับคนที่ชอบบอร์ดเกมแนวแปลกใหม่"
+      ],
+      "talking_points": [
+        "ใครเคยลองเกม Yotei แล้วบ้าง ระบบการเล่นเป็นอย่างไร?",
+        "มีบอร์ดเกมธีมอาหารหรือของแปลกๆ เกมไหนที่คุณประทับใจเป็นพิเศษ?"
+      ],
+      "tags": [
+        "Yotei",
+        "SUSD",
+        "Board Game"
+      ],
+      "source_id": "susd",
+      "source_name": "Shut Up & Sit Down (YouTube)",
+      "url": "https://www.youtube.com/watch?v=aEfA5eMdKDU",
+      "published_at": "2026-10-08T18:58:08+00:00",
+      "fetched_at": "2026-12-19T19:20:16.169798+00:00"
+    },
+    {
+      "id": "3dbe480c7aa2",
+      "title_th": "Innovation ติดโผ Top 100 บอร์ดเกมยอดเยี่ยมจาก SU&SD",
+      "original_title": "The 100 Best Games: INNOVATION!",
+      "category": "New Release & Hype",
+      "score": 6,
+      "score_reason": "เป็นอีกหนึ่งเกมดังที่ถูกนำมาจัดอันดับ เหมาะกับการพูดคุยถึงความอลวนของเกมการ์ดสายคอมโบนี้",
+      "summary_bullets": [
+        "Innovation บอร์ดเกมการ์ดขนาดเล็กแต่คอมโบเดือด ถูกเลือกให้อยู่ใน Top 100",
+        "Matt และ Tom มาร่วมพูดคุยและวิเคราะห์ความสุดยอดของเกมนี้ผ่านกระดานช็อกโกแลตขนาดยักษ์",
+        "สะท้อนให้เห็นว่าเกมกล่องเล็กก็มีความลึกและสร้างความปวดหัวได้ไม่แพ้เกมใหญ่"
+      ],
+      "talking_points": [
+        "ใครเคยโดนคอมโบพลิกชนะตอนท้ายเกมของ Innovation เล่นงานบ้าง?",
+        "คิดว่าบอร์ดเกมแนว Card Game เกมไหนที่มีปฏิสัมพันธ์ระหว่างผู้เล่นดุเดือดที่สุด?"
+      ],
+      "tags": [
+        "Innovation",
+        "SUSD",
+        "Card Game"
+      ],
+      "source_id": "susd",
+      "source_name": "Shut Up & Sit Down (YouTube)",
+      "url": "https://www.youtube.com/watch?v=A5fM0cOxD2k",
+      "published_at": "2026-09-11T16:19:41+00:00",
+      "fetched_at": "2026-12-19T19:20:16.169798+00:00"
+    },
+    {
+      "id": "54310c3eb15d",
+      "title_th": "เมื่อยูโรเกมมาทางธีมอนิเมะ! รีวิว Jisogi จากช่อง Shut Up & Sit Down",
+      "original_title": "GET IN THE TRUCK, WE'RE MAKING AN ANIME - SU&SD Review JISOGI",
+      "category": "New Release & Hype",
+      "score": 8,
+      "score_reason": "ธีมผลิตอนิเมะมีความแปลกใหม่และน่าสนใจมาก หยิบมาคุยในไลฟ์เรื่องความช้ำใจของคนทำโปรเจกต์ได้สนุกแน่นอน",
+      "summary_bullets": [
+        "Jisogi เป็นยูโรเกมที่มาพร้อมธีมสุดแหวกแนวอย่างการทำสตูดิโออนิเมะ",
+        "จำลองสถานการณ์ความเครียด ทั้งการทำกำไร การเป็นหนี้ท่วมหัว และภาวะหมดไฟ",
+        "ช่อง SUSD รีวิวไว้ว่านี่คือยูโรเกมที่มีธีมประกอบน่าสนใจและสะใจคนสายผลิตสื่อ"
+      ],
+      "talking_points": [
+        "ถ้าคุณต้องมารับบทโปรดิวเซอร์อนิเมะในเกม คุณคิดว่าจะรอดพ้นจากหนี้สินและภาวะหมดไฟไหม?",
+        "ชอบยูโรเกมที่ธีมกลมกลืนไปกับระบบ หรือยูโรเกมแนวเอาทรัพยากรมาวางแปะธีมมากกว่ากัน?"
+      ],
+      "tags": [
+        "Jisogi",
+        "SUSD",
+        "Eurogame"
+      ],
+      "source_id": "susd",
+      "source_name": "Shut Up & Sit Down (YouTube)",
+      "url": "https://www.youtube.com/watch?v=33SCac9x_zc",
+      "published_at": "2026-08-20T20:41:50+00:00",
+      "fetched_at": "2026-12-19T19:19:43.109561+00:00"
+    },
+    {
+      "id": "d29a37cd4abc",
+      "title_th": "Chip Theory Games ส่งเสริมความมันส์ประกาศเปิดพรีวิวส่วนเสริม Wreck และรีปริ้นท์ Wroth",
+      "original_title": "Wreck Preview (Board Games Direct 2026)",
+      "category": "New Release & Hype",
+      "score": 8,
+      "score_reason": "มาจากค่ายดังอย่าง Chip Theory Games ที่มีฐานแฟนคลับหนาแน่นและกระแสตอบรับดีเยี่ยมบน Gamefound",
+      "summary_bullets": [
+        "เปิดหน้าแคมเปญบน Gamefound สำหรับส่วนเสริม Wreck และการรีปริ้นท์เกม Wroth จาก Chip Theory Games",
+        "มาพร้อมธีมการต่อสู้ทางเรือสุดเดือด (Boat on boat action) ที่สายปาร์ตี้และสายซัดกันน่าจะถูกใจ",
+        "สร้างความตื่นเต้นให้แฟนๆ ค่ายนี้ที่รอคอยคอนเทนต์ใหม่และการกลับมาพิมพ์ซ้ำของเกมฮิต"
+      ],
+      "talking_points": [
+        "ใครเป็นแฟนค่าย Chip Theory Games และรอส่องโปรเจกต์ Wreck บน Gamefound นี้อยู่บ้าง?",
+        "คิดว่าเกมแนวสงครามทางเรือหรือการปะทะกันดุเดือดแบบนี้ เหมาะกับการเอามาเล่นวงเพื่อนสายจริงจังแค่ไหน?"
+      ],
+      "tags": [
+        "Chip Theory Games",
+        "Gamefound",
+        "Wreck",
+        "Wroth"
+      ],
+      "source_id": "susd",
+      "source_name": "Shut Up & Sit Down (YouTube)",
+      "url": "https://www.youtube.com/shorts/ruTfxVae7qw",
+      "published_at": "2026-07-31T02:03:02+00:00",
+      "fetched_at": "2026-12-19T19:19:16.813869+00:00"
+    },
+    {
+      "id": "41f1dee434df",
+      "title_th": "พรีวิว The Terror, Paris 1793 เกมเซ็ตคอลเลกชันธีมปฏิวัติฝรั่งเศสบน Kickstarter",
+      "original_title": "The Terror, Paris 1793 Preview (Board Games Direct 2026)",
+      "category": "New Release & Hype",
+      "score": 7,
+      "score_reason": "เป็นเกมออกใหม่บนคราวด์ฟันดิงที่มีธีมเข้มข้นและงานภาพเตะตา เหมาะสำหรับคนหาเกมเล่นง่ายแต่มีเดิมพันสูง",
+      "summary_bullets": [
+        "The Terror, Paris 1793 เป็นเกมแนว Set Collection ที่มาพร้อมงานภาพสวยงามสะดุดตา",
+        "ระบบการเล่นมีความกดดันและสนุกสนาน เปรียบเปรยฟีลการเลือกตัวละครเหมือนเกมวัดใจ",
+        "ผู้เล่นต้องคิดให้ดีก่อนจะส่งใครไปขึ้นกิโยติน เพราะทุกการตัดสินใจมีผลตามมา"
+      ],
+      "talking_points": [
+        "ใครกำลังเล็งเกมธีมประวัติศาสตร์การเมืองฝรั่งเศสเกมนี้บน Kickstarter อยู่บ้าง?",
+        "ชอบเกมแนว Set Collection ที่มีความกดดันแบบตัดสินใจฆ่าคนหรือส่งตัวละครไปรับโทษแบบนี้ไหม?"
+      ],
+      "tags": [
+        "The Terror Paris 1793",
+        "Kickstarter",
+        "Set Collection",
+        "Board Games Direct"
+      ],
+      "source_id": "susd",
+      "source_name": "Shut Up & Sit Down (YouTube)",
+      "url": "https://www.youtube.com/shorts/YY0E2wuAxtc",
+      "published_at": "2026-07-31T00:16:33+00:00",
+      "fetched_at": "2026-12-19T19:19:16.813869+00:00"
+    },
+    {
+      "id": "efdc99972ff6",
+      "title_th": "SUSD เผยตัวอย่างแรก Crab Rage เตรียมคลานลงกระดานกันยายน 2026",
+      "original_title": "Crab Rage Preview (Board Games Direct 2026)",
+      "category": "New Release & Hype",
+      "score": 7,
+      "score_reason": "เป็นข่าวประกาศเกมใหม่จากสำนักพิมพ์และช่องดัง แม้จะยังอีกนานแต่ชื่อเกมชวนสงสัยและน่าติดตาม",
+      "summary_bullets": [
+        "Shut Up & Sit Down ปล่อยพรีวิวเกมใหม่ Crab Rage จาก Osprey Publishing",
+        "กำหนดวางจำหน่ายคร่าวๆ ในเดือนกันยายนปี 2026",
+        "กระตุ้นความอยากรู้ของแฟนๆ บอร์ดเกมด้วยชื่อเกมธีมปูสุดป่วน"
+      ],
+      "talking_points": [
+        "แค่ชื่อเกม Crab Rage ก็ชวนสงสัยแล้วว่ามันจะเป็นเกมแนวไหน?",
+        "ใครที่เป็นแฟนสำนักพิมพ์ Osprey Publishing มารอเกาะติดข่าวเกมนี้กัน"
+      ],
+      "tags": [
+        "Crab Rage",
+        "SUSD",
+        "Preview"
+      ],
+      "source_id": "susd",
+      "source_name": "Shut Up & Sit Down (YouTube)",
+      "url": "https://www.youtube.com/shorts/AmUOh2RLf0I",
+      "published_at": "2026-07-30T19:53:24+00:00",
+      "fetched_at": "2026-12-19T19:20:09.100694+00:00"
     },
     {
       "id": "f46744c80096",
