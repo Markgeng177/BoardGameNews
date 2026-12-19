@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T05:43:49.685312+00:00",
+  "updated_at": "2026-12-19T06:10:35.755836+00:00",
   "total_sources": 12,
   "articles": [
     {
@@ -28,6 +28,117 @@
       "url": "https://www.wargamer.com/dnd/vox-machina-ending-changed",
       "published_at": "2026-12-18T17:42:01+00:00",
       "fetched_at": "2026-12-19T05:43:12.306193+00:00"
+    },
+    {
+      "id": "3fc5bf5c237a",
+      "title_th": "เปิดโผการ์ด Disney Lorcana ที่หายากและแพงที่สุดในปี 2026",
+      "original_title": "The rarest and most expensive Lorcana cards of 2026",
+      "category": "New Release & Hype",
+      "score": 6,
+      "score_reason": "เป็นข้อมูลที่น่าสนใจสำหรับสายสะสม TCG และแฟนคลับดิสนีย์ แต่ความหวือหวายังจำกัดเฉพาะกลุ่ม",
+      "summary_bullets": [
+        "รวบรวมข้อมูลการซื้อขายการ์ด Disney Lorcana ที่มีราคาสูงที่สุดจากชุดล่าสุด",
+        "สะท้อนกระแสความนิยมของแฟนๆ ที่พร้อมทุ่มเงินซื้อการ์ดลายหายากตัวโปรด",
+        "ชี้ให้เห็นมูลค่าในตลาดรองที่เติบโตอย่างต่อเนื่องของเกม TCG สายดิสนีย์"
+      ],
+      "talking_points": [
+        "คุณคิดว่าการ์ดเกมลิขสิทธิ์อย่าง Lorcana ราคาจะพุ่งสูงแตะหลักล้านเหมือน Pokémon หรือ Magic: The Gathering หรือไม่?",
+        "เคยยอมจ่ายเงินแพงเป็นพิเศษเพื่อซื้อการ์ดใบโปรดเข้าคอลเลกชันกันบ้างไหม?"
+      ],
+      "tags": [
+        "Lorcana",
+        "TCG",
+        "Disney",
+        "Collectible"
+      ],
+      "source_id": "wargamer",
+      "source_name": "Wargamer",
+      "url": "https://www.wargamer.com/disney-lorcana/most-expensive-lorcana-cards",
+      "published_at": "2026-12-18T17:22:37+00:00",
+      "fetched_at": "2026-12-19T06:10:22.324782+00:00"
+    },
+    {
+      "id": "ad9b6e712bd1",
+      "title_th": "Warhammer 40k: Astartes 2 เตรียมฉายบน Warhammer+ ธันวาคมนี้",
+      "original_title": "Warhammer 40k Astartes 2 guide - release date, trailer, and easter eggs",
+      "category": "New Release & Hype",
+      "score": 8,
+      "score_reason": "ซีรีส์แอนิเมชันระดับตำนานที่แฟนๆ รอคอยมานานหลายปี เป็นข่าวใหญ่ในคอมมูนิตี้สาย Miniature และ Wargame",
+      "summary_bullets": [
+        "ภาคต่อของ Astartes แอนิเมชันสั้น Warhammer 40k ขวัญใจแฟนๆ ผลงานของ Syama Pederson",
+        "มีกำหนดฉายบนสตรีมมิ่ง Warhammer+ ในวันที่ 18 ธันวาคม 2026 นี้",
+        "เป็นการรอคอยที่ยาวนานตั้งแต่ปี 2018 สร้างความตื่นเต้นให้คอมมูนิตี้ Wargamer อย่างมาก"
+      ],
+      "talking_points": [
+        "ใครเป็นแฟนซีรีส์ Astartes ตั้งแต่ภาคแรกในปี 2018 บ้าง คาดหวังอะไรกับภาคต่อนี้?",
+        "คิดว่าจักรวาล Warhammer 40k เหมาะกับการทำเป็นสื่อแอนิเมชันขนาดไหน?"
+      ],
+      "tags": [
+        "Warhammer 40k",
+        "Astartes",
+        "Wargamer"
+      ],
+      "source_id": "wargamer",
+      "source_name": "Wargamer",
+      "url": "https://www.wargamer.com/warhammer-40k/astartes-2",
+      "published_at": "2026-12-18T17:00:46+00:00",
+      "fetched_at": "2026-12-19T06:10:35.755790+00:00"
+    },
+    {
+      "id": "7abac2c3134b",
+      "title_th": "รีวิว Unmatched: Hellboy เมื่อซีรีส์การ์ตูนสุดดาร์กมาบรรจบกับระบบสู้การ์ด",
+      "original_title": "Unmatched: Hellboy – A Review",
+      "category": "New Release & Hype",
+      "score": 6,
+      "score_reason": "เป็นการรีวิวเกมซีรีส์ดังที่แฟนๆ ชื่นชอบ แต่อาจจะเฉพาะกลุ่มไปนิดสำหรับคนไม่ได้ตามระบบ Unmatched",
+      "summary_bullets": [
+        "หยิบยกตัวละคร Hellboy เข้าสู่จักรวาลระบบสู้การ์ด Unmatched",
+        "ผู้รีวิวออกตัวว่าไม่ได้เป็นแฟนคอมิกส์พันธุ์แท้ แต่เข้าถึงตัวเกมได้ไม่ยาก",
+        "เป็นการขยายไลน์อัปที่แฟนๆ สายมินิเอเจอร์และแฟนคอมิกส์ให้ความสนใจ"
+      ],
+      "talking_points": [
+        "คุณชอบตัวละครไหนจากจักรวาล Unmatched มากที่สุด?",
+        "อยากเห็นลิขสิทธิ์ค่ายไหนมาร่วมแจมใน Unmatched เป็นลำดับถัดไป?"
+      ],
+      "tags": [
+        "Unmatched",
+        "Hellboy",
+        "Review",
+        "Miniature Games"
+      ],
+      "source_id": "opinionated-gamers",
+      "source_name": "Opinionated Gamers",
+      "url": "https://opinionatedgamers.com/2026/12/18/unmatched-hellboy-a-review/",
+      "published_at": "2026-12-18T16:48:29+00:00",
+      "fetched_at": "2026-12-19T06:10:14.326052+00:00"
+    },
+    {
+      "id": "31e9a9f0a076",
+      "title_th": "ส่องสถิติการ์ด Pokémon หายากและแพงที่สุดตลอดกาล หลังมูลค่าพุ่งทะยานไม่หยุด",
+      "original_title": "Top 50+ most expensive rare Pokémon cards of all time",
+      "category": "Hot Debate",
+      "score": 8,
+      "score_reason": "ประเด็นมูลค่าการ์ดระดับหลายล้านดอลลาร์เป็นที่ฮือฮาและดึงดูดความสนใจจากคนทั่วไปได้ดีมาก เหมาะสำหรับทำคลิปชวนคุย",
+      "summary_bullets": [
+        "รวบรวม 70 อันดับการ์ด Pokémon ที่มีมูลค่าสูงสุดจากการประมูลทั่วโลก",
+        "ยกเคสตัวอย่างระดับตำนานอย่าง Pikachu Illustrator ที่ Logan Paul เคยซื้อและขายต่อในราคาพุ่งสูงถึง 16 ล้านดอลลาร์",
+        "สะท้อนอายุอานาม 30 ปีของ Pokémon TCG ที่เปลี่ยนการ์ดสะสมให้กลายเป็นสินทรัพย์ลงทุนราคามหาศาล"
+      ],
+      "talking_points": [
+        "คิดว่าตลาดการ์ดสะสมตอนนี้มันเกินเลยคำว่างานอดิเรก จนกลายเป็นการเก็งกำไรที่น่ากลัวไปแล้วหรือยัง?",
+        "ถ้าคุณมีเงินเหลือเฟือ จะกล้าซื้อการ์ดราคาหลักล้านมาเก็บไว้ไหม?"
+      ],
+      "tags": [
+        "Pokemon",
+        "TCG",
+        "Market",
+        "Logan Paul"
+      ],
+      "source_id": "wargamer",
+      "source_name": "Wargamer",
+      "url": "https://www.wargamer.com/pokemon-trading-card-game/rare-pokemon-cards",
+      "published_at": "2026-12-18T16:25:47+00:00",
+      "fetched_at": "2026-12-19T06:10:22.324782+00:00"
     },
     {
       "id": "1dcbbfe9d2ef",
@@ -84,6 +195,34 @@
       "fetched_at": "2026-12-19T05:43:27.060332+00:00"
     },
     {
+      "id": "bdd7ff3c17f3",
+      "title_th": "จัดอันดับบอร์ดเกมยอดเยี่ยมแห่งปี 2026 โดยกูรูวงการบอร์ดเกม",
+      "original_title": "The best board games of 2026",
+      "category": "New Release & Hype",
+      "score": 7,
+      "score_reason": "บทความรีวิวบอร์ดเกมยอดเยี่ยมประจำปีช่วยให้ผู้เล่นอัปเดตกระแสเกมใหม่ๆ และหยิบมาคุยเรื่องรสนิยมการเล่นเกมได้สนุก",
+      "summary_bullets": [
+        "สรุปรายชื่อบอร์ดเกมที่ดีที่สุดในช่วงครึ่งแรกของปี 2026 จากประสบการณ์ตรงของผู้รีวิว",
+        "คัดเลือกเกมที่มีความโดดเด่นทั้งด้านนวัตกรรม กลไก และคุณค่าในการเล่นซ้ำ",
+        "แนะนำเกมขึ้นหิ้งตลอดกาลที่ควรมีติดตู้เกมไว้"
+      ],
+      "talking_points": [
+        "สำหรับคุณ บอร์ดเกมยอดเยี่ยมแห่งปีในดวงใจตอนนี้คือเกมอะไร?",
+        "เกณฑ์ในการเลือกซื้อบอร์ดเกมเข้าคอลเลกชันของคุณคืออะไร นวัตกรรม ความสนุก หรือความคุ้มค่า?"
+      ],
+      "tags": [
+        "Board Games",
+        "Top List",
+        "2026",
+        "Review"
+      ],
+      "source_id": "wargamer",
+      "source_name": "Wargamer",
+      "url": "https://www.wargamer.com/best-board-games",
+      "published_at": "2026-12-18T15:29:24+00:00",
+      "fetched_at": "2026-12-19T06:10:22.324782+00:00"
+    },
+    {
       "id": "7822a9682876",
       "title_th": "เจาะลึกเบื้องหลัง Paleolino: การเปลี่ยนเกมแนว Hardcore สู่บอร์ดเกมเด็กจากแรงบันดาลใจของ Paleo",
       "original_title": "Designer Diary: Paleolino",
@@ -111,6 +250,34 @@
       "fetched_at": "2026-12-19T05:43:04.689946+00:00"
     },
     {
+      "id": "2a985be1ba0c",
+      "title_th": "มัดรวม 12 บอร์ดเกมธีมคริสต์มาสสุดอบอุ่นสำหรับเล่นฉลองกับครอบครัว",
+      "original_title": "Top 12 Christmas Board Games",
+      "category": "New Release & Hype",
+      "score": 6,
+      "score_reason": "เป็นลิสต์เฉพาะกิจตามเทศกาลที่น่ารักและนำไปจัดคอนเทนต์ช่วงปลายปีได้ดี แต่ความว้าวในแง่กลไกอาจจะไม่สูงมาก",
+      "summary_bullets": [
+        "แนะนำ 12 บอร์ดเกมธีมเทศกาลคริสต์มาสและปีใหม่ที่เหมาะกับการเล่นร่วมกับครอบครัว",
+        "เน้นเกมที่เข้าถึงง่าย บรรยากาศสนุกสนาน และเข้ากับช่วงเวลาเฉลิมฉลอง",
+        "ช่วยแก้ปัญหาให้เกมเมอร์ที่กำลังมองหาเกมธีมเทศกาลมาต้อนรับวันหยุดยาว"
+      ],
+      "talking_points": [
+        "มีบอร์ดเกมธีมเทศกาลเกมไหนบ้างที่คุณชอบเอามา It's a match เล่นกับครอบครัวช่วงปีใหม่?",
+        "เกมแนวไหนที่คิดว่าเหมาะที่สุดสำหรับการเอาไปป้ายยาญาติๆ ที่ไม่เคยเล่นบอร์ดเกมมาก่อน?"
+      ],
+      "tags": [
+        "Christmas",
+        "Family Game",
+        "Theme",
+        "Holiday"
+      ],
+      "source_id": "boardgamequest",
+      "source_name": "Board Game Quest",
+      "url": "https://www.boardgamequest.com/top-12-christmas-board-games/",
+      "published_at": "2026-12-18T14:08:13+00:00",
+      "fetched_at": "2026-12-19T06:10:22.324782+00:00"
+    },
+    {
       "id": "def7044f11e2",
       "title_th": "รีวิว Wireless: เมื่อเกมจากดีไซเนอร์ชื่อดังกลับตกม้าตายเรื่องคู่มือและการสอนที่ยากเกินไป",
       "original_title": "Wireless Game Review",
@@ -136,6 +303,86 @@
       "url": "https://www.meeplemountain.com/reviews/wireless/",
       "published_at": "2026-12-18T14:00:35+00:00",
       "fetched_at": "2026-12-19T05:43:04.689946+00:00"
+    },
+    {
+      "id": "e8242ef6b3c5",
+      "title_th": "ส่องความเคลื่อนไหวบอร์ดเกมดัง: รีวิวสั้น Sidereal Confluence มินิเอพานชันใหม่ และอื่นๆ",
+      "original_title": "Quick Peaks – Sidereal Confluence: Proliferation, Rolliverse Dragons, Bonbon, Intrigue, Lost Ruins of Arnak: Surprise Shipment",
+      "category": "Design & Culture",
+      "score": 6,
+      "score_reason": "เป็นการรีวิวและพูดถึงบอร์ดเกมสายหนัก (Heavy Euro/Negotiation) ที่มีแฟนคลับเหนียวแน่น เหมาะกับกลุ่มฮาร์ดคอร์เกมเมอร์",
+      "summary_bullets": [
+        "รีวิวเจาะลึกมินิเอพานชัน Sidereal Confluence: Proliferation ที่เติมเต็มระบบเศรษฐกิจและการเจรจาให้สนุกยิ่งขึ้น",
+        "พูดถึงจุดเด่นของ Sidereal Confluence เกมเจรจาเผ่าพันธุ์เอเลี่ยนที่ไม่มีการกดขี่เอาเปรียบกัน",
+        "อัปเดตสั้นๆ เกี่ยวกับส่วนเสริมและเกมอื่นๆ เช่น Lost Ruins of Arnak: Surprise Shipment"
+      ],
+      "talking_points": [
+        "ใครเคยลองเล่นเกมเจรจาจ๋าๆ อย่าง Sidereal Confluence แล้วบ้าง เกมนี้ทำลายมิตรภาพจริงไหม?",
+        "ชอบส่วนเสริม (Expansion) แนวเพิ่มความจุใจแบบนี้ หรือชอบเกมจบในตัวมากกว่ากัน?"
+      ],
+      "tags": [
+        "Sidereal Confluence",
+        "Expansion",
+        "Meeple Mountain",
+        "Strategy"
+      ],
+      "source_id": "meeple-mountain",
+      "source_name": "Meeple Mountain",
+      "url": "https://www.meeplemountain.com/articles/quick-peaks-december-18-2026/",
+      "published_at": "2026-12-18T13:59:04+00:00",
+      "fetched_at": "2026-12-19T06:10:22.324782+00:00"
+    },
+    {
+      "id": "2417f7933f19",
+      "title_th": "ทำความรู้จักสำนักพิมพ์ Open Your Eyes Games บนฐานข้อมูล BGG",
+      "original_title": "Open Your Eyes Games",
+      "category": "Design & Culture",
+      "score": 3,
+      "score_reason": "เป็นข้อมูลรายชื่อสำนักพิมพ์ดิบๆ บน BGG ไม่มีเนื้อหาเชิงลึกหรือประเด็นให้หยิบมาเล่าต่อ",
+      "summary_bullets": [
+        "มีการบันทึกข้อมูลสำนักพิมพ์ Open Your Eyes Games บน BoardGameGeek",
+        "มีรหัส BGG ID 62084 สำหรับอ้างอิงฐานข้อมูล",
+        "ยังไม่มีรายละเอียดหรือโปรเจกต์เกมเด่นที่ถูกพูดถึงในตอนนี้"
+      ],
+      "talking_points": [
+        "เพื่อนๆ เคยสังเกตสำนักพิมพ์นี้ผ่านตาใน BGG กันบ้างไหมครับ"
+      ],
+      "tags": [
+        "Open Your Eyes Games",
+        "BGG",
+        "Publisher"
+      ],
+      "source_id": "dicetower",
+      "source_name": "The Dice Tower",
+      "url": "https://dicetower.com/node/95630",
+      "published_at": "2026-12-18T13:45:30+00:00",
+      "fetched_at": "2026-12-19T06:10:28.324531+00:00"
+    },
+    {
+      "id": "f337f726514e",
+      "title_th": "อัปเดตข้อมูลสำนักพิมพ์ Momiji Publishing ในฐานข้อมูล BGG",
+      "original_title": "Momiji Publishing",
+      "category": "Design & Culture",
+      "score": 3,
+      "score_reason": "เป็นเพียงข้อมูลรายชื่อสำนักพิมพ์บนฐานข้อมูล BGG ขาดประเด็นน่าสนใจสำหรับการทำคอนเทนต์",
+      "summary_bullets": [
+        "มีการเพิ่มข้อมูลสำนักพิมพ์ Momiji Publishing ลงในระบบ BGG",
+        "มีรหัส BGG ID 64243 ในฐานข้อมูลบอร์ดเกมระดับโลก",
+        "ยังไม่มีการประกาศเปิดตัวเกมหรือโปรเจกต์ใหม่ในตอนนี้"
+      ],
+      "talking_points": [
+        "มีใครเคยเล่นเกมจากสำนักพิมพ์ Momiji Publishing นี้บ้างไหมครับ"
+      ],
+      "tags": [
+        "Momiji Publishing",
+        "BGG",
+        "Publisher"
+      ],
+      "source_id": "dicetower",
+      "source_name": "The Dice Tower",
+      "url": "https://dicetower.com/node/95627",
+      "published_at": "2026-12-18T13:29:19+00:00",
+      "fetched_at": "2026-12-19T06:10:28.324531+00:00"
     },
     {
       "id": "5d635087c620",
@@ -188,6 +435,116 @@
       "url": "https://dicetower.com/video/yes-or-boom-live-play",
       "published_at": "2026-12-18T13:11:13+00:00",
       "fetched_at": "2026-12-19T05:43:12.306193+00:00"
+    },
+    {
+      "id": "142c2512a322",
+      "title_th": "MTG ออกการ์ดโปรโมพิเศษ Doctor Doom แต่ต้องไปดูหนัง Avengers Doomsday ในโรงภาพยนตร์",
+      "original_title": "There's an exclusive MTG Marvel card, but unfortunately you have to see Avengers Doomsday to get it",
+      "category": "Industry & Business",
+      "score": 8,
+      "score_reason": "เป็นประเด็นการตลาดข้ามสื่อที่น่าสนใจและสร้างเสียงวิจารณ์ได้ดีในหมู่นักสะสมการ์ด",
+      "summary_bullets": [
+        "Magic: The Gathering ร่วมมือกับภาพยนตร์ Marvel แจกการ์ดโปรโม Doctor Doom สุดเอ็กซ์คลูซีฟ",
+        "เงื่อนไขคือต้องไปรับชมภาพยนตร์ Avengers Doomsday ที่โรงภาพยนตร์ที่ร่วมรายการ (Regal Cinemas)",
+        "สร้างเสียงฮือฮาและคำวิจารณ์ในหมู่นักสะสมที่อาจเข้าถึงการ์ดใบนี้ได้ยากนอกภูมิภาค"
+      ],
+      "talking_points": [
+        "คิดอย่างไรกับการที่เกมการ์ดผูกการแจกโปรโมหายากไว้กับการไปดูหนังในโรงภาพยนตร์?",
+        "ถ้ามีโปรโมแบบนี้ในไทย จะยอมตีตั๋วไปดูหนังเพื่อการ์ดใบเดียวไหม?"
+      ],
+      "tags": [
+        "Magic The Gathering",
+        "MTG",
+        "Marvel",
+        "Promo Card"
+      ],
+      "source_id": "wargamer",
+      "source_name": "Wargamer",
+      "url": "https://www.wargamer.com/magic-the-gathering/avengers-doomsday-marvel-promo",
+      "published_at": "2026-12-18T12:42:36+00:00",
+      "fetched_at": "2026-12-19T06:10:14.326052+00:00"
+    },
+    {
+      "id": "dba3b2504848",
+      "title_th": "ดีลเด็ดสายคอแฟนตาซี! มัดรวม TTRPG Warhammer 40k ลดราคาแรงสูงสุด 86%",
+      "original_title": "Get the TTRPGs that inspired Rogue Trader and Dark Heresy for up to 86% off",
+      "category": "Industry & Business",
+      "score": 7,
+      "score_reason": "เป็นข่าวดีลลดราคาบันเดิลดิจิทัลที่น่าสนใจสำหรับแฟน TTRPG และ Warhammer 40k",
+      "summary_bullets": [
+        "Bundle of Holding จัดโปรโมชันลดราคาหนังสือคู่มือ TTRPG สูงสุดถึง 86%",
+        "มีชุดบันเดิลของ Rogue Trader และ Dark Heresy ฉบับพิมพ์ครั้งที่ 2 ให้เลือกสะสม",
+        "เหมาะสำหรับผู้ที่อินกับจักรวาล Warhammer 40k หรือชอบเล่น CRPG ของ Owlcat Games"
+      ],
+      "talking_points": [
+        "ใครเป็นแฟน Warhammer 40k และเคยลองเล่น TTRPG แนวนี้กันบ้างไหมครับ",
+        "คิดว่าการซื้อคู่มือรูปแบบดิจิทัลแบบนี้คุ้มค่ากว่าเล่มจริงแค่ไหน"
+      ],
+      "tags": [
+        "Warhammer 40k",
+        "TTRPG",
+        "Bundle of Holding",
+        "Rogue Trader"
+      ],
+      "source_id": "wargamer",
+      "source_name": "Wargamer",
+      "url": "https://www.wargamer.com/warhammer-40k-dark-heresy/ttrpg-bundle-deal",
+      "published_at": "2026-12-18T12:16:58+00:00",
+      "fetched_at": "2026-12-19T06:10:28.324531+00:00"
+    },
+    {
+      "id": "e16693d80ea2",
+      "title_th": "สรุปครบจบทุกเผ่าพันธุ์และสปีชีส์ใน D&D ฉบับเข้าใจง่าย",
+      "original_title": "All official DnD races and species explained",
+      "category": "Design & Culture",
+      "score": 5,
+      "score_reason": "เป็นบทความแนะนำข้อมูลพื้นฐานของ D&D เหมาะสำหรับผู้เล่นใหม่แต่ไม่มีประเด็นถกเถียง",
+      "summary_bullets": [
+        "อธิบายความแตกต่างของสปีชีส์ (หรือเผ่าพันธุ์เดิม) ในเกม Dungeons & Dragons",
+        "การเลือกสปีชีส์ส่งผลต่อรูปลักษณ์ วัฒนธรรม ความเร็ว และความสามารถของตัวละคร",
+        "คู่มือนี้รวบรวมตัวเลือกทั้งหมดตั้งแต่ฉบับมาตรฐานใน Player's Handbook ไปจนถึงเผ่าหายาก"
+      ],
+      "talking_points": [
+        "เวลาสร้างตัวละคร D&D เผ่าพันธุ์ไหนคือตัวเลือกโปรดในดวงใจของทุกคนครับ"
+      ],
+      "tags": [
+        "DnD",
+        "Dungeons & Dragons",
+        "TTRPG",
+        "Guide"
+      ],
+      "source_id": "wargamer",
+      "source_name": "Wargamer",
+      "url": "https://www.wargamer.com/dnd/races",
+      "published_at": "2026-12-18T12:13:56+00:00",
+      "fetched_at": "2026-12-19T06:10:28.324531+00:00"
+    },
+    {
+      "id": "960ab7095c1a",
+      "title_th": "แจกโค้ดไอเทมฟรีเกม Warhammer 40k Tacticus ประจำเดือนธันวาคม 2026",
+      "original_title": "Free Warhammer Tacticus codes for December 2026",
+      "category": "Industry & Business",
+      "score": 4,
+      "score_reason": "เป็นข่าวแจกโค้ดเกมมือถือเฉพาะกลุ่ม เหมาะกับการลงเพจสั้นๆ มากกว่าทำคลิปพูดคุยยาว",
+      "summary_bullets": [
+        "Warhammer 40k Tacticus เป็นเกมมือถือแนววางแผนที่ได้รับความนิยมสูงในกลุ่มแฟน Warhammer",
+        "แจกโค้ดไอเทมและสกุลเงินในเกมฟรีสำหรับผู้เล่นเพื่อนำไปใช้ประโยชน์",
+        "ช่วยให้ผู้เล่นใหม่และผู้เล่นปัจจุบันสามารถสะสมฮีโร่และอัปเกรดทีมได้ง่ายขึ้น"
+      ],
+      "talking_points": [
+        "มีใครกำลังเล่นเกมมือถือ Warhammer 40k Tacticus กันอยู่บ้างไหมครับ"
+      ],
+      "tags": [
+        "Warhammer",
+        "Mobile Game",
+        "Codes",
+        "Tacticus"
+      ],
+      "source_id": "wargamer",
+      "source_name": "Wargamer",
+      "url": "https://www.wargamer.com/warhammer-40k-tacticus/codes",
+      "published_at": "2026-12-18T11:59:05+00:00",
+      "fetched_at": "2026-12-19T06:10:28.324531+00:00"
     },
     {
       "id": "57349d7e8e1c",
@@ -768,6 +1125,33 @@
       "fetched_at": "2026-12-18T08:47:10.228291+00:00"
     },
     {
+      "id": "3b8676a6b259",
+      "title_th": "รีวิว Bubble and Shadow บอร์ดเกมแนวศิลปะที่ได้แรงบันดาลใจจากจิตรกรเอก Paul Gauguin",
+      "original_title": "Bubble and Shadow Review",
+      "category": "Design & Culture",
+      "score": 5,
+      "score_reason": "เป็นรีวิวเกมเฉพาะกลุ่มที่ธีมมีความน่าสนใจเชิงศิลปะ แต่อาจไม่สร้างกระแสฮือฮาในวงกว้าง",
+      "summary_bullets": [
+        "เกมได้แรงบันดาลใจมาจากคำพูดและชีวิตของ Paul Gauguin จิตรกรชื่อดัง",
+        "นำเสนอเรื่องราวและบรรยากาศความยากลำบากของศิลปินผ่านการเล่นเกม",
+        "เหมาะสำหรับผู้เล่นที่ชื่นชอบบอร์ดเกมที่มีเรื่องราวเชิงประวัติศาสตร์ศิลป์"
+      ],
+      "talking_points": [
+        "คุณคิดว่าบอร์ดเกมที่อิงจากประวัติศาสตร์ศิลปินหรือบุคคลสำคัญ ช่วยให้อยากเรียนรู้ประวัติศาสตร์มากขึ้นไหม?",
+        "มีเกมแนวธีมศิลปะตัวไหนในใจที่เล่นแล้วอินสุดๆ?"
+      ],
+      "tags": [
+        "Review",
+        "Theme",
+        "Board Game"
+      ],
+      "source_id": "boardgamequest",
+      "source_name": "Board Game Quest",
+      "url": "https://www.boardgamequest.com/bubble-and-shadow-review/",
+      "published_at": "2026-12-16T13:48:30+00:00",
+      "fetched_at": "2026-12-19T06:10:00.780922+00:00"
+    },
+    {
       "id": "55f376b0ea30",
       "title_th": "รีวิว Scopette: เมื่อเกมไพ่คลาสสิกสัญชาติอิตาลีถูกนำมาตีความใหม่โดย Pandasaurus",
       "original_title": "Dale Yu: Review of Scopette",
@@ -849,6 +1233,33 @@
       "fetched_at": "2026-12-19T05:43:27.060332+00:00"
     },
     {
+      "id": "95dffe4d4b3f",
+      "title_th": "รีวิว Neon Hope เกมการ์ดโคออปโลก Cyberpunk ดาร์กๆ ที่สายไซไฟห้ามพลาด",
+      "original_title": "Neon Hope Review",
+      "category": "New Release & Hype",
+      "score": 6,
+      "score_reason": "เป็นรีวิวเกมแนว Cyberpunk Cooperative ที่น่าสนใจสำหรับสายธีมนี้โดยเฉพาะ",
+      "summary_bullets": [
+        "เกมการ์ดแบบ Co-op ที่เซ็ตติ้งอยู่ในเมือง Cyberpunk สุดดาร์ก",
+        "ตอบโจทย์ผู้เล่นที่ชื่นชอบธีมอนาคตดิสโทเปียและการร่วมมือกันผ่านอุปสรรค",
+        "ระบบการเล่นเข้าใจง่ายและเหมาะกับแฟนๆ แนวไซไฟ"
+      ],
+      "talking_points": [
+        "ระหว่างเกมแนว Cyberpunk กับแนวแฟนตาซีทั่วไป คุณชอบบรรยากาศแบบไหนมากกว่ากัน?",
+        "เกมการ์ดแนว Co-op เรื่องไหนที่คิดว่ายากและท้าทายที่สุด?"
+      ],
+      "tags": [
+        "Review",
+        "Cyberpunk",
+        "Co-op"
+      ],
+      "source_id": "boardgamequest",
+      "source_name": "Board Game Quest",
+      "url": "https://www.boardgamequest.com/neon-hope-review/",
+      "published_at": "2026-12-15T13:53:52+00:00",
+      "fetched_at": "2026-12-19T06:10:00.780922+00:00"
+    },
+    {
       "id": "a916a9fc7e62",
       "title_th": "รีวิวเกม Kalypso: ดำดิ่งสู่โลกหลังหายนะทางน้ำจากสำนักพิมพ์ Inside Up Games",
       "original_title": "Dale Yu and Mark Jackson: Review of Kalypso",
@@ -901,6 +1312,33 @@
       "url": "https://opinionatedgamers.com/2026/12/15/dale-yu-review-of-ambar/",
       "published_at": "2026-12-15T07:53:43+00:00",
       "fetched_at": "2026-12-19T05:43:04.689946+00:00"
+    },
+    {
+      "id": "1e199ac86b37",
+      "title_th": "รีวิว JOLT เกมแม่เหล็กสุดป่วนระบบผลักและดูดที่เล่นสนุกเกินคาด",
+      "original_title": "JOLT: The Magnet Game of Push and Pull Review",
+      "category": "New Release & Hype",
+      "score": 6,
+      "score_reason": "เกมใช้อุปกรณ์แม่เหล็กที่น่าสนใจ มีลูกเล่นพับซัดดึงดูด ชวนให้หยิบมาลองเล่นได้ง่าย",
+      "summary_bullets": [
+        "เกมที่ใช้กลไกแม่เหล็กในการผลักและดูดชิ้นส่วนระหว่างเล่น",
+        "ได้แรงบันดาลใจและต่อยอดความสนุกมาจากเกมเดินเรืออย่าง Viking Route",
+        "เน้นความสนุกรวดเร็ว เล่นเพลิน และมีกิมมิคอุปกรณ์แปลกใหม่"
+      ],
+      "talking_points": [
+        "คุณชอบบอร์ดเกมที่ใช้กิมมิคอุปกรณ์แปลกๆ เช่น แม่เหล็ก หรือไฟกระพริบไหม?",
+        "มีเกมแนว dexterity หรือใช้แรงดึงดูดตัวไหนที่ชอบเป็นพิเศษ?"
+      ],
+      "tags": [
+        "Review",
+        "Magnet",
+        "Tabletop"
+      ],
+      "source_id": "boardgamequest",
+      "source_name": "Board Game Quest",
+      "url": "https://www.boardgamequest.com/jolt-the-magnet-game-of-push-and-pull-review/",
+      "published_at": "2026-12-14T17:24:33+00:00",
+      "fetched_at": "2026-12-19T06:10:00.780922+00:00"
     },
     {
       "id": "f1b2302c6c09",
@@ -985,6 +1423,33 @@
       "url": "https://www.meeplemountain.com/reviews/adventure-party-the-role-playing-party-game/",
       "published_at": "2026-12-14T14:00:23+00:00",
       "fetched_at": "2026-12-19T05:43:33.934457+00:00"
+    },
+    {
+      "id": "9a78dfb17e86",
+      "title_th": "อัปเดตแคมเปญ Crowdfunding น่าสนใจประจำสัปดาห์",
+      "original_title": "Crowdfunding Campaigns of the Week – 12/14/26",
+      "category": "Industry & Business",
+      "score": 7,
+      "score_reason": "บทความสรุปโปรเจกต์ระดมทุนประจำสัปดาห์ ช่วยให้ผู้เล่นอัปเดตเกมใหม่ๆ บน Kickstarter หรือ Gamefound ได้ดี",
+      "summary_bullets": [
+        "รวบรวมโปรเจกต์บอร์ดเกมใหม่ที่น่าสนใจบนแพลตฟอร์ม Crowdfunding ประจำสัปดาห์",
+        "มีเกมหลากหลายแนวให้เลือกสนับสนุนตามความชอบ",
+        "เป็นแหล่งข้อมูลสำคัญสำหรับคนชอบสนับสนุนเกมล่วงหน้า"
+      ],
+      "talking_points": [
+        "สัปดาห์นี้มีแคมเปญเกมไหนบน Kickstarter หรือ Gameound ที่เพื่อนๆ Backed ไว้แล้วบ้าง?",
+        "อะไรคือจุดตัดสินใจหลักในการกดซัพพอร์ตเกมสักเกมในเว็บระดมทุน?"
+      ],
+      "tags": [
+        "Crowdfunding",
+        "Kickstarter",
+        "Gamefound"
+      ],
+      "source_id": "boardgamequest",
+      "source_name": "Board Game Quest",
+      "url": "https://www.boardgamequest.com/crowdfunding-campaigns-of-the-week-12-14-26/",
+      "published_at": "2026-12-14T13:51:12+00:00",
+      "fetched_at": "2026-12-19T06:10:00.780922+00:00"
     },
     {
       "id": "0ce570ab8ab6",
@@ -1205,6 +1670,60 @@
       "fetched_at": "2026-12-18T08:25:00+00:00"
     },
     {
+      "id": "d3bb49ed8b39",
+      "title_th": "บรรยากาศงาน Pax Unplugged 2026 คึกคัก ผู้ร่วมงานทะลุ 30,000 คน",
+      "original_title": "Pax Unplugged 2026 Hits and Highlights",
+      "category": "New Release & Hype",
+      "score": 6,
+      "score_reason": "เป็นข่าวรายงานบรรยากาศงาน Event ทั่วไป เหมาะกับการอัปเดตสั้นๆ แต่ยังไม่มีประเด็นเจาะลึกที่ถกเถียงกันได้มาก",
+      "summary_bullets": [
+        "งานจัดขึ้นที่เมืองฟิลาเดลเฟีย ช่วงต้นเดือนธันวาคม 2026",
+        "มีเกมเมอร์สาย Tabletop เข้าร่วมงานมากกว่า 30,000 คน",
+        "สภาพอากาศและบรรยากาศเอื้ออำนวยให้ผู้คนมาเดินงานกันอย่างคึกคัก"
+      ],
+      "talking_points": [
+        "ใครเคยไปงานบอร์ดเกมต่างประเทศบ้าง บรรยากาศต่างจากงานในไทยตรงไหน?",
+        "ถ้าให้เลือกไปงานบอร์ดเกมระดับโลกสักครั้ง อยากไปงานไหนมากที่สุด?"
+      ],
+      "tags": [
+        "Pax Unplugged",
+        "Convention",
+        "Board Game Event"
+      ],
+      "source_id": "boardgamequest",
+      "source_name": "Board Game Quest",
+      "url": "https://www.boardgamequest.com/pax-unplugged-2026-hits-and-highlights/",
+      "published_at": "2026-12-11T14:13:29+00:00",
+      "fetched_at": "2026-12-19T06:10:35.755790+00:00"
+    },
+    {
+      "id": "89be0ea8bfd7",
+      "title_th": "รีวิวสับ Lying, Cheating Raccoons เกมแรคคูนขโมยของที่อาจจะแย่ที่สุดจาก Gamewright",
+      "original_title": "Quick Peaks – Lying, Cheating Raccoons, Hanami, A Midsummer Night’s Fayre, Thessaloniki, Dark Ages",
+      "category": "New Release & Hype",
+      "score": 7,
+      "score_reason": "รีวิวตรงไปตรงมาและมีมุมมองที่น่าสนใจในการวิจารณ์เกมพรรคพวก (Party/Bluffing game) ที่เล่นแล้วไม่เวิร์กตามคาด",
+      "summary_bullets": [
+        "เกมแนวบลัฟฟิ่งลูกเต๋าและแรคคูนจอมขโมย ผลงานจากค่าย Gamewright",
+        "ผู้รีวิววิจารณ์ว่าระบบการเล่นแบนราบและบังคับโกหกทุกตาจนเกมไม่สนุก",
+        "มีปัญหาระบบสเกลจำนวนผู้เล่นที่ไม่เวิร์ก ทำลายบรรยากาศวงเกมพรรคพวก"
+      ],
+      "talking_points": [
+        "เพื่อนๆ คิดว่าเกมแนว Bluffing จำเป็นต้องมีดราม่าหรือโกหกหน้าตายขนาดไหนถึงจะสนุก?",
+        "เคยซื้อเกมที่กระแสดีแต่พอเล่นจริงแล้วรู้สึกแย่จนอยากเตือนคนอื่นไหม?"
+      ],
+      "tags": [
+        "Review",
+        "Gamewright",
+        "Bluffing Game"
+      ],
+      "source_id": "meeple-mountain",
+      "source_name": "Meeple Mountain",
+      "url": "https://www.meeplemountain.com/articles/quick-peaks-december-11-2026/",
+      "published_at": "2026-12-11T13:59:04+00:00",
+      "fetched_at": "2026-12-19T06:10:35.755790+00:00"
+    },
+    {
       "id": "55c6db5c7db3",
       "title_th": "Chaosium ยกเลิกแคมเปญ Old Ones Origins มูลค่า $770,000 หลังนักออกแบบถูกตัดสินคดีร้ายแรง",
       "original_title": "Chaosium scraps $770,000 Old Ones Origins crowdfund following designer’s conviction for child sex offences",
@@ -1313,6 +1832,34 @@
       "url": "https://www.meeplemountain.com/reviews/sky-5/",
       "published_at": "2026-12-10T14:00:41+00:00",
       "fetched_at": "2026-12-19T05:43:33.934457+00:00"
+    },
+    {
+      "id": "02db741208e5",
+      "title_th": "รีวิว Disney Lorcana: Hyperia City ภาคเสริมใหม่ธีม Coco ส่งท้ายปี 2026",
+      "original_title": "Disney Lorcana Hyperia City Review",
+      "category": "New Release & Hype",
+      "score": 7,
+      "score_reason": "เกาะกระแส TCG ยอดฮิตและการขยายจักรวาลไปยังอนิเมชั่นชื่อดังอย่าง Coco น่าสนใจสำหรับคนเล่น TCG",
+      "summary_bullets": [
+        "Disney Lorcana ยังคงปล่อยภาคเสริมออกมาอย่างต่อเนื่องนับตั้งแต่เปิดตัวในปี 2023",
+        "Hyperia City คือชุดส่งท้ายปี 2026 ที่หยิบเอาโลกและตัวละครจากภาพยนตร์ Pixar เรื่อง Coco มาโลดแล่น",
+        "ได้รับกระแสตอบรับที่ดีจากทั้งผู้เล่นหน้าใหม่และขาประจำที่ติดตามมาตั้งแต่ต้น"
+      ],
+      "talking_points": [
+        "ใครยังเล่น Disney Lorcana อยู่บ้าง? ระบบเกมตอนนี้เป็นอย่างไร",
+        "อยากเห็นภาพยนตร์เรื่องไหนของ Disney/Pixar ถูกดึงมาทำเป็นการ์ดชุดต่อไป?"
+      ],
+      "tags": [
+        "Disney Lorcana",
+        "TCG",
+        "Pixar",
+        "Coco"
+      ],
+      "source_id": "boardgamequest",
+      "source_name": "Board Game Quest",
+      "url": "https://www.boardgamequest.com/disney-lorcana-hyperia-city-review/",
+      "published_at": "2026-12-10T13:46:38+00:00",
+      "fetched_at": "2026-12-19T06:10:14.326052+00:00"
     },
     {
       "id": "0e5c596fff92",
@@ -1425,6 +1972,33 @@
       "fetched_at": "2026-12-19T05:43:41.557010+00:00"
     },
     {
+      "id": "15f0769ebced",
+      "title_th": "รีวิว Harmonies: Crescendo ส่วนเสริมตัวใหม่ที่เติมเต็มความสมบูรณ์แบบให้เกมนกและธรรมชาติ",
+      "original_title": "Harmonies: Crescendo Expansion Review",
+      "category": "New Release & Hype",
+      "score": 7,
+      "score_reason": "Harmonies เป็นเกมยอดฮิตปี 2024 การมารีวิว expansion ย่อมเป็นที่สนใจของคนที่ติดใจเกมหลักอยู่แล้ว",
+      "summary_bullets": [
+        "ต่อยอดจากความสำเร็จของเกมหลัก Harmonies ปี 2024 ที่โดดเด่นด้วยโทนธรรมชาติและไม้ 3D",
+        "ส่วนเสริม Crescendo ช่วยเพิ่มมิติและความหลากหลายให้กับการเล่น",
+        "รักษาจุดเด่นเรื่องภาพอาร์ตสวยงามและ Component จับถนัดมือ"
+      ],
+      "talking_points": [
+        "ใครเป็นเจ้าของ Harmonies เกมหลักแล้วบ้าง และกำลังรอส่องตัวเสริม Crescendo นี้อยู่หรือเปล่า?",
+        "คิดว่าบอร์ดเกมแนวต่อชิ้นส่วนธรรมชาติแบบนี้ ตัวเสริมจำเป็นแค่ไหนในการเพิ่มความสนุก?"
+      ],
+      "tags": [
+        "Harmonies",
+        "Expansion",
+        "Review"
+      ],
+      "source_id": "boardgamequest",
+      "source_name": "Board Game Quest",
+      "url": "https://www.boardgamequest.com/harmonies-crescendo-expansion-review/",
+      "published_at": "2026-12-09T13:47:15+00:00",
+      "fetched_at": "2026-12-19T06:10:00.780922+00:00"
+    },
+    {
       "id": "5c8acd175977",
       "title_th": "PAX Unplugged ทุบสถิติผู้เข้าร่วมงานสูงสุดเป็นประวัติการณ์ เตรียมขยายจัดเพิ่มที่ฮิวสตัน",
       "original_title": "PAX Unplugged hits record attendance, exhibitor numbers ahead of Houston expansion",
@@ -1479,6 +2053,33 @@
       "url": "https://boardgamegeek.com/blog/1/blogpost/191078/designer-diary-before-words-our-hands-were-already",
       "published_at": "2026-12-08T15:00:02+00:00",
       "fetched_at": "2026-12-18T08:30:39.930067+00:00"
+    },
+    {
+      "id": "328c4ec6a190",
+      "title_th": "รีวิวบอร์ดเกม 'Class of ’89' ย้อนวันวานยุค 80s สุดจี๊ด",
+      "original_title": "Class of ’89 Review",
+      "category": "New Release & Hype",
+      "score": 6,
+      "score_reason": "เป็นรีวิวเกมธีมเฉพาะกลุ่มที่เหมาะกับการทำคอนเทนต์แนะนำเกมแนวปาร์ตี้หรือย้อนยุค",
+      "summary_bullets": [
+        "เกมจำลองบรรยากาศและวัฒนธรรมป๊อปยุค 1980s",
+        "เต็มไปด้วยมุกตลก วลีฮิต และแฟชั่นยุคไฮสคูล",
+        "เหมาะสำหรับผู้เล่นที่ชื่นชอบธีมย้อนยุคและเกมแนวเข้าถึงง่าย"
+      ],
+      "talking_points": [
+        "ใครทันยุค 80s หรือชอบธีมแนวนี้บ้าง มาร่วมแชร์ความทรงจำกัน",
+        "คิดว่าบอร์ดเกมที่หยิบเอาวัฒนธรรมยุคเก่ามาทำ น่าสนใจแค่ไหน"
+      ],
+      "tags": [
+        "Board Game Review",
+        "Class of 89",
+        "Theme 80s"
+      ],
+      "source_id": "boardgamequest",
+      "source_name": "Board Game Quest",
+      "url": "https://www.boardgamequest.com/class-of-89-review/",
+      "published_at": "2026-12-08T13:45:53+00:00",
+      "fetched_at": "2026-12-19T06:10:07.595699+00:00"
     },
     {
       "id": "f59346adee18",
@@ -1973,6 +2574,33 @@
       "fetched_at": "2026-12-19T05:43:04.689946+00:00"
     },
     {
+      "id": "42405ff9be83",
+      "title_th": "สรุปไฮไลท์งาน Dragonmeet 2026 ลอนดอน ขนทัพบอร์ดเกมและ RPG แน่นเอี๊ยด",
+      "original_title": "Dragonmeet 2026 Highlights: View from the Show Floor",
+      "category": "New Release & Hype",
+      "score": 7,
+      "score_reason": "มีเกร็ดข้อมูลและไฮไลท์เกมใหม่ๆ น่าสนใจ เช่น Gundam Assemble และคอมมิกพิเศษจากศิลปิน Marvel/DC เหมาะทำคอนเทนต์สรุปงาน",
+      "summary_bullets": [
+        "งาน Dragonmeet 2026 ที่ลอนดอนขยายพื้นที่ยิ่งใหญ่ มีเทรดเดอร์กว่า 230 ราย และอาจขยายเป็นงาน 2 วันในปีหน้า",
+        "มีการเปิดให้ทดลองเล่น Gundam Assemble และกิจกรรม Paint and Play ที่ให้เพ้นท์โมเดลแล้วเอาลงเล่นจริง",
+        "Noctilux Games ขนเกม Kryptothera และคอมมิกพิเศษที่วาดโดยศิลปิน Marvel/DC มาโชว์ในงาน"
+      ],
+      "talking_points": [
+        "ระหว่างระบบ Paint and Take (เพ้นท์เสร็จกลับบ้าน) กับ Paint and Play (เพ้นท์แล้วเอามาเล่นเลย) แบบไหนน่าสนใจกว่ากัน?",
+        "ถ้าบอร์ดเกมออกเวอร์ชันคอมมิกอาร์ตจากศิลปิน Marvel/DC จะอยากสะสมไหม?"
+      ],
+      "tags": [
+        "Dragonmeet",
+        "Gundam Assemble",
+        "UK Board Games"
+      ],
+      "source_id": "tabletop-gaming",
+      "source_name": "Tabletop Gaming",
+      "url": "https://www.tabletopgaming.co.uk/news/dragonmeet-2026-highlights-view-from-the-show-floor/",
+      "published_at": "2026-11-28T13:35:59+00:00",
+      "fetched_at": "2026-12-19T06:10:35.755790+00:00"
+    },
+    {
       "id": "a3951c1b1269",
       "title_th": "Lunarpunk Games บุกตลาดอินดี้ ส่งเกมแนวแปลก 5 เกมลงตลาดมืดเที่ยงคืน",
       "original_title": "Indie Midnight",
@@ -2217,6 +2845,34 @@
       "fetched_at": "2026-12-18T13:57:18.608183+00:00"
     },
     {
+      "id": "73d35fa9acba",
+      "title_th": "ดราม่า Dungeon Crawler Carl: เกมฮิต 13 ล้านเหรียญส่งถึงหน้าร้านค้าก่อน Backer ได้ของ จนค่ายต้องออกโรงขอโทษ",
+      "original_title": "Renegade mounts major Dungeon Crawler Carl retail push, apologises to frustrated backers of $13.3m crowdfunding campaign",
+      "category": "Drama & Controversy",
+      "score": 9,
+      "score_reason": "เป็นประเด็นร้อนแรงระดับโลกเกี่ยวกับการบริหารจัดการขนส่งแคมเปญระดมทุนใหญ่ ที่กระทบความรู้สึก Backer โดยตรงและสะท้อนปัญหาระหว่างตู้สินค้ากับร้านรีเทล",
+      "summary_bullets": [
+        "Renegade Game Studios ทุ่มงบการตลาดดันเกมลงร้านค้าปลีก หลังแคมเปญ Dungeon Crawler Carl ทำลายสถิติระดมทุนสูงถึง 13.3 ล้านเหรียญ",
+        "เกิดดราม่า Backer กว่า 55,000 คนไม่พอใจ เนื่องจากสินค้าส่งถึงมือร้านค้าทั่วไปก่อนที่จะส่งถึงผู้สนับสนุนในแคมเปญ",
+        "ค่ายออกโรงกล่าวขอโทษ พร้อมชี้แจงว่าตัวแทนจำหน่ายประเมินความต้องการของตลาดต่ำเกินไป แม้ค่ายจะเตือนล่วงหน้าแล้วก็ตาม"
+      ],
+      "talking_points": [
+        "คุณคิดว่าค่ายเกมควรให้ความสำคัญกับคนที่สนับสนุนผ่าน Crowdfunding ก่อน หรือควรส่งให้ร้านค้าปลีกพร้อมกันเพื่อกระแสที่ดีกว่า?",
+        "ใครเคยเจอประสบการณ์รอของ Kickstarter นานจนเห็นคนอื่นซื้อเล่นหน้าร้านไปก่อนแล้วบ้าง รู้สึกอย่างไร?"
+      ],
+      "tags": [
+        "Crowdfunding",
+        "Kickstarter",
+        "Dungeon Crawler Carl",
+        "Drama"
+      ],
+      "source_id": "boardgamewire",
+      "source_name": "BoardGameWire",
+      "url": "https://boardgamewire.com/index.php/2026/11/23/renegade-mounts-major-dungeon-crawler-carl-retail-push-apologises-to-frustrated-backers-of-13-3m-crowdfunding-campaign/",
+      "published_at": "2026-11-23T16:42:11+00:00",
+      "fetched_at": "2026-12-19T06:09:54.012143+00:00"
+    },
+    {
       "id": "af9b5bba2e61",
       "title_th": "TIGER เกมอินดี้สุดอาร์ต: พาผู้เล่นหลงป่ามืดและลุ้นระทึกกับการเอาชีวิตรอด",
       "original_title": "Thy Fearful Symmetry",
@@ -2298,6 +2954,33 @@
       "fetched_at": "2026-12-18T13:57:54.659322+00:00"
     },
     {
+      "id": "7ac6f9ee1b14",
+      "title_th": "ไอเดียจัดแข่ง 'Battleship' แบบ Battle Royale สำหรับ 12 คน",
+      "original_title": "Looking to do a Battleship battle royal for 12 people and was looking for advice or if I'm forgetting something!",
+      "category": "Design & Culture",
+      "score": 5,
+      "score_reason": "เป็นกระทู้ไอเดียการดัดแปลงเกมเล่นสนุกๆ แต่ยังไม่ใช่ประเด็นใหญ่ระดับวงการ",
+      "summary_bullets": [
+        "ผู้เล่นกำลังวางแผนดัดแปลงเกม Battleship ให้รองรับคนเล่นถึง 12 คนพร้อมกัน",
+        "ต้องการคำแนะนำและเทคนิคในการทำกฎแบบ Battle Royale",
+        "สะท้อนให้เห็นถึงความพยายามของเกมเมอร์ในการครีเอทปาร์ตี้เกมของตัวเอง"
+      ],
+      "talking_points": [
+        "เคยเอาเกมสองคนมาดัดแปลงเล่นกันหลายๆ คนแบบนี้บ้างไหม",
+        "เกมแนวซ่อนข้อมูลแบบ Battleship ถ้าเล่น 12 คนพร้อมกันจะเละหรือจะสนุก?"
+      ],
+      "tags": [
+        "Battleship",
+        "Custom Rules",
+        "Party Game"
+      ],
+      "source_id": "reddit-boardgames",
+      "source_name": "Reddit r/boardgames",
+      "url": "https://www.reddit.com/r/boardgames/comments/1x50zx1/looking_to_do_a_battleship_battle_royal_for_12/",
+      "published_at": "2026-10-13T16:16:24+00:00",
+      "fetched_at": "2026-12-19T06:10:07.595699+00:00"
+    },
+    {
       "id": "d06f3c634cad",
       "title_th": "ชีวิตสายชาบูบอร์ดเกม: ทำไมต้องไปงาน Essen เอง ในเมื่อรอให้เพื่อนไปแบกมาให้เล่นทีหลังก็ได้",
       "original_title": "Missin' Essen (again)",
@@ -2325,6 +3008,140 @@
       "fetched_at": "2026-12-18T08:46:56.872531+00:00"
     },
     {
+      "id": "759a81bd6505",
+      "title_th": "ป้ายยาบอร์ดเกมพกพาแนว Dungeon Crawler สไตล์แคมเปญ สำหรับคนชอบเที่ยวและเวลาจำกัด",
+      "original_title": "Portable dungeon crawler campaign?",
+      "category": "New Release & Hype",
+      "score": 6,
+      "score_reason": "เป็นกระทู้คำถามเชิงแนะนำเกมที่ตอบโจทย์ผู้เล่นกลุ่มสายพกพาและชอบแนวแคมเปญ แต่อาจไม่ใช่ข่าวใหญ่ระดับวงการ",
+      "summary_bullets": [
+        "ผู้เล่นกำลังมองหาบอร์ดเกมแนว Dungeon Crawler แบบมีแคมเปญที่พกพาสะดวกสำหรับนำไปเล่นระหว่างเดินทางท่องเที่ยว",
+        "มีความชื่นชอบซีรีส์ Kinfire Delve และ Slay the Spire แต่ติดปัญหาเรื่องขนาดกล่องและการตั้งค่าที่ใช้เวลานาน",
+        "มีการพูดถึงตัวเลือกคลาสสิกอย่าง One Deck Dungeon และเกมพกพาอื่นๆ ที่ใช้เวลาเล่นสั้นเพื่อประกอบการตัดสินใจ"
+      ],
+      "talking_points": [
+        "มีเกมแนว Dungeon Crawler พกพาเกมไหนที่คุณอยากป้ายยาให้เจ้าของกระทู้ฟังมากที่สุด?",
+        "ปกติเวลาไปเที่ยวต่างจังหวัด พกบอร์ดเกมกล่องไหนติดกระเป๋าไปด้วยตลอด?"
+      ],
+      "tags": [
+        "Dungeon Crawler",
+        "Travel Games",
+        "Board Game Recommendations"
+      ],
+      "source_id": "reddit-boardgames",
+      "source_name": "Reddit r/boardgames",
+      "url": "https://www.reddit.com/r/boardgames/comments/1x50n0b/portable_dungeon_crawler_campaign/",
+      "published_at": "2026-10-13T16:03:15+00:00",
+      "fetched_at": "2026-12-19T06:09:54.012143+00:00"
+    },
+    {
+      "id": "0df03e13b6cc",
+      "title_th": "เปิดตัว limill.org เว็บไซต์เล่นเกมกระดานโบราณ Nine Men's Morris ออนไลน์ ฟรีและไร้โฆษณาแบบ Lichess",
+      "original_title": "Non-commercial Nine Men's Morris website: limill.org",
+      "category": "Design & Culture",
+      "score": 5,
+      "score_reason": "เป็นโปรเจกต์คอมมูนิตี้ที่น่าสนับสนุน แต่อาจจะเฉพาะกลุ่มเกินไปสำหรับคนทั่วไปในวงการ",
+      "summary_bullets": [
+        "นักพัฒนาอิสระสร้างเว็บไซต์ limill.org สำหรับเล่นเกม Nine Men's Morris (เกมหมากหนوام/หมากปะ) บนออนไลน์",
+        "ได้รับแรงบันดาลใจจาก Lichess เว็บหมากรุกชื่อดัง มุ่งเน้นความสะอาด ไม่มีโฆษณา และเป็น Open Source",
+        "ขณะนี้เว็บยังอยู่ในช่วงเริ่มต้นและต้องการผู้เล่นเข้ามาร่วมสร้างคอมมูนิตี้และทดสอบระบบ"
+      ],
+      "talking_points": [
+        "คุณรู้จักหรือเคยเล่นเกมกระดานโบราณอย่าง Nine Men's Morris หรือหมากไทยพื้นบ้านกันบ้างไหม?",
+        "คิดว่าเว็บแนวเปิด (Open Source) แบบนี้จะช่วยฟื้นฟูความนิยมของเกมกระดานคลาสสิกได้แค่ไหน?"
+      ],
+      "tags": [
+        "Abstract Games",
+        "Online Board Games",
+        "Community"
+      ],
+      "source_id": "reddit-boardgames",
+      "source_name": "Reddit r/boardgames",
+      "url": "https://www.reddit.com/r/boardgames/comments/1x50hpd/noncommercial_nine_mens_morris_website_limillorg/",
+      "published_at": "2026-10-13T15:58:04+00:00",
+      "fetched_at": "2026-12-19T06:09:54.012143+00:00"
+    },
+    {
+      "id": "e9d7810326fb",
+      "title_th": "บทเรียน 3 ปีกับการพัฒนา 'แอปช่วยเล่นบอร์ดเกม' สู่ความเป็นจริง",
+      "original_title": "3 years ago I posted \"yet another board gaming companion app\" here. Here's what happened.",
+      "category": "Industry & Business",
+      "score": 7,
+      "score_reason": "เป็นบทความแชร์ประสบการณ์เชิงเบื้องหลังการพัฒนาเทคโนโลยีและแอปสำหรับบอร์ดเกมที่น่าสนใจ",
+      "summary_bullets": [
+        "นักพัฒนาแอปแชร์เรื่องราวหลังจากเคยโพสต์เปิดตัวแอปคอมพาเนียนบอร์ดเกมเมื่อ 3 ปีก่อน",
+        "บอกเล่าปัญหา อุปสรรค และสิ่งที่เกิดขึ้นจริงตลอดระยะเวลาที่ผ่านมา",
+        "มีประโยชน์ต่อคนทำโปรเจกต์ซอฟต์แวร์หรือเครื่องมือเสริมสำหรับบอร์ดเกม"
+      ],
+      "talking_points": [
+        "ทุกวันนี้เวลาเล่นบอร์ดเกม ใช้แอปเสริมช่วยเล่นกันบ่อยแค่ไหน?",
+        "คิดว่าแอปพลิเคชันจำเป็นแค่ไหนกับบอร์ดเกมยุคใหม่"
+      ],
+      "tags": [
+        "Companion App",
+        "Game Development",
+        "Tech in Board Games"
+      ],
+      "source_id": "reddit-boardgames",
+      "source_name": "Reddit r/boardgames",
+      "url": "https://www.reddit.com/r/boardgames/comments/1x507lj/3_years_ago_i_posted_yet_another_board_gaming/",
+      "published_at": "2026-10-13T15:47:25+00:00",
+      "fetched_at": "2026-12-19T06:10:07.595699+00:00"
+    },
+    {
+      "id": "99ae99a0a595",
+      "title_th": "ชวนแชร์ไอเดีย: มีวิธีโมดิฟายเกม 'Secret Hitler' ให้สนุกขึ้นอย่างไรบ้าง?",
+      "original_title": "Any ideas how to modify Secret Hitler?",
+      "category": "Hot Debate",
+      "score": 6,
+      "score_reason": "เกม Secret Hitler เป็นที่รู้จักกว้างขวาง การคุยเรื่องการโมดิฟายกติกาน่าจะดึงดูดแฟนๆ ได้ดี",
+      "summary_bullets": [
+        "คำถามชวนคิดเกี่ยวกับการปรับแต่งกฎของเกม Social Deduction ชื่อดัง",
+        "เปิดพื้นที่ให้ผู้เล่นแชร์เฮาส์รูล (House Rules) ที่เคยลองแล้วเวิร์ก",
+        "สะท้อนว่าตัวเกมหลักอาจมีจุดที่บางกลุ่มอยากปรับปรุงให้เข้ากับแก๊งตัวเอง"
+      ],
+      "talking_points": [
+        "ใครมีเฮาส์รูลเจ๋งๆ ของ Secret Hitler เอามาแชร์กันหน่อย",
+        "เกมแนวปาร์ตี้ดีดัคชัน จำเป็นต้องปรับแต่งกฎเพิ่มจากในกล่องไหม"
+      ],
+      "tags": [
+        "Secret Hitler",
+        "House Rules",
+        "Social Deduction"
+      ],
+      "source_id": "reddit-boardgames",
+      "source_name": "Reddit r/boardgames",
+      "url": "https://www.reddit.com/r/boardgames/comments/1x5047v/any_ideas_how_to_modify_secret_hitler/",
+      "published_at": "2026-10-13T15:43:54+00:00",
+      "fetched_at": "2026-12-19T06:10:07.595699+00:00"
+    },
+    {
+      "id": "ab24363ad95b",
+      "title_th": "สำรวจงานวิจัยในรั้วมหาวิทยาลัยเกี่ยวกับบอร์ดเกม",
+      "original_title": "college research",
+      "category": "Design & Culture",
+      "score": 4,
+      "score_reason": "เป็นโพสต์สำรวจข้อมูลเชิงวิชาการทั่วไป ข้อมูลน้อยเกินกว่าจะหยิบมาขยี้เป็นคอนเทนต์ใหญ่",
+      "summary_bullets": [
+        "กระทู้สอบถามข้อมูลเพื่อใช้ทำงานวิจัยในระดับมหาวิทยาลัยเกี่ยวกับบอร์ดเกม",
+        "แสดงให้เห็นว่าบอร์ดเกมเริ่มถูกนำไปศึกษาในเชิงวิชาการมากขึ้น",
+        "เนื้อหาเน้นการเก็บข้อมูลเบื้องต้นจากคอมมูนิตี้"
+      ],
+      "talking_points": [
+        "ถ้าให้ทำวิจัยเกี่ยวกับบอร์ดเกม อยากศึกษาในมุมมองไหนมากที่สุด?"
+      ],
+      "tags": [
+        "Board Game Research",
+        "Academic",
+        "Community"
+      ],
+      "source_id": "reddit-boardgames",
+      "source_name": "Reddit r/boardgames",
+      "url": "https://www.reddit.com/r/boardgames/comments/1x4y7s7/college_research/",
+      "published_at": "2026-10-13T14:31:03+00:00",
+      "fetched_at": "2026-12-19T06:10:07.595699+00:00"
+    },
+    {
       "id": "5927bb01a219",
       "title_th": "รีวิวโต๊ะบอร์ดเกม BoxKing: คุ้มค่าเงินหรือแพงเกินไปถ้าเอามาใช้แค่นั่งจิบกาแฟ?",
       "original_title": "Gaming Coffee Table by BoxKing! | Honest Review of a Table Sent to Me.",
@@ -2350,6 +3167,111 @@
       "url": "https://www.reddit.com/r/boardgames/comments/1x4y5ws/gaming_coffee_table_by_boxking_honest_review_of_a/",
       "published_at": "2026-10-13T14:29:11+00:00",
       "fetched_at": "2026-12-18T08:46:56.872531+00:00"
+    },
+    {
+      "id": "9557bd2a79f4",
+      "title_th": "กระทู้ขอความช่วยเหลือทำโปรเจกต์วิจัยเรื่อง Tabletop Skirmish Games",
+      "original_title": "College Research- tabletop skirmish games",
+      "category": "Design & Culture",
+      "score": 2,
+      "score_reason": "เป็นกระทู้ขอข้อมูลเพื่อทำวิจัยทั่วไป ไม่มีประเด็นถกเถียงหรือความน่าสนใจในเชิงคอนเทนต์",
+      "summary_bullets": [
+        "เป็นกระทู้สำรวจหรือขอข้อมูลจากนักศึกษา",
+        "เนื้อหาเน้นไปที่หัวข้อ Tabletop Skirmish Games",
+        "มีปฏิสัมพันธ์และคอมเมนต์น้อยมาก"
+      ],
+      "talking_points": [
+        "หากเพื่อนๆ ต้องทำวิจัยเกี่ยวกับบอร์ดเกม จะเลือกหัวข้ออะไรมาศึกษา?"
+      ],
+      "tags": [
+        "Research",
+        "Skirmish Games",
+        "Community"
+      ],
+      "source_id": "reddit-boardgames",
+      "source_name": "Reddit r/boardgames",
+      "url": "https://www.reddit.com/r/boardgames/comments/1x4y5o0/college_research_tabletop_skirmish_games/",
+      "published_at": "2026-10-13T14:28:54+00:00",
+      "fetched_at": "2026-12-19T06:10:14.326052+00:00"
+    },
+    {
+      "id": "4e3e1727a72b",
+      "title_th": "กระทู้สำรวจข้อมูลนักศึกษาเกี่ยวกับ Tabletop Skirmish Games",
+      "original_title": "College Research- Tabletop Skirmish Games",
+      "category": "Design & Culture",
+      "score": 2,
+      "score_reason": "ซ้ำซ้อนกับกระทู้แรกและเป็นเนื้อหาเชิงวิชาการของบุคคลทั่วไปที่ไม่เหมาะทำคอนเทนต์",
+      "summary_bullets": [
+        "เป็นโพสต์สำรวจข้อมูลเพื่อการศึกษาต่อในระดับวิทยาลัย",
+        "เจาะจงกลุ่มเป้าหมายผู้เล่นแนว Skirmish Games",
+        "ไม่มีข้อมูลเชิงลึกหรือประเด็นให้หยิบมาพูดคุยต่อ"
+      ],
+      "talking_points": [
+        "ใครเคยตอบแบบสอบถามเกี่ยวกับบอร์ดเกมของนักศึกษาบ้าง?"
+      ],
+      "tags": [
+        "Research",
+        "Skirmish Games"
+      ],
+      "source_id": "reddit-boardgames",
+      "source_name": "Reddit r/boardgames",
+      "url": "https://www.reddit.com/r/boardgames/comments/1x4y2yd/college_research_tabletop_skirmish_games/",
+      "published_at": "2026-10-13T14:26:03+00:00",
+      "fetched_at": "2026-12-19T06:10:14.326052+00:00"
+    },
+    {
+      "id": "bdee198b33a8",
+      "title_th": "แนะนำ 'Everyone's a Suspect' เกมปาร์ตี้ฆาตกรรมรันผ่านมือถือ เล่นได้โดยไม่ต้องปริ้นท์และ Host ก็ร่วมสนุกได้",
+      "original_title": "I made a murder mystery party game that runs on everyone's phone. Free one to try, and I'd love feedback.",
+      "category": "New Release & Hype",
+      "score": 7,
+      "score_reason": "เป็นไอเดียนวัตกรรมบอร์ดเกมผสมเทคโนโลยีที่น่าสนใจและแก้ Pain Point ของเกมแนว Murder Mystery ได้ดี",
+      "summary_bullets": [
+        "ครีเอเตอร์เดี่ยวเปิดตัวเกมปาร์ตี้แนวสืบสวนฆาตกรรม 'Everyone's a Suspect' ที่ใช้มือถือของผู้เล่นทุกคนเป็นตัวกลาง",
+        "แก้จุดอ่อนของชุดคิทกระดาษแบบเดิมๆ โดยไม่ต้องปริ้นท์ ไม่ต้องเตรียมตัวล่วงหน้า และ Host สามารถร่วมเล่นโดยไม่รู้เฉลยได้",
+        "ระบบรองรับกรณีผู้เล่นถอนตัวกลางคัน เกมจะทำการสลับบทบาทและดำเนินเนื้อเรื่องต่อได้ทันทีโดยไม่พัง"
+      ],
+      "talking_points": [
+        "ใครเคยเล่นบอร์ดเกมแนวสืบสวน/Murder Mystery แล้วเจอปัญหา Host อดเล่นเพราะต้องคุมเกมบ้าง?",
+        "คิดว่าการเอาสมาร์ตโฟนมาผสมผสานกับเกมปาร์ตี้ช่วยเพิ่มความสนุกหรือทำให้เสียบรรยากาศมากกว่ากัน?"
+      ],
+      "tags": [
+        "Party Game",
+        "Murder Mystery",
+        "Digital Board Game"
+      ],
+      "source_id": "reddit-boardgames",
+      "source_name": "Reddit r/boardgames",
+      "url": "https://www.reddit.com/r/boardgames/comments/1x4w414/i_made_a_murder_mystery_party_game_that_runs_on/",
+      "published_at": "2026-10-13T13:05:42+00:00",
+      "fetched_at": "2026-12-19T06:09:54.012143+00:00"
+    },
+    {
+      "id": "269e87c9f240",
+      "title_th": "แอปคู่หูในตำนาน '7 Wonders Score Sheet' กลับมาอัปเดตใหญ่รอบ 10 ปี หลังเคยโดน Google Play ถอดถอน",
+      "original_title": "I finally updated my \"7 Wonders Score Sheet\" Android app after a decade",
+      "category": "Industry & Business",
+      "score": 6,
+      "score_reason": "เป็นเรื่องราวชวนอมยิ้มของนักพัฒนาอิสระที่พัฒนาแอปให้เกมดัง แต่น่าสนใจในแง่ความผูกพันของคอมมูนิตี้บอร์ดเกม",
+      "summary_bullets": [
+        "นักพัฒนา Android ปล่อยอัปเดตใหญ่ให้แอป '7 Wonders Score Sheet' หลังจากปล่อยทิ้งไว้ไม่ได้อัปเดตนานถึง 10 ปี",
+        "แอปเคยถูก Google Play ถอดออกจากสโตร์เพราะไม่ได้อัปเดต ทั้งที่มียอดดาวน์โหลดทะลุ 100,000 ครั้งไปแล้ว",
+        "เวอร์ชันใหม่รองรับการย้ายข้อมูล, อัปเดตครบทุกภาคเสริม, รองรับเกมทั้ง 2 Edition พร้อมเพิ่มคำอธิบายวิธีคิดแต้มสายวิทยาศาสตร์"
+      ],
+      "talking_points": [
+        "มีใครเคยใช้แอปนี้ช่วยนับคะแนนตอนเล่น 7 Wonders บ้างไหม?",
+        "เวลาเล่นบอร์ดเกมที่มีระบบนับแต้มซับซ้อน (เช่น สายวิทยาศาสตร์ของ 7 Wonders) ชอบกดเครื่องคิดเลข/ใช้แอป หรือใช้กระดาษทดกันมากกว่า?"
+      ],
+      "tags": [
+        "7 Wonders",
+        "Companion App",
+        "Board Game Tools"
+      ],
+      "source_id": "reddit-boardgames",
+      "source_name": "Reddit r/boardgames",
+      "url": "https://www.reddit.com/r/boardgames/comments/1x4v66e/i_finally_updated_my_7_wonders_score_sheet/",
+      "published_at": "2026-10-13T12:22:11+00:00",
+      "fetched_at": "2026-12-19T06:09:54.012143+00:00"
     },
     {
       "id": "f46744c80096",
@@ -2601,6 +3523,32 @@
       "url": "https://www.shutupandsitdown.com/this-september-in-shut-up-sit-down/",
       "published_at": "2023-09-01T10:22:41+00:00",
       "fetched_at": "2026-12-19T05:43:49.685271+00:00"
+    },
+    {
+      "id": "52324473e2e1",
+      "title_th": "แจ้งปิดกิจรรมแจกเกม Furnace: Interbellum จาก The Dice Tower",
+      "original_title": "Spring Spectacular/ Furnace: Interbellum Giveaway",
+      "category": "Industry & Business",
+      "score": 2,
+      "score_reason": "เป็นหน้ากิจกรรมแจกของรางวัล (Giveaway) ที่หมดเขตไปนานแล้ว ไม่มีเนื้อหาข่าวสารให้นำไปต่อยอด",
+      "summary_bullets": [
+        "เป็นประกาศสถานะกิจกรรมแจกบอร์ดเกม Furnace: Interbellum",
+        "กิจกรรมจัดขึ้นโดยช่อง The Dice Tower",
+        "ปัจจุบันแคมเปญดังกล่าวได้สิ้นสุดระยะเวลาร่วมสนุกไปแล้ว"
+      ],
+      "talking_points": [
+        "ใครเคยร่วมสนุกกิจกรรมแจกบอร์ดเกมจากสำนักรีวิวต่างประเทศบ้าง เคยได้รางวัลจริงไหม?"
+      ],
+      "tags": [
+        "The Dice Tower",
+        "Giveaway",
+        "Furnace"
+      ],
+      "source_id": "dicetower",
+      "source_name": "The Dice Tower",
+      "url": "https://dicetower.com/contest/spring-spectacular-furnace-interbellum-giveaway",
+      "published_at": "2023-05-10T21:30:58+00:00",
+      "fetched_at": "2026-12-19T06:10:35.755790+00:00"
     }
   ]
 }
