@@ -17,6 +17,9 @@ MAX_NEW_PER_RUN = 35
 BATCH_SIZE = 5
 HTTP_TIMEOUT = 15
 
+NOTIFY_MIN_SCORE = 8
+DASHBOARD_URL = "https://markgeng177.github.io/BoardGameNews/"
+
 USER_AGENT = (
     "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) "
     "AppleWebKit/537.36 (KHTML, like Gecko) BoardGameNewsIntel/1.0"

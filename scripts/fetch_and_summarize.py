@@ -22,6 +22,7 @@ from typing import Any
 from config import (
     BATCH_SIZE,
     CATEGORIES,
+    DASHBOARD_URL,
     DATA_DIR,
     DOCS_DATA_DIR,
     DOCS_NEWS_FILE,
@@ -33,6 +34,7 @@ from config import (
     MAX_NEW_PER_RUN,
     MAX_STORED_ARTICLES,
     NEWS_FILE,
+    NOTIFY_MIN_SCORE,
     RAW_QUEUE_FILE,
     SEEN_FILE,
     SKIP_TITLE_PATTERNS,
@@ -391,11 +393,97 @@ def merge_ai_results(
     return merged
 
 
+def build_line_message(hot_articles: list[dict[str, Any]], min_score: int) -> str:
+    sorted_items = sorted(
+        hot_articles,
+        key=lambda a: (a.get("score", 0), a.get("published_at", "")),
+        reverse=True,
+    )
+    shown = sorted_items[:8]
+    lines = [f"🔥 ข่าวบอร์ดเกมเด็ด Score >= {min_score} (พบ {len(sorted_items)} เรื่อง)", ""]
+    for idx, art in enumerate(shown, start=1):
+        lines.append(f"{idx}. [{art.get('score', 0)}/10 · {art.get('category', '')}] {art.get('title_th', '')}")
+        reason = art.get("score_reason", "")
+        if reason:
+            lines.append(f"   {reason}")
+        if art.get("url"):
+            lines.append(f"   {art['url']}")
+        lines.append("")
+
+    remaining = len(sorted_items) - len(shown)
+    if remaining > 0:
+        lines.append(f"...และอีก {remaining} เรื่อง ดูทั้งหมดได้ที่ Dashboard")
+        lines.append("")
+
+    lines.append(f"📊 เปิด Dashboard: {DASHBOARD_URL}")
+    text = "\n".join(lines).strip()
+    if len(text) > 4900:
+        text = text[:4897] + "..."
+    return text
+
+
+def send_line_notification(
+    articles: list[dict[str, Any]],
+    min_score: int = NOTIFY_MIN_SCORE,
+    force_message: str | None = None,
+) -> bool:
+    token = os.environ.get("LINE_CHANNEL_ACCESS_TOKEN", "").strip()
+    user_id = os.environ.get("LINE_USER_ID", "").strip()
+    if not token or not user_id:
+        print("LINE notification skipped (LINE_CHANNEL_ACCESS_TOKEN or LINE_USER_ID not set).")
+        return False
+
+    if force_message is not None:
+        text = force_message
+    else:
+        hot = [a for a in articles if int(a.get("score", 0)) >= min_score]
+        if not hot:
+            print(f"LINE notification skipped (no new articles with score >= {min_score}).")
+            return False
+        text = build_line_message(hot, min_score)
+
+    body = {
+        "to": user_id,
+        "messages": [{"type": "text", "text": text}],
+    }
+    req = urllib.request.Request(
+        "https://api.line.me/v2/bot/message/push",
+        data=json.dumps(body).encode("utf-8"),
+        headers={
+            "Content-Type": "application/json",
+            "Authorization": f"Bearer {token}",
+        },
+        method="POST",
+    )
+    try:
+        with urllib.request.urlopen(req, timeout=20) as resp:
+            print(f"LINE notification sent (HTTP {resp.status}).")
+            return True
+    except urllib.error.HTTPError as exc:
+        err_body = exc.read().decode("utf-8", errors="replace")[:300]
+        print(f"  [WARN] LINE push failed (HTTP {exc.code}): {err_body}", file=sys.stderr)
+    except Exception as exc:  # noqa: BLE001
+        print(f"  [WARN] LINE push failed: {exc}", file=sys.stderr)
+    return False
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(description="Board Game News Intelligence pipeline")
     parser.add_argument("--raw-only", action="store_true", help="Fetch and save raw queue without calling Gemini API")
     parser.add_argument("--limit", type=int, default=MAX_NEW_PER_RUN, help="Max new articles to process per run")
+    parser.add_argument("--test-line", action="store_true", help="Send a test LINE push message and exit")
     args = parser.parse_args()
+
+    if args.test_line:
+        ok = send_line_notification(
+            [],
+            force_message=(
+                "✅ ทดสอบการแจ้งเตือน Board Game News Intelligence สำเร็จ!\n"
+                f"ระบบจะส่งสรุปเมื่อมีข่าวใหม่ Score >= {NOTIFY_MIN_SCORE}\n\n"
+                f"📊 Dashboard: {DASHBOARD_URL}"
+            ),
+        )
+        return 0 if ok else 1
 
     sources_cfg = load_json(SOURCES_FILE, {"sources": []})
     sources = [s for s in sources_cfg.get("sources", []) if s.get("enabled", True)]
@@ -486,6 +574,7 @@ def main() -> int:
     save_json(NEWS_FILE, payload)
     save_json(DOCS_NEWS_FILE, payload)
     print(f"Updated {NEWS_FILE} and {DOCS_NEWS_FILE} (+{len(summarized)} new, {len(all_articles)} total).")
+    send_line_notification(summarized, min_score=NOTIFY_MIN_SCORE)
     return 0
 
 
