@@ -201,6 +201,10 @@ def parse_feed(xml_bytes: bytes, source: dict[str, Any]) -> list[dict[str, Any]]
                 elif cname in ("content", "summary") and child.text:
                     if len(child.text) > len(content):
                         content = child.text
+                elif cname == "group":
+                    for sub in child:
+                        if local_tag(sub.tag) == "description" and sub.text and len(sub.text) > len(content):
+                            content = sub.text
                 elif cname in ("published", "updated") and child.text and not published:
                     published = child.text
             if title and link:

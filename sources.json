@@ -47,11 +47,47 @@
     },
     {
       "id": "susd",
-      "name": "Shut Up & Sit Down",
-      "url": "https://www.shutupandsitdown.com/feed/",
+      "name": "Shut Up & Sit Down (YouTube)",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCyRhIGDUKdIOw07Pd8pHxCw",
+      "format": "rss",
+      "type": "editorial",
+      "priority": 9,
+      "enabled": true
+    },
+    {
+      "id": "rascal-news",
+      "name": "Rascal News",
+      "url": "https://www.rascal.news/rss/",
+      "format": "rss",
+      "type": "industry",
+      "priority": 10,
+      "enabled": true
+    },
+    {
+      "id": "player-elimination",
+      "name": "Player Elimination",
+      "url": "https://playerelimination.com/feed/",
       "format": "rss",
       "type": "editorial",
       "priority": 8,
+      "enabled": true
+    },
+    {
+      "id": "punchboard",
+      "name": "Punchboard",
+      "url": "https://punchboard.co.uk/feed/",
+      "format": "rss",
+      "type": "editorial",
+      "priority": 7,
+      "enabled": true
+    },
+    {
+      "id": "tabletop-bellhop",
+      "name": "Tabletop Bellhop",
+      "url": "https://tabletopbellhop.com/feed/",
+      "format": "rss",
+      "type": "news",
+      "priority": 7,
       "enabled": true
     },
     {
