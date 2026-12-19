@@ -91,16 +91,34 @@ def local_tag(tag: str) -> str:
 
 
 def fetch_url(url: str) -> bytes:
-    req = urllib.request.Request(
-        url,
-        headers={
+    header_profiles = [
+        {
             "User-Agent": USER_AGENT,
             "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
             "Accept-Language": "en-US,en;q=0.9",
         },
-    )
-    with urllib.request.urlopen(req, timeout=HTTP_TIMEOUT) as resp:
-        return resp.read()
+        {
+            "User-Agent": (
+                "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) "
+                "AppleWebKit/537.36 (KHTML, like Gecko) BoardGameNewsIntel/1.0"
+            ),
+            "Accept": "application/rss+xml, application/atom+xml, application/xml, text/xml, */*",
+        },
+    ]
+    last_exc: Exception | None = None
+    for idx, headers in enumerate(header_profiles):
+        req = urllib.request.Request(url, headers=headers)
+        try:
+            with urllib.request.urlopen(req, timeout=HTTP_TIMEOUT) as resp:
+                return resp.read()
+        except urllib.error.HTTPError as exc:
+            last_exc = exc
+            if exc.code in (403, 406, 415) and idx < len(header_profiles) - 1:
+                continue
+            raise
+    if last_exc is not None:
+        raise last_exc
+    raise RuntimeError(f"Failed to fetch {url}")
 
 
 def parse_pullpush_json(raw_bytes: bytes, source: dict[str, Any]) -> list[dict[str, Any]]:
