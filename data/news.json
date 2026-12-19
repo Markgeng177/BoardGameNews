@@ -1,7 +1,119 @@
 {
-  "updated_at": "2026-12-19T06:10:35.755836+00:00",
+  "updated_at": "2026-12-19T15:53:29.795347+00:00",
   "total_sources": 12,
   "articles": [
+    {
+      "id": "cf8ac4133f39",
+      "title_th": "เบื้องหลังความสำเร็จ: สตูดิโอวิดีโอเกมอินดี้ชื่อดัง Amanita Design กระโดดลุยทำบอร์ดเกม Pilgrims",
+      "original_title": "Designer / Artist Diary - Pilgrims: Curious Adventures",
+      "category": "Design & Culture",
+      "score": 6,
+      "score_reason": "เป็นบทความเบื้องหลังการออกแบบที่น่ารักและน่าสนใจสำหรับแฟนคลับค่ายเกมอินดี้ แต่อาจจะเฉพาะกลุ่มเกินไป",
+      "summary_bullets": [
+        "Radim Jurda ดีไซเนอร์และศิลปินจาก Amanita Design เล่าถึงจุดเริ่มต้นในการนำวิดีโอเกม Pilgrims มาดัดแปลงเป็นบอร์ดเกม",
+        "เดิมทีตั้งใจจะให้ทีมอื่นออกแบบแต่สุดท้ายต้องมารับหน้าที่ทั้งดีไซน์และวาดภาพประกอบเองทั้งหมด",
+        "สะท้อนให้เห็นความท้าทายในการเปลี่ยนผ่านงานจากสื่อดิจิทัล (Video Game) สู่สื่อบนโต๊ะอาหาร (Tabletop)"
+      ],
+      "talking_points": [
+        "คุณชอบวิดีโอเกมค่าย Amanita Design (เช่น Machinarium หรือ Samorost) แค่ไหน ถ้าเข็นบอร์ดเกมออกมาจะสนใจไหม?",
+        "คิดว่าเกมแนวพัซเซิลหรือผจญภัยจากจอดิจิทัล เมื่อมาอยู่บนกระดานบอร์ดเกมแล้วเสน่ห์จะเปลี่ยนไปอย่างไร?"
+      ],
+      "tags": [
+        "Amanita Design",
+        "Pilgrims",
+        "Game Design",
+        "Indie Game"
+      ],
+      "source_id": "bgg-news-blog",
+      "source_name": "BoardGameGeek News",
+      "url": "https://boardgamegeek.com/blog/1/blogpost/191106/designer-artist-diary-pilgrims-curious-adventures",
+      "published_at": "2026-12-19T15:00:01+00:00",
+      "fetched_at": "2026-12-19T15:53:29.795302+00:00"
+    },
+    {
+      "id": "d8a44b1297c8",
+      "title_th": "Game of Thrones: Masters of Intrigue เมื่อเกมแนว Trick-taking ผสมผสานกับการหักหลังใน Westeros",
+      "original_title": "Game of Thrones: Masters of Intrigue Game Review",
+      "category": "New Release & Hype",
+      "score": 7,
+      "score_reason": "หยิบเอา IP ดังระดับโลกอย่าง Game of Thrones มาผสมกับระบบการ์ดเกมยอดฮิต ทำให้คนสนใจได้ง่าย",
+      "summary_bullets": [
+        "Game of Thrones: Masters of Intrigue เป็นการ์ดเกมแนว Trick-taking ที่จำลองสงครามชิงอำนาจของตระกูลต่าง ๆ ใน Westeros",
+        "ผู้เล่นต้องเลือกพันธมิตรและทำการหักหลังกันลับ ๆ โดยการ์ดจากตระกูลที่เป็นเป้าหมายจะกลายเป็นคะแนนติดลบ",
+        "นำเสนอกลไกการเล่นแบบสนับสนุน (Support) หรือกบฏ (Rebel) ต่อ Hand of the King ในแต่ละรอบ"
+      ],
+      "talking_points": [
+        "เบื่อไหมกับเกมแนว IP ดัง ๆ ที่ทำออกมาแค่เปลี่ยนธีม หรือสนใจระบบ Trick-taking เกมนี้เป็นพิเศษ?",
+        "เกมแนว Trick-taking ที่มีการบลัฟหรือหักหลังกันแบบนี้ เหมาะกับวงเพื่อนสายปาร์ตี้หรือสายจริงจังมากกว่ากัน?"
+      ],
+      "tags": [
+        "Game of Thrones",
+        "Trick-taking",
+        "Card Game",
+        "Thematic"
+      ],
+      "source_id": "meeple-mountain",
+      "source_name": "Meeple Mountain",
+      "url": "https://www.meeplemountain.com/reviews/game-of-thrones-masters-of-intrigue/",
+      "published_at": "2026-12-19T14:00:27+00:00",
+      "fetched_at": "2026-12-19T15:53:29.795302+00:00"
+    },
+    {
+      "id": "97a9bc3a6692",
+      "title_th": "รีวิว Kulami เกมกระดานแนว Abstract สองผู้เล่นที่เต็มไปด้วยการแย่งพื้นที่บนแผ่นไม้",
+      "original_title": "Dale Yu: Review of Kulami",
+      "category": "New Release & Hype",
+      "score": 5,
+      "score_reason": "เป็นการรีวิวเกมเก่าแต่นำมาเล่าใหม่ เหมาะสำหรับคนชอบเกมแนวคิดเชิงกลยุทธ์สองคน แต่กระแสไม่ใหม่พอจะสร้างประเด็นใหญ่",
+      "summary_bullets": [
+        "Kulami เป็นเกมแนว Abstract Strategy สำหรับผู้เล่น 2 คน ที่ใช้ส่วนประกอบเป็นแผ่นไม้ขนาดต่าง ๆ",
+        "เน้นการคิดเชิงกลยุทธ์และการบริหารพื้นที่บนกระดานที่เปลี่ยนแปลงไปเรื่อย ๆ ตามการเดิน",
+        "ใช้เวลาเล่นสั้นเพียง 20-30 นาที และเข้าถึงได้ง่ายสำหรับผู้เล่นอายุ 8 ปีขึ้นไป"
+      ],
+      "talking_points": [
+        "ใครชอบเล่นเกมแนว Abstract สองคน (เช่น Hive, Santorini) มีเกมโปรดเกมไหนแนะนำบ้าง?",
+        "คิดว่าเกมแนว Abstract ที่ไม่มีธีมเรื่องราว แต่อาศัยระบบเพียว ๆ ยังมีพื้นที่ยืนในตลาดบอร์ดเกมยุคนี้แค่ไหน?"
+      ],
+      "tags": [
+        "Kulami",
+        "Abstract Strategy",
+        "2-Player Game",
+        "Review"
+      ],
+      "source_id": "opinionated-gamers",
+      "source_name": "Opinionated Gamers",
+      "url": "https://opinionatedgamers.com/2026/12/19/dale-yu-review-of-kulami/",
+      "published_at": "2026-12-19T07:06:07+00:00",
+      "fetched_at": "2026-12-19T15:53:29.795302+00:00"
+    },
+    {
+      "id": "24a1fa6acff5",
+      "title_th": "ส่องแคมเปญคราวด์ฟัน딩น่าสนใจประจำเดือนธันวาคม: ตั้งแต่เกมบริหารร้านเบเกอรี่จนถึงลูกเต๋าแม่เหล็ก",
+      "original_title": "Best Tabletop Game Crowdfunding Campaigns to Watch: December 2026",
+      "category": "Industry & Business",
+      "score": 8,
+      "score_reason": "รวมโปรAject ระดมทุนที่น่าจับตามอง เหมาะสำหรับทำคอนเทนต์ป้ายยาหรืออัปเดตกระแส Kickstarter/Crowdfunding",
+      "summary_bullets": [
+        "Plate-It! เกมการ์ดทำอาหารและบริหารร้านเบเกอรี่สุดป่วนจากครีเอเตอร์หน้าใหม่ ผลงานระดมทุนที่ออกแบบมาเพื่อเล่นสนุกกับครอบครัว",
+        "Ascendice 2: Dragon Eye ลูกเต๋า D20 ลอยได้เจเนอเรชันใหม่ พร้อมลวดลายตาสัตว์ในตำนานความละเอียดสูง",
+        "Ben 10 Beyond the Roleplaying Game การกลับมาของซีรีส์วัยเด็กในรูปแบบ TTRPG อย่างเป็นทางการ"
+      ],
+      "talking_points": [
+        "ในบรรดาของระดมทุนเหล่านี้ ชิ้นไหนที่คุณอยากกดซัพพอร์ตมากที่สุด?",
+        "คิดว่าอุปกรณ์เสริมบอร์ดเกมแปลก ๆ เช่น ลูกเต๋าแม่เหล็กหรือลูกเต๋าเรืองแสง จำเป็นจริงไหม หรือแค่ของสะสมล่อตาล่อใจ?"
+      ],
+      "tags": [
+        "Crowdfunding",
+        "Kickstarter",
+        "Plate-It",
+        "TTRPG"
+      ],
+      "source_id": "tabletop-gaming",
+      "source_name": "Tabletop Gaming",
+      "url": "https://www.tabletopgaming.co.uk/features/best-crowdfunding-campaigns-tabletop-games-december-2026/",
+      "published_at": "2026-12-19T07:03:00+00:00",
+      "fetched_at": "2026-12-19T15:53:29.795302+00:00"
+    },
     {
       "id": "41d79b11c8e2",
       "title_th": "The Legend of Vox Machina ซีซั่น 5 เปรยเปลี่ยนฉากจบของแคมเปญแรก Critical Role",
@@ -1095,6 +1207,34 @@
       "url": "https://boardgamegeek.com/blog/1/blogpost/194880/new-years-nightmare-were-the-trial-of-the-parks-al",
       "published_at": "2026-12-16T17:00:02+00:00",
       "fetched_at": "2026-12-18T08:25:00+00:00"
+    },
+    {
+      "id": "8ac93ad22139",
+      "title_th": "สรุปกระแสบอร์ดเกมปลายปี 2026 จากทีมงาน Opinionated Gamers (พาร์ท L ถึง R)",
+      "original_title": "2026 Opinionated Gamers Quick Takes – Part 3 of 4 – L to R",
+      "category": "New Release & Hype",
+      "score": 7,
+      "score_reason": "เป็นการรวบรวมความเห็นจากกูรูบอร์ดเกมต่างประเทศ ช่วยให้เห็นมุมมองและกระแสเกมในช่วงปลายปีได้ดี",
+      "summary_bullets": [
+        "บทความสรุปความประทับใจจากงานอีเวนต์บอร์ดเกมในช่วงฤดูใบไม้ร่วงและฤดูหนาวปี 2026",
+        "รวบรวมรีวิวสั้น ๆ และมุมมองความเห็นต่อเกมออกใหม่ที่มีชื่อขึ้นต้นด้วยตัวอักษร L ถึง R",
+        "สะท้อนให้เห็นรสนิยมและกระแสความนิยมของบอร์ดเกมกลุ่มนักเล่นตัวยง (Hobby Gamers)"
+      ],
+      "talking_points": [
+        "ช่วงปลายปีนี้มีเกมออกใหม่ตัวไหนที่คุณได้ลองเล่นแล้วรู้สึกประทับใจที่สุด?",
+        "คุณมักจะเชื่อคำรีวิวจากสำนักข่าวหรือบล็อกเกอร์ต่างประเทศแค่ไหนเวลากตัดสินใจซื้อเกม?"
+      ],
+      "tags": [
+        "Opinionated Gamers",
+        "Board Game Review",
+        "2026 Trends",
+        "Industry News"
+      ],
+      "source_id": "opinionated-gamers",
+      "source_name": "Opinionated Gamers",
+      "url": "https://opinionatedgamers.com/2026/12/16/2026-opinionated-gamers-quick-takes-part-3-of-4-l-to-r/",
+      "published_at": "2026-12-16T14:02:15+00:00",
+      "fetched_at": "2026-12-19T15:53:29.795302+00:00"
     },
     {
       "id": "80db1e257cb2",
