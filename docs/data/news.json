@@ -1,7 +1,142 @@
 {
-  "updated_at": "2026-12-18T13:59:02.416349+00:00",
+  "updated_at": "2026-12-19T05:43:49.685312+00:00",
   "total_sources": 12,
   "articles": [
+    {
+      "id": "41d79b11c8e2",
+      "title_th": "The Legend of Vox Machina ซีซั่น 5 เปรยเปลี่ยนฉากจบของแคมเปญแรก Critical Role",
+      "original_title": "The Legend of Vox Machina changes the ending of Critical Role's Campaign One",
+      "category": "New Release & Hype",
+      "score": 6,
+      "score_reason": "น่าสนใจสำหรับแฟนคลับซีรีส์และ D&D แต่ในวงการบอร์ดเกมโดยรวมยังถือว่าเป็นข่าวบันเทิงเฉพาะกลุ่ม",
+      "summary_bullets": [
+        "ทีมนักแสดงยืนยันว่าอนิเมชัน The Legend of Vox Machina ซีซั่น 5 จะมีการปรับเปลี่ยนตอนจบของ Campaign One",
+        "มีกำหนดการสตรีมมิ่งในวันที่ 14 เมษายน 2027 พร้อมเผยภาพชุดแรกออกมาแล้ว",
+        "สร้างความตื่นเต้นและประหลาดใจให้กับแฟนตัวยงที่ติดตามเรื่องราวต้นฉบับ"
+      ],
+      "talking_points": [
+        "สำหรับคนที่เคยดูแคมเปญจริงมาแล้ว คาดหวังการปรับเปลี่ยนเนื้อหาในอนิเมชันมากน้อยแค่ไหน?",
+        "คิดว่าการเปลี่ยนตอนจบของสื่อดัดแปลงแบบนี้จะทำให้เรื่องราวสนุกขึ้นหรือดรอปลง?"
+      ],
+      "tags": [
+        "Critical Role",
+        "D&D",
+        "Adaptation"
+      ],
+      "source_id": "wargamer",
+      "source_name": "Wargamer",
+      "url": "https://www.wargamer.com/dnd/vox-machina-ending-changed",
+      "published_at": "2026-12-18T17:42:01+00:00",
+      "fetched_at": "2026-12-19T05:43:12.306193+00:00"
+    },
+    {
+      "id": "1dcbbfe9d2ef",
+      "title_th": "ภาพแปลกตาในวงการการแข่งขัน: เมื่อมนุษย์ต้องทำตามคำสั่ง AI เล่น Pokémon TCG ชิงเงินรางวัล 50,000 ดอลลาร์",
+      "original_title": "In this bizarre official Pokémon tournament, human players follow A.I orders",
+      "category": "Hot Debate",
+      "score": 9,
+      "score_reason": "ประเด็น AI กับการเล่นเกมกำลังร้อนแรง และภาพมนุษย์เป็นแค่ร่างทรงทำตามคำสั่ง AI เป็นไอเดียที่ชวนคุยสนุกมาก",
+      "summary_bullets": [
+        "การแข่งขัน Pokémon TCG สุดแปลกที่นำ AI 8 ทีมสุดท้ายมาประลองกัน ชิงเงินรางวัลกว่า 50,000 ดอลลาร์",
+        "การแข่งขันจัดขึ้นผ่านการถ่ายทอดสดทางช่อง Pokémon Japan YouTube",
+        "ผู้เล่นที่เป็นมนุษย์ต้องทำตามคำสั่ง เดินการ์ด และโจมตีตามที่ AI สั่งการทุกประการ สร้างความฮือฮาในกลุ่มผู้ชม"
+      ],
+      "talking_points": [
+        "ถ้าในอนาคตมีทัวร์นาเมนต์บอร์ดเกมที่ให้ AI คิดแผนแล้วให้คนแข่งแทน จะน่าสนุกหรือน่าเบื่อ?",
+        "คุณคิดว่า AI จะเข้ามามีบทบาทกับการออกแบบหรือการแข่งขันบอร์ดเกมในระดับโปรเพลเยอร์มากแค่ไหน?"
+      ],
+      "tags": [
+        "Pokemon TCG",
+        "AI",
+        "Esports"
+      ],
+      "source_id": "wargamer",
+      "source_name": "Wargamer",
+      "url": "https://www.wargamer.com/pokemon-trading-card-game/ai-tournament-japan",
+      "published_at": "2026-12-18T16:12:05+00:00",
+      "fetched_at": "2026-12-19T05:43:27.060332+00:00"
+    },
+    {
+      "id": "c7f7c048d3c5",
+      "title_th": "Games Workshop ปล่อยอัปเดตฟรี 'Battle March' สำหรับ Warhammer: The Old World เอาใจสายลุย",
+      "original_title": "Warhammer: The Old World's free Battle March updates are perfect fun-first design",
+      "category": "New Release & Hype",
+      "score": 6,
+      "score_reason": "เป็นข่าวอัปเดตที่ดีต่อใจแฟนเกม Warhammer แต่เฉพาะกลุ่มเกินไปหน่อยสำหรับคนทั่วไป",
+      "summary_bullets": [
+        "Games Workshop ทยอยปล่อยเนื้อหาอัปเดตชุดใหญ่วันหยุดส่งท้ายปีในแคมเปญ Christmas Countdown",
+        "มีการปล่อย Armies of Infamy ชุดใหม่ถึง 6 กองทัพสำหรับ Warhammer: The Old World Battle March",
+        "เสียงตอบรับค่อนข้างดีเพราะเป็นการแจกกฎและอัปเดตแบบเน้นความสนุกของผู้เล่นเป็นหลัก"
+      ],
+      "talking_points": [
+        "ใครที่เป็นแฟน Warhammer ได้ลองกฎอัปเดตชุดใหม่อันนี้กันหรือยัง?",
+        "คาดหวังอะไรจากค่าย GW ในปีหน้าบ้างสำหรับสาย Miniature Games?"
+      ],
+      "tags": [
+        "Warhammer",
+        "Games Workshop",
+        "Wargame"
+      ],
+      "source_id": "wargamer",
+      "source_name": "Wargamer",
+      "url": "https://www.wargamer.com/warhammer-the-old-world/winter-2026-battle-march",
+      "published_at": "2026-12-18T15:32:39+00:00",
+      "fetched_at": "2026-12-19T05:43:27.060332+00:00"
+    },
+    {
+      "id": "7822a9682876",
+      "title_th": "เจาะลึกเบื้องหลัง Paleolino: การเปลี่ยนเกมแนว Hardcore สู่บอร์ดเกมเด็กจากแรงบันดาลใจของ Paleo",
+      "original_title": "Designer Diary: Paleolino",
+      "category": "Design & Culture",
+      "score": 6,
+      "score_reason": "เป็นบทความเบื้องหลังการออกแบบที่ดีและน่าสนใจสำหรับคนชอบดีไซน์เกม แต่เนื้อหาเฉพาะกลุ่มเกินไปสำหรับวงกว้าง",
+      "summary_bullets": [
+        "Paleolino เป็นบอร์ดเกมเด็กแนว Co-op ที่ได้แรงบันดาลใจมาจากบอร์ดเกมสุดยากอย่าง Paleo",
+        "นักออกแบบ Marco Teubner ปิ๊งไอเดียนี้ขณะกำลังพยายามเอาชนะเกม Paleo ที่เล่นยากแต่กลไกเรียบง่าย",
+        "ความท้าทายหลักคือการย่อยระบบการ์ดที่ซับซ้อนของผู้ใหญ่ ให้กลายเป็นเกมเด็กที่เข้าใจง่ายและสนุก"
+      ],
+      "talking_points": [
+        "คุณคิดว่าเกม Hardcore เกมไหนอีกบ้างที่น่าเอามาทำเป็นเวอร์ชันเด็ก?",
+        "การปรับเกมจากผู้ใหญ่ให้เด็กเล่น มักจะเสียเสน่ห์ดั้งเดิมไปไหม?"
+      ],
+      "tags": [
+        "Designer Diary",
+        "Paleo",
+        "Hans im Glück"
+      ],
+      "source_id": "bgg-news-blog",
+      "source_name": "BoardGameGeek News",
+      "url": "https://boardgamegeek.com/blog/1/blogpost/194639/designer-diary-paleolino",
+      "published_at": "2026-12-18T15:00:02+00:00",
+      "fetched_at": "2026-12-19T05:43:04.689946+00:00"
+    },
+    {
+      "id": "def7044f11e2",
+      "title_th": "รีวิว Wireless: เมื่อเกมจากดีไซเนอร์ชื่อดังกลับตกม้าตายเรื่องคู่มือและการสอนที่ยากเกินไป",
+      "original_title": "Wireless Game Review",
+      "category": "New Release & Hype",
+      "score": 8,
+      "score_reason": "เป็นบทความรีวิวที่กล้าวิจารณ์จุดอ่อนของเกมจากดีไซเนอร์ดังตรงไปตรงมา ชวนให้คนอ่านอยากแสดงความเห็นด้วย",
+      "summary_bullets": [
+        "Wireless เกมสร้างเครือข่ายสถานีวิทยุ ผลงานล่าสุดจากดีไซเนอร์มือฉมัง Marco Canetta และ Stefania Niccolini",
+        "ตัวเกมประสบปัญหาใหญ่เรื่องคู่มือภาษาอังกฤษที่อ่านไม่รู้เรื่อง ทำให้การสอนและการเล่นเป็นเรื่องยากและน่าหงุดหงิด",
+        "แม้จะมีไอเดียที่ดี แต่ประสบการณ์การเล่นโดยรวมกลับไม่ราบรื่นและไม่มีโมเมนต์ว้าวพอที่จะชดเชยความยากในการเรียนรู้"
+      ],
+      "talking_points": [
+        "คู่มือเกม (Rulebook) แย่ มีผลขนาดทำให้คุณเลิกเล่นเกมนั้นไปเลยไหม?",
+        "คาดหวังกับเกมจากดีไซเนอร์ดังแค่ไหน และเคยผิดหวังแบบนี้กันบ้างหรือเปล่า?"
+      ],
+      "tags": [
+        "Review",
+        "Meeple Mountain",
+        "Rulebook"
+      ],
+      "source_id": "meeple-mountain",
+      "source_name": "Meeple Mountain",
+      "url": "https://www.meeplemountain.com/reviews/wireless/",
+      "published_at": "2026-12-18T14:00:35+00:00",
+      "fetched_at": "2026-12-19T05:43:04.689946+00:00"
+    },
     {
       "id": "5d635087c620",
       "title_th": "ชมย้อนหลังไลฟ์เล่นเกม Almighty จากงาน Winter Spectacular",
@@ -28,6 +163,31 @@
       "url": "https://dicetower.com/video/almighty-live-play-0",
       "published_at": "2026-12-18T13:11:13+00:00",
       "fetched_at": "2026-12-18T13:58:05.816644+00:00"
+    },
+    {
+      "id": "0e4e22b01820",
+      "title_th": "ย้อนชมความสนุกกับการเล่นเกมสด Yes or... Boom! จาก The Dice Tower",
+      "original_title": "Yes or... Boom! Live Play",
+      "category": "New Release & Hype",
+      "score": 4,
+      "score_reason": "เป็นลิงก์บันทึกวิดีโอไลฟ์เพลย์เก่า ไม่มีประเด็นใหม่หรือประเด็นชวนคุยที่ลึกซึ้งเพียงพอสำหรับทำคอนเทนต์สรุปข่าว",
+      "summary_bullets": [
+        "วิดีโอบันทึกการเล่นเกมสดจากงาน Winter Spectacular ของช่อง The Dice Tower",
+        "เน้นการนำเสนอรูปแบบการเล่นจริง (Live Play) ให้ผู้ชมได้รับชมย้อนหลัง"
+      ],
+      "talking_points": [
+        "ชอบดูคลิปแนว Live Play ยาวๆ หรือชอบคลิปสรุปรีวิวสั้นๆ มากกว่ากัน?"
+      ],
+      "tags": [
+        "The Dice Tower",
+        "Live Play",
+        "Playthrough"
+      ],
+      "source_id": "dicetower",
+      "source_name": "The Dice Tower",
+      "url": "https://dicetower.com/video/yes-or-boom-live-play",
+      "published_at": "2026-12-18T13:11:13+00:00",
+      "fetched_at": "2026-12-19T05:43:12.306193+00:00"
     },
     {
       "id": "57349d7e8e1c",
@@ -83,6 +243,33 @@
       "url": "https://opinionatedgamers.com/2026/12/18/dale-yu-review-of-fox-grove/",
       "published_at": "2026-12-18T05:15:08+00:00",
       "fetched_at": "2026-12-18T08:30:39.930067+00:00"
+    },
+    {
+      "id": "da7c7e9bcbcf",
+      "title_th": "การกลับมาของ Small Box Games และทิศทางใหม่ของ John Clowdus",
+      "original_title": "Small Boxes Are Back, Baby",
+      "category": "Industry & Business",
+      "score": 7,
+      "score_reason": "บทวิเคราะห์เบื้องหลังวงการอินดี้และแนวทางรอดของสำนักพิมพ์ขนาดเล็ก น่าสนใจสำหรับคนชอบฟังเรื่องราวเบื้องหลังวงการ",
+      "summary_bullets": [
+        "John Clowdus ผู้สร้างชื่อจาก Small Box Games ต้องเผชิญช่วงเวลาที่ยากลำบากหลังแยกทางกับ Kolossal",
+        "แนวทางใหม่มุ่งเน้นไปที่เกมเจ๋งๆ ราคาเข้าถึงได้ และมาในรูปแบบ 'กล่องเล็ก' ตามเอกลักษณ์เดิม",
+        "Space-Biff! ยกย่องความพยายามในการหาโมเดลธุรกิจที่ยั่งยืนท่ามกลางตลาดอินดี้ที่แข่งขันสูง"
+      ],
+      "talking_points": [
+        "คุณชอบบอร์ดเกมกล่องเล็กพกพาง่าย หรือบอร์ดเกมกล่องใหญ่จัดเต็มอลังการมากกว่ากัน?",
+        "คิดว่าจุดแข็งอะไรที่จะทำให้สำนักพิมพ์อินดี้ขนาดเล็กอยู่รอดได้ในตลาดปัจจุบัน?"
+      ],
+      "tags": [
+        "Small Box Games",
+        "Indie Publisher",
+        "Space-Biff"
+      ],
+      "source_id": "space-biff",
+      "source_name": "Space-Biff!",
+      "url": "https://spacebiff.com/2026/12/17/complex-scion/",
+      "published_at": "2026-12-17T19:58:57+00:00",
+      "fetched_at": "2026-12-19T05:43:19.737126+00:00"
     },
     {
       "id": "1f60a57e6712",
@@ -164,6 +351,34 @@
       "url": "https://www.wargamer.com/most-expensive-lego-sets",
       "published_at": "2026-12-17T17:19:13+00:00",
       "fetched_at": "2026-12-18T13:59:02.416307+00:00"
+    },
+    {
+      "id": "0f423017aa43",
+      "title_th": "เบื้องหลังความเนี๊ยบของ Rodney Smith (Watch It Played) และวิธีเรียนรู้บอร์ดเกมของเหล่าเกมเมอร์",
+      "original_title": "How Do You Learn Games?",
+      "category": "Design & Culture",
+      "score": 8,
+      "score_reason": "เปิดมุมมองเบื้องหลังช่องสอนเล่นเบอร์หนึ่งของโลก และชวนคุยเรื่องวิธีศึกษาบอร์ดเกมของแต่ละคนได้ดีมากๆ",
+      "summary_bullets": [
+        "ถอดบทเรียนความตั้งใจเบื้องหลังวิดีโอสอนเล่นของ Rodney Smith เช่น การถอดเสื้อแบรนด์มาใส่เสื้อฟลานเนลเพื่อให้รู้สึกเหมือนนั่งเล่นกับเพื่อน",
+        "Jamey Stegmaier (Stonemaier Games) แชร์วิธีเรียนรู้เกมโปรดของตัวเอง: ดูวิดีโอสลับกับการอ่านคู่มือ",
+        "พูดถึงเครื่องมือช่วยสอนเล่นที่หลากหลายขึ้น เช่น วิดีโอสั้น, ดิจิทัลเกม และระบบสอนเล่น interactive อย่าง Dized"
+      ],
+      "talking_points": [
+        "เวลาจะเริ่มเล่นเกมใหม่ วิธีเรียนรู้แบบไหนเวิร์กที่สุดสำหรับคุณ (อ่านคู่มือเอง, ดู Watch It Played, หรือให้เพื่อนสอน)?",
+        "คุณสังเกตดีเทลเล็กๆ ในช่องสอนเล่นอย่าง Rodney Smith บ้างไหม และมันส่งผลกับการตัดสินใจดูของคุณแค่ไหน?"
+      ],
+      "tags": [
+        "Watch It Played",
+        "Stonemaier Games",
+        "Rulebook",
+        "Board Game Content"
+      ],
+      "source_id": "stonemaier",
+      "source_name": "Stonemaier Games Blog",
+      "url": "https://stonemaiergames.com/how-do-you-learn-games/",
+      "published_at": "2026-12-17T16:28:39+00:00",
+      "fetched_at": "2026-12-19T05:43:19.737126+00:00"
     },
     {
       "id": "552db5fc2f75",
@@ -332,6 +547,34 @@
       "fetched_at": "2026-12-18T13:59:02.416307+00:00"
     },
     {
+      "id": "1f62762692ab",
+      "title_th": "Free League เตรียมเข็น Legends of Stormbringer RPG ดาร์กแฟนตาซีจากนิยายระดับตำนานลง BackerKit",
+      "original_title": "Michael Moorcock’s Elric hits your tabletop in Legends of Stormbringer RPG",
+      "category": "New Release & Hype",
+      "score": 8,
+      "score_reason": "Free League เป็นค่าย TTRPG ที่มีฐานแฟนคลับหนาแน่น การหยิบเอาผลงานคลาสสิกมาทำระบบ Dragonbane น่าสนใจมาก",
+      "summary_bullets": [
+        "Free League Publishing เตรียมเปิดแคมเปญระดมทุนบน BackerKit วันที่ 16 กุมภาพันธ์ 2027",
+        "ใช้ระบบเกมจาก Dragonbane ที่ได้รับรางวัล มาปรับใช้กับโลกดาร์กแฟนตาซีของ Michael Moorcock",
+        "มาพร้อมระบบเวทมนตร์ใหม่ที่สะท้อนความสมดุลระหว่างกฎระเบียบ (Law) และความโกลาหล (Chaos) ซึ่งมีราคาที่ต้องจ่ายทุกครั้งที่ใช้เวท"
+      ],
+      "talking_points": [
+        "ใครเป็นแฟนระบบ Dragonbane ของค่าย Free League บ้าง ระบบนี้เหมาะกับแนวแฟนตาซีดาร์กๆ ขนาดไหน?",
+        "สนใจสนับสนุนแคมเปญคราวนี้ตั้งแต่วันแรกเลยไหม?"
+      ],
+      "tags": [
+        "Free League",
+        "TTRPG",
+        "BackerKit",
+        "Dragonbane"
+      ],
+      "source_id": "tabletop-gaming",
+      "source_name": "Tabletop Gaming",
+      "url": "https://www.tabletopgaming.co.uk/news/legends-of-stormbringer-rpg-michael-moorcock-elric/",
+      "published_at": "2026-12-17T13:43:15+00:00",
+      "fetched_at": "2026-12-19T05:43:27.060332+00:00"
+    },
+    {
       "id": "ce55118259bf",
       "title_th": "บันทึกการเล่น Avatar: The Last Airbender - HIT! จากงาน Winter Spectacular",
       "original_title": "Avatar: The Last Airbender - HIT! Live Play",
@@ -439,6 +682,34 @@
       "url": "https://opinionatedgamers.com/2026/12/17/dale-yu-review-of-planet-bee/",
       "published_at": "2026-12-17T07:59:27+00:00",
       "fetched_at": "2026-12-18T08:30:39.930067+00:00"
+    },
+    {
+      "id": "1cbdb362bf20",
+      "title_th": "ย้อนรอยบอร์ดเกมดังในอดีตกับช่วง Look Back ของ Tom Vasel (ย้อนไปไกลสุด 20 ปี)",
+      "original_title": "Look Back - 12/16/26",
+      "category": "Design & Culture",
+      "score": 6,
+      "score_reason": "เหมาะกับสาย Nostalgia พาคุยเรื่องเกมเก่า แต่ไม่มีประเด็นความขัดแย้งหรือข่าวร้อนให้ถกเถียงมากนัก",
+      "summary_bullets": [
+        "Tom Vasel พาแฟนๆ ย้อนดูบอร์ดเกมที่น่าสนใจเมื่อ 1, 5, 10 และ 20 ปีที่แล้ว",
+        "มีเกมขึ้นหิ้งและเกมอินดี้ในอดีตถูกหยิบยกมาพูดถึง เช่น Dune: Imperium - Rise of Ix (5 ปีที่แล้ว) และ Honshu (10 ปีที่แล้ว)",
+        "แสดงให้เห็นถึงวิวัฒนาการและการเติบโตของดีไซน์บอร์ดเกมในแต่ละยุคสมัย"
+      ],
+      "talking_points": [
+        "ในบรรดาเกมเก่าที่พูดถึง มีเกมไหนที่เพื่อนๆ เคยเล่นหรือยังเก็บไว้ในกรุจนถึงทุกวันนี้บ้าง?",
+        "คิดว่าบอร์ดเกมเมื่อ 10 ปีที่แล้วกับปัจจุบัน มีจุดเปลี่ยนสำคัญในเรื่องอะไรมากที่สุด?"
+      ],
+      "tags": [
+        "The Dice Tower",
+        "Tom Vasel",
+        "Retro",
+        "Board Game History"
+      ],
+      "source_id": "dicetower",
+      "source_name": "The Dice Tower",
+      "url": "https://dicetower.com/video/look-back-121626",
+      "published_at": "2026-12-16T19:10:48+00:00",
+      "fetched_at": "2026-12-19T05:43:12.306193+00:00"
     },
     {
       "id": "379eb6b878c6",
@@ -551,6 +822,87 @@
       "fetched_at": "2026-12-18T08:46:45.217561+00:00"
     },
     {
+      "id": "57242a99d95f",
+      "title_th": "รีวิว Wild Magic: การรีแบรนด์การ์ดเกมคลาสสิกของ Reiner Knizia ออกมาเป็นเกมเซ็ตเล็กๆ ที่เล่นเพลิน",
+      "original_title": "Wild Magic Game Review",
+      "category": "New Release & Hype",
+      "score": 6,
+      "score_reason": "เป็นบทความรีวิวเกมการ์ดสั้นๆ เหมาะสำหรับคนชอบเกมเบาสองคนหรือพกพา แต่อาจจะไม่ใช่กระแสหลักใหญ่",
+      "summary_bullets": [
+        "Wild Magic คือการนำเกมคลาสสิก 'Vampire' ของ Reiner Knizia มาปัดฝุ่นทำใหม่",
+        "รูปแบบการเล่นคล้ายเกมจับคู่เซ็ต (Rummy) โดยผู้เล่นต้องเก็บการ์ดธาตุต่างๆ จากกองกลางมาทำชุดเซ็ต",
+        "กติกามีความเรียบง่าย มีการ์ด Wild ช่วยเพิ่มลูกเล่น แต่ภาพรวมเข้าใจง่ายและจบไว"
+      ],
+      "talking_points": [
+        "ใครเคยเล่นผลงานเก่าของ Reiner Knizia อย่าง Vampire มาก่อนบ้าง?",
+        "ชอบเกมแนว Card Game ที่เน้นการเก็บเซ็ต (Set Collection) แบบนี้กันไหม?"
+      ],
+      "tags": [
+        "Reiner Knizia",
+        "Card Game",
+        "Board Game Review"
+      ],
+      "source_id": "meeple-mountain",
+      "source_name": "Meeple Mountain",
+      "url": "https://www.meeplemountain.com/reviews/wild-magic/",
+      "published_at": "2026-12-15T14:00:10+00:00",
+      "fetched_at": "2026-12-19T05:43:27.060332+00:00"
+    },
+    {
+      "id": "a916a9fc7e62",
+      "title_th": "รีวิวเกม Kalypso: ดำดิ่งสู่โลกหลังหายนะทางน้ำจากสำนักพิมพ์ Inside Up Games",
+      "original_title": "Dale Yu and Mark Jackson: Review of Kalypso",
+      "category": "New Release & Hype",
+      "score": 6,
+      "score_reason": "เป็นรีวิวเกมใหม่ที่น่าสนใจ แต่ไม่มีประเด็นดราม่าหรือประเด็นถกเถียงใหญ่ให้หยิบมาคุยในไลฟ์ยาวๆ",
+      "summary_bullets": [
+        "Kalypso เป็นเกมสำหรับ 1-4 คน ออกแบบโดย Gilles Turbide และจัดจำหน่ายโดย Inside Up Games",
+        "ตัวเกมมีความยาวเฉลี่ยประมาณ 60 นาที และรองรับผู้เล่นตั้งแต่อายุ 14 ปีขึ้นไป",
+        "ธีมของเกมชวนให้นึกถึงภาพยนตร์แนวโพสต์ออปคาลิปส์ทางน้ำอย่าง Waterworld"
+      ],
+      "talking_points": [
+        "ใครเคยลองเกมจากค่าย Inside Up Games แล้วบ้าง ระบบเป็นอย่างไร?",
+        "ธีมโลกอนาคตทางน้ำ (Waterworld) เป็นธีมที่คุณสนใจอยากลองเล่นไหม?"
+      ],
+      "tags": [
+        "Review",
+        "Inside Up Games",
+        "Kalypso"
+      ],
+      "source_id": "opinionated-gamers",
+      "source_name": "Opinionated Gamers",
+      "url": "https://opinionatedgamers.com/2026/12/15/dale-yu-and-mark-jackson-review-of-kalypso/",
+      "published_at": "2026-12-15T12:30:46+00:00",
+      "fetched_at": "2026-12-19T05:43:04.689946+00:00"
+    },
+    {
+      "id": "bd2d9deeb3ee",
+      "title_th": "รีวิว Ambar: เกมจัดวางฟอสซิลในพิพิธภัณฑ์สุดชิลจาก MEBO Games",
+      "original_title": "Dale Yu: Review of Ambar",
+      "category": "New Release & Hype",
+      "score": 5,
+      "score_reason": "เป็นรีวิวเกมครอบครัวขนาดเล็ก เหมาะกับการอ่านผ่านๆ แต่ไม่ค่อยมีประเด็นชวนคุยในวงกว้าง",
+      "summary_bullets": [
+        "Ambar เป็นเกมแนวจัดวางชิ้นส่วนฟอสซิล ผลงานจาก Nuno Santos และสำนักพิมพ์ MEBO Games",
+        "รองรับผู้เล่น 2-4 คน ใช้เวลาเล่นสั้นๆ ประมาณ 30 นาที และเหมาะกับเด็กอายุ 7 ปีขึ้นไป",
+        "ธีมหลักคือการจัดเก็บคลังฟอสซิลในพิพิธภัณฑ์ที่กำลังโกลาหลให้กลับเข้าที่เข้าทาง"
+      ],
+      "talking_points": [
+        "ชอบเกมแนวจัดวางฟอสซิลหรือจัดกระเป๋า (Polyomino) เกมไหนกันบ้าง?",
+        "เกมเล่นไว 30 นาทีแบบนี้ เหมาะกับพกไปเล่นตามคาเฟ่จริงไหม?"
+      ],
+      "tags": [
+        "Review",
+        "MEBO Games",
+        "Ambar"
+      ],
+      "source_id": "opinionated-gamers",
+      "source_name": "Opinionated Gamers",
+      "url": "https://opinionatedgamers.com/2026/12/15/dale-yu-review-of-ambar/",
+      "published_at": "2026-12-15T07:53:43+00:00",
+      "fetched_at": "2026-12-19T05:43:04.689946+00:00"
+    },
+    {
       "id": "f1b2302c6c09",
       "title_th": "Stonemaier Games เปิดตัวไอคอน 'Human Made' บนกล่องเกม การันตีไม่ใช้ AI พร้อมไอคอนเกมไม่พึ่งภาษา",
       "original_title": "New Icons for Game Boxes: “Human Made” and “Language Independent”",
@@ -606,6 +958,33 @@
       "url": "https://www.tabletopgaming.co.uk/news/everdell-journeys-courage-gather-retail-release-2027/",
       "published_at": "2026-12-14T15:57:00+00:00",
       "fetched_at": "2026-12-18T08:47:10.228291+00:00"
+    },
+    {
+      "id": "f7818bcccd59",
+      "title_th": "Adventure Party: เกมปาร์ตี้ RPG ทางเลือกใหม่สำหรับคนไม่มีเวลาเล่น D&D ยาวๆ",
+      "original_title": "Adventure Party: The Role-Playing Party Game Review",
+      "category": "New Release & Hype",
+      "score": 7,
+      "score_reason": "น่าสนใจสำหรับคนอยากสัมผัสฟีล RPG แต่ติดเรื่องเวลา เหมาะเอามาคุยเรื่องทางเลือกเกมกระชับ",
+      "summary_bullets": [
+        "แก้ปัญหาของ D&D และเกม RPG ทั่วไปที่ใช้เวลาเล่นนานและเตรียมตัวเยอะ",
+        "ย่อประสบการณ์การผจญภัยและสวมบทบาทให้จบได้ภายใน 30-40 นาที",
+        "ออกแบบโดย David Smith และ Travis Winstead วางจำหน่ายในปี 2024"
+      ],
+      "talking_points": [
+        "คุณคิดว่าบอร์ดเกมแนว RPG แบบกระชับ จะทดแทนความอินของการเล่นแคมเปญยาวๆ ได้จริงไหม?",
+        "ใครเคยอยากลองเล่น D&D แต่ติดปัญหาเรื่องหาเวลาไม่ได้เหมือนผู้รีวิวบ้าง?"
+      ],
+      "tags": [
+        "RPG",
+        "D&D",
+        "Party Game"
+      ],
+      "source_id": "meeple-mountain",
+      "source_name": "Meeple Mountain",
+      "url": "https://www.meeplemountain.com/reviews/adventure-party-the-role-playing-party-game/",
+      "published_at": "2026-12-14T14:00:23+00:00",
+      "fetched_at": "2026-12-19T05:43:33.934457+00:00"
     },
     {
       "id": "0ce570ab8ab6",
@@ -689,6 +1068,33 @@
       "fetched_at": "2026-12-18T08:46:37.053579+00:00"
     },
     {
+      "id": "480c51fb2639",
+      "title_th": "The Adventure Store: เมื่อเกมแนว Trick-taking ผสมผสานกับ Deck-building อย่างลงตัว",
+      "original_title": "The Adventure Store Game Review",
+      "category": "New Release & Hype",
+      "score": 7,
+      "score_reason": "เป็นการผสมกลไกสองแบบที่น่าสนใจ โดยฝีมือดีไซเนอร์สายการ์ดเกมชื่อดัง",
+      "summary_bullets": [
+        "ผลงานใหม่จาก Inside Up Games ร่วมกับดีไซเนอร์ Taylor Reiner",
+        "ผสมผสานกลไก Trick-taking เข้ากับการสร้างเด็ค (Deck-building)",
+        "ผู้เล่นต้องแข่งกันชนะ Trick เพื่อเก็บ Crowns ไปซื้ออาวุธและไอเทมเสริมพลังเด็ค"
+      ],
+      "talking_points": [
+        "ชอบไหมเวลาที่บอร์ดเกมเอากลไกฮิตๆ อย่าง Trick-taking มาผสมกับ Deck-building?",
+        "ใครเป็นแฟนเกมแนวใช้ไพ่ (Card Game) มีเกมผสมกลไกอะไรที่แนะนำอีกบ้าง?"
+      ],
+      "tags": [
+        "Deck-building",
+        "Trick-taking",
+        "Card Game"
+      ],
+      "source_id": "meeple-mountain",
+      "source_name": "Meeple Mountain",
+      "url": "https://www.meeplemountain.com/reviews/the-adventure-store/",
+      "published_at": "2026-12-13T14:00:08+00:00",
+      "fetched_at": "2026-12-19T05:43:33.934457+00:00"
+    },
+    {
       "id": "1e6a33b0aa96",
       "title_th": "Crafty Games เผยเบื้องหลัง 'Ostia: Mariner Edition' อัปเกรดความพรีเมียมแต่โนพังระบบเดิม",
       "original_title": "Developer Diary - Ostia: Mariner Edition",
@@ -715,6 +1121,33 @@
       "url": "https://boardgamegeek.com/blog/1/blogpost/191638/developer-diary-ostia-mariner-edition",
       "published_at": "2026-12-12T15:00:01+00:00",
       "fetched_at": "2026-12-18T08:47:10.228291+00:00"
+    },
+    {
+      "id": "0283eb0b5ab7",
+      "title_th": "Mercurial Alchemia: เกมผสมยาและบริหารทรัพยากรสุดเดือดสำหรับสายฮาร์ดคอร์",
+      "original_title": "Mercurial Alchemia Game Review",
+      "category": "New Release & Hype",
+      "score": 6,
+      "score_reason": "รีวิวเกมยูโรที่มีความซับซ้อนสูง เหมาะกับกลุ่มผู้เล่นแนวหนักหน่วง (Heavy Euro)",
+      "summary_bullets": [
+        "เกมแข่งขันบริหารทรัพยากรและ Deck-building สำหรับ 1-4 คน ในธีมนักเล่นแร่แปรธาตุ",
+        "ระบบการเล่นหลักคือส่งคนงานไปซื้อของ อัปเกรดวัตถุดิบ และปรุงยาแข่งกันสะสมแต้ม",
+        "ขึ้นชื่อเรื่องความซับซ้อน ทั้งขั้นตอน Setup กว่า 25 ขั้น และบอร์ดที่เต็มไปด้วยสัญลักษณ์"
+      ],
+      "talking_points": [
+        "ชอบเกมยูโรที่ Setup นานและมีรายละเอียดซับซ้อนสเกลใหญ่ขนาดนี้ไหม?",
+        "คิดว่าเกมแนวเล่นแร่แปรธาตุ (Alchemist) เกมไหนทำธีมออกมาได้อินที่สุด?"
+      ],
+      "tags": [
+        "Eurogame",
+        "Deck-building",
+        "Resource Management"
+      ],
+      "source_id": "meeple-mountain",
+      "source_name": "Meeple Mountain",
+      "url": "https://www.meeplemountain.com/reviews/mercurial-alchemia/",
+      "published_at": "2026-12-12T14:00:43+00:00",
+      "fetched_at": "2026-12-19T05:43:33.934457+00:00"
     },
     {
       "id": "ca99bed5da2a",
@@ -801,6 +1234,87 @@
       "fetched_at": "2026-12-18T08:25:00+00:00"
     },
     {
+      "id": "c31797e002ad",
+      "title_th": "Secret Level ซีซั่น 2 เผยตัวอย่างแรก จัดเต็มตอน Warhammer Age of Sigmar",
+      "original_title": "Secret Level Season 2: Trailer teases Warhammer Age of Sigmar episode",
+      "category": "Design & Culture",
+      "score": 8,
+      "score_reason": "กระแสIPดังจากโลกเกมและบอร์ดเกมมาทำอนิเมชันฟอร์มยักษ์ คุยสนุกและคนให้ความสนใจเยอะ",
+      "summary_bullets": [
+        "อนิเมชัน Anthology ชื่อดัง Secret Level ปล่อยตัวอย่างซีซั่น 2 ออกมาแล้ว",
+        "คอนเฟิร์มไลน์アップนำเกมดังมาทำอนิเมชัน รวมถึง Warhammer Age of Sigmar, Slay the Spire, และอื่นๆ อีกเพียบ",
+        "สานต่อความสำเร็จจากซีซั่นแรกที่มีตอน Warhammer 40,000 กวาดคำชมและเข้าชิงรางวัลใหญ่"
+      ],
+      "talking_points": [
+        "จากรายชื่อเกมในซีซั่น 2 คุณอยากเห็นตอนไหนถูกถ่ายทอดเป็นอนิเมชันมากที่สุด?",
+        "คิดว่าจักรวาล Warhammer เหมาะกับการนำมาทำสื่ออนิเมชันสั้นแบบนี้แค่ไหน?"
+      ],
+      "tags": [
+        "Warhammer",
+        "Secret Level",
+        "Board Game IP"
+      ],
+      "source_id": "tabletop-gaming",
+      "source_name": "Tabletop Gaming",
+      "url": "https://www.tabletopgaming.co.uk/news/secret-level-season-2-trailer-teases-warhammer-age-of-sigmar-episode/",
+      "published_at": "2026-12-11T08:47:00+00:00",
+      "fetched_at": "2026-12-19T05:43:33.934457+00:00"
+    },
+    {
+      "id": "cc648a933b32",
+      "title_th": "Jamey Stegmaier แชร์มุมมองธุรกิจ: ความใจดีที่คาดไม่ถึงกับการสร้างความประทับใจในฐานะ Publisher",
+      "original_title": "Unexpected Generosity (and Its Limits)",
+      "category": "Industry & Business",
+      "score": 7,
+      "score_reason": "เป็นบทความจากคนในวงการที่สะท้อนเรื่องการบริการและ Customer Service ได้น่าคิด เหมาะเอามาแชร์พูดคุยกันเบาๆ",
+      "summary_bullets": [
+        "Jamey Stegmaier เล่าประสบการณ์ที่ได้รับของแถมหรือบริการที่เกินคาดจากร้านค้าท้องถิ่นแบบไม่ตั้งตัว",
+        "ความรู้สึกดีใจจะเกิดขึ้นก็ต่อเมื่อมันเป็น 'ความบังเอิญ' และ 'คาดไม่ถึง' เท่านั้น ไม่ใช่การพยายามไปขอฟรี",
+        "ในมุมมองของ Publisher การสร้างความเซอร์ไพรส์เล็กๆ น้อยๆ ให้ลูกค้าสามารถสร้างความทรงจำที่ดีและมัดใจแฟนคลับได้"
+      ],
+      "talking_points": [
+        "เคยเจอประสบการณ์เซอร์ไพรส์แบบไหนจากร้านค้าบอร์ดเกมหรือตอนสั่งซื้อเกมออนไลน์บ้างไหม?",
+        "ในฐานะลูกค้า การได้ของแถมเล็กๆ น้อยๆ มีผลต่อความภักดีต่อแบรนด์ (Brand Loyalty) ขนาดไหน?"
+      ],
+      "tags": [
+        "Stonemaier Games",
+        "Publisher",
+        "Customer Service"
+      ],
+      "source_id": "stonemaier",
+      "source_name": "Stonemaier Games Blog",
+      "url": "https://stonemaiergames.com/unexpected-generosity-and-its-limits/",
+      "published_at": "2026-12-10T17:10:42+00:00",
+      "fetched_at": "2026-12-19T05:43:27.060332+00:00"
+    },
+    {
+      "id": "0ff583edfd82",
+      "title_th": "Sky 5: การ์ดเกมวัดดวงตัวใหม่จาก Druid City Games ท้าทายสาย Push-your-luck",
+      "original_title": "Sky 5 Game Review",
+      "category": "New Release & Hype",
+      "score": 7,
+      "score_reason": "เกาะกระแสเกมแนววัดดวงที่กำลังบูม เหมาะสำหรับแนะนำเกมแนวเล่นง่ายกับครอบครัว",
+      "summary_bullets": [
+        "เกมการ์ดแนว Push-your-luck จาก Druid City Games ที่ต่อยอดกระแสความฮิตของเกมแนววัดดวง",
+        "ผู้เล่นต้องสะสมการ์ดตัวเลข 5 สี และตัดสินใจว่าจะจั่วต่อหรือทอยลูกเต๋าเพื่อเก็บแต้ม",
+        "จุดเด่นคือเล่นง่าย จบไว เหมาะสำหรับพกพาไปเล่นกับครอบครัวหรือแก๊งเพื่อนที่ไม่ใช่เกมเมอร์"
+      ],
+      "talking_points": [
+        "เกมแนว Push-your-luck (วัดดวง) ตัวโปรดในดวงใจของทุกคนคือเกมอะไร?",
+        "คิดว่าเกมแนวนี้ดึงดูดคนทั่วไปที่ไม่ใช่บอร์ดเกมเมอร์ให้เข้ามาในวงการได้ดีแค่ไหน?"
+      ],
+      "tags": [
+        "Card Game",
+        "Push-Your-Luck",
+        "Family Game"
+      ],
+      "source_id": "meeple-mountain",
+      "source_name": "Meeple Mountain",
+      "url": "https://www.meeplemountain.com/reviews/sky-5/",
+      "published_at": "2026-12-10T14:00:41+00:00",
+      "fetched_at": "2026-12-19T05:43:33.934457+00:00"
+    },
+    {
       "id": "0e5c596fff92",
       "title_th": "Hachette เดินเกมรุกซื้อหุ้นใหญ่ Game Park ลุยตลาดบอร์ดเกมออนไลน์ตามรอย Asmodee",
       "original_title": "Hachette follows Asmodee into online board gaming with deal for majority stake in Game Park",
@@ -884,6 +1398,33 @@
       "fetched_at": "2026-12-18T13:58:51.537421+00:00"
     },
     {
+      "id": "e8270919273d",
+      "title_th": "Points for Everything: บอร์ดเกมปาร์ตี้ไร้กฎเกณฑ์สุดกาวจากค่าย Taco Cat",
+      "original_title": "Points for Everything Game Review",
+      "category": "New Release & Hype",
+      "score": 7,
+      "score_reason": "เป็นเกมปาร์ตี้ไอเดียแปลกที่ไม่มีคู่มือแต่เล่นกับกลุ่มเพื่อนแล้วสนุก เหมาะหยิบมาเล่าให้ฟังเพลินๆ",
+      "summary_bullets": [
+        "ผลงานใหม่ปี 2026 จาก Taco Cat Games ที่เน้นทำบอร์ดเกมแทนการ์ดเกม",
+        "ตัวเกมแทบไม่มีกฎเกณฑ์และไม่มีคู่มือ แค่เปิดการ์ด ทำตามคำสั่ง และเก็บแต้มสะสมถึง 100",
+        "มีอุปกรณ์เรียบง่ายแต่เน้นความฮาและกิจกรรมมินิเกมรวดเร็ว เหมาะกับสายปาร์ตี้ครอบครัว"
+      ],
+      "talking_points": [
+        "คุณชอบบอร์ดเกมปาร์ตี้แบบไม่มีกฎเกณฑ์ อ่านการ์ดแล้วทำตามเลยแบบนี้ไหม หรือชอบเกมที่มีกติกาลึกซึ้งกว่า?",
+        "คิดว่าบอร์ดเกมแนวไร้กฎ (No-rules party game) จะอยู่รอดในระยะยาวหรือเป็นแค่กระแสแป๊บเดียว?"
+      ],
+      "tags": [
+        "Party Game",
+        "Taco Cat Games",
+        "Card Game"
+      ],
+      "source_id": "meeple-mountain",
+      "source_name": "Meeple Mountain",
+      "url": "https://www.meeplemountain.com/reviews/points-for-everything/",
+      "published_at": "2026-12-09T14:00:28+00:00",
+      "fetched_at": "2026-12-19T05:43:41.557010+00:00"
+    },
+    {
       "id": "5c8acd175977",
       "title_th": "PAX Unplugged ทุบสถิติผู้เข้าร่วมงานสูงสุดเป็นประวัติการณ์ เตรียมขยายจัดเพิ่มที่ฮิวสตัน",
       "original_title": "PAX Unplugged hits record attendance, exhibitor numbers ahead of Houston expansion",
@@ -940,6 +1481,33 @@
       "fetched_at": "2026-12-18T08:30:39.930067+00:00"
     },
     {
+      "id": "f59346adee18",
+      "title_th": "Secrets of the Cyberspace: บอร์ดเกมแนว Solo ผจญภัยเจาะลึกโลกอินเทอร์เน็ตสุดแหวกแนว",
+      "original_title": "Secrets of the Cyberspace Roleplaying Game Review",
+      "category": "New Release & Hype",
+      "score": 7,
+      "score_reason": "เกมน่าสนใจสำหรับสาย Solo ที่มีธีมเกี่ยวกับอินเทอร์เน็ตและ Pop culture ยุคดิจิทัล",
+      "summary_bullets": [
+        "เกมแนว Solo (รองรับ 2 คน) ที่ให้ผู้เล่นสวมบทบาทสำรวจใจกลางอินเทอร์เน็ต",
+        "มีคลาสตัวละครสุดร่วมสมัย เช่น Influencer, Keyboard Warrior, Hacker และ Internet Addict",
+        "ใช้ระบบลูกเต๋าและไพ่มาตรฐาน โดยแต่ละดอกไพ่แทนอุปสรรค ไวรัส และบอสที่อ้างอิงจากวัฒนธรรมเน็ต"
+      ],
+      "talking_points": [
+        "ถ้าให้เลือกเล่นคลาสตัวละครระหว่าง Influencer กับ Keyboard Warrior ในเกมแนวแฮกเกอร์ คุณจะเลือกอะไร?",
+        "เกมบอร์ดเกมแนว Solo ที่มีระบบธีมเข้ากับโลกยุคปัจจุบันแบบนี้ ดึงดูดใจคุณแค่ไหน?"
+      ],
+      "tags": [
+        "Solo Game",
+        "RPG",
+        "Card Game"
+      ],
+      "source_id": "tabletop-gaming",
+      "source_name": "Tabletop Gaming",
+      "url": "https://www.tabletopgaming.co.uk/reviews/secrets-of-the-cyberspace-roleplaying-game-review/",
+      "published_at": "2026-12-08T06:35:00+00:00",
+      "fetched_at": "2026-12-19T05:43:41.557010+00:00"
+    },
+    {
       "id": "01a33b80b7d9",
       "title_th": "เปิดผลสำรวจ Stonemaier 2026: คนอยากสนับสนุนร้านค้าท้องถิ่น แต่ติดนิสัยช้อปออนไลน์",
       "original_title": "5 Insights from Our 2026 Demographic Survey",
@@ -994,6 +1562,33 @@
       "fetched_at": "2026-12-18T13:57:18.608183+00:00"
     },
     {
+      "id": "53d82e999f87",
+      "title_th": "Loners: เกมการ์ดสไตล์ Scout ตัวใหม่ ที่เพิ่มลูกเล่นการจั่วการ์ดแบบคาดไม่ถึง",
+      "original_title": "Loners Board Game Review",
+      "category": "New Release & Hype",
+      "score": 8,
+      "score_reason": "น่าสนใจมากสำหรับแฟนๆ เกม Scout และการ์ดแนว Card-shedding ที่กำลังได้รับความนิยมสูง",
+      "summary_bullets": [
+        "เกมแนว Card-shedding ที่ผู้เล่นห้ามจัดเรียงการ์ดในมือใหม่ คล้ายกับบอร์ดเกมดังอย่าง Scout",
+        "จุดต่างคือการเพิ่มวงลออการ์ด 'Loners' ที่ผู้เล่นต้องเลือกหยิบมาแทรกในมือเมื่อเดินเกมไม่ได้",
+        "งานภาพ อารมณ์ขัน และธีมแก๊งวายร้ายทำออกมาได้กวนและกลมกลืนกับระบบเกมมาก"
+      ],
+      "talking_points": [
+        "ระหว่าง Scout กับระบบใหม่ของ Loners ที่ให้หยิบการ์ดรอบวงมาแทรกในมือ คิดว่าอันไหนท้าทายกว่ากัน?",
+        "กระแสบอร์ดเกมแนว Card-shedding หลังยุคโควิดยังน่าสนใจสำหรับคุณอยู่ไหม?"
+      ],
+      "tags": [
+        "Card-shedding",
+        "Scout",
+        "Tabletop"
+      ],
+      "source_id": "tabletop-gaming",
+      "source_name": "Tabletop Gaming",
+      "url": "https://www.tabletopgaming.co.uk/reviews/loners-board-game-review/",
+      "published_at": "2026-12-07T06:27:00+00:00",
+      "fetched_at": "2026-12-19T05:43:41.557010+00:00"
+    },
+    {
       "id": "77d27ab332c7",
       "title_th": "Designer Diary: เจาะลึกเบื้องหลัง Agent Black เกมปาร์ตี้บลัฟฟิ่งที่ตั้งใจทำโดยไม่ต้องง้อแผ่นจดโพย",
       "original_title": "Designer Diary: Agent Black",
@@ -1019,6 +1614,60 @@
       "url": "https://boardgamegeek.com/blog/1/blogpost/191156/designer-diary-agent-black",
       "published_at": "2026-12-06T18:00:02+00:00",
       "fetched_at": "2026-12-18T13:57:18.608183+00:00"
+    },
+    {
+      "id": "874bcd38a809",
+      "title_th": "Machu Pichu: เกมปาร์ตี้สุดอลหม่านที่ผสานสายตาและเสียงร้องเรียกพินาตา",
+      "original_title": "Machu Pichu Board Game Review",
+      "category": "New Release & Hype",
+      "score": 7,
+      "score_reason": "เป็นเกมปาร์ตี้เน้นปฏิกิริยา (Real-time) ที่น่าเอามาป้ายยาในกลุ่มเพื่อนเพราะความวุ่นวาย",
+      "summary_bullets": [
+        "เกมการ์ดความเร็วสูงที่ผู้เล่นต้องจับคู่เครื่องประดับของเจ้าลามะพร้อมกับประกาศพยางค์",
+        "มีลูกเล่นการบังคับตะโกนคำว่า 'MA-CHU-PI' เพื่อกระตุ้นให้ทุกคนต้องรีบตบการ์ดพินาตาตรงกลาง",
+        "รองรับผู้เล่นสูงสุดถึง 10 คน เหมาะกับวงปาร์ตี้ที่ชอบความวุ่นวายและเสียงหัวเราะ"
+      ],
+      "talking_points": [
+        "เกมแนวตะโกนและตบโต๊ะแบบนี้ (Speed & Observation) เป็นแนวโปรดของคุณเวลาตั้งวงปาร์ตี้หรือเปล่า?",
+        "คิดว่าการผสมผสานระหว่าง 'ภาพที่เห็น' กับ 'เสียงที่พูด' จะทำให้สมองตีกันจนเล่นยากแค่ไหน?"
+      ],
+      "tags": [
+        "Party Game",
+        "Card Game",
+        "Real-time"
+      ],
+      "source_id": "tabletop-gaming",
+      "source_name": "Tabletop Gaming",
+      "url": "https://www.tabletopgaming.co.uk/reviews/machu-pichu-board-game-review/",
+      "published_at": "2026-12-06T08:47:00+00:00",
+      "fetched_at": "2026-12-19T05:43:41.557010+00:00"
+    },
+    {
+      "id": "7f7e71b8f06c",
+      "title_th": "Kobayakawa: รีวิวเกมบลัฟฟิ่งสุดมินิมอลจาก Oink Games ที่วัดใจกันตาต่อตา",
+      "original_title": "Kobayakawa Board Game Review",
+      "category": "New Release & Hype",
+      "score": 8,
+      "score_reason": "เกมน้ำดีจาก Oink Games ที่ขึ้นชื่อเรื่องความเรียบง่ายแต่พกพาความตึงเครียดและบลัฟกันสนุก",
+      "summary_bullets": [
+        "เกมการ์ดบลัฟฟิ่งขนาดพกพาจาก Oink Games ที่ใช้กฎน้อยมากแต่สอนง่ายและจบไว",
+        "จุดเด่นอยู่ที่การ์ด 'Kobayakawa' ตรงกลางที่จะพลิกผลลัพธ์ให้คนแต้มต่ำสุดกลายเป็นผู้ชนะได้",
+        "เน้นการอ่านทางผู้เล่นและการตัดสินใจเดิมพันที่บีบหัวใจในเวลาสั้นๆ"
+      ],
+      "talking_points": [
+        "คุณชอบเกมแนวบลัฟฟิ่งสไตล์มินิมอลแบบ Oink Games หรือชอบเกมแนวบลัฟที่มีดีเทลเยอะๆ มากกว่ากัน?",
+        "เคยมีประสบการณ์ถือไพ่กากๆ ในมือแต่พลิกชนะเพราะการ์ดส่วนกลางแบบนี้ไหม มาแชร์กัน!"
+      ],
+      "tags": [
+        "Oink Games",
+        "Bluffing",
+        "Card Game"
+      ],
+      "source_id": "tabletop-gaming",
+      "source_name": "Tabletop Gaming",
+      "url": "https://www.tabletopgaming.co.uk/reviews/kobayakawa-board-game-review/",
+      "published_at": "2026-12-05T06:41:00+00:00",
+      "fetched_at": "2026-12-19T05:43:41.557010+00:00"
     },
     {
       "id": "df5e116bad95",
@@ -1131,6 +1780,34 @@
       "fetched_at": "2026-12-18T08:25:00+00:00"
     },
     {
+      "id": "13ff91596e86",
+      "title_th": "ไกด์แนะนำบอร์ดเกมของขวัญวันหยุด: รวมฮิตเกมปาร์ตี้และบอร์ดเกมยอดเยี่ยมส่งท้ายปี",
+      "original_title": "Christmas Gift Guide: Bringing People Together",
+      "category": "New Release & Hype",
+      "score": 6,
+      "score_reason": "เป็นบทความแนะนำซื้อของขวัญช่วงเทศกาลทั่วไป เหมาะกับช่วงคริสต์มาสแต่ไม่มีดราม่าหรือประเด็นลึกซึ้ง",
+      "summary_bullets": [
+        "แนะนำบอร์ดเกมและเกมลูกเต๋าหลากหลายแนวสำหรับเป็นของขวัญวันคริสต์มาส",
+        "มีเกมน่าสนใจอย่าง AEW Dice Knock Out เกมลูกเต๋าลิขสิทธิ์แท้จากมวยปล้ำชื่อดัง",
+        "Carcassonne Labyrinth การผสมผสานกลไกเขาวงกตเข้ากับเกมต่อเมืองสุดคลาสสิก",
+        "Rebirth ผลงานเกมวางแผนต่อกระเบื้องระดับรางวัลจากดีไซน์เนอร์ระดับตำนาน Reiner Knizia"
+      ],
+      "talking_points": [
+        "ถ้าให้เลือกบอร์ดเกมสักกล่องเป็นของขวัญวันคริสต์มาสปีนี้ คุณอยากได้เกมอะไร?",
+        "เกมแนวไหนที่คุณคิดว่าเหมาะที่สุดสำหรับการเอามาเล่นรวมญาติในช่วงปีใหม่"
+      ],
+      "tags": [
+        "Gift Guide",
+        "Carcassonne",
+        "Reiner Knizia"
+      ],
+      "source_id": "tabletop-gaming",
+      "source_name": "Tabletop Gaming",
+      "url": "https://www.tabletopgaming.co.uk/features/christmas-gift-guide-bringing-people-together/",
+      "published_at": "2026-12-03T10:10:00+00:00",
+      "fetched_at": "2026-12-19T05:43:49.685271+00:00"
+    },
+    {
       "id": "b39f286f6a7e",
       "title_th": "รีวิว Neon Hope: เกมแคมเปญแนวคอร์ปอเรชั่นที่ให้ฟีลซีรีส์สืบสวนยุค 2000s สุดชิล",
       "original_title": "Neon-Blue Sky",
@@ -1186,6 +1863,35 @@
       "fetched_at": "2026-12-18T08:46:37.053579+00:00"
     },
     {
+      "id": "d1e9a1b38063",
+      "title_th": "ดราม่าวงการสื่อ! Matt จาก SU&SD ออกโรงแจงปม Tom อำลาทีม หลังกระแสสังคมกดดันหนัก",
+      "original_title": "Update Regarding Tom’s Departure",
+      "category": "Drama & Controversy",
+      "score": 10,
+      "score_reason": "ดราม่าร้อนระอุในวงการสื่อบอร์ดเกมระดับโลก ข่าวการแยกทางของครีเอเตอร์ชื่อดังกับประเด็นความโปร่งใสสร้างกระแสวิพากษ์วิจารณ์ได้มหาศาล",
+      "summary_bullets": [
+        "Matt จาก Shut Up & Sit Down ออกมาโพสต์ชี้แจงด่วน หลังถูกแฟนๆ โจมตีเรื่องการปกปิดการลาออกของ Tom",
+        "เดิมทีทีมงานตั้งใจจะทำคลิปร่ำลาอย่างเป็นทางการด้วยบรรยากาศที่ดีในอีกไม่กี่สัปดาห์ข้างหน้า",
+        "สถานการณ์เปลี่ยนกะทันหันเนื่องจากข้อความฝั่ง Tom ที่ถูกปล่อยออกมา ทำให้ทีมงานต้องออกมาเปิดเผยความจริงแบบโปร่งใสยิ่งขึ้น",
+        "ยอมรับว่าสถานการณ์นี้มีความซับซ้อน ละเอียดอ่อน และสร้างความตกใจให้กับแฟนคลับช่องอย่างมาก"
+      ],
+      "talking_points": [
+        "มองอย่างไรกับการที่สื่อบอร์ดเกมระดับท็อปต้องเผชิญหน้ากับดราม่าภายในและแรงกดดันจากผู้ชม?",
+        "คิดว่าการสื่อสารเรื่องการเปลี่ยนแปลงสมาชิกในทีมของช่องรีวิว ควรเปิดเผยทันทีหรือรอจังหวะเวลาที่เหมาะสม?"
+      ],
+      "tags": [
+        "SU&SD",
+        "Drama",
+        "Board Game Media",
+        "Tom Departure"
+      ],
+      "source_id": "susd",
+      "source_name": "Shut Up & Sit Down",
+      "url": "https://www.shutupandsitdown.com/update-regarding-toms-departure/",
+      "published_at": "2026-12-02T11:16:59+00:00",
+      "fetched_at": "2026-12-19T05:43:12.306193+00:00"
+    },
+    {
       "id": "380739e3dda5",
       "title_th": "เจาะลึก Primrose: เกมอินดี้ฟอร์มยักษ์สเกลจักรวาลจากงาน PAX Unplugged",
       "original_title": "Primrose Saves the Cosmos",
@@ -1238,6 +1944,33 @@
       "url": "https://spacebiff.com/2026/11/30/chummy-sculpt-juxtafruit/",
       "published_at": "2026-12-01T00:25:29+00:00",
       "fetched_at": "2026-12-18T08:46:45.217561+00:00"
+    },
+    {
+      "id": "bd1824b4c978",
+      "title_th": "สูตรสำเร็จบอร์ดเกมปี 2026: ทำไมกลไกคุ้นเคยอย่างเดียวถึงไม่พอ ต้องมี 'An Anchor and a Twist'",
+      "original_title": "An Anchor and a Twist: What Makes Your Game Stand Out in 2026?",
+      "category": "Design & Culture",
+      "score": 9,
+      "score_reason": "เป็นบทความวิเคราะห์เทรนด์การออกแบบบอร์ดเกมที่คมคายและตรงจุดมาก เปิดประเด็นให้คนในวงการถกกันได้สนุกสุดๆ",
+      "summary_bullets": [
+        "Stonemaier Games ชี้ว่าบอร์ดเกมยุคนี้ที่มีแต่กลไกเดิมๆ (เช่น Worker Placement ทั่วไป) จะเริ่มขายยาก",
+        "สูตรสำเร็จคือต้องมี 'Anchor' (กลไกหลักที่คุ้นเคย เล่นง่าย) ผสมกับ 'Twist' (ลูกเล่นเฉพาะตัวที่นวัตกรรมโดดเด่น)",
+        "ยกตัวอย่างเกมเช่น Origin Story หรือ Vantage ที่ดึงดูดผู้เล่นด้วยการบิดกลไกเดิมให้แปลกใหม่"
+      ],
+      "talking_points": [
+        "เพื่อนๆ คิดว่าเกมออกใหม่ช่วงนี้ เริ่มซ้ำซากจำเจกับระบบเดิมๆ แล้วหรือยัง?",
+        "ช่วยแชร์เกมที่คุณรู้สึกว่าสอบผ่านทั้ง Anchor และ Twist ในดวงใจหน่อย"
+      ],
+      "tags": [
+        "Stonemaier Games",
+        "Game Design",
+        "Industry Trends"
+      ],
+      "source_id": "stonemaier",
+      "source_name": "Stonemaier Games Blog",
+      "url": "https://stonemaiergames.com/an-anchor-and-a-twist-what-makes-your-game-stand-out-in-2026/",
+      "published_at": "2026-11-30T19:53:37+00:00",
+      "fetched_at": "2026-12-19T05:43:04.689946+00:00"
     },
     {
       "id": "a3951c1b1269",
@@ -1619,6 +2352,60 @@
       "fetched_at": "2026-12-18T08:46:56.872531+00:00"
     },
     {
+      "id": "f46744c80096",
+      "title_th": "มัดรวมไฮไลต์บอร์ดเกมเด็ดจากงาน Board Games Direct 2026",
+      "original_title": "Board Games Direct 2026 – ALL The Shorts",
+      "category": "New Release & Hype",
+      "score": 6,
+      "score_reason": "เป็นลิสต์รายชื่อเกมใหม่และโปรเจกต์ระดมทุนที่น่าสนใจ เหมาะกับการเอาไปอัปเดตเป็นข่าวสั้นให้สายบอร์ดเกมฟังเพลินๆ",
+      "summary_bullets": [
+        "รวบรวมวิดีโอและประกาศเกมใหม่จากงาน Board Games Direct โดย Dani Standring",
+        "มีเกมดังที่น่าจับตามองเพียบ เช่น Mechs vs. Minions: Bandle City Edition, Citadels Duel",
+        "รวมถึงโปรเจกต์บน Crowdfunding และ Gamefound อย่าง Brass: Pittsburgh และเกมอื่นๆ อีกเพียบ"
+      ],
+      "talking_points": [
+        "ในลิสต์เกมใหม่ทั้งหมดของงานนี้ มีเกมไหนที่คุณเล็งไว้หรืออยากเล่นที่สุด?",
+        "คิดว่าเทรนด์การรีเมกหรือทำภาคแยกของเกมดังในช่วงปี 2026 นี้ยังน่าสนใจอยู่ไหม?"
+      ],
+      "tags": [
+        "Board Games Direct",
+        "New Release",
+        "Crowdfunding"
+      ],
+      "source_id": "susd",
+      "source_name": "Shut Up & Sit Down",
+      "url": "https://www.shutupandsitdown.com/board-games-direct-2026-all-the-shorts/",
+      "published_at": "2026-07-26T15:10:55+00:00",
+      "fetched_at": "2026-12-19T05:43:19.737126+00:00"
+    },
+    {
+      "id": "011bfaca8659",
+      "title_th": "อัปเดตกรุบอร์ดเกมใหม่เข้าห้องสมุดของ Shut Up & Sit Down",
+      "original_title": "Board Games Direct 2026 | Library Additions",
+      "category": "Design & Culture",
+      "score": 4,
+      "score_reason": "เป็นข่าวประชาสัมพันธ์รายชื่อเกมที่ส่งเข้าห้องสมุดของสื่อเฉยๆ ขาดประเด็นถกเถียงหรือเนื้อหาเชิงลึก",
+      "summary_bullets": [
+        "SU&SD อัปเดตรายชื่อบอร์ดเกมกล่องใหม่ล่าสุดที่ได้รับมาจากเหล่า Publisher",
+        "เน้นเกมออกใหม่ที่มีความน่าสนใจและพร้อมให้คนทั่วไปทดลองเล่นตามงานคอนเวนชัน",
+        "แสดงให้เห็นถึงความเคลื่อนไหวและการสนับสนุนจากค่ายเกมต่างๆ ที่ส่งเกมให้สื่อรีวิว"
+      ],
+      "talking_points": [
+        "ถ้าคุณมีห้องสมุดบอร์ดเกมส่วนตัว เกมแรกที่คุณจะหยิบมาใส่คืออะไร?",
+        "เวลาเลือกเล่นเกมใหม่ตามงานคอนเวนชัน คุณตัดสินใจจากอะไรเป็นหลัก?"
+      ],
+      "tags": [
+        "SU&SD",
+        "Board Game Library",
+        "Convention"
+      ],
+      "source_id": "susd",
+      "source_name": "Shut Up & Sit Down",
+      "url": "https://www.shutupandsitdown.com/board-games-direct-2026/",
+      "published_at": "2026-07-20T04:46:00+00:00",
+      "fetched_at": "2026-12-19T05:43:19.737126+00:00"
+    },
+    {
       "id": "36dd525f6ede",
       "title_th": "มัดรวมรายชื่อบอร์ดเกมออกใหม่และโปรเจกต์ระดมทุนน่าสนใจจากซีรีส์ Board Games Direct",
       "original_title": "Board Games Direct – ALL The Shorts",
@@ -1645,6 +2432,175 @@
       "url": "https://www.shutupandsitdown.com/board-games-direct-all-the-shorts/",
       "published_at": "2025-08-18T23:39:19+00:00",
       "fetched_at": "2026-12-18T08:30:39.930067+00:00"
+    },
+    {
+      "id": "4f304e2e0e83",
+      "title_th": "Shut Up & Sit Down เผยวิกฤตวงการบอร์ดเกม เมื่อภาษีนำเข้า (Tariffs) กำลังเขย่าบัลลังก์สำนักพิมพ์ใหญ่",
+      "original_title": "SU&SD, Tariffs, and Sponsored Content",
+      "category": "Industry & Business",
+      "score": 9,
+      "score_reason": "เป็นประเด็นใหญ่ระดับโครงสร้างอุตสาหกรรมที่กระทบตั้งแต่ค่ายเกมไปจนถึงสื่อ เปิดพื้นที่ให้ถกเถียงเรื่องเศรษฐกิจและอนาคตของงานอดิเรกได้ดีมาก",
+      "summary_bullets": [
+        "SU&SD ออกมาเปิดใจเรื่องการรับสปอนเซอร์วิดีโอท่ามกลางวิกฤตเศรษฐกิจและรายได้ที่ลดลง",
+        "ผลกระทบจากมาตรการกำแพงภาษี (Tariffs) ในสหรัฐฯ สร้างความปั่นป่วนอย่างหนัก เช่น Greater Than Games ปิดตัว และ Stonemaier Games ถึงขั้นฟ้องร้องประธานาธิบดี",
+        "ต้นทุนการผลิตและการขนส่งที่คาดเดาไม่ได้ ทำให้อนาคตของโปรเจกต์ Kickstarter และสำนักพิมพ์หลายแห่งตกอยู่ในความเสี่ยง",
+        "บอร์ดเกมเริ่มกลายเป็นสินค้าฟุ่มเฟือยที่เข้าถึงยากขึ้น ส่งผลกระทบเป็นลูกโซ่ถึงผู้สนับสนุนสื่อและคอมมูนิตี้"
+      ],
+      "talking_points": [
+        "ถ้าบอร์ดเกมแพงขึ้นอีก 20-30% จากปัญหาภาษี เพื่อนๆ จะปรับพฤติกรรมการซื้อเกมของตัวเองยังไง?",
+        "คิดว่าทางออกของสำนักพิมพ์และแพลตฟอร์มคราวด์ฟันดิงควรเป็นอย่างไรในสถานการณ์เศรษฐกิจแบบนี้?"
+      ],
+      "tags": [
+        "Industry",
+        "Tariffs",
+        "Kickstarter",
+        "Stonemaier Games"
+      ],
+      "source_id": "susd",
+      "source_name": "Shut Up & Sit Down",
+      "url": "https://www.shutupandsitdown.com/susd-tariffs-and-sponsored-content/",
+      "published_at": "2025-04-24T15:19:18+00:00",
+      "fetched_at": "2026-12-19T05:43:12.306193+00:00"
+    },
+    {
+      "id": "64d5c141969d",
+      "title_th": "Shut Up & Sit Down จับมือ Play to Z ปั้นโปรเจกต์บอร์ดเกมคัดสรรระดับพรีเมียม",
+      "original_title": "“Shut Up & Sit Down Presents” Incredible New Games with Play to Z",
+      "category": "Industry & Business",
+      "score": 9,
+      "score_reason": "เป็นการร่วมมือกันครั้งใหญ่ระหว่างสื่อแถวหน้าและสำนักพิมพ์ พร้อมเปิดตัวเกมระดับตำนานรีมาสเตอร์และเกมโคออปใหม่จาก Matt Leacock น่าคุยยาวๆ",
+      "summary_bullets": [
+        "SU&SD เปิดตัวไลน์บอร์ดเกมคัดสรรพิเศษ 'SU&SD Presents' ร่วมกับ Play to Z เพื่อจัดจำหน่ายทั่วโลก",
+        "เกมแรกคือ 'Animal Rescue Team' เกมโคออปช่วยเหลือสัตว์จาก Matt Leacock (ดีไซเนอร์ Pandemic)",
+        "เกมที่สองคือการรีมาสเตอร์เกมสงครามสุดคลาสสิก 'Dogs of War' ฝีมือ Paolo Mori ในกล่องที่เล็กลงและราคาเข้าถึงง่ายขึ้น"
+      ],
+      "talking_points": [
+        "คิดอย่างไรกับการที่สื่อบอร์ดเกมผันตัวมาเป็น Publisher ร่วมคัดสรรและรีมาสเตอร์เกมเอง?",
+        "ระหว่างเกมโคออปช่วยสัตว์ของ Matt Leacock กับ Dogs of War ฉบับรีมาสเตอร์ คุณตื่นเต้นกับเกมไหนมากกว่ากัน?"
+      ],
+      "tags": [
+        "SU&SD",
+        "Matt Leacock",
+        "Industry News",
+        "Crowdfunding"
+      ],
+      "source_id": "susd",
+      "source_name": "Shut Up & Sit Down",
+      "url": "https://www.shutupandsitdown.com/were-partnering-with-play-to-z-to-launch-exciting-new-games/",
+      "published_at": "2024-11-27T00:00:08+00:00",
+      "fetched_at": "2026-12-19T05:43:19.737126+00:00"
+    },
+    {
+      "id": "9c3ef4e52440",
+      "title_th": "Quinns จาก SU&SD ประกาศโปรเจกต์ใหม่ 'Quinns Quest' ลุยเจาะลึกวงการ TTRPG เต็มตัว",
+      "original_title": "Shut Up & Sit Down, Quinns Quest, and The Year Ahead",
+      "category": "Industry & Business",
+      "score": 9,
+      "score_reason": "เป็นการเคลื่อนไหวครั้งใหญ่ของครีเอเตอร์ชื่อดังระดับโลกที่สะเทือนวงการสื่อบอร์ดเกมและ TTRPG น่าเอามาคุยในไลฟ์ยาวๆ",
+      "summary_bullets": [
+        "Tom และ Quinns ออกมาเผยทิศทางและแผนงานของช่อง Shut Up & Sit Down ประจำปี 2024",
+        "Quinns ประกาศเปิดตัวโปรเจกต์เดี่ยวครั้งใหม่ในชื่อ 'Quinns Quest' เพื่อรีวิวและดันวงการ TTRPG (Tabletop RPG)",
+        "มองว่าวงการ TTRPG ตอนนี้อยู่ในจุดเดียวกับบอร์ดเกมเมื่อปี 2011 ที่มีเกมดีๆ ซ่อนอยู่แต่ยังขาดสื่อที่เข้าถึงง่าย",
+        "Quinns จะยังคงกลับมาทำคอนเทนต์บอร์ดเกมและจัดอันดับ Top 100 บน SU&SD เป็นระยะ"
+      ],
+      "talking_points": [
+        "ทุกคนคิดว่าวงการ TTRPG ตอนนี้ซ่อนเพชรเม็ดงามแบบที่บอร์ดเกมเคยเป็นในปี 2011 อยู่รึเปล่า?",
+        "การที่ตัวพ่อวงการรีวิวบอร์ดเกมหันมาจับ TTRPG จะทำให้ตลาดนี้บูมขึ้นเหมือนบอร์ดเกมไหม?"
+      ],
+      "tags": [
+        "Shut Up & Sit Down",
+        "TTRPG",
+        "Quinns"
+      ],
+      "source_id": "susd",
+      "source_name": "Shut Up & Sit Down",
+      "url": "https://www.shutupandsitdown.com/shut-up-sit-down-quinns-quest-and-the-year-ahead/",
+      "published_at": "2024-02-01T14:29:08+00:00",
+      "fetched_at": "2026-12-19T05:43:49.685271+00:00"
+    },
+    {
+      "id": "6e9c55120b56",
+      "title_th": "SU&SD อัปเดตตารางคอนเทนต์เดือนตุลาคม: จัดเต็ม Reiner Knizia Special และเตรียมลุยงาน Essen",
+      "original_title": "This October in Shut Up & Sit Down!",
+      "category": "New Release & Hype",
+      "score": 5,
+      "score_reason": "เป็นโพสต์อัปเดตตารางงานปกติของสำนักข่าว ไม่มีประเด็นให้ถกเถียงมากนัก",
+      "summary_bullets": [
+        "ช่อง Shut Up & Sit Down เผยตารางคอนเทนต์เดือนตุลาคมที่แน่นขนัดไปด้วยวิดีโอรีวิว",
+        "ไฮไลต์สำคัญคือพาร์ทที่สองของซีรีส์พิเศษ Reiner Knizia Special โดย Tom และ Quinns",
+        "พอดแคสต์จะยังคงพักชั่วคราวก่อนจะกลับมาลุยต่อหลังจบงาน Essen Spiel พร้อมปรับฟอร์แมตใหม่",
+        "เตรียมปล่อยวิดีโอการเล่น Undaunted: Normandy และคอนเทนต์พิเศษสำหรับผู้สนับสนุน"
+      ],
+      "talking_points": [
+        "มีใครรอติดตามซีรีส์พิเศษปู่ Reiner Knizia ของช่อง SU&SD เหมือนกันบ้าง?",
+        "คาดหวังอะไรกับบอร์ดเกมใหม่ๆ ที่จะเปิดตัวในช่วงงาน Essen Spiel ปีนี้"
+      ],
+      "tags": [
+        "Shut Up & Sit Down",
+        "Essen Spiel",
+        "Reiner Knizia"
+      ],
+      "source_id": "susd",
+      "source_name": "Shut Up & Sit Down",
+      "url": "https://www.shutupandsitdown.com/this-october-in-shut-up-sit-down/",
+      "published_at": "2023-10-02T18:55:15+00:00",
+      "fetched_at": "2026-12-19T05:43:49.685271+00:00"
+    },
+    {
+      "id": "8609dd76f1ad",
+      "title_th": "Shut Up & Sit Down ประกาศเบรกพอดแคสต์ชั่วคราว เตรียมปรับโฉมใหม่หลังจบงาน Essen",
+      "original_title": "Pod-pause",
+      "category": "Industry & Business",
+      "score": 6,
+      "score_reason": "เป็นข่าวประกาศหยุดพักเพื่อปรับปรุงรายการของสื่อดัง เล็กๆ แต่แฟนๆ น่าจะสนใจความเป็นไป",
+      "summary_bullets": [
+        "ทีมงาน SU&SD ประกาศหยุดพักการทำพอดแคสต์เป็นเวลาสองสามสัปดาห์เนื่องจากปัญหาสุขภาพและตารางงาน",
+        "ช่วงนี้ตรงกับช่วงเตรียมตัวไปงานมหกรรมบอร์ดเกมใหญ่อย่าง Essen Spiel พอดี",
+        "ใช้โอกาสนี้ในการปรับปรุงรูปแบบรายการและยกระดับคุณภาพให้เทียบเท่าคอนเทนต์วิดีโอ",
+        "สัญญาว่าจะกลับมาพร้อมพอดแคสต์ธีมพิเศษเจาะลึกเฉพาะแนวหลังจากจบงาน Essen"
+      ],
+      "talking_points": [
+        "ปกติชอบเสพสื่อบอร์ดเกมรูปแบบพอดแคสต์หรือวิดีโอรีวิวมากกว่ากัน?",
+        "คิดว่าการที่ครีเอเตอร์พักเบรกเพื่อจัดระบบใหม่ส่งผลดีต่อคุณภาพงานแค่ไหน?"
+      ],
+      "tags": [
+        "Shut Up & Sit Down",
+        "Podcast",
+        "Essen Spiel"
+      ],
+      "source_id": "susd",
+      "source_name": "Shut Up & Sit Down",
+      "url": "https://www.shutupandsitdown.com/podpause/",
+      "published_at": "2023-09-15T19:09:13+00:00",
+      "fetched_at": "2026-12-19T05:43:49.685271+00:00"
+    },
+    {
+      "id": "31a035086fcb",
+      "title_th": "SU&SD เผยไลน์업เดือนกันยายน: เตรียมพบกับยูโรเกมตัวตึงและเกมการ์ดไซส์กะทัดรัด",
+      "original_title": "This September in Shut Up & Sit Down!",
+      "category": "New Release & Hype",
+      "score": 5,
+      "score_reason": "เป็นจดหมายข่าวอัปเดตตารางคอนเทนต์รายเดือนธรรมดา เหมาะทำสรุปสั้นๆ ให้คนติดตามข่าว",
+      "summary_bullets": [
+        "เข้าสู่เดือนกันยายนพร้อมอากาศเปลี่ยนในไบรตัน แต่ทีมงาน SU&SD เตรียมเข็นวิดีโอออกมารัวๆ",
+        "มีรีวิวยูโรเกมกล่องเล็กจาก Emily และยูโรเกมกระแสแรงกล่องใหญ่จาก Matt",
+        "เดือนนี้ Quinns จะยังไม่มีวิดีโอเดี่ยวออก แต่เตรียมปล่อยของใหญ่ในเดือนตุลาคมกับซีรีส์ Dr. Knizia",
+        "พอดแคสต์ยังคงทยอยปล่อยตามปกติ พร้อมซุ่มทำโบนัสคอนเทนต์เบื้องหลังเตรียมรับมือเดือนตุลาคมและพฤศจิกายน"
+      ],
+      "talking_points": [
+        "ช่วงฤดูใบไม้ร่วงและก่อนสิ้นปี เป็นช่วงที่บอร์ดเกมกล่องใหญ่ออกเยอะที่สุด คิดว่ากระเป๋าเงินใครจะไหวบ้าง?",
+        "ระหว่างยูโรเกมกล่องเล็กเล่นไว กับยูโรเกมกล่องใหญ่ปวดตับ ชอบแนวไหนมากกว่ากัน?"
+      ],
+      "tags": [
+        "Shut Up & Sit Down",
+        "Eurogame",
+        "Board Game Media"
+      ],
+      "source_id": "susd",
+      "source_name": "Shut Up & Sit Down",
+      "url": "https://www.shutupandsitdown.com/this-september-in-shut-up-sit-down/",
+      "published_at": "2023-09-01T10:22:41+00:00",
+      "fetched_at": "2026-12-19T05:43:49.685271+00:00"
     }
   ]
 }
