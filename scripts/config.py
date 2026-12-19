@@ -22,7 +22,7 @@ DASHBOARD_URL = "https://markgeng177.github.io/BoardGameNews/"
 
 USER_AGENT = (
     "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) "
-    "AppleWebKit/537.36 (KHTML, like Gecko) BoardGameNewsIntel/1.0"
+    "AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
 )
 
 # Skip noisy recurring threads or low-signal posts
