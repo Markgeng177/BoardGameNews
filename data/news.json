@@ -1,7 +1,35 @@
 {
-  "updated_at": "2026-12-20T14:34:16.921489+00:00",
+  "updated_at": "2026-12-20T16:07:28.840191+00:00",
   "total_sources": 16,
   "articles": [
+    {
+      "id": "84f4c9beaf77",
+      "title_th": "เบื้องหลัง Questline: เกมการ์ดแนว RPG ฝีมือวิศวกรพี่น้อง Lavoie",
+      "original_title": "Designer Diary - Questline, or Ramin Djawadi",
+      "category": "New Release & Hype",
+      "score": 6,
+      "score_reason": "เป็นบทความเบื้องหลังการออกแบบที่น่ารักและได้แรงบันดาลใจจากลูกชาย แต่เหมาะกับกลุ่มคนที่สนใจเรื่องราวการดีไซน์เกมมากกว่าประเด็นใหญ่",
+      "summary_bullets": [
+        "Marc-André และ Martin Lavoie สองพี่น้องอาชีพวิศวกร ใช้เวลาว่างกว่า 10 ปีในการออกแบบเกม จนได้ผลงานแรกกับค่าย Thunderworks Games คือ Questline",
+        "ไอเดียเริ่มต้นมาจากลูกชายที่ท้าทายให้ออกแบบเกมการ์ดขนาดเล็กที่มีความ replayable สูงคล้าย Fantasy Realms หรือ Star Realms",
+        "ตัวเกมจำลองการเติบโตของฮีโร่แบบ RPG ผ่านการจั่วและทิ้งการ์ด 7 ใบ เรียงลำดับเรื่องราวและเงื่อนไขการต่อสู้กับมอนสเตอร์"
+      ],
+      "talking_points": [
+        "คุณเคยมีความคิดอยากออกแบบบอร์ดเกมตามคำท้าของลูกหรือคนใกล้ตัวบ้างไหม?",
+        "เกมการ์ดแนว Fantasy Realms หรือมือการ์ด 7 ใบแบบนี้ ยังมีพื้นที่ให้เติบโตอีกแค่ไหนในตลาดปัจจุบัน?"
+      ],
+      "tags": [
+        "Designer Diary",
+        "Questline",
+        "Thunderworks Games",
+        "Card Game"
+      ],
+      "source_id": "bgg-news-blog",
+      "source_name": "BoardGameGeek News",
+      "url": "https://boardgamegeek.com/blog/1/blogpost/194468/designer-diary-questline-or-ramin-djawadi",
+      "published_at": "2026-12-20T15:00:02+00:00",
+      "fetched_at": "2026-12-20T16:07:28.840152+00:00"
+    },
     {
       "id": "00b467cf7440",
       "title_th": "ทางตันของ LCG: เมื่อเกมการ์ดอายุ 10 ปีเข้าถึงยากเกินไปสำหรับผู้เล่นใหม่",
