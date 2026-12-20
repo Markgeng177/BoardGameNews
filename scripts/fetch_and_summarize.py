@@ -345,7 +345,9 @@ def call_gemini_batch(batch: list[dict[str, Any]], api_key: str) -> list[dict[st
         try:
             with urllib.request.urlopen(req, timeout=60) as resp:
                 result = json.loads(resp.read().decode("utf-8"))
-            text = result["candidates"][0]["content"]["parts"][0]["text"]
+            text = result["candidates"][0]["content"]["parts"][0]["text"].strip()
+            if text.startswith("```"):
+                text = re.sub(r"^```(?:json)?\s*|\s*```$", "", text, flags=re.IGNORECASE).strip()
             parsed = json.loads(text)
             if isinstance(parsed, dict) and "items" in parsed:
                 parsed = parsed["items"]
@@ -355,7 +357,7 @@ def call_gemini_batch(batch: list[dict[str, Any]], api_key: str) -> list[dict[st
         except (urllib.error.HTTPError, urllib.error.URLError, KeyError, ValueError, json.JSONDecodeError) as exc:
             print(f"  [WARN] Gemini batch attempt {attempt}/3 failed: {exc}", file=sys.stderr)
             if attempt < 3:
-                time.sleep(3 * attempt)
+                time.sleep(5 * attempt)
     return []
 
 
@@ -569,7 +571,11 @@ def main() -> int:
             time.sleep(2)
 
     if not summarized:
-        print("No articles were summarized. Keeping existing data unchanged.", file=sys.stderr)
+        print(
+            "No articles were summarized (likely temporary Gemini outage). "
+            "Keeping existing data unchanged so next run retries automatically.",
+            file=sys.stderr,
+        )
         return 0
 
     now_iso = datetime.now(timezone.utc).isoformat()
