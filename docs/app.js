@@ -19,6 +19,9 @@
 
   let allArticles = [];
   let allUpcoming = [];
+  let newsUpdatedAt = null;
+  let upcomingUpdatedAt = null;
+  let currentMode = "news";
   let activeCategory = "ALL";
   let activeChannel = "ALL";
   let userState = loadJsonStorage(STORAGE_KEY);
@@ -121,6 +124,40 @@
     } catch {
       return iso;
     }
+  }
+
+  function formatThaiFullDateTime(iso) {
+    if (!iso) return "-";
+    try {
+      const dt = new Date(iso);
+      const datePart = new Intl.DateTimeFormat("th-TH", {
+        timeZone: "Asia/Bangkok",
+        day: "numeric",
+        month: "short",
+        year: "numeric",
+      }).format(dt);
+      const timePart = new Intl.DateTimeFormat("th-TH", {
+        timeZone: "Asia/Bangkok",
+        hour: "2-digit",
+        minute: "2-digit",
+        hour12: false,
+      }).format(dt);
+      return `${datePart} เวลา ${timePart} น.`;
+    } catch {
+      return iso;
+    }
+  }
+
+  function updateLastUpdatedBadge() {
+    if (currentMode === "upcoming") {
+      el.lastUpdated.textContent = upcomingUpdatedAt
+        ? `อัปเดตเกมล่าสุด: ${formatThaiFullDateTime(upcomingUpdatedAt)}`
+        : "ยังไม่มีข้อมูลอัปเดตเกมออกใหม่";
+      return;
+    }
+    el.lastUpdated.textContent = newsUpdatedAt
+      ? `อัปเดตข่าวล่าสุด: ${formatThaiFullDateTime(newsUpdatedAt)}`
+      : "ยังไม่มีข้อมูลอัปเดตข่าว";
   }
 
   function buildAgyPrompt(article) {
@@ -427,11 +464,13 @@
   }
 
   function setMode(mode) {
+    currentMode = mode;
     const isNews = mode === "news";
     el.newsView.hidden = !isNews;
     el.upcomingView.hidden = isNews;
     el.modeNewsBtn.classList.toggle("active", isNews);
     el.modeUpcomingBtn.classList.toggle("active", !isNews);
+    updateLastUpdatedBadge();
   }
 
   function bindEvents() {
@@ -550,10 +589,9 @@
       if (!resp.ok) throw new Error("HTTP " + resp.status);
       const data = await resp.json();
       allArticles = Array.isArray(data.articles) ? data.articles : [];
+      newsUpdatedAt = data.updated_at || null;
       el.modeNewsCount.textContent = allArticles.length;
-      el.lastUpdated.textContent = data.updated_at
-        ? `อัปเดตล่าสุด: ${formatThaiDate(data.updated_at)} น.`
-        : "ยังไม่มีข้อมูลอัปเดต";
+      updateLastUpdatedBadge();
       populateSources();
       updateStats();
       render();
@@ -572,6 +610,8 @@
       if (upResp.ok) {
         const upData = await upResp.json();
         allUpcoming = Array.isArray(upData.items) ? upData.items : [];
+        upcomingUpdatedAt = upData.updated_at || null;
+        if (currentMode === "upcoming") updateLastUpdatedBadge();
         populateUpcomingSources();
         updateUpcomingStats();
         renderUpcoming();
