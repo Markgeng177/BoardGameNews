@@ -570,7 +570,7 @@ def main() -> int:
 
     if not summarized:
         print("No articles were summarized. Keeping existing data unchanged.", file=sys.stderr)
-        return 1
+        return 0
 
     now_iso = datetime.now(timezone.utc).isoformat()
     for art in summarized:
