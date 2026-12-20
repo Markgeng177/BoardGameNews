@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T19:20:16.169841+00:00",
+  "updated_at": "2026-12-20T05:37:08.555772+00:00",
   "total_sources": 16,
   "articles": [
     {
@@ -2164,6 +2164,33 @@
       "fetched_at": "2026-12-18T08:47:10.228291+00:00"
     },
     {
+      "id": "b08a16214f94",
+      "title_th": "รวมลิสต์เกมโปรดประจำปี 2026 แบบไม่จัดอันดับจาก Punchboard",
+      "original_title": "Top 10 Games of 2026",
+      "category": "New Release & Hype",
+      "score": 6,
+      "score_reason": "เป็นบทความแชร์ความชอบส่วนตัวทั่วไป เหมาะทำคอนเทนต์อ่านเพลินๆ แต่ยังไม่มีประเด็นถกเถียงใหญ่",
+      "summary_bullets": [
+        "เป็นการรวบรวมเกมยอดเยี่ยมแห่งปี 2026 แบบไม่มีการจัดลำดับตัวเลข 1-10",
+        "ผู้เขียนระบุว่าบางเกมอาจจะไม่ได้ออกตรงปี 2026เป๊ะๆ แต่เน้นความชอบส่วนตัวล้วนๆ",
+        "นำเสนอเป็นไอเดียชวนตามเก็บเกมเด่นประจำปีสำหรับสายบอร์ดเกม"
+      ],
+      "talking_points": [
+        "เกมไหนในปี 2026 ที่เพื่อนๆ ยกให้เป็น Game of the Year ในดวงใจ?",
+        "ชอบการจัดอันดับเกมประจำปี หรือชอบแบบลิสต์รวมเกมโปรดที่ไม่เรียงลำดับมากกว่ากัน?"
+      ],
+      "tags": [
+        "Top Games",
+        "2026",
+        "Board Game"
+      ],
+      "source_id": "punchboard",
+      "source_name": "Punchboard",
+      "url": "https://punchboard.co.uk/top-10-games-of-2026/",
+      "published_at": "2026-12-11T17:46:36+00:00",
+      "fetched_at": "2026-12-20T05:37:01.413442+00:00"
+    },
+    {
       "id": "0475bd5b1666",
       "title_th": "Designer Diary: Melodies — เบื้องหลังแรงบันดาลใจจากความฝันนักดนตรีสู่การออกแบบบอร์ดเกม",
       "original_title": "Designer Diary: Melodies",
@@ -3176,6 +3203,34 @@
       "fetched_at": "2026-12-19T05:43:04.689946+00:00"
     },
     {
+      "id": "88e6e29d73c0",
+      "title_th": "เจาะลึกปาร์ตี้เกมและการเมืองวงแตก ผ่านบทความวิเคราะห์ Coalition: Councils of the Republic",
+      "original_title": "Two Councils and a Constitution – Contemplations on Coalition: Councils of the Republic",
+      "category": "Design & Culture",
+      "score": 7,
+      "score_reason": "บทความเชิงคิดวิเคราะห์เกี่ยวกับแนวคิดปาร์ตี้เกมและการสื่อสารทางสังคม ชวนให้นักเล่นเกมสายซัดกันด้วยคำพูดเข้ามาแลกเปลี่ยน",
+      "summary_bullets": [
+        "พูดถึงวิวัฒนาการของปาร์ตี้เกมและ Social Deduction ตั้งแต่ยุคดั้งเดิมจนถึงปัจจุบัน",
+        "ยกตัวอย่างเกมปาร์ตี้ระดับตำนานอย่าง Werewolf และ Two Rooms and a Boom",
+        "เชื่อมโยงสู่ประเด็นการสร้างคอมมูนิตี้และการบลัฟกันผ่านบอร์ดเกม"
+      ],
+      "talking_points": [
+        "ปาร์ตี้เกมหรือเกมบลัฟเกมไหนที่เล่นทีไรวงแตกหรือมิตรภาพสั่นคลอนทุกที?",
+        "คุณคิดว่าเกมแนว Social Deduction แบบดั้งเดิมกับเกมยุคใหม่ต่างกันอย่างไร?"
+      ],
+      "tags": [
+        "Social Deduction",
+        "Party Games",
+        "Analysis",
+        "Tabletop Culture"
+      ],
+      "source_id": "player-elimination",
+      "source_name": "Player Elimination",
+      "url": "https://playerelimination.com/2026/11/30/two-councils-and-a-constitution-contemplations-on-coalition-councils-of-the-republic/",
+      "published_at": "2026-11-30T14:00:00+00:00",
+      "fetched_at": "2026-12-20T05:37:08.555725+00:00"
+    },
+    {
       "id": "42405ff9be83",
       "title_th": "สรุปไฮไลท์งาน Dragonmeet 2026 ลอนดอน ขนทัพบอร์ดเกมและ RPG แน่นเอี๊ยด",
       "original_title": "Dragonmeet 2026 Highlights: View from the Show Floor",
@@ -3502,6 +3557,60 @@
       "fetched_at": "2026-12-19T06:09:54.012143+00:00"
     },
     {
+      "id": "d3fa15a3932e",
+      "title_th": "รีวิวเกมปาร์ตี้สุดแปลก Nonsense on a String เมื่อเชือกกับลูกบอลกลายเป็นมีเดียใบ้คำ",
+      "original_title": "Nonsense on a String – A Size Wise Review",
+      "category": "New Release & Hype",
+      "score": 5,
+      "score_reason": "เป็นรีวิวเกมปาร์ตี้เฉพาะกลุ่ม ยอดวิวน่าจะกลางๆ เหมาะกับคนชอบเกมแนวแปลกใหม่",
+      "summary_bullets": [
+        "เป็นเกมแนวปาร์ตี้ที่ผู้เล่นต้องหยิบการ์ดแล้วตะโกนสิ่งของออกมา",
+        "กลไกเด่นคือการใช้เชือกที่มีลูกบอลร้อยอยู่ Slide ไปตามเส้นเชือกเพื่อใบ้คำ",
+        "สร้างความสงสัยและเสียงหัวเราะได้ตั้งแต่แรกเห็นคอนเซปต์เกม"
+      ],
+      "talking_points": [
+        "ใครเคยลองเกมปาร์ตี้แนวแปลกๆ ที่ใช้อุปกรณ์พิสดารแบบนี้บ้าง มาแชร์กัน",
+        "คิดว่าเกมปาร์ตี้ที่เน้นแกล้งกันหรือใช้ท่าทางแปลกๆ เวิร์กกว่าเกมบลัฟฟ์ทั่วไปไหม?"
+      ],
+      "tags": [
+        "Party Game",
+        "Review",
+        "Nonsense on a String"
+      ],
+      "source_id": "player-elimination",
+      "source_name": "Player Elimination",
+      "url": "https://playerelimination.com/2026/11/23/nonsense-on-a-string-a-size-wise-review/",
+      "published_at": "2026-11-23T14:00:00+00:00",
+      "fetched_at": "2026-12-20T05:37:01.413442+00:00"
+    },
+    {
+      "id": "410b57f5a593",
+      "title_th": "สรุปบรรยากาศงาน GridCon 7 งานบอร์ดเกมในอังกฤษที่ผู้ร่วมงานยกให้ดีที่สุดเท่าที่เคยมีมา",
+      "original_title": "GridCon 7 (2026) Convention Report",
+      "category": "Design & Culture",
+      "score": 5,
+      "score_reason": "เป็นรายงานบรรยากาศงานคอนเวนชันต่างประเทศ ข้อมูลน่าสนใจสำหรับคนชอบเสพวัฒนธรรมบอร์ดเกมแต่ไม่ค่อยมีผลกับตลาดไทย",
+      "summary_bullets": [
+        "รีวิวบรรยากาศงาน GridCon 7 งานบอร์ดเกมแนว Open Play ทางตอนใต้ของ UK",
+        "ผู้เขียนเข้าร่วมงานเป็นครั้งที่ 6 และยกให้ปีนี้เป็นครั้งที่ดีที่สุด",
+        "สะท้อนบรรยากาศหลังงานจบ (Post-convention blues) และความประทับใจในคอมมูนิตี้"
+      ],
+      "talking_points": [
+        "ใครเคยมีอาการ Post-convention blues หลังกลับจากงานบอร์ดเกมใหญ่ๆ บ้าง?",
+        "อยากเห็นงานคอนเวนชันบอร์ดเกมในไทยจัดแบบเน้นมานั่งเล่นยาวๆ (Open Play) แบบนี้บ้างไหม?"
+      ],
+      "tags": [
+        "GridCon",
+        "Convention",
+        "Board Game Community"
+      ],
+      "source_id": "punchboard",
+      "source_name": "Punchboard",
+      "url": "https://punchboard.co.uk/gridcon-7-2026-convention-report/",
+      "published_at": "2026-11-23T12:58:03+00:00",
+      "fetched_at": "2026-12-20T05:37:01.413442+00:00"
+    },
+    {
       "id": "af9b5bba2e61",
       "title_th": "TIGER เกมอินดี้สุดอาร์ต: พาผู้เล่นหลงป่ามืดและลุ้นระทึกกับการเอาชีวิตรอด",
       "original_title": "Thy Fearful Symmetry",
@@ -3718,6 +3827,33 @@
       "fetched_at": "2026-12-19T19:19:43.109561+00:00"
     },
     {
+      "id": "e132c76a6860",
+      "title_th": "รีวิว Fossilium เกมไดโนเสาร์และฟอสซิลที่สายต่อบล็อกและสะสมเซ็ตต้องจับตา",
+      "original_title": "Fossilium Review – Are you digging it?",
+      "category": "New Release & Hype",
+      "score": 6,
+      "score_reason": "เป็นรีวิวเกมใหม่จากค่ายดังอย่าง Sinister Fish Games น่าสนใจสำหรับสาย Eurogame เบาๆ",
+      "summary_bullets": [
+        "เป็นเกมแนว Set Collection ผสมผสาน Tile Placement ธีมฟอสซิลและไดโนเสาร์",
+        "ได้ทดลองเล่นเวอร์ชัน Prototype จากสำนักพิมพ์ Sinister Fish Games",
+        "ดึงดูดใจผู้เล่นที่ชื่นชอบเรื่องราวไดโนเสาร์ตั้งแต่เด็ก"
+      ],
+      "talking_points": [
+        "ธีมไดโนเสาร์หรือฟอสซิลในบอร์ดเกม มีเกมไหนที่เป็นที่สุดในใจคุณ?",
+        "ชอบกลไก Tile Placement ผสม Set Collection แบบนี้กันไหม?"
+      ],
+      "tags": [
+        "Fossilium",
+        "Sinister Fish",
+        "Tile Placement"
+      ],
+      "source_id": "punchboard",
+      "source_name": "Punchboard",
+      "url": "https://punchboard.co.uk/fossilium-board-game-review/",
+      "published_at": "2026-11-11T17:38:35+00:00",
+      "fetched_at": "2026-12-20T05:37:01.413442+00:00"
+    },
+    {
       "id": "5d31bbe68f42",
       "title_th": "Magical Athlete: Second Wind การกลับมาของเกมวิ่งแข่งสุดคลาสสิกที่ยอดเยี่ยมกว่าเดิม",
       "original_title": "Going for Speed – A Magical Athlete: Second Wind Review",
@@ -3826,6 +3962,33 @@
       "fetched_at": "2026-12-19T19:20:09.100694+00:00"
     },
     {
+      "id": "efbb3c373b83",
+      "title_th": "รีวิว Decko บอร์ดเกม Deck-builder ที่ถูกขนานนามว่า 'Balatro ฉบับบอร์ดเกม'",
+      "original_title": "Decko Review – Upping the ante with deck-builders",
+      "category": "New Release & Hype",
+      "score": 8,
+      "score_reason": "ประเด็นน่าสนใจมากเพราะเทียบกับเกมวิดีโอยอดฮิตอย่าง Balatro ดึงดูดสาย Deck-builder ได้เพียบ",
+      "summary_bullets": [
+        "เกมการ์ดแนว Deck-builder จาก Gem Games ที่ถูกพูดถึงว่าฟีลคล้ายวิดีโอเกม Balatro",
+        "นำเสนอความรู้สึกบ้าคลั่งแบบเกมไพ่โป๊กเกอร์ผสมคอมโบเด็ค",
+        "มีแนวทางและการออกแบบที่เป็นเอกลักษณ์ของตัวเอง ไม่ได้ลอกเลียนแบบทั้งหมด"
+      ],
+      "talking_points": [
+        "ใครติด Balatro งอมแงมบ้าง? คิดว่าแนวคิดแบบนั้นพอมาทำเป็นบอร์ดเกมจะรอดไหม?",
+        "ชอบเกมแนว Deck-building ที่ทำคอมโบแรงๆ แบบนี้ หรือชอบแนวสมดุลมากกว่ากัน?"
+      ],
+      "tags": [
+        "Decko",
+        "Deck Builder",
+        "Balatro"
+      ],
+      "source_id": "punchboard",
+      "source_name": "Punchboard",
+      "url": "https://punchboard.co.uk/decko-review/",
+      "published_at": "2026-10-27T16:57:07+00:00",
+      "fetched_at": "2026-12-20T05:37:01.413442+00:00"
+    },
+    {
       "id": "682fbef55ed2",
       "title_th": "แกะกล่องลองเล่น Wavelength ฉบับย่อส่วนแบบ Card-based จากสำนักพิมพ์ CMYK",
       "original_title": "This Doesn’t go to 11 – A Wavelength 1-10 Review",
@@ -3851,6 +4014,90 @@
       "url": "https://playerelimination.com/2026/10/27/a-wavelength-1-10-review/",
       "published_at": "2026-10-27T13:00:00+00:00",
       "fetched_at": "2026-12-19T19:19:43.109561+00:00"
+    },
+    {
+      "id": "e455a8056917",
+      "title_th": "พรีวิว Ryugu บอร์ดเกม Worker Placement สไตล์ญี่ปุ่น สีสันสดใสจากค่าย 14Games",
+      "original_title": "Ryugu Preview – Everything’s better down where it’s wetter",
+      "category": "New Release & Hype",
+      "score": 6,
+      "score_reason": "เป็นบทความพรีวิวเกมโปรโตไทป์แนว Euro จากค่ายอินดี้ที่น่าสนใจสำหรับสายเกมนุ่มฟู แต่ยังไม่มีประเด็นถกเถียงกว้างขวาง",
+      "summary_bullets": [
+        "Ryugu The Fleeting Paradise เป็นเกมแนว Worker Placement ผลงานใหม่จาก 14Games",
+        "ตัวเกมเป็นแนว Japanese Euro ที่ขึ้นชื่อเรื่องกลไกสะอาดและมีเอกลักษณ์เฉพาะตัว",
+        "ยังอยู่ในช่วงโปรโตไทป์ งานศิลป์และกฎอาจมีการเปลี่ยนแปลงก่อนวางจำหน่ายจริง"
+      ],
+      "talking_points": [
+        "คุณชอบบอร์ดเกมแนว Euro สไตล์ญี่ปุ่นที่มีความมินิมอลแต่ระบบแน่นๆ ขนาดไหน?",
+        "ค่าย 14Games เคยฝากผลงานอย่าง Snow Planner ไว้ ใครเคยลองแล้วบ้าง?"
+      ],
+      "tags": [
+        "Ryugu",
+        "Worker Placement",
+        "Eurogame",
+        "14Games"
+      ],
+      "source_id": "punchboard",
+      "source_name": "Punchboard",
+      "url": "https://punchboard.co.uk/ryugu-board-game-review/",
+      "published_at": "2026-10-21T16:10:05+00:00",
+      "fetched_at": "2026-12-20T05:37:08.555725+00:00"
+    },
+    {
+      "id": "df469f150659",
+      "title_th": "รีวิว Chicago & Northwestern เกมแนว Cube Rails ขวัญใจคนชอบรถไฟแบบพอดีคำ",
+      "original_title": "Chicago & Northwestern Review – Express trains",
+      "category": "New Release & Hype",
+      "score": 7,
+      "score_reason": "รีวิวเกมแนว Cube Rails ที่ตอบโจทย์คนมองหาความยากระดับกลางระหว่าง Ticket to Ride และ 18xx เหมาะหยิบมาคุยกับสายรถไฟ",
+      "summary_bullets": [
+        "รีวิวเกม Chicago & Northwestern ผลงานจาก John Bohrer บิดาแห่งเกมแนว Cube Rails",
+        "เหมาะสำหรับผู้เล่นที่มองว่า Ticket to Ride เบาเกินไป แต่เกมตระกูล 18xx หนักสมองเกินไป",
+        "ตัวเกมกลับมาพิมพ์ใหม่ในปี 2023 โดยสำนักพิมพ์ Rio Grande Games"
+      ],
+      "talking_points": [
+        "คุณอยู่สายไหนระหว่าง Ticket to Ride (เบาสบาย), Cube Rails (กลางๆ กำลังมันส์) หรือ 18xx (ปวดหัวแต่สะใจ)?",
+        "เกมแนวรถไฟเรื่องโปรดในดวงใจของคุณคือเกมอะไร?"
+      ],
+      "tags": [
+        "Chicago & Northwestern",
+        "Cube Rails",
+        "Train Games",
+        "Review"
+      ],
+      "source_id": "punchboard",
+      "source_name": "Punchboard",
+      "url": "https://punchboard.co.uk/chicago-northwestern-review/",
+      "published_at": "2026-10-19T15:43:54+00:00",
+      "fetched_at": "2026-12-20T05:37:08.555725+00:00"
+    },
+    {
+      "id": "6641cd71fa59",
+      "title_th": "รีวิว Zenith บอร์ดเกม Duel สองผู้เล่นสุดเดือด แนววางแผนหมุนจาน",
+      "original_title": "Zenith Review – A planetary tug-of-war for two",
+      "category": "New Release & Hype",
+      "score": 7,
+      "score_reason": "รีวิวเกมดูเอล 2 คนที่เล่นสนุกและจบไว เหมาะกับคนที่มองหาเกมแนวตบตีกันสองคนแบบพอดิบพอดี",
+      "summary_bullets": [
+        "Zenith เป็นเกมดูเอลสำหรับ 2-4 คนที่เน้นการแข่งขันแบบตัวต่อตัวสุดเข้มข้น",
+        "ใช้เวลาเล่นสั้นเพียง 25-35 นาที เต็มไปด้วยการบริหารจัดการหลายอย่างพร้อมกัน",
+        "ได้รับเสียงชื่นชมว่าเป็นเกมที่เล่นสนุกและอยากให้ลองเล่นเร็วกว่านี้"
+      ],
+      "talking_points": [
+        "ปกติชอบเล่นเกมแนว Duel 2 คนแบบไหน ระหว่างตีกันแรงๆ กับแข่งกันทำแต้มเงียบๆ?",
+        "มีเกม 2 คนเกมไหนที่เล่นแล้วรู้สึกเหมือน 'ปั่นจานหมุน' จนหัวร้อนบ้างไหม?"
+      ],
+      "tags": [
+        "Zenith",
+        "2-Player Games",
+        "Duel",
+        "Hachette"
+      ],
+      "source_id": "punchboard",
+      "source_name": "Punchboard",
+      "url": "https://punchboard.co.uk/zenith-board-game-review/",
+      "published_at": "2026-10-14T16:00:29+00:00",
+      "fetched_at": "2026-12-20T05:37:08.555725+00:00"
     },
     {
       "id": "7ac6f9ee1b14",
@@ -4252,6 +4499,30 @@
       "url": "https://www.youtube.com/watch?v=A5fM0cOxD2k",
       "published_at": "2026-09-11T16:19:41+00:00",
       "fetched_at": "2026-12-19T19:20:16.169798+00:00"
+    },
+    {
+      "id": "32756b939832",
+      "title_th": "ประกาศจาก Shut Up & Sit Down ชวนสมัครรับจดหมายข่าว",
+      "original_title": "Newsletter? What's that?",
+      "category": "Industry & Business",
+      "score": 2,
+      "score_reason": "เป็นแค่ลิงก์โปรโมตรับจดหมายข่าวของ SUSD ไม่มีเนื้อหาหรือประเด็นข่าวสารให้นำไปทำคอนเทนต์ต่อได้",
+      "summary_bullets": [
+        "Shut Up & Sit Down โปรโมตช่องทางการติดตามข่าวสารผ่านจดหมายข่าว (Newsletter)"
+      ],
+      "talking_points": [
+        "คุณชอบเสพรีวิวบอร์ดเกมรูปแบบไหน ระหว่างดูคลิป YouTube หรืออ่านจดหมายข่าว?"
+      ],
+      "tags": [
+        "SUSD",
+        "News",
+        "Creator"
+      ],
+      "source_id": "susd",
+      "source_name": "Shut Up & Sit Down (YouTube)",
+      "url": "https://www.youtube.com/shorts/bP45Zu6Nyio",
+      "published_at": "2026-08-31T19:24:24+00:00",
+      "fetched_at": "2026-12-20T05:37:08.555725+00:00"
     },
     {
       "id": "54310c3eb15d",
