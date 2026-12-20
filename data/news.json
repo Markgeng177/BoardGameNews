@@ -1,7 +1,63 @@
 {
-  "updated_at": "2026-12-20T05:37:08.555772+00:00",
+  "updated_at": "2026-12-20T14:34:16.921489+00:00",
   "total_sources": 16,
   "articles": [
+    {
+      "id": "00b467cf7440",
+      "title_th": "ทางตันของ LCG: เมื่อเกมการ์ดอายุ 10 ปีเข้าถึงยากเกินไปสำหรับผู้เล่นใหม่",
+      "original_title": "Ashes Ascendancy Game Review",
+      "category": "Hot Debate",
+      "score": 8,
+      "score_reason": "เป็นประเด็นปัญหาคลาสสิกของเกมแนว LCG/Living Card Game ที่น่าหยิบมาคุยเรื่องทางออกและการเข้าถึงของผู้เล่นหน้าใหม่ในไลฟ์",
+      "summary_bullets": [
+        "Ashes Reborn (และ Summoner Wars) จาก Plaid Hat Games อยู่รอดมาได้ร่วมทศวรรษด้วยโมเดลออกส่วนเสริมเรื่อยๆ",
+        "ปัญหาใหญ่คือเกมที่มีอายุ 10 ปีมีความรู้และ Meta ที่สะสมมหาศาล ทำให้ผู้เล่นใหม่เข้าวงการได้ยากเปรียบเหมือนดูซีรีส์ซีซั่น 10",
+        "ความท้าทายของค่ายเกมคือจะรักษากลุ่มผู้เล่นเก่าพร้อมกับดึงดูดผู้เล่นใหม่เข้ามาเติมโต๊ะอย่างไร"
+      ],
+      "talking_points": [
+        "ทุกคนคิดว่าเกมแนว LCG หรือ Card Game ที่เปิดมานาน เกณฑ์การเข้าถึงยากจริงไหม หรือควรทำ Core Set รีบูートใหม่ไปเลย?",
+        "เคยอยากลองเล่นเกมการ์ดดังๆ สักเกม แต่พอเห็นส่วนเสริมและ Meta ที่ล้นหลามแล้วถอดใจกันไหมครับ?"
+      ],
+      "tags": [
+        "LCG",
+        "Plaid Hat Games",
+        "Ashes Reborn",
+        "Card Game"
+      ],
+      "source_id": "meeple-mountain",
+      "source_name": "Meeple Mountain",
+      "url": "https://www.meeplemountain.com/reviews/ashes-ascendancy/",
+      "published_at": "2026-12-20T14:00:37+00:00",
+      "fetched_at": "2026-12-20T14:34:16.921452+00:00"
+    },
+    {
+      "id": "2a67ec7a02cb",
+      "title_th": "รีวิว Restore เกมต่อแผ่นกระเบื้องสำหรับ 2 คนจาก Mandoo Games",
+      "original_title": "Dale Yu: Review of Restore",
+      "category": "New Release & Hype",
+      "score": 5,
+      "score_reason": "เป็นรีวิวเกมขนาดเล็กสำหรับผู้เล่น 2 คนทั่วไป เหมาะกับการทำคอนเทนต์สั้นๆ แต่ไม่ค่อยมีประเด็นให้ถกเถียงกันในวงกว้าง",
+      "summary_bullets": [
+        "Restore เป็นเกมแนว Tile-placement สำหรับผู้เล่น 2 คน",
+        "ออกแบบโดย Gary Kim, Hope S. Hwang และ Yohan Goh จากค่าย Mandoo Games",
+        "ใช้เวลาเล่นสั้นเพียง 20 นาที และรองรับผู้เล่นอายุ 8 ปีขึ้นไป"
+      ],
+      "talking_points": [
+        "เกมแนว 2 คน เล่นไว 20 นาทีแบบนี้ มีเกมไหนในดวงใจที่พกพาไปเล่นร้านกาแฟบ่อยๆ บ้าง?",
+        "ผลงานจากดีไซเนอร์เกาหลี (Gary Kim และคณะ) ขึ้นชื่อเรื่องเกมกล่องเล็กเข้าใจง่าย ใครเคยลองเกมอื่นของค่ายนี้มาบ้างแล้ว?"
+      ],
+      "tags": [
+        "Restore",
+        "Mandoo Games",
+        "Tile Placement",
+        "Board Game Review"
+      ],
+      "source_id": "opinionated-gamers",
+      "source_name": "Opinionated Gamers",
+      "url": "https://opinionatedgamers.com/2026/12/20/dale-yu-review-of-restore/",
+      "published_at": "2026-12-20T06:10:14+00:00",
+      "fetched_at": "2026-12-20T14:34:16.921452+00:00"
+    },
     {
       "id": "6f801ecfcb04",
       "title_th": "JAMS! เกมแนวพังก์แบนด์ชุลมุนที่จะพาคุณไปทัวร์คอนเสิร์ตแรกแบบปั่นๆ",
