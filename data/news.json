@@ -1,7 +1,63 @@
 {
-  "updated_at": "2026-12-20T16:07:28.840191+00:00",
+  "updated_at": "2026-12-21T03:52:53.396690+00:00",
   "total_sources": 16,
   "articles": [
+    {
+      "id": "443026fc08f5",
+      "title_th": "Smile Police 2084 บอร์ดเกม TTRPG แนวตลกร้าย เมื่อยอดไลก์สำคัญกว่าความสำเร็จของภารกิจ",
+      "original_title": "Smile Police 2084 is Now Open for Public Playtesting",
+      "category": "New Release & Hype",
+      "score": 7,
+      "score_reason": "ไอเดียเกมมีความแปลกใหม่และทันสมัย เอาธีมโซเชียลมีเดียมาผสมกับ TTRPG ได้น่าสนใจ น่าเอามาเล่าให้ฟัง",
+      "summary_bullets": [
+        "Smile Police 2084 เป็นเกม TTRPG แนวตลกร้ายในโลกยูโทเปียที่ควบคุมโดย AI",
+        "ผู้เล่นรับบทเป็นตำรวจที่ต้องไลฟ์สตรีมภารกิจ การปั๊มยอดไลก์สำคัญกว่าการทำภารกิจให้สำเร็จ",
+        "ระบบเกมเล่นง่าย ใช้ลูกเต๋า d6 และมีกิมมิคคราฟต์ headband จากกระดาษเพื่อสวมใส่",
+        "เปิดให้ดาวน์โหลดเวอร์ชัน Playtest ไปลองเล่นฟรีแล้ววันนี้"
+      ],
+      "talking_points": [
+        "ถ้าเกมบังคับให้เราต้องทำตัวไร้สาระเพื่อยอดไลก์เหมือนในเกม คุณคิดว่าเพื่อนร่วมวงจะทำตามไหม?",
+        "ใครเคยลองเล่นเกม TTRPG แนวอินดี้แปลกๆ แบบนี้บ้าง มาแชร์กัน"
+      ],
+      "tags": [
+        "TTRPG",
+        "Indie Game",
+        "Playtest"
+      ],
+      "source_id": "rascal-news",
+      "source_name": "Rascal News",
+      "url": "https://www.rascal.news/smile-police-2084-is-now-open-for-public-playtesting/",
+      "published_at": "2026-12-20T23:29:39+00:00",
+      "fetched_at": "2026-12-21T03:52:53.396649+00:00"
+    },
+    {
+      "id": "1be7b0517887",
+      "title_th": "Dale Yu รีวิว 3 เกมกล่องเล็กสุดคิ้วท์จากค่าย Itten: Music Nonsense, My Extreme Skatepark และ Mystery Chain",
+      "original_title": "Dale Yu: Review of 3 small games from Itten: Music Nonsense, My Extreme Skatepark, Mystery Chain",
+      "category": "New Release & Hype",
+      "score": 6,
+      "score_reason": "เป็นบทความรีวิวเกมกล่องเล็กจากค่ายสไตล์ดีงาม เหมาะกับการแนะนำให้คนชอบเกมแนวพกพาหรือสายปาร์ตี้รู้จัก",
+      "summary_bullets": [
+        "Dale Yu จาก Opinionated Gamers มารีวิวเกมกล่องเล็ก 3 เกมจากค่าย Itten",
+        "ประกอบด้วย Music Nonsense, My Extreme Skatepark และ Mystery Chain",
+        "Itten ขึ้นชื่อเรื่องการทำเกมดีไซน์มินิมอลและมีกิมมิคอุปกรณ์การเล่นที่แปลกตา",
+        "เหมาะสำหรับกลุ่มคนที่มองหาเกมเล่นเร็ว จบไว และพกพาง่าย"
+      ],
+      "talking_points": [
+        "ใครเคยลองเกมจากค่าย Itten บ้าง งานดีไซน์เขาเป็นเอกลักษณ์และน่าสะสมขนาดไหน?",
+        "ชอบเกมกล่องเล็กแนวไหนกันบ้าง มาป้ายยากันหน่อย"
+      ],
+      "tags": [
+        "Itten",
+        "Board Game Review",
+        "Small Box Game"
+      ],
+      "source_id": "opinionated-gamers",
+      "source_name": "Opinionated Gamers",
+      "url": "https://opinionatedgamers.com/2026/12/20/dale-yu-review-of-3-small-games-from-itten-music-nonsense-my-extreme-skatepark-mystery-chain/",
+      "published_at": "2026-12-20T19:29:30+00:00",
+      "fetched_at": "2026-12-21T03:52:53.396649+00:00"
+    },
     {
       "id": "84f4c9beaf77",
       "title_th": "เบื้องหลัง Questline: เกมการ์ดแนว RPG ฝีมือวิศวกรพี่น้อง Lavoie",
