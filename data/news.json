@@ -1,7 +1,196 @@
 {
-  "updated_at": "2026-12-21T03:52:53.396690+00:00",
+  "updated_at": "2026-12-21T15:36:36.467659+00:00",
   "total_sources": 16,
   "articles": [
+    {
+      "id": "aab90274b272",
+      "title_th": "เจาะลึก The Lord of the Rings: Two Towers Trick-Taking Game ฉบับSolo",
+      "original_title": "The Lord of the Rings: Two Towers Tricking Taking Game Solo Review",
+      "category": "New Release & Hype",
+      "score": 6,
+      "score_reason": "รีวิวเกมแนว Trick-taking ในธีมลอร์ดออฟอะริงส์ เจาะกลุ่มผู้เล่นที่ชอบเกมแนวนี้โดยเฉพาะ",
+      "summary_bullets": [
+        "พาหวนคิดถึงวันเก่าๆ สมัยมัธยมกับเกมแนว Trick-taking สุดคลาสสิก",
+        "นำธีมมหากาพย์ The Lord of the Rings มาผสมผสานเข้ากับระบบเกมกินวง",
+        "มีรีวิวเจาะลึกสำหรับโหมดการเล่นคนเดียว (Solo Review) เอาใจสายโซโล่"
+      ],
+      "talking_points": [
+        "คุณชอบเกมแนว Trick-taking ดั้งเดิม หรือแบบที่ใส่ธีมแฟนตาซีเนื้อเรื่องเข้มข้นมากกว่ากัน?",
+        "เกมแนวการ์ดกินวงแบบเล่นคนเดียว น่าสนใจและท้าทายพอที่จะซื้อมาลองไหม?"
+      ],
+      "tags": [
+        "Trick-Taking",
+        "Lord of the Rings",
+        "Solo Gaming"
+      ],
+      "source_id": "boardgamequest",
+      "source_name": "Board Game Quest",
+      "url": "https://www.boardgamequest.com/the-lord-of-the-rings-two-towers-tricking-taking-game-solo-review/",
+      "published_at": "2026-12-21T14:46:12+00:00",
+      "fetched_at": "2026-12-21T15:35:56.436531+00:00"
+    },
+    {
+      "id": "226fd08aa6df",
+      "title_th": "ความสุขและความเสี่ยง: เมื่อบอร์ดเกมกลายเป็นตัวช่วย (หรือตัวป่วน) ก่อนเวลานอนของลูก",
+      "original_title": "Hideous Abomination Review and Gaming Memory",
+      "category": "Design & Culture",
+      "score": 7,
+      "score_reason": "สะท้อนมุมมองชีวิตของเกมเมอร์ที่เป็นพ่อแม่ได้อย่างลึกซึ้งและน่ารัก ชวนให้คนมีลูกเข้ามาคอมเมนต์แชร์สตอรี่",
+      "summary_bullets": [
+        "ช่วงเวลาคาบเกี่ยวหลังมื้อเย็นก่อนนอนคือช่วงเวลาวิกฤตที่เด็กๆ มักจะงอแง",
+        "ความอยากชวนเด็กๆ เล่นเกมปะทะกับความเสี่ยงเรื่องดราม่าและเวลานอนที่อาจจะเลท",
+        "การเลือกเกมผิดชีวิตเปลี่ยน เกมที่ยาวไปหรือตึงเครียดเกินไปอาจพังรูทีนก่อนนอนได้"
+      ],
+      "talking_points": [
+        "พ่อแม่สายเกมมิ่งมีเทคนิคเลือกเกมยังไงไม่ให้ลูกอินจัดจนร้องไห้งอแงก่อนนอน?",
+        "เกมไหนคือลูกรักที่คุณหยิบมาเล่นกับลูกช่วงเวลาสั้นๆ แล้วรอดตายทุกที?"
+      ],
+      "tags": [
+        "Family Games",
+        "Meeple Mountain",
+        "Parenting"
+      ],
+      "source_id": "meeple-mountain",
+      "source_name": "Meeple Mountain",
+      "url": "https://www.meeplemountain.com/reviews/hideous-abomination/",
+      "published_at": "2026-12-21T14:00:29+00:00",
+      "fetched_at": "2026-12-21T15:35:56.436531+00:00"
+    },
+    {
+      "id": "adaa8e6ca432",
+      "title_th": "อัปเดตแคมเปญคราวด์ฟัน딩น่าสนใจประจำสัปดาห์",
+      "original_title": "Crowdfunding Campaigns of the Week – 12/21/26",
+      "category": "Industry & Business",
+      "score": 5,
+      "score_reason": "เป็นข่าวสรุปสัปดาห์ตามรอบปกติ เหมาะกับการใช้อ้างอิงภาพรวมสั้นๆ แต่ไม่มีประเด็นให้ถกเถียงลึกซึ้ง",
+      "summary_bullets": [
+        "รวบรวมโปรเจกต์บอร์ดเกมบนแพลตฟอร์มคราวด์ฟันดิ้งที่น่าสนใจในรอบสัปดาห์",
+        "คัดสรรหลากหลายแนวเกมเพื่อให้ตอบโจทย์ความชอบของเกมเมอร์ที่แตกต่างกัน",
+        "ช่องทางคอมมูนิตี้สำหรับพูดคุยและอัปเดตข่าวสารร่วมกับทีมงาน Board Game Quest"
+      ],
+      "talking_points": [
+        "สัปดาห์นี้มีโปรเจกต์ไหนบน Kickstarter หรือ Gamefound ที่เพื่อนๆ กด Backed กันไปแล้วบ้าง?"
+      ],
+      "tags": [
+        "Crowdfunding",
+        "Kickstarter",
+        "Board Game Quest"
+      ],
+      "source_id": "boardgamequest",
+      "source_name": "Board Game Quest",
+      "url": "https://www.boardgamequest.com/crowdfunding-campaigns-of-the-week-12-21-26/",
+      "published_at": "2026-12-21T13:18:34+00:00",
+      "fetched_at": "2026-12-21T15:35:56.436531+00:00"
+    },
+    {
+      "id": "21f732e1f58c",
+      "title_th": "รีวิวเกม Entropy จาก Board&Dice ฝีมือดีไซเนอร์ระดับท็อป",
+      "original_title": "Larry Levy – Review of Entropy",
+      "category": "New Release & Hype",
+      "score": 6,
+      "score_reason": "เป็นบทความรีวิวเกมเฉพาะตัว เหมาะสำหรับคนที่สนใจระบบเกมใหม่ๆ แต่อาจไม่เหมาะกับวงกว้าง",
+      "summary_bullets": [
+        "ผลงานจากทีมนักออกแบบชื่อดัง Simone Luciani, Nestore Mangone และ Tommaso Battista",
+        "จัดจำหน่ายโดยสำนักพิมพ์ชั้นนำ Board&Dice รองรับผู้เล่น 1-4 คน",
+        "มีโหมดเล่นคนเดียว (Solo mode) ที่ออกแบบโดย David Turczi และ Kacper Frydrykiewicz"
+      ],
+      "talking_points": [
+        "คุณคาดหวังอะไรจากเกมยูโร (Eurogame) ที่รวมดีไซเนอร์เก่งๆ หลายคนมาร่วมงานกัน?",
+        "โหมด Solo ในมือ David Turczi การันตีความยากแค่ไหน ใครเคยลองบ้าง?"
+      ],
+      "tags": [
+        "Board&Dice",
+        "Eurogame",
+        "Review"
+      ],
+      "source_id": "opinionated-gamers",
+      "source_name": "Opinionated Gamers",
+      "url": "https://opinionatedgamers.com/2026/12/21/larry-levy-review-of-entropy/",
+      "published_at": "2026-12-21T13:00:58+00:00",
+      "fetched_at": "2026-12-21T15:35:56.436531+00:00"
+    },
+    {
+      "id": "cc1fd4fee0f6",
+      "title_th": "พนักงาน Wizards of the Coast รวมตัวตั้งสหภาพแรงงานสำเร็จด้วยคะแนนเสียงถล่มทลายถึง 85%",
+      "original_title": "MTG and D&D union confirms landslide victory, with 85% of the vote",
+      "category": "Industry & Business",
+      "score": 9,
+      "score_reason": "เป็นข่าวใหญ่ระดับอุตสาหกรรมที่มีผลกระทบต่อบริษัทบอร์ดเกมและ TCG ยักษ์ใหญ่ เปิดประเด็นถกเถียงเรื่องสิทธิแรงงานได้ดี",
+      "summary_bullets": [
+        "พนักงานผู้สร้าง Magic: the Gathering และ Dungeons & Dragons ประกาศจัดตั้งสหภาพแรงงาน United Wizards of the Coast",
+        "ผลการลงคะแนนจาก National Labor Relations Board เผยคะแนนสนับสนุนสูงถึง 83% ในทีม Studio X (MtG)",
+        "ทีมพัฒนา D&D สร้างสถิติคะแนนเสียงเห็นชอบสูงถึง 93% นับเป็นชัยชนะครั้งประวัติศาสตร์ของคนทำงานสายเกม"
+      ],
+      "talking_points": [
+        "คุณคิดว่าการที่พนักงานยักษ์ใหญ่อย่าง WotC รวมตัวตั้งสหภาพ จะส่งผลดีหรือผลเสียต่อคุณภาพของเกมที่เราเล่นกันอยู่ไหม?",
+        "ในมุมมองคนเล่นบอร์ดเกมและ TCG สวัสดิการและเสียงของคนเบื้องหลังมีความสำคัญกับคุณมากแค่ไหน?"
+      ],
+      "tags": [
+        "Wizards of the Coast",
+        "MTG",
+        "D&D",
+        "Industry"
+      ],
+      "source_id": "wargamer",
+      "source_name": "Wargamer",
+      "url": "https://www.wargamer.com/magic-the-gathering/dnd-unions-landslide-victory",
+      "published_at": "2026-12-21T11:14:43+00:00",
+      "fetched_at": "2026-12-21T15:36:11.357844+00:00"
+    },
+    {
+      "id": "e5702cce8047",
+      "title_th": "เปิดใจคุณแม่สาย Warhammer: จากผู้เล่นหน้าใหม่สู่วิถีปั้นลูกชายสู่แชมป์ทัวร์นาเมนต์",
+      "original_title": "From the archives: The Warhammer mom experience",
+      "category": "Design & Culture",
+      "score": 6,
+      "score_reason": "เป็นบทความสัมภาษณ์สร้างแรงบันดาลใจและอบอุ่นหัวใจ เหมาะกับการแชร์ไลฟ์สไตล์คนในคอมมูนิตี้",
+      "summary_bullets": [
+        "ย้อนอ่านบทสัมภาษณ์ Rachael Donoghue ครูฟิสิกส์และคุณแม่สายฮาร์ดคอร์ในจักรวาล Warhammer 40k",
+        "จุดเริ่มต้นการเข้าสู่วงการมินิเดอร์และงานอดิเรกในวัยผู้ใหญ่",
+        "เรื่องราวการสนับสนุนลูกชายจนกลายเป็นผู้เล่นระดับแชมป์ทัวร์นาเมนต์ และการพบรักในงานอดิเรก"
+      ],
+      "talking_points": [
+        "มีใครในคอมมูนิตี้เราที่ครอบครัวหรือคุณแฟนสนับสนุนการเล่นเกมและการต่อโมเดลแบบนี้บ้างไหม?",
+        "คิดว่างานอดิเรกสาย Wargame ช่วยสร้างทักษะอะไรให้เด็กๆ หรือคนรุ่นใหม่ได้บ้าง?"
+      ],
+      "tags": [
+        "Warhammer",
+        "Wargamer",
+        "Hobby"
+      ],
+      "source_id": "wargamer",
+      "source_name": "Wargamer",
+      "url": "https://www.wargamer.com/warhammer-40k/warhammer-mum-experience",
+      "published_at": "2026-12-21T10:37:39+00:00",
+      "fetched_at": "2026-12-21T15:36:11.357844+00:00"
+    },
+    {
+      "id": "5cc2fe19ca10",
+      "title_th": "คำเตือนจากกูรู: อย่าแบกบอร์ดเกมกลับบ้านไปเล่นช่วงเทศกาลวันหยุด!",
+      "original_title": "Don't Bring Games for the Holidays",
+      "category": "Design & Culture",
+      "score": 8,
+      "score_reason": "เป็นประเด็นทัชใจบอร์ดเกมเก่งที่มีประสบการณ์ตรงในการแบกเกมไปแล้วไม่ได้เล่น สร้างพื้นที่ให้คนแชร์ประสบการณ์ร่วมได้ดี",
+      "summary_bullets": [
+        "การเตรียมตัวเดินทางช่วงเทศกาลมักจบลงด้วยการแอบยัดกล่องบอร์ดเกมใส่ท้ายรถทุกที",
+        "ความเป็นจริงคือบอร์ดเกมส่วนใหญ่ไม่ได้ถูกหยิบมาเล่น และสร้างความผิดหวังเปล่าๆ",
+        "เกมที่รอดคือเกมครอบครัวง่ายๆ หรือเกมคลาสสิกที่ญาติผู้ใหญ่นั่งเล่นด้วยกันได้ทันที"
+      ],
+      "talking_points": [
+        "ใครเคยแบกบอร์ดเกมหนักเป็นกิโลไปต่างจังหวัดช่วงปีใหม่ แล้วไม่ได้แกะเล่นเลยบ้าง?",
+        "เกมอะไรคือ 'เกมรอดตาย' ที่คุณต้องพกติดรถไว้เล่นกับครอบครัวเสมอในช่วงเทศกาล?"
+      ],
+      "tags": [
+        "BoardGameGeek",
+        "Holiday",
+        "Culture"
+      ],
+      "source_id": "bgg-news-blog",
+      "source_name": "BoardGameGeek News",
+      "url": "https://boardgamegeek.com/blog/1/blogpost/195020/dont-bring-games-for-the-holidays",
+      "published_at": "2026-12-21T07:00:02+00:00",
+      "fetched_at": "2026-12-21T15:35:56.436531+00:00"
+    },
     {
       "id": "443026fc08f5",
       "title_th": "Smile Police 2084 บอร์ดเกม TTRPG แนวตลกร้าย เมื่อยอดไลก์สำคัญกว่าความสำเร็จของภารกิจ",
@@ -2167,6 +2356,33 @@
       "fetched_at": "2026-12-18T08:25:00+00:00"
     },
     {
+      "id": "be08b6950000",
+      "title_th": "เจาะลึกเบื้องหลังงาน PAX Unplugged และประสบการณ์ทำงานบูธสำนักพิมพ์ครั้งแรก",
+      "original_title": "PAX Unpacked: PAX Unplugged 2026 Recap, Tabletop Bellhop Gaming Podcast Episode 319",
+      "category": "Design & Culture",
+      "score": 6,
+      "score_reason": "เป็นพอดแคสต์เล่าประสบการณ์เฉพาะกลุ่ม เหมาะกับผู้สนใจเบื้องหลังวงการconvention แต่ความเร็วด้านข่าวสารอาจไม่สูงมาก",
+      "summary_bullets": [
+        "Tabletop Bellhop แชร์ประสบการณ์เข้าร่วมงาน PAX Unplugged เป็นครั้งแรก",
+        "เล่ามุมมองการทำงานร่วมกับ Publisher ที่ออกบูธในงาน convention ใหญ่",
+        "บอกเล่าบรรยากาศในฮอลล์และเกมที่น่าสนใจที่สะดุดตาภายในงาน"
+      ],
+      "talking_points": [
+        "ใครเคยไปงานบอร์ดเกมต่างประเทศอย่าง PAX หรือ Essen Spiel บ้าง? ประสบการณ์เป็นอย่างไร?",
+        "ถ้ามีโอกาสไปทำงานประจำบูธสำนักพิมพ์บอร์ดเกมในงานใหญ่ คุณอยากทำหน้าที่อะไรมากที่สุด?"
+      ],
+      "tags": [
+        "PAX Unplugged",
+        "Podcast",
+        "Convention"
+      ],
+      "source_id": "tabletop-bellhop",
+      "source_name": "Tabletop Bellhop",
+      "url": "https://tabletopbellhop.com/podcast/ep319/",
+      "published_at": "2026-12-13T20:00:00+00:00",
+      "fetched_at": "2026-12-21T15:36:11.357844+00:00"
+    },
+    {
       "id": "d30dcc068061",
       "title_th": "ไอเดียสุดกาว! ใช้ 'กล้วย' เป็น Expansion เสริมพลังเกมกระดานด้วยแอปพลิเคชัน",
       "original_title": "Design Diary: An Edible Expansion for Light Speed: Arena",
@@ -2740,6 +2956,33 @@
       "url": "https://boardgamewire.com/index.php/2026/12/09/pax-unplugged-hits-record-attendance-exhibitor-numbers-ahead-of-houston-expansion/",
       "published_at": "2026-12-09T12:10:32+00:00",
       "fetched_at": "2026-12-18T08:47:10.228291+00:00"
+    },
+    {
+      "id": "ad663103a381",
+      "title_th": "นักช้อปตาโต! Amazon จัดโปรโมชันลด 25 ดอลลาร์ เมื่อซื้อบอร์ดเกมครบ 100 ดอลลาร์",
+      "original_title": "Save on Board Games: $25 off when you spend $100 on Select Games at Amazon",
+      "category": "Industry & Business",
+      "score": 5,
+      "score_reason": "เป็นข่าวโปรโมชันซื้อขายทั่วไป เหมาะสำหรับสายช้อปปิ้ง แต่อาจไม่ค่อยมีประเด็นให้ถกเถียงในเชิงลึก",
+      "summary_bullets": [
+        "Amazon จัดดีลลดราคาบอร์ดเกมครั้งใหญ่เอาใจนักสะสม",
+        "เงื่อนไขโปรโมชัน: ลดทันที $25 เมื่อซื้อบอร์ดเกม ของเล่น หรือเกมปาร์ตี้ที่ร่วมรายการครบ $100",
+        "ครอบคลุมทั้งเกมแนวฮอบบี้ เกมกลยุทธ์ และเกมปาร์ตี้หลากหลายรูปแบบ"
+      ],
+      "talking_points": [
+        "ช่วงนี้มีบอร์ดเกมกล่องไหนใน Wishlist ที่เล็งๆ กันไว้บ้างไหมครับ?",
+        "เวลาสั่งบอร์ดเกมจากต่างประเทศหรือเว็บออนไลน์ มีเทคนิคเลือกซื้ออย่างไรให้คุ้มค่าที่สุด?"
+      ],
+      "tags": [
+        "Amazon",
+        "Board Game Sale",
+        "Shopping"
+      ],
+      "source_id": "tabletop-bellhop",
+      "source_name": "Tabletop Bellhop",
+      "url": "https://tabletopbellhop.com/tabletop-gaming-deals/save25/",
+      "published_at": "2026-12-09T05:57:43+00:00",
+      "fetched_at": "2026-12-21T15:36:11.357844+00:00"
     },
     {
       "id": "2b6ead480cb8",
@@ -3911,6 +4154,33 @@
       "url": "https://playerelimination.com/2026/11/16/race-to-adventure-a-stardriven-gateway-review/",
       "published_at": "2026-11-16T14:16:59+00:00",
       "fetched_at": "2026-12-19T19:20:02.299434+00:00"
+    },
+    {
+      "id": "9bbff0af5519",
+      "title_th": "สายดองเกมมีกรี๊ด! Amazon จัดโปร Buy 1 Get 1 Half Off สำหรับบอร์ดเกมและ RPG",
+      "original_title": "Amazon Buy 1 Get 1 Half Off Sale on Board Games & RPGs",
+      "category": "Industry & Business",
+      "score": 5,
+      "score_reason": "ข่าวโปรโมชันลดราคาอีกชิ้นจาก Amazon ที่น่าสนใจสำหรับสายสะสม แต่อาจซ้ำซ้อนกับข่าวดีลก่อนหน้าในแง่คอนเทนต์",
+      "summary_bullets": [
+        "โปรโมชันซื้อ 2 ชิ้น ลด 50% สำหรับชิ้นที่ถูกกว่า บนแพลตฟอร์ม Amazon",
+        "ครอบคลุมสินค้าประเภทบอร์ดเกม, เกมแนวกลยุทธ์, ปาร์ตี้เกม และหนังสือคู่มือ TRPG",
+        "เป็นโอกาสดีในการสอยเกมเสริมตี้หรือเกมกล่องเสริมที่เล็งไว้นาน"
+      ],
+      "talking_points": [
+        "ถ้าเจอโปรซื้อ 2 ลด 50% แบบนี้ เกมแรกที่จะหยิบลงตะกร้าคือเกมอะไร?",
+        "ใครเคยซื้อบอร์ดเกมลดราคาแล้วสุดท้ายดองไว้ไม่ได้แกะเล่นบ้างสารภาพมาซะดีๆ!"
+      ],
+      "tags": [
+        "Amazon",
+        "RPG",
+        "Board Game Sale"
+      ],
+      "source_id": "tabletop-bellhop",
+      "source_name": "Tabletop Bellhop",
+      "url": "https://tabletopbellhop.com/tabletop-gaming-deals/half-olf-hobby-games/",
+      "published_at": "2026-11-13T06:09:38+00:00",
+      "fetched_at": "2026-12-21T15:36:11.357844+00:00"
     },
     {
       "id": "0aca5a8e3b4e",
