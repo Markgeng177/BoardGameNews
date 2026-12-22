@@ -1,7 +1,88 @@
 {
-  "updated_at": "2026-12-22T02:12:58.654606+00:00",
+  "updated_at": "2026-12-22T14:12:50.841878+00:00",
   "total_sources": 16,
   "articles": [
+    {
+      "id": "90cb77f8d7dd",
+      "title_th": "ยกระดับแคมเปญ D&D ให้หนาวเหน็บและน่ากลัวขึ้นด้วยการจำลองการเอาตัวรอด",
+      "original_title": "Winter adventures in D&D - how to make tundra survival truly terrifying",
+      "category": "Design & Culture",
+      "score": 6,
+      "score_reason": "เป็นไอเดียและคำแนะนำที่ดีในการรันเกม RPG แต่เป็นเนื้อหาเฉพาะกลุ่มสำหรับสาย Dungeon Master",
+      "summary_bullets": [
+        "บรรยากาศความหนาวเย็นสุดขั้วมักถูกมองข้ามด้วยเวทมนตร์และสเตตในเกม D&D",
+        "บทความแนะนำวิธีดึงความอันตรายและความงามที่น่าสะพรึงกลัวของภูมิประเทศแบบทอนด้ากลับมา",
+        "ช่วยให้การสำรวจดินแดนน้ำแข็งมีความหมายและท้าทายผู้เล่นมากกว่าแค่การเดินผ่าน"
+      ],
+      "talking_points": [
+        "Dungeon Master เคยใส่ระบบความหิวกระหายหรือความหนาวเหน็บให้ผู้เล่นทรมานกันบ้างไหม?",
+        "ภูมิประเทศแบบไหนใน D&D ที่คิดว่ารันเกมยากและน่าเบื่อที่สุดสำหรับปาร์ตี้?"
+      ],
+      "tags": [
+        "DnD",
+        "TRPG",
+        "Game Master"
+      ],
+      "source_id": "wargamer",
+      "source_name": "Wargamer",
+      "url": "https://www.wargamer.com/dnd/adventures-in-ice",
+      "published_at": "2026-12-22T12:46:33+00:00",
+      "fetched_at": "2026-12-22T14:12:50.841832+00:00"
+    },
+    {
+      "id": "2f9416eb1f87",
+      "title_th": "คู่มือเจาะลึกคลาสและซับคลาสทั้งหมดใน D&D ฉบับเข้าใจง่าย",
+      "original_title": "All DnD classes and subclasses explained",
+      "category": "New Release & Hype",
+      "score": 5,
+      "score_reason": "เป็นคู่มือพื้นฐานที่ดีสำหรับมือใหม่ แต่ไม่มีประเด็นใหม่หรือประเด็นถกเถียงที่น่าหยิบมาทำไลฟ์",
+      "summary_bullets": [
+        "คลาสและซับคลาสคือหัวใจสำคัญที่มีผลต่อทุกการทอยเต๋าและการตัดสินใจใน D&D",
+        "รวบรวมประสบการณ์กว่า 70 ปีของทีมงานในการอธิบายคลาส 5e ทั้งหมดแบบละเอียด",
+        "ช่วยลดความยากในการเลือกคลาสตัวละครสำหรับผู้เล่นมือใหม่และผู้เล่นเก่า"
+      ],
+      "talking_points": [
+        "คลาสตัวละครตัวแรกที่ทุกคนเลือกเล่นตอนเริ่มจับ D&D คืออะไร?",
+        "คลาสไหนที่คิดว่าเล่นยากที่สุดแต่เท่ที่สุดในสายตาของคุณ?"
+      ],
+      "tags": [
+        "DnD",
+        "TRPG",
+        "Guide"
+      ],
+      "source_id": "wargamer",
+      "source_name": "Wargamer",
+      "url": "https://www.wargamer.com/dnd/classes",
+      "published_at": "2026-12-22T11:11:23+00:00",
+      "fetched_at": "2026-12-22T14:12:50.841832+00:00"
+    },
+    {
+      "id": "7e4c5768a2c7",
+      "title_th": "Meta ของ Warhammer 40k เปลี่ยน? เมื่อ Space Marines อาจถูกโค่นบัลลังก์",
+      "original_title": "Is the Warhammer 40k meta turning against Space Marines?",
+      "category": "Hot Debate",
+      "score": 8,
+      "score_reason": "ประเด็นเมต้าเกมและการแข่งขันเป็นเรื่องที่คอมมิวนิตี้สาย Wargame ชอบถกเถียงและแสดงความเห็นกันดุเดือด",
+      "summary_bullets": [
+        "อัปเดตบาลานซ์ล่าสุดของ Warhammer 40k ดูเหมือนจะคุมความเก่งของ Space Marines ได้แล้ว",
+        "ข้อมูลจากทัวร์นาเมนต์ต้นเดือนธันวาคมชี้ว่าเผ่า Drukhari กำลังมาแรงแซงโค้ง",
+        "สร้างความตื่นเต้นให้วงการแข่งว่าเมต้าอาจกำลังเปลี่ยนผ่านครั้งใหญ่"
+      ],
+      "talking_points": [
+        "ใครที่เป็นผู้เล่นสาย Wargame คิดว่าอัปเดตนี้เนิฟ Space Marines แรงเกินไปไหม?",
+        "การที่เผ่า Drukhari ขึ้นมานำเด่นสะท้อนอะไรเกี่ยวกับสมดุลเกมตอนนี้?"
+      ],
+      "tags": [
+        "Warhammer 40k",
+        "Wargame",
+        "Meta"
+      ],
+      "source_id": "wargamer",
+      "source_name": "Wargamer",
+      "url": "https://www.wargamer.com/warhammer-40k/meta-moving-against-space-marines",
+      "published_at": "2026-12-22T10:27:06+00:00",
+      "fetched_at": "2026-12-22T14:12:50.841832+00:00"
+    },
     {
       "id": "49a184e1042b",
       "title_th": "รีวิว Gunsen: บอร์ดเกมผสมผสานสุดขั้วระหว่าง Kemet และ Scythe",
@@ -655,6 +736,33 @@
       "url": "https://dicetower.com/video/top-10-games-2025-revisited",
       "published_at": "2026-12-20T22:11:37+00:00",
       "fetched_at": "2026-12-22T02:12:35.221481+00:00"
+    },
+    {
+      "id": "8804fd4a7bf9",
+      "title_th": "หมดแรงแต่อยากเล่นบอร์ดเกม? แนะนำเกมเบาๆ เล่นง่ายตอนสมองล้า",
+      "original_title": "My Brain Is Mush: Board Games for When You’re Exhausted, Tabletop Bellhop Gaming Podcast Episode 320",
+      "category": "Design & Culture",
+      "score": 7,
+      "score_reason": "เป็นหัวข้อที่โดนใจเกมเมอร์สายทำงานหนักและตอบโจทย์การหาเกมแนวสเปลล์/ฟิลเลอร์เล่นชิลๆ",
+      "summary_bullets": [
+        "พอดแคสต์พูดถึงบอร์ดเกมสำหรับคนที่เหนื่อยล้าและไม่อยากเรียนรู้กติกากลุ่มใหญ่",
+        "แนะนำเกมแนว Deck-building สองเกมใหม่คือ Dark Heists และ Xenon Profiteer",
+        "ตอบโจทย์บอร์ดเกมไนท์ที่ต้องการความผ่อนคลายมากกว่าการใช้สมองคิดคำนวณหนักๆ"
+      ],
+      "talking_points": [
+        "เกมโปรดในดวงใจที่มักจะหยิบมาเล่นเวลาสมองล้าจากการทำงานคือเกมอะไร?",
+        "คิดว่าเกมแนว Deck-building จัดเป็นเกมแนวผ่อนคลายหรือเกมที่ต้องคิดเยอะกันแน่?"
+      ],
+      "tags": [
+        "Board Game Podcast",
+        "Deck Building",
+        "Casual Game"
+      ],
+      "source_id": "tabletop-bellhop",
+      "source_name": "Tabletop Bellhop",
+      "url": "https://tabletopbellhop.com/podcast/ep320/",
+      "published_at": "2026-12-20T20:00:00+00:00",
+      "fetched_at": "2026-12-22T14:12:50.841832+00:00"
     },
     {
       "id": "1be7b0517887",
@@ -4591,6 +4699,33 @@
       "url": "https://playerelimination.com/2026/11/16/race-to-adventure-a-stardriven-gateway-review/",
       "published_at": "2026-11-16T14:16:59+00:00",
       "fetched_at": "2026-12-19T19:20:02.299434+00:00"
+    },
+    {
+      "id": "c3fa12d9bd1a",
+      "title_th": "เปิดลิสต์ของขวัญบอร์ดเกมยอดเยี่ยมแห่งปีและเกมที่น่าจับตามองช่วงเทศกาล",
+      "original_title": "The Nice List: Holiday Board Game Picks, Tabletop Bellhop Gaming Podcast Episode 318",
+      "category": "New Release & Hype",
+      "score": 7,
+      "score_reason": "เป็นไกด์แนะนำเกมที่ดีในช่วงเทศกาล เหมาะแก่การทำคอนเทนต์ป้ายยาหรือแชร์ไอเดียซื้อเกมเป็นของขวัญ",
+      "summary_bullets": [
+        "รวบรวมรายชื่อบอร์ดเกมที่ดีที่สุดที่ได้ทดลองเล่นตลอดปีที่ผ่านมา",
+        "แชร์ความประทับใจแรกกับเกมใหม่อย่าง Santa’s Workshop และ Cytress",
+        "เป็นไกด์สำหรับคนกำลังมองหาบอร์ดเกมเข้า Wishlist หรือซื้อเป็นของขวัญวันหยุด"
+      ],
+      "talking_points": [
+        "ถ้าจะเลือกบอร์ดเกมสักกล่องเป็นของขวัญให้เพื่อนในช่วงปีใหม่ จะเลือกเกมอะไรเพราะอะไร?",
+        "เกมไหนในปีนี้ที่คิดว่าคุ้มค่าแก่การติด Wishlist มากที่สุด?"
+      ],
+      "tags": [
+        "Holiday Guide",
+        "Board Game Picks",
+        "Wishlist"
+      ],
+      "source_id": "tabletop-bellhop",
+      "source_name": "Tabletop Bellhop",
+      "url": "https://tabletopbellhop.com/podcast/ep318/",
+      "published_at": "2026-11-15T20:00:00+00:00",
+      "fetched_at": "2026-12-22T14:12:50.841832+00:00"
     },
     {
       "id": "9bbff0af5519",

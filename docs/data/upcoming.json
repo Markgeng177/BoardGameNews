@@ -1,7 +1,27 @@
 {
-  "updated_at": "2026-12-22T02:13:02.420520+00:00",
+  "updated_at": "2026-12-22T14:13:01.116971+00:00",
   "total_sources": 10,
   "items": [
+    {
+      "id": "8840575895b8",
+      "title": "Trails & Tails - The board game",
+      "url": "http://www.kicktraq.com/projects/trailsandtails/trails-and-tails-the-board-game/",
+      "source_id": "kicktraq-hot",
+      "source_name": "Kicktraq Hot (Kickstarter)",
+      "channel": "Crowdfunding",
+      "published_at": "2026-12-22T10:39:02+00:00",
+      "snippet": "A Super simple family-friendly roll-and-move adventure game with platformer-inspired exploration for all ages. - [currently $226 (1%) of $45,000 goal]"
+    },
+    {
+      "id": "33351dd001ca",
+      "title": "CICADA NIGHT SONNET`S CROON",
+      "url": "http://www.kicktraq.com/projects/newround/cicada-night-sonnet-s-croon/",
+      "source_id": "kicktraq-hot",
+      "source_name": "Kicktraq Hot (Kickstarter)",
+      "channel": "Crowdfunding",
+      "published_at": "2026-12-22T07:58:23+00:00",
+      "snippet": "From the first song beneath the sea to a new journey beyond the turning of fate. - [currently $495 (99%) of $500 goal]"
+    },
     {
       "id": "d1c77c8875ef",
       "title": "Frostbite Coven Ã¢ÂÂ White Christmas",
@@ -10,7 +30,7 @@
       "source_name": "Kicktraq Hot (Kickstarter)",
       "channel": "Crowdfunding",
       "published_at": "2026-12-22T01:52:07+00:00",
-      "snippet": "Ten winter-inspired pin-up figures STL COLLECTION 75 MM - [currently $40 (40%) of $100 goal]"
+      "snippet": "Ten winter-inspired pin-up figures STL COLLECTION 75 MM - [currently $230 (230%) of $100 goal]"
     },
     {
       "id": "5f837746d1b5",
@@ -30,7 +50,7 @@
       "source_name": "Kicktraq Hot (Kickstarter)",
       "channel": "Crowdfunding",
       "published_at": "2026-12-21T23:20:51+00:00",
-      "snippet": "32 mm, 75 mm & 120 mm Miniatures STL files for Tabletop RPGs - [currently MX$2,270 (73%) of MX$3,100 goal]"
+      "snippet": "32 mm, 75 mm & 120 mm Miniatures STL files for Tabletop RPGs - [currently MX$4,430 (143%) of MX$3,100 goal]"
     },
     {
       "id": "127379b89137",
@@ -40,7 +60,7 @@
       "source_name": "Kicktraq Hot (Kickstarter)",
       "channel": "Crowdfunding",
       "published_at": "2026-12-21T21:27:28+00:00",
-      "snippet": "3 by 4 inch vaults that twist open. Skull, Dungeon, Dwarven, Egyptian & Dragon. FDM & resin ready. Commercial license available. - [currently $1,604 (1604%) of $100 goal]"
+      "snippet": "3 by 4 inch vaults that twist open. Skull, Dungeon, Dwarven, Egyptian & Dragon. FDM & resin ready. Commercial license available. - [currently $2,154 (2154%) of $100 goal]"
     },
     {
       "id": "b18af5fa3614",
@@ -50,7 +70,7 @@
       "source_name": "Kicktraq Hot (Kickstarter)",
       "channel": "Crowdfunding",
       "published_at": "2026-12-21T20:25:37+00:00",
-      "snippet": "STL FILES FOR 3D PRINTING - MINIS FOR TABLETOP RPG - [currently MX$1,950 (54%) of MX$3,600 goal]"
+      "snippet": "STL FILES FOR 3D PRINTING - MINIS FOR TABLETOP RPG - [currently MX$3,470 (96%) of MX$3,600 goal]"
     },
     {
       "id": "9b4cd53d17a8",
@@ -60,7 +80,7 @@
       "source_name": "Kicktraq Hot (Kickstarter)",
       "channel": "Crowdfunding",
       "published_at": "2026-12-21T14:57:51+00:00",
-      "snippet": "Warehouses, piers, fishing houses, boats and a harbor market for your feudal Japan tabletop games. 28mm STL for FDM. - [currently €423 (423%) of €100 goal]"
+      "snippet": "Warehouses, piers, fishing houses, boats and a harbor market for your feudal Japan tabletop games. 28mm STL for FDM. - [currently €550 (550%) of €100 goal]"
     },
     {
       "id": "eee821b469e2",
@@ -80,7 +100,7 @@
       "source_name": "Kicktraq Hot (Kickstarter)",
       "channel": "Crowdfunding",
       "published_at": "2026-12-21T13:19:37+00:00",
-      "snippet": "3D Printable STL Collectible - [currently €1,470 (1470%) of €100 goal]"
+      "snippet": "3D Printable STL Collectible - [currently €1,674 (1674%) of €100 goal]"
     },
     {
       "id": "d16af442d63c",
@@ -90,7 +110,7 @@
       "source_name": "Kicktraq Hot (Kickstarter)",
       "channel": "Crowdfunding",
       "published_at": "2026-12-21T09:21:33+00:00",
-      "snippet": "No luck, simple rules and fast tactical battles, perfect for game nights with friends. Digital unit cards and rules included. - [currently $1,190 (24%) of $5,000 goal]"
+      "snippet": "No luck, simple rules and fast tactical battles, perfect for game nights with friends. Digital unit cards and rules included. - [currently $1,515 (30%) of $5,000 goal]"
     },
     {
       "id": "e6244433dc40",
@@ -110,7 +130,7 @@
       "source_name": "Kicktraq Hot (Kickstarter)",
       "channel": "Crowdfunding",
       "published_at": "2026-12-21T03:03:46+00:00",
-      "snippet": "A regal desert STL collection of ten Pin up characters and their companions - [currently $175 (175%) of $100 goal]"
+      "snippet": "A regal desert STL collection of ten Pin up characters and their companions - [currently $215 (215%) of $100 goal]"
     },
     {
       "id": "4f5a556192b4",
