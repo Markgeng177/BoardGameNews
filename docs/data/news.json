@@ -1,7 +1,336 @@
 {
-  "updated_at": "2026-12-21T15:36:36.467659+00:00",
+  "updated_at": "2026-12-22T02:12:58.654606+00:00",
   "total_sources": 16,
   "articles": [
+    {
+      "id": "49a184e1042b",
+      "title_th": "รีวิว Gunsen: บอร์ดเกมผสมผสานสุดขั้วระหว่าง Kemet และ Scythe",
+      "original_title": "Son of a Gunsen",
+      "category": "New Release & Hype",
+      "score": 7,
+      "score_reason": "เป็นเกมใหม่ที่น่าสนใจจากการผสมเมคานิกแนวตีกันดุเดือดกับแนวบริหารเศรษฐกิจได้อย่างลงตัว",
+      "summary_bullets": [
+        "เกม Gunsen: The Battle for Toshi Ranbo ถูกนิยามว่าเป็นการผสมผสานระหว่าง Kemet ที่ดุเดือดและ Scythe ที่เน้นเศรษฐกิจ",
+        "ผลงานการออกแบบโดย Matthew O’Malley และ Ben Rosset ที่นำจุดเด่นของแต่ละเกมมาผสานกันได้อย่างเนียนตา",
+        "สร้างความประหลาดใจให้ผู้เล่นสายรีวิวจากงาน SDHistCon ว่าแนวเกมที่ดูต่างกันสุดขั้วกลับเข้ากันได้ดีเยี่ยม"
+      ],
+      "talking_points": [
+        "คุณคิดว่าเกมแนวตีกันยับแบบ Kemet กับแนวคิดเลขบริหารแบบ Scythe จะผสมกันออกมาหน้าตาเป็นอย่างไร?",
+        "เกมผสมแนวไหนที่คุณเคยเล่นแล้วรู้สึกเซอร์ไพรส์ในทางที่ดีบ้าง?"
+      ],
+      "tags": [
+        "Gunsen",
+        "Kemet",
+        "Scythe",
+        "Board Game Review"
+      ],
+      "source_id": "space-biff",
+      "source_name": "Space-Biff!",
+      "url": "https://spacebiff.com/2026/12/21/gunsen/",
+      "published_at": "2026-12-22T01:02:28+00:00",
+      "fetched_at": "2026-12-22T02:12:49.467110+00:00"
+    },
+    {
+      "id": "8b4447339110",
+      "title_th": "ทำความรู้จัก Da Vinci บอร์ดเกมคลาสสิกบนฐานข้อมูล BGG",
+      "original_title": "Da Vinci Board Game",
+      "category": "New Release & Hype",
+      "score": 2,
+      "score_reason": "เป็นแค่ข้อมูลรายชื่อเกมสั้นๆ ไม่มีเนื้อหาหรือประเด็นให้หยิบไปคุยต่อได้",
+      "summary_bullets": [
+        "ข้อมูลหน้าบอร์ดเกม Da Vinci บนฐานข้อมูล BoardGameGeek (BGG ID 64833)",
+        "ไม่มีรายละเอียดเชิงลึกเกี่ยวกับตัวเกมหรือบทความวิเคราะห์เพิ่มเติม"
+      ],
+      "talking_points": [
+        "เคยเล่นบอร์ดเกมธีม Leonardo da Vinci เกมไหนกันบ้าง?"
+      ],
+      "tags": [
+        "Da Vinci",
+        "BoardGameGeek",
+        "BGG"
+      ],
+      "source_id": "dicetower",
+      "source_name": "The Dice Tower",
+      "url": "https://dicetower.com/node/95661",
+      "published_at": "2026-12-21T19:16:06+00:00",
+      "fetched_at": "2026-12-22T02:12:49.467110+00:00"
+    },
+    {
+      "id": "262da54272e6",
+      "title_th": "จัดอันดับ 10 เกมยอดเยี่ยมปี 2026 ที่เล่นได้แล้วบน Board Game Arena",
+      "original_title": "Top 10 Games from 2026 on Board Game Arena",
+      "category": "New Release & Hype",
+      "score": 7,
+      "score_reason": "เกมน่าสนใจเพราะลิสต์เกมเด่นปี 2026 ที่เล่นบน BGA ได้เลย ช่วยให้คนสายดิจิทัลบอร์ดเกมตามไปลองเล่นได้ทันที",
+      "summary_bullets": [
+        "Chris Yi จาก The Dice Tower มาจัดอันดับ Top 10 บอร์ดเกมออกใหม่ปี 2026",
+        "คัดเฉพาะเกมเด่นที่ถูกพอร์ตมาให้เล่นแบบออนไลน์บนแพลตฟอร์ม Board Game Arena (BGA)",
+        "ตอบโจทย์เกมเมอร์ยุคใหม่ที่ต้องการลองระบบเกมก่อนตัดสินใจซื้อกล่องจริง"
+      ],
+      "talking_points": [
+        "ปกติเพื่อนๆ เล่นบอร์ดเกมบน Board Game Arena บ่อยแค่ไหนในช่วงนี้?",
+        "มีเกมปี 2026 เกมไหนที่คุณอยากให้เอาขึ้น BGA มากที่สุด?"
+      ],
+      "tags": [
+        "Board Game Arena",
+        "Top 10",
+        "Digital Board Games",
+        "BGA"
+      ],
+      "source_id": "dicetower",
+      "source_name": "The Dice Tower",
+      "url": "https://dicetower.com/video/top-10-games-2026-board-game-arena",
+      "published_at": "2026-12-21T19:11:49+00:00",
+      "fetched_at": "2026-12-22T02:12:27.835563+00:00"
+    },
+    {
+      "id": "938fe5961612",
+      "title_th": "สรุปประเด็นรีวิวบอร์ดเกมเด่นประจำสัปดาห์จาก The Dice Tower",
+      "original_title": "Week In Review - December 21, 2026",
+      "category": "New Release & Hype",
+      "score": 5,
+      "score_reason": "เป็นคลิปสรุปการรีวิวประจำสัปดาห์ตามปกติ เหมาะกับการอัปเดตข่าวสารสั้นๆ แต่เนื้อหาเจาะจงไม่มาก",
+      "summary_bullets": [
+        "The Dice Tower ปล่อยคลิปสรุปผลงานรีวิวบอร์ดเกมตลอดสัปดาห์ที่ผ่านมา",
+        "รวบรวมคะแนนและความคิดเห็นจากทีมงานรีวิวหลักของช่อง",
+        "เป็นช่องทางสำหรับผู้ติดตามในการตามเก็บเกมที่น่าสนใจตกหล่นไปในช่วงสัปดาห์"
+      ],
+      "talking_points": [
+        "สัปดาห์นี้มีเกมไหนจาก The Dice Tower ที่คุณสนใจเป็นพิเศษไหม?"
+      ],
+      "tags": [
+        "The Dice Tower",
+        "Board Game Reviews",
+        "YouTube"
+      ],
+      "source_id": "dicetower",
+      "source_name": "The Dice Tower",
+      "url": "https://dicetower.com/video/week-review-december-21-2026",
+      "published_at": "2026-12-21T19:11:49+00:00",
+      "fetched_at": "2026-12-22T02:12:27.835563+00:00"
+    },
+    {
+      "id": "9c233d13188e",
+      "title_th": "เจาะลึกกลยุทธ์ Stonemaier Games: การสร้างคอมมิวนิตี้ให้บอร์ดเกมโตยั่งยืน",
+      "original_title": "Creating the Potential for Community: World of Warcraft, Pokemon Go, and Mahjong",
+      "category": "Industry & Business",
+      "score": 8,
+      "score_reason": "เป็นบทความจาก Jamey Stegmaier ที่แชร์มุมมองธุรกิจและการสร้างคอมมิวนิตี้ได้น่าสนใจ เหมาะกับคนทำค่ายและคนรักบอร์ดเกม",
+      "summary_bullets": [
+        "Jamey Stegmaier จาก Stonemaier Games ถอดบทเรียนการสร้างพื้นที่ให้ผู้เล่นได้ปฏิสัมพันธ์กันผ่านความสนใจร่วม",
+        "ยกตัวอย่างเกมอย่าง Wingspan ที่แฟนๆ รวมตัวกันตั้งกลุ่มบน Facebook, Discord และ BGG เพื่อคุยเรื่องเกมและสัตว์ป่า",
+        "วิเคราะห์ความสำเร็จของวิดีโอเกมและแอปอย่าง World of Warcraft หรือ Pokemon Go ในการสร้างปฏิสัมพันธ์และความผูกพันของผู้เล่น"
+      ],
+      "talking_points": [
+        "คอมมิวนิตี้ของบอร์ดเกมเกมไหนที่คุณรู้สึกผูกพันและเข้าไปมีส่วนร่วมมากที่สุด?",
+        "คุณคิดว่า Publisher ควรเข้ามามีบทบาทในการสร้างคอมมิวนิตี้เอง หรือปล่อยให้แฟนๆ รวมกลุ่มกันตามธรรมชาติ?"
+      ],
+      "tags": [
+        "Stonemaier Games",
+        "Community",
+        "Board Game Industry",
+        "Publisher"
+      ],
+      "source_id": "stonemaier",
+      "source_name": "Stonemaier Games Blog",
+      "url": "https://stonemaiergames.com/creating-the-potential-for-community-world-of-warcraft-pokemon-go-and-mahjong/",
+      "published_at": "2026-12-21T18:52:56+00:00",
+      "fetched_at": "2026-12-22T02:12:27.835563+00:00"
+    },
+    {
+      "id": "08a6f79d9180",
+      "title_th": "Shugendō: เกม Deck-builder แนว Push-your-luck ที่เกือบจะสมบูรณ์แบบ",
+      "original_title": "Shugendō could have been my board game of the year, but there's just one problem",
+      "category": "New Release & Hype",
+      "score": 8,
+      "score_reason": "เป็นบอร์ดเกมใหม่ที่กลุ่มลองเล่นติดใจหนักมาก เหมาะกับการนำมาป้ายยาคนดูในไลฟ์",
+      "summary_bullets": [
+        "Shugendō ผลงานจาก Alessandro Cuneo และ Simone Luciani เป็นเกมแนว deck-builder ผสม push-your-luck",
+        "ได้รับกระแสตอบรับเชิงบวกอย่างล้นหลามจากกลุ่มทดสอบเล่น ที่เล่นจบแล้วอยากซื้อเก็บทันที",
+        "สร้างความประทับใจให้วงเล่นได้แทบจะทันทีแม้จะเป็นเกมใหม่แกะกล่อง"
+      ],
+      "talking_points": [
+        "เกมแนว Push-your-luck แบบวัดใจผสมเด็คบิวด์ชวนหัวร้อนเกมไหนที่คุณประทับใจที่สุด?",
+        "เกมไหนที่คุณลองเล่นรอบเดียวแล้วตัดสินใจเปย์ซื้อทันทีแบบไม่คิดชีวิต?"
+      ],
+      "tags": [
+        "Shugendō",
+        "Deck Builder",
+        "Push Your Luck",
+        "Wargamer"
+      ],
+      "source_id": "wargamer",
+      "source_name": "Wargamer",
+      "url": "https://www.wargamer.com/board-games/shugendo-review",
+      "published_at": "2026-12-21T17:25:40+00:00",
+      "fetched_at": "2026-12-22T02:12:49.467110+00:00"
+    },
+    {
+      "id": "610a6020ef47",
+      "title_th": "Rascal Radio Hour สรุปโมเมนต์สุดฮาและประทับใจในวงการบอร์ดเกมส่งท้ายปี",
+      "original_title": "Radio Hour: End of Year Special 2026",
+      "category": "Design & Culture",
+      "score": 6,
+      "score_reason": "เป็นพอดแคสต์สรุปเรื่องราวสนุกๆ ส่งท้ายปี เหมาะสำหรับทำคอนเทนต์แนวเล่าเรื่องฟังสบายๆ แต่อาจไม่ใช่ประเด็นถกเถียงใหญ่",
+      "summary_bullets": [
+        "พอดแคสต์ Rascal Radio Hour ตอนพิเศษส่งท้ายปี รวบรวมเรื่องราวน่าประทับใจจากผู้ฟังทั่วสารทิศ",
+        "พูดคุยถึงโมเมนต์แปลกๆ ในเกมแนว Trad RPG เช่น มุกเกี่ยวกับชีส, ไฟต์ขว้างหิมะ และแวมไพร์สุดกวน",
+        "พิธีกรเผยความประทับใจในรอบปี พร้อมแง้มโปรเจกต์และทิศทางในการเล่นบอร์ดเกมปีหน้า"
+      ],
+      "talking_points": [
+        "โมเมนต์การเล่นบอร์ดเกมหรือ TRPG ครั้งไหนในปีนี้ที่คุณประทับใจและจำไม่ลืม?",
+        "ใครมีแพลนจะลองทำเกมหรือเปลี่ยนแนวการเล่นในปีหน้าบ้าง มาแชร์กัน"
+      ],
+      "tags": [
+        "Podcast",
+        "TRPG",
+        "Tabletop Culture",
+        "End of Year"
+      ],
+      "source_id": "rascal-news",
+      "source_name": "Rascal News",
+      "url": "https://www.rascal.news/radio-hour-end-of-year-special-2026/",
+      "published_at": "2026-12-21T16:43:32+00:00",
+      "fetched_at": "2026-12-22T02:12:27.835563+00:00"
+    },
+    {
+      "id": "82c3661cafea",
+      "title_th": "Games Workshop เผยโฉมพลาสติกโมเดล Javelin Land Speeder สำหรับ Horus Heresy",
+      "original_title": "Christmas comes early for Warhammer: the Horus Heresy fans as GW reveals a brand new plastic Javelin Land Speeder",
+      "category": "Industry & Business",
+      "score": 6,
+      "score_reason": "เป็นข่าวอัปเดตสินค้าใหม่เฉพาะกลุ่มแฟน Warhammer เหมาะกับสายมินิเอเจอร์",
+      "summary_bullets": [
+        "Games Workshop ประกาศเปิดตัวโมเดลพลาสติกใหม่ Javelin Land Speeder สำหรับ Warhammer: the Horus Heresy",
+        "เป็นการอัปเกรดแทนที่ชุดเรซินรุ่นเก่า พร้อมเพิ่มตัวเลือกอาวุธแบบใหม่เข้ามาด้วย",
+        "สร้างความตื่นเต้นให้แก่แฟนๆ สายตักโมเดลและนักสะสม wargame ช่วงท้ายปี"
+      ],
+      "talking_points": [
+        "ใครกำลังรอคอยการเปลี่ยนผ่านจากเรซินมาเป็นพลาสติกของค่าย GW อยู่บ้าง?",
+        "คิดว่าการเพิ่มออปชันอาวุธเข้ามาในโมเดลรีเมคแบบนี้คุ้มค่าแก่การซื้อซ้ำไหม?"
+      ],
+      "tags": [
+        "Warhammer",
+        "Horus Heresy",
+        "Games Workshop",
+        "Miniature"
+      ],
+      "source_id": "wargamer",
+      "source_name": "Wargamer",
+      "url": "https://www.wargamer.com/warhammer-the-horus-heresy/plastic-javelin",
+      "published_at": "2026-12-21T16:27:04+00:00",
+      "fetched_at": "2026-12-22T02:12:49.467110+00:00"
+    },
+    {
+      "id": "be915c0a628b",
+      "title_th": "แนะนำ Cardpocalypse เกมผสมผสานชีวิตจำลองและ TCG บนมือถือ",
+      "original_title": "What's APPening - Cardpocalypse",
+      "category": "New Release & Hype",
+      "score": 6,
+      "score_reason": "เป็นข่าวแนะนำแอปพลิเคชัน/เกมแนว TCG ผสม Life Sim ที่น่าสนใจสำหรับคนชอบแนวนี้ แต่เฉพาะกลุ่มพอสมควร",
+      "summary_bullets": [
+        "The Dice Tower พาไปส่องแอปพลิเคชันและเกมแนวการ์ดเกมผสมผสานแนวจำลองชีวิต (Life Sim)",
+        "พูดถึงจุดเด่นของ Cardpocalypse ที่จำลองบรรยากาศการสะสมและการเล่น Trading Card Game",
+        "แนะนำทางเลือกสำหรับคนที่ชอบเสพกลิ่นอาย TCG ในรูปแบบเกมนอกโต๊ะ"
+      ],
+      "talking_points": [
+        "ใครเคยเล่น Cardpocalypse แล้วบ้าง สนุกและดึงดูดสาย TCG แค่ไหน?",
+        "อยากเห็นบอร์ดเกมกล่องไหนถูกนำมาทำเป็นเกมแนว Life Sim บนมือถืออีกบ้าง?"
+      ],
+      "tags": [
+        "Apps",
+        "TCG",
+        "Card Game",
+        "Mobile Games"
+      ],
+      "source_id": "dicetower",
+      "source_name": "The Dice Tower",
+      "url": "https://dicetower.com/video/whats-appening-cardpocalypse",
+      "published_at": "2026-12-21T16:11:48+00:00",
+      "fetched_at": "2026-12-22T02:12:27.835563+00:00"
+    },
+    {
+      "id": "8d4b1d20c7f1",
+      "title_th": "รีวิวเกมใหม่ Red Lanterns โดยทีมงาน The Dice Tower",
+      "original_title": "Red Lanterns Review: Red Lanterns Corps",
+      "category": "New Release & Hype",
+      "score": 6,
+      "score_reason": "เป็นคลิปรีวิวเกมตามรอบปกติ เหมาะกับแฟนคลับที่กำลังมองหาข้อมูลเกมใหม่แต่ยังไม่ค่อยมีประเด็นให้ถกเถียงในวงกว้าง",
+      "summary_bullets": [
+        "Zee Garcia และ Mike Dilisio มาร่วมรีวิวเกม Red Lanterns",
+        "เจาะลึกระบบการเล่นและจุดเด่นของตัวเกม",
+        "เป็นส่วนหนึ่งของรายการรีวิวประจำสัปดาห์จาก The Dice Tower"
+      ],
+      "talking_points": [
+        "มีใครเคยลองเล่น Red Lanterns แล้วบ้าง คิดว่าระบบเกมเป็นยังไง?",
+        "เกมธีมซูเปอร์ฮีโร่หรือพลังพิเศษแบบนี้ ดึงดูดใจเพื่อนๆ แค่ไหน?"
+      ],
+      "tags": [
+        "Review",
+        "The Dice Tower",
+        "Red Lanterns"
+      ],
+      "source_id": "dicetower",
+      "source_name": "The Dice Tower",
+      "url": "https://dicetower.com/video/red-lanterns-review-red-lanterns-corps",
+      "published_at": "2026-12-21T16:11:48+00:00",
+      "fetched_at": "2026-12-22T02:12:35.221481+00:00"
+    },
+    {
+      "id": "0429b161e8f6",
+      "title_th": "เจาะลึกระบบ Faction Mechanic สุดอันตรายจากแคมเปญใหม่ของ Critical Role",
+      "original_title": "Critical Role's dangerous new D&D faction mechanic explained",
+      "category": "Design & Culture",
+      "score": 8,
+      "score_reason": "เป็นประเด็นร้อนในหมู่นักเล่น TTRPG ที่มีการหยิบกลไกการเล่นและเดิมพันชีวิตตัวละครมาครีเอทได้น่าสนใจ",
+      "summary_bullets": [
+        "Critical Role แคมเปญ 4 เปิดตัวระบบ faction mechanic ใหม่ที่มีความเสี่ยงถึงชีวิตตัวละคร",
+        "กฎใหม่จาก Brennan Lee Mulligan ทำให้การตัดสินใจไม่ได้เดิมพันแค่ไอเดีย แต่หมายถึงความตายของตัวละคร",
+        "สร้างกระแสพูดคุยในหมู่แฟนๆ ถึงความสมดุลและความโหดหินของกฎมินิเกมชุดนี้"
+      ],
+      "talking_points": [
+        "การที่ DM ใส่กฎที่ทำให้ตัวละครตายได้ง่ายๆ แบบนี้ ทำให้เกมสนุกขึ้นหรือกดดันเกินไป?",
+        "ใครเคยเจอระบบแฟคชันในเกมไหนที่ทำออกมาได้อินและส่งผลกับเนื้อเรื่องสุดๆ บ้าง?"
+      ],
+      "tags": [
+        "Critical Role",
+        "D&D",
+        "TTRPG",
+        "Brennan Lee Mulligan"
+      ],
+      "source_id": "wargamer",
+      "source_name": "Wargamer",
+      "url": "https://www.wargamer.com/dnd/critical-role-campaign-4-factions",
+      "published_at": "2026-12-21T15:51:31+00:00",
+      "fetched_at": "2026-12-22T02:12:49.467110+00:00"
+    },
+    {
+      "id": "1dc8e8567349",
+      "title_th": "รวมไอเดียคำใบ้เกมใบ้คำ Charades ทั้งเด็กและผู้ใหญ่ เล่นได้ยาวไม่มีเบื่อ",
+      "original_title": "380 best Charades ideas for kids and adults",
+      "category": "New Release & Hype",
+      "score": 4,
+      "score_reason": "เป็นบทความแนะนำไอเดียทั่วไป เหมาะกับสายปาร์ตี้แต่ไม่ค่อยมีประเด็นให้ถกเถียงหรือทำคอนเทนต์เชิงลึก",
+      "summary_bullets": [
+        "รวบรวมไอเดียคำใบ้สำหรับเล่นเกม Charades หรือเกมใบ้คำกว่า 380 แบบ",
+        "แบ่งหมวดหมู่ความยากง่ายชัดเจน ทั้งสำหรับเด็กและผู้ใหญ่",
+        "เหมาะสำหรับใช้เป็นไอเดียตั้งต้นในงานปาร์ตี้หรือกิจกรรมครอบครัว"
+      ],
+      "talking_points": [
+        "คำใบ้แนวไหนที่พวกคุณคิดว่าใบ้ยากที่สุดเวลาเล่นเกมทายคำ?",
+        "แชร์ท่าใบ้สุดฮาหรือความทรงจำเฮฮาจากการเล่นเกม Charades แก๊งเพื่อนของคุณ"
+      ],
+      "tags": [
+        "Party Game",
+        "Charades",
+        "Board Game"
+      ],
+      "source_id": "wargamer",
+      "source_name": "Wargamer",
+      "url": "https://www.wargamer.com/charades-ideas",
+      "published_at": "2026-12-21T15:21:10+00:00",
+      "fetched_at": "2026-12-22T02:12:58.654576+00:00"
+    },
     {
       "id": "aab90274b272",
       "title_th": "เจาะลึก The Lord of the Rings: Two Towers Trick-Taking Game ฉบับSolo",
@@ -81,6 +410,60 @@
       "url": "https://www.boardgamequest.com/crowdfunding-campaigns-of-the-week-12-21-26/",
       "published_at": "2026-12-21T13:18:34+00:00",
       "fetched_at": "2026-12-21T15:35:56.436531+00:00"
+    },
+    {
+      "id": "db1ab23387b8",
+      "title_th": "ชวนดู Live Play เกม Harmonies: Crescendo จากงาน Winter Spectacular",
+      "original_title": "Harmonies Crescendo Live Play",
+      "category": "New Release & Hype",
+      "score": 6,
+      "score_reason": "เป็นคลิปเล่นเกมให้ดูเพลินๆ (Live Play) เหมาะสำหรับคน1ที่กำลังสนใจภาคเสริมหรือตัวเกมหลักของ Harmonies",
+      "summary_bullets": [
+        "การเล่นเกม Harmonies: Crescendo แบบสดๆ ให้ดูกันยาวๆ",
+        "บันทึกการเล่นจากอีเวนต์พิเศษ Winter Spectacular",
+        "สาธิตวิธีเล่นจริงและบรรยากาศบนโต๊ะอาหาร"
+      ],
+      "talking_points": [
+        "ชอบเกมน้องใหม่อย่าง Harmonies กันไหม เล่นแล้วรู้สึกผ่อนคลายหรือปวดหัวมากกว่ากัน?",
+        "ใครชอบดูคลิปแนว Live Play ก่อนตัดสินใจซื้อเกมบ้าง?"
+      ],
+      "tags": [
+        "Live Play",
+        "Harmonies",
+        "Playthrough"
+      ],
+      "source_id": "dicetower",
+      "source_name": "The Dice Tower",
+      "url": "https://dicetower.com/video/harmonies-crescendo-live-play",
+      "published_at": "2026-12-21T13:11:47+00:00",
+      "fetched_at": "2026-12-22T02:12:35.221481+00:00"
+    },
+    {
+      "id": "0e9316c520ba",
+      "title_th": "ช่วงพูดคุยสบายๆ ในรายการ Live Q&A กับ Mike DiLisio",
+      "original_title": "Live Q&A with Mike DiLisio - December 21, 2026",
+      "category": "Design & Culture",
+      "score": 5,
+      "score_reason": "เป็นรายการถาม-ตอบทั่วไปของกูรูบอร์ดเกม เหมาะกับแฟนคลับผู้ติดตามช่อง แต่อาจไม่ได้มีเนื้อหาเด่นพอสำหรับทำบทความสรุปวงกว้าง",
+      "summary_bullets": [
+        "Mike DiLisio มาตอบคำถามจากผู้ชมแบบสดๆ",
+        "พูดคุยประเด็นต่างๆ รอบตัววงการบอร์ดเกมตามความสงสัยของแฟนคลับ",
+        "บรรยากาศเป็นกันเองและเน้นความบันเทิง"
+      ],
+      "talking_points": [
+        "ถ้าคุณมีโอกาสได้ถามคำถามรีวิวเวอร์ชื่อดังอย่าง Mike คุณจะถามอะไร?",
+        "ช่วงนี้มีประเด็นอะไรในวงการบอร์ดเกมที่คาใจเพื่อนๆ มากที่สุด?"
+      ],
+      "tags": [
+        "Live Q&A",
+        "The Dice Tower",
+        "Community"
+      ],
+      "source_id": "dicetower",
+      "source_name": "The Dice Tower",
+      "url": "https://dicetower.com/video/live-qa-mike-dilisio-december-21-2026",
+      "published_at": "2026-12-21T13:11:47+00:00",
+      "fetched_at": "2026-12-22T02:12:35.221481+00:00"
     },
     {
       "id": "21f732e1f58c",
@@ -192,6 +575,33 @@
       "fetched_at": "2026-12-21T15:35:56.436531+00:00"
     },
     {
+      "id": "051ccf0e5a63",
+      "title_th": "Board Game Breakfast #556: รวมประเด็นข่าวและสารพันสาระวงการบอร์ดเกม",
+      "original_title": "Board Game Breakfast #556: Teacher's Lounge",
+      "category": "Industry & Business",
+      "score": 6,
+      "score_reason": "เป็นรายการวาไรตี้ข่าวประจำสัปดาห์ที่ดี แต่อาจต้องเจาะประเด็นย่อยในรายการมาขยายความถึงจะน่าสนใจที่สุด",
+      "summary_bullets": [
+        "ดำเนินรายการโดย Eric Summerer, Wendy Yi และ Chris Yi",
+        "เสิร์ฟข่าวสาร อัปเดต และเรื่องราวน่าสนใจในวงการบอร์ดเกมรับต้นสัปดาห์",
+        "รวมเกร็ดเล็กเกร็ดน้อยและโปรAjectน่าสนใจ"
+      ],
+      "talking_points": [
+        "ปกติมีใครติดตามฟังพอดแคสต์หรือรายการข่าวบอร์ดเกมตอนเช้าบ้างไหม?",
+        "ข่าวไหนในสัปดาห์นี้ที่เพื่อนๆ ฟังแล้วรู้สึกตื่นเต้นที่สุด?"
+      ],
+      "tags": [
+        "Board Game Breakfast",
+        "News",
+        "Podcast"
+      ],
+      "source_id": "dicetower",
+      "source_name": "The Dice Tower",
+      "url": "https://dicetower.com/video/board-game-breakfast-556-teachers-lounge",
+      "published_at": "2026-12-21T04:11:40+00:00",
+      "fetched_at": "2026-12-22T02:12:35.221481+00:00"
+    },
+    {
       "id": "443026fc08f5",
       "title_th": "Smile Police 2084 บอร์ดเกม TTRPG แนวตลกร้าย เมื่อยอดไลก์สำคัญกว่าความสำเร็จของภารกิจ",
       "original_title": "Smile Police 2084 is Now Open for Public Playtesting",
@@ -218,6 +628,33 @@
       "url": "https://www.rascal.news/smile-police-2084-is-now-open-for-public-playtesting/",
       "published_at": "2026-12-20T23:29:39+00:00",
       "fetched_at": "2026-12-21T03:52:53.396649+00:00"
+    },
+    {
+      "id": "bc9df881caca",
+      "title_th": "ย้อนมอง Top 10 บอร์ดเกมยอดเยี่ยมปี 2025 ผ่านไป 1 ปี มุมมองเปลี่ยนไปแค่ไหน?",
+      "original_title": "Top 10 Games of 2025 Revisited",
+      "category": "Hot Debate",
+      "score": 8,
+      "score_reason": "เป็นประเด็นที่น่าสนใจมากในการชวนคุย เพราะเกมที่เคยฮิตเมื่อปีก่อนๆ พอกาลเวลาผ่านไปมุมมองของเกมเมอร์อาจเปลี่ยนไป ทำให้เกิดการถกเถียงกันได้ดี",
+      "summary_bullets": [
+        "Tom Vasel กลับมาทบทวนรายชื่อ 10 เกมยอดเยี่ยมประจำปี 2025 อีกครั้ง",
+        "วิเคราะห์ว่าเกมไหนยังคงยืนระยะได้ดี และเกมไหนที่กระแสเริ่มแผ่วลงหลังจากผ่านไป 1 ปี",
+        "สะท้อนให้เห็นมุมมองและคุณค่าในการเล่นซ้ำของบอร์ดเกมแต่ละแนว"
+      ],
+      "talking_points": [
+        "เกมในดวงใจของปี 2025 สำหรับเพื่อนๆ ผ่านมาปีนึงแล้วยังได้หยิบมาเล่นอยู่ไหม หรือขายทิ้งไปแล้ว?",
+        "เกมไหนที่ปีที่แล้วคิดว่าจะปังแน่ๆ แต่พอเวลาผ่านไปกลับรู้สึกเฉยๆ บ้าง?"
+      ],
+      "tags": [
+        "Top 10",
+        "Tom Vasel",
+        "Retrospective"
+      ],
+      "source_id": "dicetower",
+      "source_name": "The Dice Tower",
+      "url": "https://dicetower.com/video/top-10-games-2025-revisited",
+      "published_at": "2026-12-20T22:11:37+00:00",
+      "fetched_at": "2026-12-22T02:12:35.221481+00:00"
     },
     {
       "id": "1be7b0517887",
