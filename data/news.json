@@ -1,7 +1,253 @@
 {
-  "updated_at": "2026-12-23T00:33:06.170135+00:00",
+  "updated_at": "2026-12-23T13:56:52.565327+00:00",
   "total_sources": 16,
   "articles": [
+    {
+      "id": "bc39f5ff3eb1",
+      "title_th": "เบื่อโรคเห่อของใหม่? ชวนมองย้อนเกมที่ได้เล่นซ้ำบ่อยที่สุดในปี 2026",
+      "original_title": "My Christmas Wish for the Top 10 Games I played 10x or more in 2026",
+      "category": "Design & Culture",
+      "score": 8,
+      "score_reason": "เป็นประเด็นสะท้อนพฤติกรรมของคนในวงการบอร์ดเกม (Cult of the New vs. Shelf of Shame) ที่ทุกคนอินและแชร์มุมมองได้ดี",
+      "summary_bullets": [
+        "ยอมรับว่าช่วงหลังติดกับดัก 'Cult of the New' วิ่งไล่หาแต่เกมใหม่อยู่ตลอดเวลา",
+        "ซื้อเกมมาเล่นแค่ไม่กี่ตาแล้วปล่อยให้มันไปนอนอยู่บน Shelf of Shame (กองดอง)",
+        "กระตุ้นให้หันกลับมามองคุณค่าของเกมที่เราหยิบมาเล่นซ้ำเกิน 10 ครั้งขึ้นไปในปีที่ผ่านมา"
+      ],
+      "talking_points": [
+        "ในปีที่ผ่านมา คุณหมดเงินไปกับเกมใหม่กี่เกม และมีเกมไหนบ้างที่คุณหยิบมาเล่นซ้ำเกิน 10 ครั้ง?",
+        "คิดว่าโรคเห่อของใหม่ (Cult of the New) ทำให้เราสนุกกับบอร์ดเกมมากขึ้นหรือลดลง?"
+      ],
+      "tags": [
+        "Board Game Discussion",
+        "Shelf of Shame",
+        "Hobby Life"
+      ],
+      "source_id": "boardgamequest",
+      "source_name": "Board Game Quest",
+      "url": "https://www.boardgamequest.com/my-christmas-wish-for-the-top-10-games-i-played-10x-or-more-in-2026/",
+      "published_at": "2026-12-23T13:29:15+00:00",
+      "fetched_at": "2026-12-23T13:56:52.565291+00:00"
+    },
+    {
+      "id": "126d0aaeb7dd",
+      "title_th": "The Dice Tower จัดไลฟ์พิเศษลองเล่น Codenames ภาคใหม่ในจักรภพ Critical Role",
+      "original_title": "Codenames Critical Role Adventures Live Play",
+      "category": "New Release & Hype",
+      "score": 6,
+      "score_reason": "เป็นข่าวการไลฟ์เล่นเกมใหม่ที่น่าสนใจสำหรับแฟนคลับ Codenames และ D&D แต่เนื้อหาค่อนข้างเฉพาะกลุ่ม",
+      "summary_bullets": [
+        "The Dice Tower เผยคลิปไลฟ์เล่น Codenames เวอร์ชันใหม่ล่าสุด",
+        "ตัวเกมถูกเซ็ตติ้งให้อยู่ในจักรภพแฟนตาซีชื่อดังอย่าง Critical Role",
+        "เป็นการผสมผสานระหว่างเกมปาร์ตี้คลาสสิกกับธีม RPG ยอดฮิต"
+      ],
+      "talking_points": [
+        "คุณคิดว่าการเอาเกมปาร์ตี้อย่าง Codenames มาใส่ธีมเนื้อเรื่องแฟนตาซีแบบนี้ จะช่วยให้เกมสนุกขึ้นหรือเล่นยากขึ้น?",
+        "อยากเห็นเกมปาร์ตี้ตัวไหนเอาไป crossover กับจักรภพ Critical Role อีกบ้าง?"
+      ],
+      "tags": [
+        "Codenames",
+        "Critical Role",
+        "The Dice Tower",
+        "Live Play"
+      ],
+      "source_id": "dicetower",
+      "source_name": "The Dice Tower",
+      "url": "https://dicetower.com/video/codenames-critical-role-adventures-live-play",
+      "published_at": "2026-12-23T13:12:23+00:00",
+      "fetched_at": "2026-12-23T13:56:17.484113+00:00"
+    },
+    {
+      "id": "1c15fcf0a641",
+      "title_th": "ส่องความสนุก Ketos เกมแนว 2 คนเล่นจากค่าย Bitewing ในซีรีส์ Mythos",
+      "original_title": "Ketos Live Play",
+      "category": "New Release & Hype",
+      "score": 6,
+      "score_reason": "น่าสนใจสำหรับคนที่ชอบเกมแนว 2 คนจากค่าย Bitewing แต่อาจจะยังเป็นวงแคบสำหรับคนทั่วไป",
+      "summary_bullets": [
+        "The Dice Tower พาไปลองเล่น Ketos เกมใหม่จากซีรีส์ Mythos สำหรับผู้เล่น 2 คน",
+        "พัฒนาโดยค่าย Bitewing Games ที่ขึ้นชื่อเรื่องเกมขนาดเล็กแต่คุณภาพดี",
+        "เป็นส่วนหนึ่งของไลน์อัปเกมแนวปรัมปราที่น่าจับตามอง"
+      ],
+      "talking_points": [
+        "ใครเคยลองเกม 2 คนจากค่าย Bitewing บ้าง? คิดว่าซีรีส์ Mythos นี้ทำออกมาน่าสนใจแค่ไหน?",
+        "เกมแนว 2 คน (2-player game) แบบไหนที่คุณชื่นชอบและอยากแนะนำให้คนอื่นเล่น?"
+      ],
+      "tags": [
+        "Bitewing Games",
+        "Ketos",
+        "2-Player Game",
+        "Mythos"
+      ],
+      "source_id": "dicetower",
+      "source_name": "The Dice Tower",
+      "url": "https://dicetower.com/video/ketos-live-play",
+      "published_at": "2026-12-23T13:12:23+00:00",
+      "fetched_at": "2026-12-23T13:56:17.484113+00:00"
+    },
+    {
+      "id": "01bfcdc04ec6",
+      "title_th": "เผยตารางปล่อยการ์ด Magic: The Gathering ปี 2027 จัดเต็มทั้ง Star Wars และ Kamigawa",
+      "original_title": "Magic: The Gathering release schedule 2027",
+      "category": "New Release & Hype",
+      "score": 7,
+      "score_reason": "การ์ดเกมระดับท็อปที่มีการครอสโอเวอร์กับ IP ยักษ์ใหญ่ น่าจะดึงดูดความสนใจจากคอมมูนิตี้ MTG ได้ดี",
+      "summary_bullets": [
+        "เปิดโรดแมปการปล่อยชุดการ์ดใหม่ของ Magic: The Gathering ตลอดปี 2027",
+        "เตรียมพบกับการเดินทางสู่ทะเลลึกผืนใหม่, ศึกมหาสงครามระหว่างเมคกับมอนสเตอร์ใน Kamigawa",
+        "เซอร์ไพรส์ด้วยการครอสโอเวอร์เข้าสู่จักรวาล Star Wars และการกลับมาสำรวจเรื่องราวใน Zhalfir"
+      ],
+      "talking_points": [
+        "การที่ MTG ดึงเอา IP อย่าง Star Wars เข้ามาร่วมแจม ทำให้คุณรู้สึกตื่นเต้นหรือคิดว่ามันเริ่มหลุดธีมเกินไปแล้ว?",
+        "ใครรอชุดไหนในปี 2027 นี้อยู่บ้าง มาแชร์กัน"
+      ],
+      "tags": [
+        "MTG",
+        "Magic The Gathering",
+        "TCG"
+      ],
+      "source_id": "wargamer",
+      "source_name": "Wargamer",
+      "url": "https://www.wargamer.com/magic-the-gathering/mtg-release-schedule",
+      "published_at": "2026-12-23T12:53:26+00:00",
+      "fetched_at": "2026-12-23T13:56:52.565291+00:00"
+    },
+    {
+      "id": "a96e00b19957",
+      "title_th": "เสียงเรียกร้องจากแฟนๆ Warhammer 40k: เมื่อไหร่กองทัพ Dark Mechanicum จะมาสักที?",
+      "original_title": "The stars are right for Warhammer 40k to fall to the Dark Mechanicum",
+      "category": "Hot Debate",
+      "score": 7,
+      "score_reason": "ประเด็นเรียกร้องจากแฟนๆ Wargame ที่รอคอยมายยาวนาน สามารถจุดประเด็นถกกันในกลุ่มผู้เล่นสายมินิเยอร์ได้สนุก",
+      "summary_bullets": [
+        "แฟนๆ Warhammer 40k ส่งเสียงเรียกร้องอยากเห็นกองทัพ 'Dark Mechanicum' เป็นยูนิตที่เล่นได้จริง",
+        "นับตั้งแต่เหตุการณ์ Cadian Gate เปิดทางให้พลัง Chaos ไหลทะลักเข้าสู่ Imperium ก็ผ่านมาถึง 9 ปีแล้ว",
+        "คอมมูนิตี้ตั้งคำถามว่า Games Workshop จะยอมเข็นกองทัพสาวกจักรกลฝ่ายมืดนี้ออกมาเสริมทัพเมื่อไหร่"
+      ],
+      "talking_points": [
+        "สำหรับผู้เล่นสาย Warhammer คิดว่ามีความเป็นไปได้แค่ไหนที่ Dark Mechanicum จะกลายเป็นกองทัพหลักในอนาคตอันใกล้?",
+        "ถ้า faction นี้มาจริง คุณคิดว่าสไตล์การเล่นจะออกมาหน้าตาเป็นแบบไหน?"
+      ],
+      "tags": [
+        "Warhammer 40k",
+        "Dark Mechanicum",
+        "Wargames"
+      ],
+      "source_id": "wargamer",
+      "source_name": "Wargamer",
+      "url": "https://www.wargamer.com/warhammer-40k/dark-mechanicum-wishlist",
+      "published_at": "2026-12-23T11:59:37+00:00",
+      "fetched_at": "2026-12-23T13:56:52.565291+00:00"
+    },
+    {
+      "id": "607bde89bb38",
+      "title_th": "Tabletop Gaming ฉบับล่าสุดพาเจาะลึก Tavers RPG พร้อมอัปเดตข่าวสารบอร์ดเกมเพียบ",
+      "original_title": "Tabletop Gaming Issue 122 is out now: See our deep dive into the Tavers RPG!",
+      "category": "Design & Culture",
+      "score": 5,
+      "score_reason": "เป็นข่าวประชาสัมพันธ์นิตยสารและรวมไฮไลต์ทั่วไป เหมาะกับการอัปเดตสั้นๆ มากกว่าเปิดประเด็นคุยยาว",
+      "summary_bullets": [
+        "นิตยสาร Tabletop Gaming ฉบับที่ 122 วางแผงแล้ว ชูโรงด้วยเกม Tavers: The Meow Wolf RPG บนปก",
+        "ปรับปรุงขนาดตัวอักษรจาก 8pt เป็น 9pt ตามคำเรียกร้องของผู้อ่านเพื่อให้อ่านง่ายขึ้น",
+        "ภายในเล่มอัดแน่นด้วยบทความพิเศษ เช่น วง One Shot Bards, Gundam Skirmish Wargame และเทรนด์ TCG อย่าง One Piece กับ Beyblade"
+      ],
+      "talking_points": [
+        "ใครยังติดตามอ่านนิตยสารบอร์ดเกมแบบรูปเล่มอยู่บ้าง หรือเปลี่ยนไปเสพสื่อออนไลน์กันหมดแล้ว?",
+        "ถ้าคุณต้องเลือก IP ดังอย่าง Gundam หรือ One Piece มาทำเป็นบอร์ดเกม คุณอยากเห็นระบบแนวไหน?"
+      ],
+      "tags": [
+        "Tabletop Gaming",
+        "RPG",
+        "Magazines"
+      ],
+      "source_id": "tabletop-gaming",
+      "source_name": "Tabletop Gaming",
+      "url": "https://www.tabletopgaming.co.uk/news/tabletop-gaming-issue-122-tavers-rpg/",
+      "published_at": "2026-12-23T06:32:00+00:00",
+      "fetched_at": "2026-12-23T13:56:52.565291+00:00"
+    },
+    {
+      "id": "293226f1ccfd",
+      "title_th": "Dice Tower ส่งคลิป Yule Log อวยพรวันหยุดสุดอบอุ่นส่งท้ายปี",
+      "original_title": "Dice Tower Yule Log",
+      "category": "Design & Culture",
+      "score": 3,
+      "score_reason": "เป็นคลิปพิเศษตามเทศกาลคริสต์มาส ไม่มีเนื้อหาเชิงลึกหรือประเด็นให้คุยมากนัก",
+      "summary_bullets": [
+        "ทีมงาน The Dice Tower ร่วมส่งความสุขในเทศกาลคริสต์มาส",
+        "ปล่อยวิดีโอแนว Yule Log ต้อนรับบรรยากาศวันหยุดยาว",
+        "เป็นคอนเทนต์ประจำปีเพื่อร่วมเฉลิมฉลองกับแฟนๆ ช่อง"
+      ],
+      "talking_points": [
+        "ช่วงวันหยุดยาวสิ้นปีนี้ ทุกคนได้มีโอกาสแกะกล่องเกมไหนมาเล่นกันบ้าง?"
+      ],
+      "tags": [
+        "The Dice Tower",
+        "Yule Log",
+        "Christmas",
+        "Community"
+      ],
+      "source_id": "dicetower",
+      "source_name": "The Dice Tower",
+      "url": "https://dicetower.com/video/dice-tower-yule-log",
+      "published_at": "2026-12-22T22:12:12+00:00",
+      "fetched_at": "2026-12-23T13:56:17.484113+00:00"
+    },
+    {
+      "id": "c2298725514f",
+      "title_th": "Tom, Mike และ Chris ชวนรีวิวบอร์ดเกม Hair Band: Headbanger's Ball",
+      "original_title": "Hair Band Review: Headbanger's Ball",
+      "category": "New Release & Hype",
+      "score": 6,
+      "score_reason": "รีวิวเกมจากกูรูชื่อดัง เหมาะกับคนชอบเสพรีวิวเกมใหม่ๆ แต่เนื้อหาขึ้นอยู่กับความสนใจในธีมเกม",
+      "summary_bullets": [
+        "Tom Vasel, Mike Dilisio และ Chris Yi แท็กทีมมารีวิวเกม Hair Band",
+        "เจาะลึกระบบการเล่นและบรรยากาศในธีมร็อกแอนด์โรลยุคเก่า",
+        "นำเสนอความคุ้มค่าและเสน่ห์ของตัวเกมตามสไตล์ The Dice Tower"
+      ],
+      "talking_points": [
+        "ใครชอบบอร์ดเกมที่มาพร้อมธีมดนตรีหรือปาร์ตี้ร็อกๆ แบบนี้บ้าง?",
+        "รีวิวจากทีม Dice Tower มีอิทธิพลกับการตัดสินใจซื้อเกมของคุณแค่ไหน?"
+      ],
+      "tags": [
+        "The Dice Tower",
+        "Board Game Review",
+        "Hair Band",
+        "Tom Vasel"
+      ],
+      "source_id": "dicetower",
+      "source_name": "The Dice Tower",
+      "url": "https://dicetower.com/video/hair-band-review-headbangers-ball",
+      "published_at": "2026-12-22T19:12:09+00:00",
+      "fetched_at": "2026-12-23T13:56:17.484113+00:00"
+    },
+    {
+      "id": "d4c1ff814e6e",
+      "title_th": "แกะกล่องส่องของใหม่กับ Tom's Boring Unboxing ประจำสัปดาห์",
+      "original_title": "Tom's Boring Unboxing Video - December 22, 2026",
+      "category": "New Release & Hype",
+      "score": 5,
+      "score_reason": "เป็นคอนเทนต์แกะกล่องตามปกติ เหมาะสำหรับคนชอบดูหน้าตาเกมใหม่ๆ แต่ไม่มีประเด็นถกเถียง",
+      "summary_bullets": [
+        "Tom Vasel พาชมบอร์ดเกมและสินค้าใหม่ๆ ที่ส่งตรงถึงสตูดิโอในสัปดาห์นี้",
+        "อัปเดตกล่องเกมและส่วนเสริมที่เพิ่งเดินทางมาถึงมือรีวิวเวอร์",
+        "ให้แฟนๆ ได้เห็นตัวจริงเสียงจริงของเกมออกใหม่ก่อนใคร"
+      ],
+      "talking_points": [
+        "จากคลิปแกะกล่องนี้ มีเกมไหนเตะตาคุณจนต้องแอบไปสืบราคาบ้างไหม?"
+      ],
+      "tags": [
+        "Unboxing",
+        "Tom Vasel",
+        "The Dice Tower",
+        "New Board Games"
+      ],
+      "source_id": "dicetower",
+      "source_name": "The Dice Tower",
+      "url": "https://dicetower.com/video/toms-boring-unboxing-video-december-22-2026",
+      "published_at": "2026-12-22T19:12:09+00:00",
+      "fetched_at": "2026-12-23T13:56:17.484113+00:00"
+    },
     {
       "id": "1ccdc10093e3",
       "title_th": "ทำไม 'ชื่อบนหน้ากล่อง' ของบอร์ดเกมถึงสำคัญต่อแรงงาน ประวัติศาสตร์ และตัวตนของครีเอเตอร์",
