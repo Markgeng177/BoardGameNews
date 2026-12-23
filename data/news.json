@@ -1,7 +1,254 @@
 {
-  "updated_at": "2026-12-22T14:12:50.841878+00:00",
+  "updated_at": "2026-12-23T00:33:06.170135+00:00",
   "total_sources": 16,
   "articles": [
+    {
+      "id": "1ccdc10093e3",
+      "title_th": "ทำไม 'ชื่อบนหน้ากล่อง' ของบอร์ดเกมถึงสำคัญต่อแรงงาน ประวัติศาสตร์ และตัวตนของครีเอเตอร์",
+      "original_title": "Art, labor, history, humanity: why names on board game boxes matter",
+      "category": "Design & Culture",
+      "score": 8,
+      "score_reason": "บทความเชิงวิเคราะห์สะท้อนมุมมองคุณค่าของนักออกแบบและเบื้องหลังอุตสาหกรรมบอร์ดเกมที่น่าหยิบมาคุยในไลฟ์",
+      "summary_bullets": [
+        "ชื่อของดีไซน์เนอร์ที่ปรากฏบนหน้ากล่องบอร์ดเกมมีความหมายลึกซึ้งกว่าแค่บอกว่าใครเป็นคนแต่งกติกา",
+        "มันคือเครื่องมือทางการตลาด การเจรจาต่อรอง บันทึกทางประวัติศาสตร์ และการปกป้องสิทธิ์แรงงานในอุตสาหกรรม",
+        "สะท้อนถึงคุณค่าของมนุษย์ แรงงาน และศิลปะเบื้องหลังงานอดิเรกที่เราชื่นชอบ"
+      ],
+      "talking_points": [
+        "เวลาเลือกซื้อบอร์ดเกมสักกล่อง ชื่อของดีไซน์เนอร์มีผลต่อการตัดสินใจซื้อของคุณมากแค่ไหน?",
+        "ทุกวันนี้ค่ายเกมให้เกียรติและให้เครดิตครีเอเตอร์หรือศิลปินมากพอหรือยัง?"
+      ],
+      "tags": [
+        "Game Design",
+        "Industry",
+        "Culture"
+      ],
+      "source_id": "wargamer",
+      "source_name": "Wargamer",
+      "url": "https://www.wargamer.com/board-games/designer-credit",
+      "published_at": "2026-12-22T17:49:05+00:00",
+      "fetched_at": "2026-12-23T00:32:53.307239+00:00"
+    },
+    {
+      "id": "387954974151",
+      "title_th": "เจาะลึกเบื้องหลังสื่อบอร์ดเกมอิสระ 'Rascal' กับบทสรุปความท้าทายในปี 2026",
+      "original_title": "2026 Wrapped: Chase Taylor-Carter",
+      "category": "Design & Culture",
+      "score": 6,
+      "score_reason": "เป็นบทความสะท้อนมุมมองวงการสื่อและกึ่งจดหมายข่าวภายใน เหมาะทำบทความสรุปเทรนด์มากกว่าเอาไปเปิดไลฟ์คุยเดือดๆ",
+      "summary_bullets": [
+        "Rascal สื่อบอร์ดเกมอินดี้เผยรอดพ้นวิกฤตเศรษฐกิจมาได้ด้วยความไว้วางใจและการสนับสนุนโดยตรงจากผู้อ่าน",
+        "ทีมงานสะท้อนมุมมองว่าสื่ออิสระต้องต่อสู้กับการแย่งพื้นที่ของ AI Chatbot ที่สร้างข้อมูลหลอกลวง",
+        "มีการเตรียมเผยแพร่บทความสรุปยอดเยี่ยมประจำปี พร้อมมองไปสู่อนาคตของวงการบอร์ดเกมในปี 2027"
+      ],
+      "talking_points": [
+        "คุณคิดว่าสื่อบอร์ดเกมอิสระแบบไม่พึ่งโฆษณาหรือสปอนเซอร์ จะอยู่รอดได้ยากแค่ไหนในยุคปัจจุบัน?",
+        "อนาคตของการเสพข่าวสารบอร์ดเกมระหว่างบทความจากกูรูจริง กับการถาม AI จะเป็นอย่างไร?"
+      ],
+      "tags": [
+        "Rascal",
+        "Board Game Media",
+        "Industry Trends"
+      ],
+      "source_id": "rascal-news",
+      "source_name": "Rascal News",
+      "url": "https://www.rascal.news/2026-wrapped-chase-taylor-carter/",
+      "published_at": "2026-12-22T17:00:00+00:00",
+      "fetched_at": "2026-12-23T00:33:01.459000+00:00"
+    },
+    {
+      "id": "f43d9ebf2d44",
+      "title_th": "Turnip28 เปิดตัว expansion ใหม่ 'Swill' เขย่าจักรวาลมืดหม่นแนววันสิ้นโลก",
+      "original_title": "Turnip28's new Swill expansion is a massive setting shakeup for the squelchy wargame",
+      "category": "New Release & Hype",
+      "score": 7,
+      "score_reason": "เป็นเกมแนว Wargame อินดี้ที่มีเอกลักษณ์ทางศิลปะสูงและฐานแฟนคลับเหนียวแน่น เหมาะกับการหยิบมาแนะนำให้คนชอบงานคราฟต์ฟัง",
+      "summary_bullets": [
+        "Turnip28 เป็น Wargame ธีมนโปเลียนสุดพิสดารที่ผสมผสานความหลอนและโลกขึ้นราเข้าด้วยกัน",
+        "เน้นระบบการเล่นแบบ Rules-lite และสนับสนุนให้ผู้เล่นทำโมเดลแต่งเอง (Kitbash) เหมือนงานศิลปะ",
+        "การประกาศ expansion ใหม่ 'Swill' ถือเป็นการเปลี่ยนแปลงครั้งใหญ่ของฉากหลังและเนื้อเรื่องในเกม"
+      ],
+      "talking_points": [
+        "ใครเคยลองเล่นหรือทำโมเดลแนว Kitbash ของ Turnip28 บ้าง มาร่วมอวดผลงานกันหน่อย",
+        "คิดว่าการที่ Wargame เน้นความเป็น Art Project มากกว่าตัวเลขกฎเกณฑ์แบบนี้ มีเสน่ห์ดึงดูดใจกว่าเกมแนวฮาร์ดคอร์ยังไง"
+      ],
+      "tags": [
+        "Turnip28",
+        "Wargame",
+        "Miniatures",
+        "Expansion"
+      ],
+      "source_id": "wargamer",
+      "source_name": "Wargamer",
+      "url": "https://www.wargamer.com/turnip28/swill-expansion",
+      "published_at": "2026-12-22T16:44:12+00:00",
+      "fetched_at": "2026-12-23T00:33:06.170102+00:00"
+    },
+    {
+      "id": "64372141c4b4",
+      "title_th": "มัดรวมเกม Warhammer 40k ที่ดีที่สุดตั้งแต่ยุคคลาสสิกจนถึงปัจจุบัน",
+      "original_title": "The best Warhammer 40k games",
+      "category": "Design & Culture",
+      "score": 5,
+      "score_reason": "เป็นบทความลิสต์เกมวิดีโอทั่วไป เหมาะสำหรับทำคอนเทนต์สายเกมนอกรอบแต่ไม่ค่อยเกี่ยวกับบอร์ดเกมบนโต๊ะเท่าไหร่นัก",
+      "summary_bullets": [
+        "จักรวาล Warhammer 40k ถูกนำไปสร้างเป็นวิดีโอเกมมากกว่า 70 เกมตั้งแต่ปี 1987 เป็นต้นมา",
+        "แม้จะมีเกมที่คุณภาพไม่ถึงเกณฑ์อยู่บ้าง แต่แฟนๆ ก็ยังคงเหนียวแน่นและติดตามต่อเนื่อง",
+        "บทความนี้รวบรวมเกม Warhammer 40k ที่ดีที่สุดทั้งภาคใหม่ล่าสุดและเกมแนวเรโทรคลาสสิก"
+      ],
+      "talking_points": [
+        "ในบรรดาเกมวิดีโอจากจักรวาล Warhammer 40k ทั้งหมดภาคไหนคือที่สุดในใจคุณ",
+        "คิดว่าความสำเร็จของวิดีโอเกมช่วยดึงดูดคนให้หันมาสนใจบอร์ดเกมต้นฉบับมากแค่ไหน"
+      ],
+      "tags": [
+        "Warhammer 40k",
+        "Video Games",
+        "Games Workshop"
+      ],
+      "source_id": "wargamer",
+      "source_name": "Wargamer",
+      "url": "https://www.wargamer.com/warhammer-40k/games",
+      "published_at": "2026-12-22T16:00:38+00:00",
+      "fetched_at": "2026-12-23T00:33:06.170102+00:00"
+    },
+    {
+      "id": "32d0ec05132b",
+      "title_th": "Mace of the Monkey King: TTRPG อินดี้ชูวัฒนธรรมเอเชียตะวันออกเฉียงใต้และหนังตะลุง",
+      "original_title": "This indie TTRPG lets you change the fate of the world with shadow puppets",
+      "category": "New Release & Hype",
+      "score": 8,
+      "score_reason": "น่าสนใจมากเพราะดึงวัฒนธรรมเอเชียอาคเนย์และหนังตะลุงมาผสมผสานใน TTRPG สร้างความภูมิใจและประเด็นคุยได้ดี",
+      "summary_bullets": [
+        "ผลงาน TTRPG ใหม่โดยทีมงานชาวมาเลเซีย นำโดย Zedeck Siew นักออกแบบชื่อดัง",
+        "ได้รับแรงบันดาลใจจากเรื่องเล่าท้องถิ่นเอเชียตะวันออกเฉียงใต้ ศิลปะหนังตะลุง และระบบ OSR",
+        "ผู้เล่นต้องกำหนดชะตากรรมโลกแฟนตาซีที่ขับเคี่ยวกันโดยเทพเจ้าสัตว์ 12 นักษัตร"
+      ],
+      "talking_points": [
+        "ถ้าบอร์ดเกมหรือ TTRPG ไทยหยิบวรรณคดีไทยหรือหนังตะลุงมาทำบ้าง จะน่าสนใจขนาดไหน?",
+        "ความอินในการเล่น TTRPG ที่มีกลิ่นอายวัฒนธรรมบ้านเรา น่าจะช่วยดึงดูดผู้เล่นหน้าใหม่ได้ดีขึ้นไหม?"
+      ],
+      "tags": [
+        "TTRPG",
+        "Wayang Kulit",
+        "Indie Games",
+        "Southeast Asia"
+      ],
+      "source_id": "wargamer",
+      "source_name": "Wargamer",
+      "url": "https://www.wargamer.com/tabletop-rpgs/mace-of-the-monkey-king",
+      "published_at": "2026-12-22T15:38:17+00:00",
+      "fetched_at": "2026-12-23T00:33:01.459000+00:00"
+    },
+    {
+      "id": "59f77d84147e",
+      "title_th": "เจาะเบื้องหลัง Sky 5: เกมการ์ดตัวเลขสุดป่วนที่คิดสดได้ภายใน 5 นาทีก่อนเส้นตาย",
+      "original_title": "Designer Diary: Sky 5",
+      "category": "Design & Culture",
+      "score": 6,
+      "score_reason": "เป็นบทความ Designer Diary ที่อ่านเพลิน ได้แรงบันดาลใจในการออกแบบเกมสไตล์ตระกูล No Thanks แต่ความแมสยังอยู่ในวงจำกัด",
+      "summary_bullets": [
+        "Mike Belsole เล่าที่มาของเกม Sky 5 ที่เกิดจากโจทย์วันเกิดธีม Taskmaster ให้ทำบอร์ดเกมส่งก่อนตี 3",
+        "ไอเดียเกมการ์ดตัวเลขและสีที่จำกัดการเล่น (Push-your-luck) ปิ๊งขึ้นมาตอนตี 2:55 แบบฉิวเฉียด",
+        "สะท้อนให้เห็นกระบวนการออกแบบเกมแนว Micro-game ที่กฎทุกข้อต้องแน่นหนาเหมือนตึก Jenga"
+      ],
+      "talking_points": [
+        "ใครเคยมีประสบการณ์คิดงานหรือออกแบบเกมออกตอนใบทริกเกอร์/เดดไลน์กระชั้นชิดแบบนี้บ้างไหม?",
+        "ชอบเกมการ์ดแนวเลขน้อยตัวแต่กติกาเจ็บๆ อย่าง No Thanks! หรือ Trio กันไหม?"
+      ],
+      "tags": [
+        "Designer Diary",
+        "Card Game",
+        "Game Design"
+      ],
+      "source_id": "bgg-news-blog",
+      "source_name": "BoardGameGeek News",
+      "url": "https://boardgamegeek.com/blog/1/blogpost/194898/designer-diary-sky-5",
+      "published_at": "2026-12-22T15:00:01+00:00",
+      "fetched_at": "2026-12-23T00:32:53.307239+00:00"
+    },
+    {
+      "id": "c0a21771309c",
+      "title_th": "ดราม่า Draw Steel VTT: เมื่อโปรเจกต์ดังใช้ Generative AI เขียนโค้ดจน Backer กังวล",
+      "original_title": "Draw Steel’s virtual tabletop is at the center of a generative AI dispute",
+      "category": "Drama & Controversy",
+      "score": 9,
+      "score_reason": "เป็นประเด็นร้อนเรื่องจริยธรรมการใช้ AI ในการพัฒนาบอร์ดเกม/TRPG ที่ผู้สนับสนุนระดมทุนเสียความรู้สึกและถกเถียงกันหนักมาก",
+      "summary_bullets": [
+        "Draw Steel Codex VTT เผชิญดราม่าหลังพบการใช้เครื่องมือ GenAI อย่าง Claude Code เป็นผู้ช่วยหลักในการเขียนโค้ด",
+        "กลุ่ม Backer ที่สนับสนุนแคมเปญผ่าน Backerkit รู้สึกผิดหวังเพราะสตูดิโอเคยประกาศจุดยืนต่อต้าน AI มาระดับหนึ่ง",
+        "ทาง MCDM ออกมาขอโทษและปรับปรุงนโยบาย แต่ยังคงเปิดช่องให้ใช้ AI ช่วยเขียนโค้ดในบางส่วนที่ไม่กระทบงานสร้างสรรค์หลัก",
+        "ล่าสุดทาง DMHub ผู้พัฒนาร่วมได้ปิดสิทธิ์การเข้าถึงโค้ดบน Github เป็นแบบส่วนตัวเรียบร้อยแล้ว"
+      ],
+      "talking_points": [
+        "ทุกคนคิดเห็นอย่างไรกับการที่โปรเจกต์ระดมทุนใช้ AI ช่วยเขียนโค้ดหรือพัฒนาซอฟต์แวร์เบื้องหลัง ถือว่าเป็นการหลอกลวงผู้สนับสนุนไหม?",
+        "เส้นแบ่งระหว่าง 'เครื่องมือช่วยทุ่นแรง' กับ 'การพึ่งพา AI จนเกินไป' ในวงการเกมควรอยู่ตรงไหน?"
+      ],
+      "tags": [
+        "Generative AI",
+        "TRPG",
+        "Crowdfunding",
+        "Drama"
+      ],
+      "source_id": "rascal-news",
+      "source_name": "Rascal News",
+      "url": "https://www.rascal.news/draw-steels-virtual-tabletop-is-at-the-center-of-a-generative-ai-dispute/",
+      "published_at": "2026-12-22T14:15:52+00:00",
+      "fetched_at": "2026-12-23T00:32:53.307239+00:00"
+    },
+    {
+      "id": "405c494e9e80",
+      "title_th": "ส่อง 'One in a Million': เกมการ์ดสุ่มเลข 1 ถึง 1 ล้าน ที่ทุกกล่องไม่ซ้ำกันเลยทั่วโลก",
+      "original_title": "One in a Million Game Review",
+      "category": "New Release & Hype",
+      "score": 7,
+      "score_reason": "ไอเดียการผลิตเกมแบบ Unique ทุกกล่อง (Procedural/Randomized component) น่าสนใจมากและชวนให้อยากลองแกะซองดู",
+      "summary_bullets": [
+        "One in a Million มาในรูปแบบซองสุ่ม (Blind bag) บรรจุการ์ด 32 ใบ (การ์ดรอบและตัวเลข)",
+        "จุดขายคือตัวเลขบนการ์ดมีตั้งแต่ 1 ถึง 1,000,000 และทุกซองที่ผลิตออกมาจะมีความยูนีคไม่ซ้ำกันเลย",
+        "งานผลิตและสัมผัสของการ์ดทำออกมาได้ดีเยี่ยม ตอบโจทย์สายสะสมที่ชอบฟีลลิ่งการฉีกซองสุ่ม"
+      ],
+      "talking_points": [
+        "ถ้าซื้อเกมมาแล้วรู้ว่าการ์ดในกล่องของเราจะไม่เหมือนใครในโลกเลย มันดึงดูดใจให้อยากซื้อแค่ไหน?",
+        "แนวคิดการทำเกมแบบสุ่มส่วนประกอบ (Blind pack) แบบนี้ จะรุ่งหรือร่วงในตลาดบอร์ดเกม?"
+      ],
+      "tags": [
+        "Card Game",
+        "Unboxing",
+        "Collector"
+      ],
+      "source_id": "meeple-mountain",
+      "source_name": "Meeple Mountain",
+      "url": "https://www.meeplemountain.com/reviews/one-in-a-million/",
+      "published_at": "2026-12-22T14:00:08+00:00",
+      "fetched_at": "2026-12-23T00:32:53.307239+00:00"
+    },
+    {
+      "id": "f214e2572df1",
+      "title_th": "รีวิว Inventions: Evolution of Ideas เกมพัฒนาอารยธรรมไร้สงครามและทุนนิยม",
+      "original_title": "Inventions: Evolution of Ideas Review",
+      "category": "New Release & Hype",
+      "score": 7,
+      "score_reason": "เป็นเกมกล่องใหญ่ระดับ Heavy Euro ที่คนสายซับซ้อนจับตามอง การรีวิวชูมุมมองประเด็น 'ยูโทピア' น่าเอามาถกกัน",
+      "summary_bullets": [
+        "เกมแนวอารยธรรมจากยุคหินสู่ยุคคอมพิวเตอร์ที่นำเสนอภาพสังคมในอุดมคติ",
+        "จุดเด่นคือไร้ซึ่งสงคราม ปัญหาสิทธิบัตร หรือการตัดงบวิจัยแบบโลกความเป็นจริง",
+        "มุ่งเน้นการสร้างนอนเซนส์และนวัตกรรมเพื่ออนาคตที่ดีกว่าผ่านกลไกบอร์ดเกมแบบยูโรจ๋า"
+      ],
+      "talking_points": [
+        "ชอบบอร์ดเกมแนวสร้างอารยธรรมที่เน้นความร่วมมือและพัฒนาการ (แบบไร้สงคราม) หรือแนวตีกันแย่งดินแดนมากกว่า?",
+        "เกมยูโรที่ตัดประเด็นการเมืองและความขัดแย้งออกไป ทำให้เกมหมดความสมจริงหรือช่วยให้เล่นสนุกผ่อนคลายกว่า?"
+      ],
+      "tags": [
+        "Inventions",
+        "Eurogame",
+        "Board Game Review"
+      ],
+      "source_id": "boardgamequest",
+      "source_name": "Board Game Quest",
+      "url": "https://www.boardgamequest.com/inventions-evolution-of-ideas-review/",
+      "published_at": "2026-12-22T13:20:47+00:00",
+      "fetched_at": "2026-12-23T00:33:01.459000+00:00"
+    },
     {
       "id": "90cb77f8d7dd",
       "title_th": "ยกระดับแคมเปญ D&D ให้หนาวเหน็บและน่ากลัวขึ้นด้วยการจำลองการเอาตัวรอด",
@@ -28,6 +275,34 @@
       "url": "https://www.wargamer.com/dnd/adventures-in-ice",
       "published_at": "2026-12-22T12:46:33+00:00",
       "fetched_at": "2026-12-22T14:12:50.841832+00:00"
+    },
+    {
+      "id": "b4305917c380",
+      "title_th": "การ์ด Magic: The Gathering ลาย Star Trek ราคาพุ่งกระฉูด 640% เพราะสินค้าดีเลย์",
+      "original_title": "MTG Star Trek card spikes 640% in price, as product delays inflate value",
+      "category": "Industry & Business",
+      "score": 7,
+      "score_reason": "เรื่องราคาการ์ดพุ่งเพราะปัญหา Supply Chain และสินค้าเฉพาะกิจเป็นสีสันในวงการ TCG ที่คนชอบวิเคราะห์ตลาดสนุกๆ",
+      "summary_bullets": [
+        "การ์ดใบพิเศษ 'Badgey, Malicious Glitch' จากชุด Star Trek Welcome Decks ราคาพุ่งจาก $3.65 เป็น $27",
+        "สาเหตุหลักมาจากปัญหาการดีเลย์ของสินค้า ทำให้จำนวนการ์ดในตลาดมือสองมีจำกัดมาก",
+        "สะท้อนให้เห็นผลกระทบของปัญหาการผลิตและการขนส่งที่มีต่อตลาดซื้อขายการ์ดสะสม"
+      ],
+      "talking_points": [
+        "เคยเจอประสบการณ์ซื้อการ์ดหรือบอร์ดเกมแล้วราคาพุ่งกระฉูดเพราะของขาดตลาดไหม?",
+        "การที่สินค้าครอสโอเวอร์พิเศษเกิดปัญหาดีเลย์ ส่งผลเสียต่อความไฮป์ของคอมมิวนิตี้มากแค่ไหน?"
+      ],
+      "tags": [
+        "MTG",
+        "Star Trek",
+        "TCG Market",
+        "Supply Chain"
+      ],
+      "source_id": "wargamer",
+      "source_name": "Wargamer",
+      "url": "https://www.wargamer.com/magic-the-gathering/badgey-price-spike",
+      "published_at": "2026-12-22T12:45:59+00:00",
+      "fetched_at": "2026-12-23T00:33:01.459000+00:00"
     },
     {
       "id": "2f9416eb1f87",
@@ -57,6 +332,33 @@
       "fetched_at": "2026-12-22T14:12:50.841832+00:00"
     },
     {
+      "id": "43430512221f",
+      "title_th": "ย้อนรอยความเป๊ะและแป้ก: 6 จุดที่หนัง D&D ทำผิดกฎจากบอร์ดเกมต้นฉบับ",
+      "original_title": "From the archives: 6 things the D&D movie gets wrong about Dungeons and Dragons",
+      "category": "Design & Culture",
+      "score": 6,
+      "score_reason": "เป็นบทความคลาสสิกแนวสนุกสนาน หยิบมาทำคอนเทนต์ขำๆ หรือทายใจสายบอร์ดเกม/D&D ได้ดีแต่มันเป็นประเด็นเก่า",
+      "summary_bullets": [
+        "ภาพยนตร์ Dungeons & Dragons: Honor Among Thieves มีการปรับเปลี่ยนกฎบางอย่างเพื่อให้หนังเดินเรื่องได้สนุก",
+        "ผู้เชี่ยวชาญกฎ (Rules Lawyers) สังเกตเห็นจุดที่ขัดแย้งกับกฎระเบียบแบบ Rules-as-Written หลายจุด",
+        "ยอมรับว่า 'Rule of Cool' หรือกฎแห่งความเท่และความสนุก คือสิ่งที่ผู้กำกับทำถูกต้องที่สุดในการดัดแปลงสื่อ"
+      ],
+      "talking_points": [
+        "สำหรับคนที่เล่น D&D การที่หนังทำผิดกฎเพื่อให้หนังสนุกขึ้น เป็นเรื่องที่รับได้ไหม?",
+        "คุณชอบให้ภาพยนตร์จากเกมทำตามกฎต้นฉบับเป๊ะๆ หรือเน้นบันเทิงไว้ก่อน?"
+      ],
+      "tags": [
+        "D&D",
+        "TRPG",
+        "Movie Adaptation"
+      ],
+      "source_id": "wargamer",
+      "source_name": "Wargamer",
+      "url": "https://www.wargamer.com/dnd/movie-mistakes",
+      "published_at": "2026-12-22T10:39:23+00:00",
+      "fetched_at": "2026-12-23T00:33:01.459000+00:00"
+    },
+    {
       "id": "7e4c5768a2c7",
       "title_th": "Meta ของ Warhammer 40k เปลี่ยน? เมื่อ Space Marines อาจถูกโค่นบัลลังก์",
       "original_title": "Is the Warhammer 40k meta turning against Space Marines?",
@@ -82,6 +384,32 @@
       "url": "https://www.wargamer.com/warhammer-40k/meta-moving-against-space-marines",
       "published_at": "2026-12-22T10:27:06+00:00",
       "fetched_at": "2026-12-22T14:12:50.841832+00:00"
+    },
+    {
+      "id": "38b6960bb13c",
+      "title_th": "รีวิวสั้น Fly Away: เกมจัดฟอร์เมตฝูงนกอพยพจากค่าย Huch!",
+      "original_title": "Dale Yu: Review of Fly Away",
+      "category": "New Release & Hype",
+      "score": 5,
+      "score_reason": "เป็นรีวิวเกมขนาดเล็กทั่วไปที่เล่นไว เหมาะกับการอัปเดตเกมใหม่ให้คนฟังรู้จัก แต่ไม่ได้มีประเด็นให้ขยี้ต่อยาวนัก",
+      "summary_bullets": [
+        "Fly Away เป็นเกมผลงานของ Aaron Kempkes จัดจำหน่ายโดย Huch! สำหรับผู้เล่น 2-5 คน ใช้เวลาประมาณ 20 นาที",
+        "ผู้เล่นต้องแข่งกันจัดเรียงการ์ดฝูงนกอพยพที่มีลักษณะเป็นรูปทรงลิ่ม (Wedge-shaped formation)"
+      ],
+      "talking_points": [
+        "ใครชอบบอร์ดเกมแนวธีมธรรมชาติหรือการจัดเรียงรูปแบบการ์ด (Pattern building) แบบนี้บ้าง?",
+        "เกมเล่นไว 20 นาทีแบบนี้ เหมาะกับการพกไปเล่นตามคาเฟ่แค่ไหน?"
+      ],
+      "tags": [
+        "Review",
+        "Card Game",
+        "Huch"
+      ],
+      "source_id": "opinionated-gamers",
+      "source_name": "Opinionated Gamers",
+      "url": "https://opinionatedgamers.com/2026/12/22/dale-yu-review-of-fly-away/",
+      "published_at": "2026-12-22T07:27:29+00:00",
+      "fetched_at": "2026-12-23T00:32:53.307239+00:00"
     },
     {
       "id": "49a184e1042b",
