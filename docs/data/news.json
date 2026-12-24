@@ -1,7 +1,64 @@
 {
-  "updated_at": "2026-12-24T00:27:26.243236+00:00",
+  "updated_at": "2026-12-24T13:59:27.107979+00:00",
   "total_sources": 16,
   "articles": [
+    {
+      "id": "be4d403fbac5",
+      "title_th": "D&D คือ McDonald's แห่งวงการ TTRPG จริงหรือ? บทความชวนคิดส่งท้ายปี",
+      "original_title": "Dungeons and Dragons is the McDonald's of tabletop roleplaying games",
+      "category": "Hot Debate",
+      "score": 8,
+      "score_reason": "เป็นประเด็นเปรียบเทียบที่ชวนให้คอมมูนิตี้ TTRPG ถกเถียงกันได้สนุก ทั้งในแง่ความนิยมและการเข้าถึง",
+      "summary_bullets": [
+        "บทความเปรียบเปรย Dungeons & Dragons ว่าเปรียบเสมือน McDonald's ของวงการเกมสวมบทบาท",
+        "ชี้ให้เห็นสัจธรรมช่วงวันหยุดและการถกเถียงเรื่องรสนิยมการเล่นเกมบนโต๊ะอาหาร",
+        "สะท้อนภาพความแมสและการเป็นกระแสหลักของ D&D ที่คนทั่วไปเข้าถึงได้ง่ายที่สุด"
+      ],
+      "talking_points": [
+        "เห็นด้วยไหมกับการเปรียบเทียบ D&D เป็นเหมือนฟาสต์ฟู้ดอย่าง McDonald's",
+        "ระบบเกมอื่นๆ ที่ไม่ใช่ D&D เปรียบเหมือนร้านอาหารประเภทไหนในความรู้สึกของคุณ"
+      ],
+      "tags": [
+        "D&D",
+        "TTRPG",
+        "Hot Debate",
+        "Tabletop"
+      ],
+      "source_id": "wargamer",
+      "source_name": "Wargamer",
+      "url": "https://www.wargamer.com/dnd/mcdonalds",
+      "published_at": "2026-12-24T09:30:12+00:00",
+      "fetched_at": "2026-12-24T13:59:27.107941+00:00"
+    },
+    {
+      "id": "894682d66a1b",
+      "title_th": "รีวิวเกมสั้น Shimoda: Perry Road จาก Dale Yu บอร์ดเกมแข่งกันเดินถนนประวัติศาสตร์",
+      "original_title": "Dale Yu: Review of Shimoda: Perry Road",
+      "category": "New Release & Hype",
+      "score": 5,
+      "score_reason": "เป็นรีวิวเกมขนาดเล็กที่เล่นไว เหมาะกับการแนะนำให้คนรู้จักเกมใหม่ๆ แต่อาจไม่ได้มีประเด็นให้ถกเถียงกันในวงกว้าง",
+      "summary_bullets": [
+        "Shimoda: Perry Road เป็นเกมแข่งขันความเร็วขนาดเล็กสำหรับผู้เล่น 2 คน",
+        "ออกแบบโดย Giung Kim และ Juhwa Lee จัดจำหน่ายโดย Punch Board และ Mandoo Games",
+        "ใช้เวลาเล่นเพียง 15 นาที เหมาะกับผู้เล่นอายุ 8 ปีขึ้นไป",
+        "จุดเด่นคือความรวดเร็วและกติกาที่ชาญฉลาดบนธีมถนนประวัติศาสตร์ที่สวยงาม"
+      ],
+      "talking_points": [
+        "ใครเคยลองเกมแนว 2 คนที่ใช้เวลาเล่นสั้นๆ แบบนี้บ้าง มีเกมไหนแนะนำอีกไหม",
+        "เกมกล่องเล็กเล่นไว 15 นาที ตอบโจทย์การพกพาไปเล่นตามคาเฟ่แค่ไหน"
+      ],
+      "tags": [
+        "Shimoda",
+        "Mandoo Games",
+        "Review",
+        "Board Game"
+      ],
+      "source_id": "opinionated-gamers",
+      "source_name": "Opinionated Gamers",
+      "url": "https://opinionatedgamers.com/2026/12/24/dale-yu-review-of-shimoda-perry-road/",
+      "published_at": "2026-12-24T06:21:40+00:00",
+      "fetched_at": "2026-12-24T13:59:27.107941+00:00"
+    },
     {
       "id": "4787e659b3d8",
       "title_th": "Battlefront เผยโฉม 'Volley & Charge' วอร์เกมประวัติศาสตร์สงครามกลางเมืองอเมริกา",
