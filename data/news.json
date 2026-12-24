@@ -1,7 +1,197 @@
 {
-  "updated_at": "2026-12-23T13:56:52.565327+00:00",
+  "updated_at": "2026-12-24T00:27:26.243236+00:00",
   "total_sources": 16,
   "articles": [
+    {
+      "id": "4787e659b3d8",
+      "title_th": "Battlefront เผยโฉม 'Volley & Charge' วอร์เกมประวัติศาสตร์สงครามกลางเมืองอเมริกา",
+      "original_title": "Flames of War creator Battlefront announces a new American Civil War wargame",
+      "category": "New Release & Hype",
+      "score": 7,
+      "score_reason": "ข่าวเปิดตัวเกมใหม่จากสำนักพิมพ์ชื่อดังในสาย Historical Wargame น่าสนใจสำหรับกลุ่มผู้เล่นเฉพาะทาง",
+      "summary_bullets": [
+        "Battlefront ผู้สร้าง Flames of War ประกาศเปิดตัววอร์เกมใหม่สเกล 15 มิลลิเมตร ในชื่อ 'Volley & Charge'",
+        "ตัวเกมหยิบเอาธีมสงครามกลางเมืองอเมริกา (American Civil War) มาถ่ายทอดผ่านระบบการเล่นหลักที่ต่อยอดมาจาก Flames of War",
+        "ประเดิมวางจำหน่ายชุด Starter Set ฝ่ายสหภาพ (Union) และฝ่ายสมาพันธรัฐ (Confederate) ที่อิงจากยุทธการที่เกทติสเบิร์ก (Battle of Gettysburg)"
+      ],
+      "talking_points": [
+        "สาย Historical Wargame มีใครสนใจระบบการเล่นแบบดัดแปลงจาก Flames of War ชุดนี้บ้าง?",
+        "คุณชอบเกมแนวสงครามประวัติศาสตร์ที่มีสเกลโมเดลจิ๋วๆ แบบนี้ไหม หรือชอบแนวบอร์ดเกมกระดานมากกว่า?"
+      ],
+      "tags": [
+        "Flames of War",
+        "Historical Wargame",
+        "Battlefront"
+      ],
+      "source_id": "wargamer",
+      "source_name": "Wargamer",
+      "url": "https://www.wargamer.com/miniature-wargames/flames-of-war-creator-battlefront-announces-a-new-american-civil-war-wargame",
+      "published_at": "2026-12-23T23:00:20+00:00",
+      "fetched_at": "2026-12-24T00:27:21.310612+00:00"
+    },
+    {
+      "id": "4ead7bf606a0",
+      "title_th": "รีวิวแคมเปญ Resisting Reagan ใน The Guerrilla Generation: บทเรียนการเมืองและข้อจำกัดของระบบ COIN",
+      "original_title": "Liberation Ludology, Part Five: Resisting Reagan",
+      "category": "Design & Culture",
+      "score": 8,
+      "score_reason": "บทวิเคราะห์เชิงลึกที่ยอดเยี่ยมมากเกี่ยวกับการออกแบบบอร์ดเกมแนวสงครามการเมือง (COIN Series) และประวัติศาสตร์ที่สะท้อนสังคม",
+      "summary_bullets": [
+        "Resisting Reagan เป็นแคมเปญเนื้อเรื่องที่รวมสองสถานการณ์ใหญ่ (นิคารากัว และ เอลซัลวาดอร์) เข้าไว้ด้วยกันในซีรีส์ The Guerrilla Generation",
+        "ผู้เล่นสวมบทบาทหลากหลาย ทั้งกองกำลังติดอาวุธ รัฐบาล รัฐบาลสหรัฐฯ ยุคเรแกน และขบวนการสันติภาพภาคประชาชน",
+        "บทความชื่นชมว่าเป็นบทสรุปที่ยอดเยี่ยมในการช่วยแก้จุดบกพร่องและข้อจำกัดเดิมๆ ของระบบ COIN (Counterinsurgency) ซีรีส์ได้เป็นอย่างดี"
+      ],
+      "talking_points": [
+        "ใครเคยลองเล่นบอร์ดเกมแนวสงครามการเมืองหรือ COIN Series ของ GMT Games บ้าง? ระบบนี้ยากเกินไปหรือท้าทายกำลังดี?",
+        "คิดว่าการเอาประเด็นการเมืองประวัติศาสตร์จริงๆ มาทำเป็นบอร์ดเกมสงคราม ช่วยให้เราเข้าใจประวัติศาสตร์ดีขึ้นหรือแค่สนุกเฉยๆ?"
+      ],
+      "tags": [
+        "COIN Series",
+        "Wargame",
+        "Design Analysis"
+      ],
+      "source_id": "space-biff",
+      "source_name": "Space-Biff!",
+      "url": "https://spacebiff.com/2026/12/23/guerrilla-generation-5/",
+      "published_at": "2026-12-23T22:09:26+00:00",
+      "fetched_at": "2026-12-24T00:27:13.081532+00:00"
+    },
+    {
+      "id": "bc020a8d7d66",
+      "title_th": "จับตา MTG เซต Nauctis เตรียมปัดฝุ่นการ์ดสัตว์ประหลาดใต้ทะเลรับ Keyword ใหม่",
+      "original_title": "Three mighty MTG sea monster cards to buy before Nauctis",
+      "category": "New Release & Hype",
+      "score": 6,
+      "score_reason": "เป็นข่าวเก็งกำไรและการเตรียมเด็คสำหรับผู้เล่น Magic: The Gathering เฉพาะกลุ่ม ไม่เหมาะกับคอมมูนิตี้บอร์ดเกมทั่วไป",
+      "summary_bullets": [
+        "Magic: The Gathering เตรียมคลอดเซตใหม่ชื่อ Nauctis",
+        "รวบรวมเผ่าพันธุ์สัตว์ประหลาดใต้น้ำทั้ง Kraken, Octopus, Leviathan, Whale และ Serpent ไว้ใต้ Keyword เดียวกันคือ 'Sea Monster'",
+        "มี Precon deck ที่เน้นธีมการโกงมานาเพื่อลงมอนสเตอร์ยักษ์เหล่านี้ลงสนามโดยเฉพาะ"
+      ],
+      "talking_points": [
+        "ใครที่เป็นสายเล่นเผ่าสัตว์ประหลาดใต้น้ำใน MTG เล็งการ์ดใบไหนไว้เก็บเก็งกำไรก่อนเซตนี้จะมาบ้าง?",
+        "คิดว่าการยุบรวมเผ่าใต้ทะเลมาไว้ใต้ Keyword เดียวกัน จะทำให้เด็คแนวนี้เก่งขึ้นแค่ไหน?"
+      ],
+      "tags": [
+        "MTG",
+        "MagicTheGathering",
+        "TCG",
+        "SeaMonster"
+      ],
+      "source_id": "wargamer",
+      "source_name": "Wargamer",
+      "url": "https://www.wargamer.com/magic-the-gathering/nauctis-sea-monsters-to-buy",
+      "published_at": "2026-12-23T17:31:38+00:00",
+      "fetched_at": "2026-12-24T00:27:26.243206+00:00"
+    },
+    {
+      "id": "0d2daadd990b",
+      "title_th": "อัปเดตเกม Trick-taking น่าสนใจ: สงครามเครื่องใช้ไฟฟ้า Power Vacuum และ 21 Valhalla ไพ่ไร้ตัวเลข",
+      "original_title": "Grabble your Vacuum to Light Speed to Valhalla",
+      "category": "New Release & Hype",
+      "score": 7,
+      "score_reason": "รวมเกมการ์ดแนว Trick-taking ออกใหม่ไอเดียแปลก ทั้งธีมเครื่องใช้ไฟฟ้าและเกมผสม Blackjack ที่น่าเอามาแนะนำสาย Casual",
+      "summary_bullets": [
+        "Power Vacuum จาก 25th Century Games เป็นเกม Trick-taking ที่ให้เครื่องใช้ไฟฟ้ามาแย่งชิงอำนาจทางการเมือง มีลูกเล่นใช้สายไฟและปลั๊กจริงบนบอร์ดกลาง",
+        "21 Valhalla จาก Korea Boardgames ใช้ระบบไร้ตัวเลขบนการ์ด บังคับให้ผู้เล่นห้ามแต้มเกิน 21 ไม่งั้นจะถูกปรับแพ้ทันที",
+        "Light Speed: Arena เกมแนว Sci-fi จาก Pegasus Spiele ที่ขับเคลื่อนด้วยแอปพลิเคชันสำหรับ 1-4 คน"
+      ],
+      "talking_points": [
+        "ระหว่างเกม Trick-taking แบบดั้งเดิม กับแนวแอดวานซ์ที่มีลูกเล่นแปลกๆ อย่างใช้สายไฟหรือห้ามแต้มเกิน 21 แบบนี้ เพื่อนๆ ชอบแบบไหนมากกว่ากัน?",
+        "ใครเคยลองเกมแนว Trick-taking แปลกๆ นอกเหนือจากบาร์พลาสติกหรือเกมไพ่ทั่วไป มาแชร์กันหน่อยว่ามีเกมไหนแนะนำอีกบ้าง"
+      ],
+      "tags": [
+        "Trick-taking",
+        "Card Game",
+        "New Release"
+      ],
+      "source_id": "bgg-news-blog",
+      "source_name": "BoardGameGeek News",
+      "url": "https://boardgamegeek.com/blog/1/blogpost/195129/grabble-your-vacuum-to-light-speed-to-valhalla",
+      "published_at": "2026-12-23T17:00:02+00:00",
+      "fetched_at": "2026-12-24T00:27:13.081532+00:00"
+    },
+    {
+      "id": "c5d75c90219e",
+      "title_th": "สรุปประเด็นร้อนวงการบอร์ดเกมปี 2026: ตั้งแต่ดราม่าบทความ Magic: The Gathering ถึงดีลเกมลิขสิทธิ์",
+      "original_title": "2026 Wrapped: Khee Hoon Chan",
+      "category": "Drama & Controversy",
+      "score": 8,
+      "score_reason": "เป็นการสะท้อนมุมมองและประเด็นถกเถียงสำคัญในวงการบอร์ดเกม/TTRPG ทั้งเรื่อง AI และการทำข่าวลิขสิทธิ์ที่น่าหยิบมาเล่าให้ฟัง",
+      "summary_bullets": [
+        "บทความสรุปส่งท้ายปีจาก Rascal News ที่รวบรวมประเด็นเด็ดและบทความเจาะลึกตลอดปี 2026",
+        "พูดถึงบทความวิพากษ์วิจารณ์สัมภาษณ์ของ Polygon เกี่ยวกับโปรเจกต์ Magic: The Gathering และการใช้ภาษาในการรายงานข่าว",
+        "หยิบยกมุมมองของผู้บริหาร Hasbro เรื่องการใช้ Generative AI ซึ่งขัดแย้งกับคำกล่าวอ้างว่า AI จะเป็นเพียงทางเลือกเสริมเท่านั้น"
+      ],
+      "talking_points": [
+        "เพื่อนๆ คิดเห็นอย่างไรกับการที่ค่ายเกมเริ่มนำ Generative AI เข้ามามีส่วนร่วมในกระบวนการผลิตบอร์ดเกมและคู่มือ?",
+        "คิดว่าสื่อบอร์ดเกมควรมีความเข้มข้นในการวิพากษ์วิจารณ์ค่ายเกมใหญ่ๆ มากแค่ไหน?"
+      ],
+      "tags": [
+        "Industry",
+        "AI",
+        "Tabletop News"
+      ],
+      "source_id": "rascal-news",
+      "source_name": "Rascal News",
+      "url": "https://www.rascal.news/2026-wrapped-khee-hoon-chan/",
+      "published_at": "2026-12-23T15:00:00+00:00",
+      "fetched_at": "2026-12-24T00:27:13.081532+00:00"
+    },
+    {
+      "id": "5330d857bbb7",
+      "title_th": "ส่องความเห็นเกมบอร์ดออกใหม่ ช่วงปลายปีจากบล็อกเกอร์สายเก๋า Opinionated Gamers",
+      "original_title": "2026 Opinionated Gamers Quick Takes – Part 4 of 4 – S to Z",
+      "category": "New Release & Hype",
+      "score": 5,
+      "score_reason": "เป็นบทความรวมความเห็นสั้นๆ จากงานอีเวนต์ที่ผ่านมา เหมาะกับนักสะสมฮาร์ดคอร์ แต่ไม่ค่อยมีดราม่าหรือประเด็นให้ถกเถียงในวงกว้าง",
+      "summary_bullets": [
+        "บทความสรุปส่งท้ายซีรีส์ Quick Takes ประจำปี 2026 ช่วงหมวดอักษร S ถึง Z",
+        "รวบรวมฟีดแบ็กและความเห็นหลังจากทีมงานกลับมาจากงานบอร์ดเกมช่วง Fall/Winter",
+        "เป็นการรีวิวสั้นๆ ทั้งเกมออกใหม่และเกมเก๋าที่เพิ่งมีโอกาสได้หยิบมาเล่น"
+      ],
+      "talking_points": [
+        "เกมบอร์ดหมวดอักษร S ถึง Z ในช่วงปีที่ผ่านมา มีเกมไหนที่เพื่อนๆ ยกให้เป็น Game of the Year ในดวงใจบ้าง?",
+        "ปกติเวลาตัดสินใจซื้อเกมตามรีวิวสั้นๆ แบบ Quick Takes เชื่อถือเสียงวิจารณ์แค่ไหน?"
+      ],
+      "tags": [
+        "BoardGameReviews",
+        "OpinionatedGamers",
+        "Tabletop"
+      ],
+      "source_id": "opinionated-gamers",
+      "source_name": "Opinionated Gamers",
+      "url": "https://opinionatedgamers.com/2026/12/23/2026-opinionated-gamers-quick-takes-part-4-of-4-s-to-z/",
+      "published_at": "2026-12-23T14:06:02+00:00",
+      "fetched_at": "2026-12-24T00:27:26.243206+00:00"
+    },
+    {
+      "id": "51eacd3cab7a",
+      "title_th": "เจาะลึก Oil Rock: เกมยูโรตัวใหม่จาก Cranio Creations ฝีมือดีไซน์เนอร์หน้าใหม่แต่คุมงานโดย Simone Luciani",
+      "original_title": "Oil Rock Game Review",
+      "category": "New Release & Hype",
+      "score": 7,
+      "score_reason": "น่าสนใจตรงที่เป็นเกมยูโรตัวชูโรงปี 2026 ของค่ายใหญ่ Cranio Creations ที่ให้โอกาสนักออกแบบหน้าใหม่มาร่วมงาน",
+      "summary_bullets": [
+        "Oil Rock เป็นเกมแนว Worker Placement และยูโรเกมระดับ Medium-to-Heavy จากค่าย Cranio Creations",
+        "ออกแบบโดย Marco Piola Caselli ดีไซน์เนอร์หน้าใหม่ แต่ได้ Simone Luciani มาช่วยดูแลในฐานะหัวเรือใหญ่และผู้พัฒนา",
+        "ระบบเกมมีความคุ้นเคยตามสไตล์ยูโรยุคนี้ เช่น Variable Setup และ Player Board ที่อัปเกรดได้ แต่รอบแรกที่ลองเล่นให้ฟีลลิ่งที่ดีเกินคาด"
+      ],
+      "talking_points": [
+        "คิดว่าค่ายเกมใหญ่ๆ ควรให้โอกาสดีไซน์เนอร์หน้าใหม่มาทำเกมยูโรตัวหลักของปีไหม หรือควรใช้บริการนักออกแบบมือเก๋าชื่อดังชัวร์กว่า?",
+        "ใครที่เป็นแฟนเกมแนว Worker Placement ของค่าย Cranio Creations ตั้งตารอเกมนี้กันแค่ไหน?"
+      ],
+      "tags": [
+        "Eurogame",
+        "Cranio Creations",
+        "Worker Placement"
+      ],
+      "source_id": "meeple-mountain",
+      "source_name": "Meeple Mountain",
+      "url": "https://www.meeplemountain.com/reviews/oil-rock/",
+      "published_at": "2026-12-23T14:00:43+00:00",
+      "fetched_at": "2026-12-24T00:27:13.081532+00:00"
+    },
     {
       "id": "bc39f5ff3eb1",
       "title_th": "เบื่อโรคเห่อของใหม่? ชวนมองย้อนเกมที่ได้เล่นซ้ำบ่อยที่สุดในปี 2026",
@@ -113,6 +303,87 @@
       "fetched_at": "2026-12-23T13:56:52.565291+00:00"
     },
     {
+      "id": "e3c5d5bcb702",
+      "title_th": "รีวิวเซ็ตโป๊กเกอร์ John Wick จาก Pirate Gold หรูหราพรีเมียมสมศักดิ์ศรีนักฆ่า",
+      "original_title": "Pirate Gold John Wick Poker Set Review",
+      "category": "New Release & Hype",
+      "score": 6,
+      "score_reason": "เป็นรีวิวอุปกรณ์เสริมเกมแนว Lifestyle ที่น่าสนใจและดูสวยงาม แต่เนื้อหาเจาะจงเฉพาะกลุ่มคนเล่นโป๊กเกอร์และแฟนหนัง",
+      "summary_bullets": [
+        "Pirate Gold ออกชุดเซ็ตโป๊กเกอร์ลิขสิทธิ์แท้ John Wick ที่เน้นความพรีเมียมหรูหราสไตล์หนังแอคชั่นฟอร์มยักษ์",
+        "อุปกรณ์จัดเต็มด้วยชิปคอมโพสิตดินน้ำหนัก 11 กรัม, โทเค็นที่ดีไซน์ต่อกันเหมือนลำกล้องปืน และเหรียญทอง Continental ทองคำสุดเท่",
+        "เหมาะสำหรับสายสะสมและแฟนคลับที่ชอบความคูลระดับ James Bond แม้จะมีราคาสูงตามคุณภาพ"
+      ],
+      "talking_points": [
+        "ปกติเวลาเล่นบอร์ดเกมหรือโป๊กเกอร์ คุณซีเรียสเรื่องคุณภาพชิปและอุปกรณ์แค่ไหน (ชอบชิปดินเหนียว ชิปเซรามิก หรือพลาสติกเบาๆ)?",
+        "ถ้าบอร์ดเกมเรื่องโปรดของคุณจะทำเวอร์ชัน Collector's Edition เกรดพรีเมียมแบบนี้บ้าง อยากให้เป็นเกมอะไร"
+      ],
+      "tags": [
+        "John Wick",
+        "Poker",
+        "Board Game Accessories"
+      ],
+      "source_id": "tabletop-gaming",
+      "source_name": "Tabletop Gaming",
+      "url": "https://www.tabletopgaming.co.uk/reviews/pirate-gold-john-wick-poker-set-review/",
+      "published_at": "2026-12-23T12:34:41+00:00",
+      "fetched_at": "2026-12-24T00:27:21.310612+00:00"
+    },
+    {
+      "id": "0642127f3b83",
+      "title_th": "การ์ดโปเกมอนชุด 'Dragons Exalted' ราคาพุ่งกระฉูด กล่องซีลแตะ 20,000 ดอลลาร์",
+      "original_title": "Pokemon's Dragons Exalted set skyrockets in price, with sealed boxes selling for $20k",
+      "category": "Industry & Business",
+      "score": 8,
+      "score_reason": "เป็นข่าวเศรษฐกิจวงการการ์ดสะสมที่มูลค่าสูงมาก น่าเอามาคุยเรื่องเทรนด์ตลาดและกระแส Nostalgia",
+      "summary_bullets": [
+        "ชุดการ์ด Pokémon TCG 'Dragons Exalted' จากยุค Black & White ที่ออกขายในปี 2012 กำลังมีราคาสูงขึ้นอย่างน่าตกใจ",
+        "ปัจจัยหลักมาจากความทรงจำวัยเด็ก (Nostalgia), ของในตลาดที่เหลือน้อยมาก และความต้องการตามหาการ์ดโปเกมอนยอดฮิตอย่าง Mew และ Rayquaza",
+        "ราคาเริ่มทยอยไต่ระดับมาตั้งแต่ช่วงปลายปี 2024 และพุ่งทะยานอย่างรุนแรงในช่วงครึ่งหลังของปี 2026 จนกล่องซีลทะลุ 20,000 ดอลลาร์"
+      ],
+      "talking_points": [
+        "คิดว่าราคาการ์ดสะสมยุคเก่าที่แพงระดับนี้ มันคือมูลค่าที่แท้จริงหรือเป็นเพียงกระแสเก็งกำไรกันแน่?",
+        "ใครยังเก็บการ์ดโปเกมอนยุค Black & White ไว้บ้าง ลองเช็คราคาตอนนี้ดูหรือยัง?"
+      ],
+      "tags": [
+        "Pokemon TCG",
+        "TCG Market",
+        "Nostalgia"
+      ],
+      "source_id": "wargamer",
+      "source_name": "Wargamer",
+      "url": "https://www.wargamer.com/pokemon-trading-card-game/dragons-exalted-price-spikes",
+      "published_at": "2026-12-23T12:18:03+00:00",
+      "fetched_at": "2026-12-24T00:27:21.310612+00:00"
+    },
+    {
+      "id": "e164bb815b45",
+      "title_th": "Wizards of the Coast สั่งเนิร์ฟด่วน! เวทใหม่ D&D โกงเกินคาดหลังปล่อยแค่ 2 สัปดาห์",
+      "original_title": "D&D announces dramatic nerf for busted new spell, two weeks after releasing it",
+      "category": "Hot Debate",
+      "score": 8,
+      "score_reason": "เป็นประเด็นร้อนในหมู่นักเล่น TTRPG ที่สะท้อนปัญหาการบาลานซ์เกมของ WotC ได้ดี ชวนคุยสนุกในคอมมูนิตี้",
+      "summary_bullets": [
+        "เวท 'Chilling Fog' เลเวล 3 สำหรับ Cleric, Druid และ Ranger ถูกปล่อยออกมาต้นเดือนธันวาคมแล้วพบว่าโกงและคุมกระดานได้ง่ายเกินไป",
+        "กระแสวิจารณ์ความไม่สมดุลทำให้ Wizards of the Coast ต้องรีบปล่อยอัปเดตกดเนิร์ฟด่วนภายในวันที่ 22 ธันวาคม",
+        "แสดงให้เห็นถึงปัญหาการทดสอบระบบ (Playtest) ของค่ายที่มักปล่อยของแรงออกมาก่อนแล้วค่อยมาแก้ทีหลัง"
+      ],
+      "talking_points": [
+        "คุณคิดว่าค่ายเกมควร Playtest ให้ดีก่อนปล่อย หรือปล่อยมาก่อนแล้วค่อยมา Patch แก้ทีหลังแบบนี้ดีกว่ากัน?",
+        "ใครเคยเจอ DM หรือเพื่อนร่วมทีมใช้เวทนี้บ้าง มันโกงเบอร์นั้นจริงไหมมาแชร์กัน"
+      ],
+      "tags": [
+        "D&D",
+        "Wizards of the Coast",
+        "RPG"
+      ],
+      "source_id": "wargamer",
+      "source_name": "Wargamer",
+      "url": "https://www.wargamer.com/dnd/chilling-fog-nerf",
+      "published_at": "2026-12-23T12:09:16+00:00",
+      "fetched_at": "2026-12-24T00:27:21.310612+00:00"
+    },
+    {
       "id": "a96e00b19957",
       "title_th": "เสียงเรียกร้องจากแฟนๆ Warhammer 40k: เมื่อไหร่กองทัพ Dark Mechanicum จะมาสักที?",
       "original_title": "The stars are right for Warhammer 40k to fall to the Dark Mechanicum",
@@ -138,6 +409,33 @@
       "url": "https://www.wargamer.com/warhammer-40k/dark-mechanicum-wishlist",
       "published_at": "2026-12-23T11:59:37+00:00",
       "fetched_at": "2026-12-23T13:56:52.565291+00:00"
+    },
+    {
+      "id": "8a96f46666a7",
+      "title_th": "เจาะเบื้องหลังชีวิตยูทูปเบอร์สาย Warhammer 40k อาชีพในฝันที่ไม่ง่ายอย่างที่คิด",
+      "original_title": "From the archives: Here's what it's like being a Warhammer 40k YouTuber",
+      "category": "Design & Culture",
+      "score": 6,
+      "score_reason": "เป็นบทความสัมภาษณ์เบื้องหลังการทำคอนเทนต์ที่น่าอ่าน แต่เป็นเนื้อหาจากคลังเก่า (Archived) เหมาะกับคนทำสื่อหรือสายฮอบบี้",
+      "summary_bullets": [
+        "บทความย้อนรอยบทสัมภาษณ์ Mikey Herbert ผู้ก่อตั้งช่อง Hellstorm Wargaming ช่อง YouTube และ Twitch สาย Warhammer 40k ชื่อดัง",
+        "บอกเล่าเรื่องราวการเปลี่ยนความชอบเรื่องการเพ้นท์โมเดลและบอร์ดเกมสงครามให้กลายมาเป็นอาชีพเต็มตัว",
+        "สะท้อนให้เห็นเบื้องหลังการทำงาน ความสนุก และความท้าทายของการเป็นครีเอเตอร์สาย Tabletop Wargame"
+      ],
+      "talking_points": [
+        "มีช่อง YouTube สายบอร์ดเกมหรือ Wargame ช่องไหนที่คุณติดตามดูประจำจนเป็นแรงบันดาลใจบ้าง?",
+        "คิดว่าการทำคอนเทนต์บอร์ดเกมในไทยตอนนี้มีความยากง่ายต่างจากต่างประเทศแค่ไหน?"
+      ],
+      "tags": [
+        "Warhammer 40k",
+        "Content Creator",
+        "Wargame"
+      ],
+      "source_id": "wargamer",
+      "source_name": "Wargamer",
+      "url": "https://www.wargamer.com/warhammer-40k/youtuber-hellstorm-mikey",
+      "published_at": "2026-12-23T10:26:32+00:00",
+      "fetched_at": "2026-12-24T00:27:21.310612+00:00"
     },
     {
       "id": "607bde89bb38",
@@ -494,6 +792,33 @@
       "url": "https://www.boardgamequest.com/inventions-evolution-of-ideas-review/",
       "published_at": "2026-12-22T13:20:47+00:00",
       "fetched_at": "2026-12-23T00:33:01.459000+00:00"
+    },
+    {
+      "id": "22f040fa7961",
+      "title_th": "The Dice Tower ไลฟ์สตรีมสอนเล่น Great Lakes เกมใหม่จากซีรีส์ผู้เล่น 2 คนของ Bitewing",
+      "original_title": "Great Lakes Live Play",
+      "category": "New Release & Hype",
+      "score": 6,
+      "score_reason": "เป็นข่าวสั้นแจ้งไลฟ์พรีวิวเกมใหม่ เหมาะกับคนที่ติดตามผลงานเกม 2 คนจากค่าย Bitewing Games",
+      "summary_bullets": [
+        "The Dice Tower จัดไลฟ์สตรีมเล่นเกม Great Lakes ให้ดูกันสดๆ",
+        "Great Lakes เป็นเกมใหม่ล่าสุดที่อยู่ในสายผลิตภัณฑ์บอร์ดเกมสำหรับ 2 คน (2-player mythos line) จากค่าย Bitewing Games",
+        "เปิดให้รับชมผ่านช่องทางสตรีมมิ่งตามกำหนดการเพื่อดูระบบการเล่นจริงก่อนตัดสินใจซื้อ"
+      ],
+      "talking_points": [
+        "ใครเป็นแฟนบอร์ดเกมสาย 2 คน (2-player game) ของค่าย Bitewing บ้าง? เกมนี้อยู่ในลิสต์ที่สนใจไหม?",
+        "ชอบดูช่องรีวิวแบบ Live Play สดๆ ก่อนซื้อเกมกันหรือเปล่า?"
+      ],
+      "tags": [
+        "Live Play",
+        "Bitewing Games",
+        "2-Player"
+      ],
+      "source_id": "dicetower",
+      "source_name": "The Dice Tower",
+      "url": "https://dicetower.com/video/great-lakes-live-play",
+      "published_at": "2026-12-22T13:12:03+00:00",
+      "fetched_at": "2026-12-24T00:27:13.081532+00:00"
     },
     {
       "id": "90cb77f8d7dd",
