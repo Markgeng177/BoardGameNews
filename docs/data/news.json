@@ -1,7 +1,61 @@
 {
-  "updated_at": "2026-12-25T00:20:09.173354+00:00",
+  "updated_at": "2026-12-25T13:56:58.928252+00:00",
   "total_sources": 16,
   "articles": [
+    {
+      "id": "44964589e960",
+      "title_th": "แจกไอเดียเพ้นท์สี Space Marine ธีมซานตาคลอสสำหรับ Warhammer 40k",
+      "original_title": "Our Christmas gift to you - a Santa Space Marine paint scheme for Warhammer 40k Dawn of War IV",
+      "category": "Design & Culture",
+      "score": 5,
+      "score_reason": "เป็นคอนเทนต์สีสันช่วงเทศกาลที่น่ารักและสร้างสรรค์ แต่อาจมีกลุ่มเป้าหมายจำกัดเฉพาะสาย Miniature Painting",
+      "summary_bullets": [
+        "Wargamer มอบของขวัญวันคริสต์มาสด้วยไอเดียเพ้นท์ยูนิต Space Marine เป็นธีมซานตาคลอส",
+        "เป็นการหยิบมุกตลกและสีสันตามเทศกาลมาประยุกต์กับงานอดิเรกสาย Miniature",
+        "สร้างรอยยิ้มและไอเดียแปลกใหม่ให้ชาวคอมมูนิตี้ Warhammer"
+      ],
+      "talking_points": [
+        "ปกติมีใครชอบเพ้นท์โมเดลตามเทศกาลแบบนี้บ้างไหม?",
+        "ถ้ากองทัพ Space Marine ของคุณใส่ชุดซานตาคลอสลงสนาม จะน่าเกรงขามหรือน่ารักกว่ากัน?"
+      ],
+      "tags": [
+        "Warhammer 40k",
+        "Miniature Painting",
+        "Wargamer"
+      ],
+      "source_id": "wargamer",
+      "source_name": "Wargamer",
+      "url": "https://www.wargamer.com/warhammer-40k-dawn-of-war-4/santa-space-marines",
+      "published_at": "2026-12-25T09:40:29+00:00",
+      "fetched_at": "2026-12-25T13:56:58.928222+00:00"
+    },
+    {
+      "id": "769a2ccccd29",
+      "title_th": "รีวิวเกมกลยุทธ์ใหม่ 'The Birth of the Post' โดย Dale Yu จาก Opinionated Gamers",
+      "original_title": "Dale Yu: Review of The Birth of the Post",
+      "category": "New Release & Hype",
+      "score": 6,
+      "score_reason": "เป็นบทความรีวิวเกมออกใหม่จากนักรีวิวชื่อดัง เหมาะกับคนหาข้อมูลเกมเพลย์แต่ยังไม่ใช่ประเด็นกระแสใหญ่",
+      "summary_bullets": [
+        "ผลงานเกมกลยุทธ์ชิ้นใหม่จากดีไซเนอร์คู่หู Karen และ Andreas Seyfarth",
+        "จัดจำหน่ายโดยค่าย playte รองรับผู้เล่น 2-4 คน ใช้เวลาเล่นประมาณ 60 นาที",
+        "เป็นเกมแนววางแผนที่มีความน่าสนใจตามมาตรฐานของผู้ออกแบบ"
+      ],
+      "talking_points": [
+        "ใครเคยลองผลงานเก่าของดีไซเนอร์คู่นี้บ้างคาดหวังอะไรกับเกมแนวไปรษณีย์นี้?",
+        "เกมระยะเวลา 1 ชั่วโมงแบบนี้ เป็นสเปกที่เพื่อนๆ หยิบมาเล่นบ่อยแค่ไหน?"
+      ],
+      "tags": [
+        "Review",
+        "Eurogame",
+        "playte"
+      ],
+      "source_id": "opinionated-gamers",
+      "source_name": "Opinionated Gamers",
+      "url": "https://opinionatedgamers.com/2026/12/25/dale-yu-review-of-the-birth-of-the-post/",
+      "published_at": "2026-12-25T07:47:20+00:00",
+      "fetched_at": "2026-12-25T13:56:53.957761+00:00"
+    },
     {
       "id": "7a1636f5f850",
       "title_th": "ย้อนวันวานกับสมบัติเรโทรยุค 90s และวิดีโอเกมในตำนานจากทีมงาน SUSD",
@@ -28,6 +82,33 @@
       "url": "https://www.youtube.com/watch?v=unBaKZN5wtw",
       "published_at": "2026-12-24T23:21:18+00:00",
       "fetched_at": "2026-12-25T00:20:09.173317+00:00"
+    },
+    {
+      "id": "f4ed04ce3446",
+      "title_th": "Stonemaier Games เผยผลลัพธ์ 2026 Experiments บทเรียนเบื้องหลังค่ายบอร์ดเกมยักษ์ใหญ่",
+      "original_title": "Top 10 Results of Our 2026 Experiments",
+      "category": "Industry & Business",
+      "score": 8,
+      "score_reason": "เผยเบื้องหลังการบริหารค่ายและการทดลองกลยุทธ์ต่างๆ ที่น่าสนใจมากสำหรับคนทำธุรกิจบอร์ดเกมและแฟนคลับค่าย",
+      "summary_bullets": [
+        "Jamey Stegmaierสรุปผลการทดลองเกือบโหลของค่าย Stonemaier Games ในปี 2026 ทั้งที่สำเร็จและล้มเหลว",
+        "การเปิดเผย Roadmap ล่วงหน้าทั้งปีพร้อมชื่อและภาพกล่องช่วยสร้างความตื่นเต้นได้ดีกว่าการอุบเงียบ",
+        "การทำโหวต Tabletop Power Rankings เน้นเกมที่ได้เล่นจริงได้รับความสนใจลดลงในช่วงท้ายปี"
+      ],
+      "talking_points": [
+        "ชอบให้ค่ายเกมประกาศ Roadmap เกมใหม่ล่วงหน้าแบบหมดเปลือก หรือชอบแบบเซอร์ไพรส์ทีละเกมมากกว่า?",
+        "คิดว่าการทำโหวตเกมยอดเยี่ยมจากประสบการณ์ที่เล่นจริงเวิร์กว่าการรอเกมใหม่อย่างไร?"
+      ],
+      "tags": [
+        "Stonemaier Games",
+        "Industry",
+        "Business"
+      ],
+      "source_id": "stonemaier",
+      "source_name": "Stonemaier Games Blog",
+      "url": "https://stonemaiergames.com/results-of-our-2026-experiments/",
+      "published_at": "2026-12-24T17:57:46+00:00",
+      "fetched_at": "2026-12-25T13:56:53.957761+00:00"
     },
     {
       "id": "444ef1400cef",
@@ -168,6 +249,33 @@
       "fetched_at": "2026-12-24T00:27:13.081532+00:00"
     },
     {
+      "id": "0c1444ff7a4a",
+      "title_th": "ย้อนวันวานบอร์ดเกมฮิตในอดีตกับ Tom Vasel จาก The Dice Tower",
+      "original_title": "Look Back - 12-23-2026",
+      "category": "Design & Culture",
+      "score": 6,
+      "score_reason": "คอนเทนต์แนว Nostalgia พาชวนย้อนอดีต เหมาะกับคนชอบฟังเรื่องราวเกร็ดความรู้บอร์ดเกมเก่าๆ",
+      "summary_bullets": [
+        "Tom Vasel พาชวนย้อนดูบอร์ดเกมที่ออกจำหน่ายเมื่อ 1, 5, 10 และ 20 ปีที่แล้ว",
+        "มีเกมดังในอดีตอย่าง Ticket to Ride: USA 1910, Ponzi Scheme และ Brian Boru",
+        "สะท้อนให้เห็นการเปลี่ยนแปลงและวิวัฒนาการของดีไซน์บอร์ดเกมในแต่ละยุคสมัย"
+      ],
+      "talking_points": [
+        "ในรายชื่อเกมย้อนอดีตเหล่านี้ มีเกมไหนที่เพื่อนๆ ยังเก็บไว้บนชั้นหรือยังเอามาเล่นอยู่บ้าง?",
+        "คิดว่าบอร์ดเกมเมื่อ 10 ปีที่แล้วกับปัจจุบัน มีจุดต่างกันมากที่สุดในเรื่องอะไร?"
+      ],
+      "tags": [
+        "The Dice Tower",
+        "Retro",
+        "Board Game History"
+      ],
+      "source_id": "dicetower",
+      "source_name": "The Dice Tower",
+      "url": "https://dicetower.com/video/look-back-12-23-2026",
+      "published_at": "2026-12-23T19:12:25+00:00",
+      "fetched_at": "2026-12-25T13:56:53.957761+00:00"
+    },
+    {
       "id": "bc020a8d7d66",
       "title_th": "จับตา MTG เซต Nauctis เตรียมปัดฝุ่นการ์ดสัตว์ประหลาดใต้ทะเลรับ Keyword ใหม่",
       "original_title": "Three mighty MTG sea monster cards to buy before Nauctis",
@@ -221,6 +329,87 @@
       "url": "https://boardgamegeek.com/blog/1/blogpost/195129/grabble-your-vacuum-to-light-speed-to-valhalla",
       "published_at": "2026-12-23T17:00:02+00:00",
       "fetched_at": "2026-12-24T00:27:13.081532+00:00"
+    },
+    {
+      "id": "688f7f0442bd",
+      "title_th": "เปิดโหวตจัดอันดับบอร์ดเกมธีมสัตว์ antropomorphic ที่ดีที่สุด",
+      "original_title": "Voting: Games w/ Anthropomorphic Animals",
+      "category": "Hot Debate",
+      "score": 7,
+      "score_reason": "เป็นหัวข้อไลฟ์ที่ชวนคนดูเข้ามาถกเถียงและแชร์รายชื่อเกมโปรดของตัวเองได้สนุกและง่าย",
+      "summary_bullets": [
+        "The Dice Tower จัดกิจกรรมโหวตหาบอร์ดเกมยอดเยี่ยมที่ใช้ธีมสัตว์กึ่งมนุษย์ (Anthropomorphic Animals)",
+        "เปิดโอกาสให้ผู้ชมเข้ามาร่วมโหวตและแสดงความเห็นในไลฟ์สตรีม",
+        "รวบรวมเกมแนวสدสัตว์น่ารักแต่ระบบแน่นที่หลายคนชื่นชอบ"
+      ],
+      "talking_points": [
+        "ถ้าพูดถึงบอร์ดเกมธีมสัตว์ใส่เสื้อผ้าเดินสองขา เกมแรกที่เด้งเข้ามาในหัวคือเกมอะไร?",
+        "ระหว่างเกมธีมสัตว์น่ารักมุ้งมิ้งกับธีมสงครามดาร์กๆ ชอบแนวไหนมากกว่ากัน?"
+      ],
+      "tags": [
+        "The Dice Tower",
+        "Community",
+        "Theme"
+      ],
+      "source_id": "dicetower",
+      "source_name": "The Dice Tower",
+      "url": "https://dicetower.com/video/voting-games-w-anthropomorphic-animals",
+      "published_at": "2026-12-23T16:12:24+00:00",
+      "fetched_at": "2026-12-25T13:56:53.957761+00:00"
+    },
+    {
+      "id": "c94c6a415ebb",
+      "title_th": "รีวิว Drops of Evil จาก Tom และ Zee แห่ง The Dice Tower",
+      "original_title": "Drops of Evil Review: You're Toxic, I'm Slippin' Under",
+      "category": "New Release & Hype",
+      "score": 6,
+      "score_reason": "เป็นรีวิวเกมใหม่ตามปกติจากช่องดัง เหมาะกับแฟนคลับที่ติดตาม แต่อาจไม่ใช่ประเด็นที่สร้างถกเถียงในวงกว้าง",
+      "summary_bullets": [
+        "Tom Vasel และ Zee Garcia จาก The Dice Tower หยิบเกม Drops of Evil มามารีวิว",
+        "พูดถึงภาพรวมและระบบการเล่นของเกมเพื่อให้ผู้สนใจตัดสินใจ",
+        "เป็นหนึ่งในวิดีโอรีวิวเกมใหม่ช่วงปลายปี"
+      ],
+      "talking_points": [
+        "มีใครเคยลองเล่น Drops of Evil แล้วบ้าง ตัวจริงสนุกสมคำรีวิวไหม?",
+        "เกมธีมดาร์กๆ แบบนี้เป็นแนวที่คุณชอบเล่นหรือเปล่า?"
+      ],
+      "tags": [
+        "Drops of Evil",
+        "The Dice Tower",
+        "Board Game Review"
+      ],
+      "source_id": "dicetower",
+      "source_name": "The Dice Tower",
+      "url": "https://dicetower.com/video/drops-evil-review-youre-toxic-im-slippin-under",
+      "published_at": "2026-12-23T16:12:24+00:00",
+      "fetched_at": "2026-12-25T13:56:58.928222+00:00"
+    },
+    {
+      "id": "ca4732565161",
+      "title_th": "DT News อัปเดตข่าวสารและเรื่องน่ารู้รอบวงการบอร์ดเกมประจำสัปดาห์",
+      "original_title": "DT News - January 7",
+      "category": "Industry & Business",
+      "score": 5,
+      "score_reason": "เป็นข่าวอัปเดตประจำสัปดาห์ทั่วไป เหมาะกับคนที่ต้องการติดตามข่าวสารภาพรวมของวงการ",
+      "summary_bullets": [
+        "รายการข่าวประจำสัปดาห์จาก The Dice Tower รวบรวมข่าวสารและประกาศสำคัญ",
+        "ดึงข้อมูลข่าวเด่นมาจากบล็อก Board Game Beat ของ W. Eric Martin",
+        "อัปเดตความเคลื่อนไหวล่าสุดจากทั่วทุกมุมโลกบอร์ดเกม"
+      ],
+      "talking_points": [
+        "ช่วงต้นปีแบบนี้มีข่าวบอร์ดเกมไหนที่เพื่อนๆ กำลังจับตามองเป็นพิเศษ?",
+        "ปกติแล้วติดตามข่าวสารบอร์ดเกมจากช่องทางไหนกันบ้าง?"
+      ],
+      "tags": [
+        "Board Game News",
+        "The Dice Tower",
+        "Industry"
+      ],
+      "source_id": "dicetower",
+      "source_name": "The Dice Tower",
+      "url": "https://dicetower.com/video/dt-news-january-7",
+      "published_at": "2026-12-23T16:12:24+00:00",
+      "fetched_at": "2026-12-25T13:56:53.957761+00:00"
     },
     {
       "id": "c5d75c90219e",
