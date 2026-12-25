@@ -4,6 +4,7 @@
 from __future__ import annotations
 
 import argparse
+import base64
 import email.utils
 import hashlib
 import html
@@ -13,6 +14,7 @@ import re
 import sys
 import time
 import urllib.error
+import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
 from datetime import datetime, timezone
@@ -119,6 +121,171 @@ def fetch_url(url: str) -> bytes:
     if last_exc is not None:
         raise last_exc
     raise RuntimeError(f"Failed to fetch {url}")
+
+
+REDDIT_OAUTH_UA = "python:boardgamenews-intel:v1.0 (by /u/Markgeng177)"
+
+
+def get_reddit_oauth_token() -> str | None:
+    client_id = os.environ.get("REDDIT_CLIENT_ID", "").strip()
+    client_secret = os.environ.get("REDDIT_CLIENT_SECRET", "").strip()
+    if not client_id or not client_secret:
+        return None
+    auth = base64.b64encode(f"{client_id}:{client_secret}".encode("utf-8")).decode("ascii")
+    data = urllib.parse.urlencode({"grant_type": "client_credentials"}).encode("utf-8")
+    req = urllib.request.Request(
+        "https://www.reddit.com/api/v1/access_token",
+        data=data,
+        headers={
+            "Authorization": f"Basic {auth}",
+            "User-Agent": REDDIT_OAUTH_UA,
+            "Content-Type": "application/x-www-form-urlencoded",
+        },
+        method="POST",
+    )
+    with urllib.request.urlopen(req, timeout=HTTP_TIMEOUT) as resp:
+        payload = json.loads(resp.read().decode("utf-8"))
+    return payload.get("access_token")
+
+
+def reddit_api_get(url: str, token: str) -> Any:
+    req = urllib.request.Request(
+        url,
+        headers={
+            "Authorization": f"Bearer {token}",
+            "User-Agent": REDDIT_OAUTH_UA,
+            "Accept": "application/json",
+        },
+    )
+    with urllib.request.urlopen(req, timeout=HTTP_TIMEOUT) as resp:
+        return json.loads(resp.read().decode("utf-8"))
+
+
+def fetch_reddit_top_comments(post_id: str, token: str, limit: int = 4) -> list[str]:
+    try:
+        url = f"https://oauth.reddit.com/r/boardgames/comments/{post_id}?sort=top&limit=8&depth=1"
+        data = reddit_api_get(url, token)
+        if not isinstance(data, list) or len(data) < 2:
+            return []
+        children = data[1].get("data", {}).get("children", [])
+        comments: list[str] = []
+        for ch in children:
+            if ch.get("kind") != "t1":
+                continue
+            cdata = ch.get("data", {})
+            author = cdata.get("author", "")
+            body = clean_html(cdata.get("body", ""), 260)
+            if not body or author in ("AutoModerator", "[deleted]") or body in ("[removed]", "[deleted]"):
+                continue
+            cscore = cdata.get("score", 0)
+            comments.append(f"({cscore}↑) {body}")
+            if len(comments) >= limit:
+                break
+        return comments
+    except Exception:  # noqa: BLE001
+        return []
+
+
+def fetch_reddit_oauth_source(source: dict[str, Any], seen: dict[str, str]) -> list[dict[str, Any]]:
+    token = get_reddit_oauth_token()
+    if not token:
+        print(f"  [SKIP] {source['name']}: REDDIT_CLIENT_ID or REDDIT_CLIENT_SECRET not set")
+        return []
+
+    base_url = source["url"].rstrip("/")
+    endpoints = [
+        ("hot", f"{base_url}/hot?limit=20"),
+        ("top", f"{base_url}/top?t=day&limit=20"),
+        ("controversial", f"{base_url}/controversial?t=day&limit=15"),
+    ]
+    posts_by_id: dict[str, tuple[dict[str, Any], set[str]]] = {}
+    for feed_kind, url in endpoints:
+        try:
+            payload = reddit_api_get(url, token)
+            for child in payload.get("data", {}).get("children", []):
+                if child.get("kind") != "t3":
+                    continue
+                p = child.get("data", {})
+                pid = p.get("id")
+                if not pid or p.get("stickied"):
+                    continue
+                if pid not in posts_by_id:
+                    posts_by_id[pid] = (p, {feed_kind})
+                else:
+                    posts_by_id[pid][1].add(feed_kind)
+        except Exception as exc:  # noqa: BLE001
+            print(f"  [WARN] Reddit {feed_kind} failed: {exc}", file=sys.stderr)
+
+    qualified: list[tuple[float, dict[str, Any], set[str]]] = []
+    for p, kinds in posts_by_id.values():
+        title = clean_html(p.get("title"), 300)
+        if not title or should_skip(title):
+            continue
+        score = int(p.get("score") or 0)
+        comments = int(p.get("num_comments") or 0)
+        ratio = float(p.get("upvote_ratio") or 1.0)
+        is_drama = (ratio <= 0.78 and comments >= 20) or ("controversial" in kinds and comments >= 25)
+        is_hot_discussion = comments >= 35 or score >= 150
+        if not (is_drama or is_hot_discussion):
+            continue
+        rank = comments * 2 + score * 0.3 + (80 if is_drama else 0)
+        qualified.append((rank, p, kinds))
+
+    qualified.sort(key=lambda x: x[0], reverse=True)
+    items: list[dict[str, Any]] = []
+    comments_fetched = 0
+    for _, p, kinds in qualified[:MAX_ITEMS_PER_SOURCE]:
+        permalink = p.get("permalink") or ""
+        link = f"https://www.reddit.com{permalink}" if permalink else (p.get("url") or "")
+        if not link:
+            continue
+        item_id = make_id(link)
+        title = clean_html(p.get("title"), 300)
+        selftext = p.get("selftext") or ""
+        if selftext in ("[removed]", "[deleted]"):
+            selftext = ""
+        score = int(p.get("score") or 0)
+        comments = int(p.get("num_comments") or 0)
+        ratio = float(p.get("upvote_ratio") or 1.0)
+        is_drama = (ratio <= 0.78 and comments >= 20) or ("controversial" in kinds and comments >= 25)
+        flair = p.get("link_flair_text") or ""
+        created_utc = p.get("created_utc")
+        pub_iso = (
+            datetime.fromtimestamp(float(created_utc), tz=timezone.utc).isoformat()
+            if created_utc
+            else datetime.now(timezone.utc).isoformat()
+        )
+
+        header_parts = [f"Reddit Score: {score}", f"Comments: {comments}", f"Upvote Ratio: {int(ratio * 100)}%"]
+        if flair:
+            header_parts.append(f"Flair: {flair}")
+        if is_drama:
+            header_parts.append("DRAMA SIGNAL")
+        snippet_parts = [f"[{', '.join(header_parts)}]"]
+        body_clean = clean_html(selftext, 900)
+        if body_clean:
+            snippet_parts.append(body_clean)
+
+        if item_id not in seen and comments_fetched < 6 and p.get("id"):
+            top_comments = fetch_reddit_top_comments(p["id"], token)
+            comments_fetched += 1
+            if top_comments:
+                snippet_parts.append("Top Comments: " + " | ".join(top_comments))
+
+        items.append(
+            {
+                "id": item_id,
+                "original_title": title,
+                "url": link.strip(),
+                "source_id": source["id"],
+                "source_name": source["name"],
+                "source_type": source.get("type", "community"),
+                "source_priority": int(source.get("priority", 10)),
+                "published_at": pub_iso,
+                "content_snippet": " ".join(snippet_parts)[:1800],
+            }
+        )
+    return items
 
 
 def parse_pullpush_json(raw_bytes: bytes, source: dict[str, Any]) -> list[dict[str, Any]]:
@@ -287,6 +454,8 @@ def pre_rank_score(item: dict[str, Any]) -> int:
     for kw in HIGH_SIGNAL_KEYWORDS:
         if kw in haystack:
             score += 3
+    if "DRAMA SIGNAL" in item.get("content_snippet", ""):
+        score += 12
     if len(item.get("content_snippet", "")) >= 300:
         score += 2
     return score
@@ -523,8 +692,11 @@ def main() -> int:
 
     for src in sources:
         try:
-            xml_bytes = fetch_url(src["url"])
-            parsed = parse_feed(xml_bytes, src)
+            if src.get("format") == "reddit_oauth":
+                parsed = fetch_reddit_oauth_source(src, seen)
+            else:
+                xml_bytes = fetch_url(src["url"])
+                parsed = parse_feed(xml_bytes, src)
             new_count = 0
             for item in parsed:
                 if item["id"] in seen or item["id"] in batch_seen_ids:

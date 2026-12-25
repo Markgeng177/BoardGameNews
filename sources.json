@@ -21,10 +21,10 @@
     {
       "id": "reddit-boardgames",
       "name": "Reddit r/boardgames",
-      "url": "https://api.pullpush.io/reddit/search/submission/?subreddit=boardgames&sort=desc&sort_type=created_utc&size=15",
-      "format": "pullpush_json",
+      "url": "https://oauth.reddit.com/r/boardgames",
+      "format": "reddit_oauth",
       "type": "community",
-      "priority": 9,
+      "priority": 10,
       "enabled": true
     },
     {
