@@ -14,130 +14,195 @@
     <div class="container topbar-inner">
       <div class="brand">
         <div class="brand-icon" aria-hidden="true">BG</div>
-        <div>
+        <div class="brand-text">
           <h1>Board Game News Intelligence</h1>
           <p class="subtitle">รวมข่าว ประเด็นถกเถียง และมุมชวนคุยสำหรับทำคอนเทนต์และไลฟ์</p>
         </div>
       </div>
       <div class="topbar-actions">
         <span id="lastUpdated" class="updated-pill">กำลังโหลดข้อมูล...</span>
-        <button id="themeToggle" class="btn btn-ghost" type="button" title="สลับโหมดสี">สลับธีม</button>
+        <button id="themeToggle" class="btn btn-icon-label" type="button" aria-label="สลับโหมดสีสว่างหรือมืด" aria-pressed="true">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+          <span class="theme-label">โหมดสว่าง</span>
+        </button>
       </div>
     </div>
   </header>
 
   <main class="container">
-    <nav class="mode-switcher" aria-label="สลับระบบ">
-      <button id="modeNewsBtn" class="mode-btn active" data-mode="news" type="button">
-        📰 ข่าว &amp; ประเด็นไลฟ์ <span id="modeNewsCount" class="mode-count">0</span>
+    <nav class="mode-switcher" role="tablist" aria-label="สลับระบบ">
+      <button id="modeNewsBtn" class="mode-btn active" data-mode="news" role="tab" aria-selected="true" aria-controls="newsView" type="button">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-2 2Zm0 0a2 2 0 0 1-2-2v-9c0-1.1.9-2 2-2h2"/><path d="M18 14h-8M15 18h-5M10 6h8v4h-8z"/></svg>
+        <span>ข่าว &amp; ประเด็นไลฟ์</span>
+        <span id="modeNewsCount" class="mode-count">0</span>
       </button>
-      <button id="modeUpcomingBtn" class="mode-btn" data-mode="upcoming" type="button">
-        🚀 เรดาร์เกมออกใหม่ (Upcoming) <span id="modeUpcomingCount" class="mode-count">0</span>
+      <button id="modeUpcomingBtn" class="mode-btn" data-mode="upcoming" role="tab" aria-selected="false" aria-controls="upcomingView" type="button">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"/><path d="m12 15-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z"/><path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5"/></svg>
+        <span>เรดาร์เกมออกใหม่</span>
+        <span id="modeUpcomingCount" class="mode-count">0</span>
       </button>
     </nav>
 
-    <div id="newsView">
-      <section class="stats-grid" aria-label="สรุปภาพรวม">
-      <div class="stat-card">
-        <span class="stat-label">ข่าวทั้งหมด</span>
-        <strong id="statTotal" class="stat-value">0</strong>
-      </div>
-      <div class="stat-card stat-hot">
-        <span class="stat-label">ประเด็นเด็ด (Score ≥ 8)</span>
-        <strong id="statHot" class="stat-value">0</strong>
-      </div>
-      <div class="stat-card stat-pinned">
-        <span class="stat-label">ปักหมุดไว้ทำไลฟ์</span>
-        <strong id="statPinned" class="stat-value">0</strong>
-      </div>
-      <div class="stat-card stat-done">
-        <span class="stat-label">ทำคอนเทนต์แล้ว</span>
-        <strong id="statDone" class="stat-value">0</strong>
-      </div>
-    </section>
+    <!-- NEWS VIEW -->
+    <div id="newsView" role="tabpanel" aria-labelledby="modeNewsBtn">
+      <section class="stats-grid" aria-label="ตัวกรองด่วนจากสถิติข่าว">
+        <button class="stat-card" data-stat-filter="all" type="button">
+          <span class="stat-label">ข่าวทั้งหมด</span>
+          <strong id="statTotal" class="stat-value">0</strong>
+          <span class="stat-hint">คลิกเพื่อดูทั้งหมด</span>
+        </button>
+        <button class="stat-card stat-hot" data-stat-filter="hot" type="button">
+          <span class="stat-label">ประเด็นเด็ด (Score ≥ 8)</span>
+          <strong id="statHot" class="stat-value">0</strong>
+          <span class="stat-hint">คลิกเพื่อกรอง 8+</span>
+        </button>
+        <button class="stat-card stat-pinned" data-stat-filter="pinned" type="button">
+          <span class="stat-label">ปักหมุดไว้ทำไลฟ์</span>
+          <strong id="statPinned" class="stat-value">0</strong>
+          <span class="stat-hint">คลิกเพื่อดูที่ปักหมุด</span>
+        </button>
+        <button class="stat-card stat-done" data-stat-filter="done" type="button">
+          <span class="stat-label">ทำคอนเทนต์แล้ว</span>
+          <strong id="statDone" class="stat-value">0</strong>
+          <span class="stat-hint">คลิกเพื่อดูประวัติ</span>
+        </button>
+      </section>
 
-    <section class="controls-panel" aria-label="ตัวกรองข่าว">
-      <div class="category-tabs" id="categoryTabs">
-        <button class="tab active" data-category="ALL" type="button">ทั้งหมด</button>
-        <button class="tab" data-category="Hot Debate" type="button">🔥 Hot Debate</button>
-        <button class="tab" data-category="Drama & Controversy" type="button">⚠️ Drama &amp; Controversy</button>
-        <button class="tab" data-category="Industry & Business" type="button">💰 Industry &amp; Business</button>
-        <button class="tab" data-category="New Release & Hype" type="button">🎲 New Release &amp; Hype</button>
-        <button class="tab" data-category="Design & Culture" type="button">🧠 Design &amp; Culture</button>
-      </div>
-
-      <div class="filters-row">
-        <input id="searchInput" class="input search-input" type="search" placeholder="ค้นหาพาดหัว, ประเด็น, ชื่อเกม, แท็ก..." />
-
-        <select id="queueFilter" class="select" aria-label="กรองตามสถานะ">
-          <option value="ACTIVE">ข่าวปกติ (ซ่อนที่ข้ามแล้ว)</option>
-          <option value="PINNED">⭐ ปักหมุดไว้ทำไลฟ์</option>
-          <option value="UNREAD">ยังไม่ทำคอนเทนต์</option>
-          <option value="DONE">✅ ทำคอนเทนต์แล้ว</option>
-          <option value="HIDDEN">🙈 ข่าวที่ซ่อนไว้</option>
-        </select>
-
-        <select id="sourceFilter" class="select" aria-label="กรองตามแหล่งข่าว">
-          <option value="ALL">ทุกแหล่งข่าว</option>
-        </select>
-
-        <select id="minScoreFilter" class="select" aria-label="คะแนนขั้นต่ำ">
-          <option value="0">ทุกคะแนน</option>
-          <option value="8">Score ≥ 8 (เด็ดมาก)</option>
-          <option value="7">Score ≥ 7 (น่าสนใจ)</option>
-          <option value="6">Score ≥ 6</option>
-        </select>
-
-        <select id="sortSelect" class="select" aria-label="เรียงลำดับ">
-          <option value="score">เรียงตามคะแนนสูงสุด</option>
-          <option value="newest">เรียงตามเวลาล่าสุด</option>
-        </select>
-      </div>
-    </section>
-
-    <div class="results-meta">
-      <span id="resultsCount">แสดง 0 รายการ</span>
-      <button id="resetFilters" class="btn-link" type="button">ล้างตัวกรอง</button>
-    </div>
-
-      <section id="articlesList" class="articles-grid" aria-live="polite"></section>
-    </div>
-
-    <div id="upcomingView" hidden>
-      <section class="stats-grid" aria-label="สรุปเรดาร์เกมออกใหม่">
-        <div class="stat-card">
-          <span class="stat-label">เกมในเรดาร์ทั้งหมด</span>
-          <strong id="upStatTotal" class="stat-value">0</strong>
+      <section class="controls-panel" aria-label="ตัวกรองข่าว">
+        <div class="category-tabs" id="categoryTabs" role="tablist" aria-label="หมวดหมู่ข่าว">
+          <button class="tab active" data-category="ALL" role="tab" aria-selected="true" type="button">ทั้งหมด</button>
+          <button class="tab" data-category="Hot Debate" role="tab" aria-selected="false" type="button">
+            <svg class="icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z"/></svg>
+            Hot Debate
+          </button>
+          <button class="tab" data-category="Drama & Controversy" role="tab" aria-selected="false" type="button">
+            <svg class="icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3Z"/><path d="M12 9v4m0 4h.01"/></svg>
+            Drama &amp; Controversy
+          </button>
+          <button class="tab" data-category="Industry & Business" role="tab" aria-selected="false" type="button">
+            <svg class="icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17"/><polyline points="16 7 22 7 22 13"/></svg>
+            Industry &amp; Business
+          </button>
+          <button class="tab" data-category="New Release & Hype" role="tab" aria-selected="false" type="button">
+            <svg class="icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="18" height="18" x="3" y="3" rx="2"/><path d="M16 8h.01M8 8h.01M12 12h.01M16 16h.01M8 16h.01"/></svg>
+            New Release &amp; Hype
+          </button>
+          <button class="tab" data-category="Design & Culture" role="tab" aria-selected="false" type="button">
+            <svg class="icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 2.38 1.19 4.47 3 5.74V17a2 2 0 0 0 2 2h4a2 2 0 0 0 2-2v-2.26c1.81-1.27 3-3.36 3-5.74a7 7 0 0 0-7-7z"/><path d="M9 21h6"/></svg>
+            Design &amp; Culture
+          </button>
         </div>
-        <div class="stat-card stat-hot">
-          <span class="stat-label">Crowdfunding (Kickstarter)</span>
-          <strong id="upStatCrowd" class="stat-value">0</strong>
-        </div>
-        <div class="stat-card stat-done">
-          <span class="stat-label">ประกาศจากค่ายเกม</span>
-          <strong id="upStatPub" class="stat-value">0</strong>
-        </div>
-        <div class="stat-card stat-pinned">
-          <span class="stat-label">ปักหมุดติดตาม</span>
-          <strong id="upStatPinned" class="stat-value">0</strong>
+
+        <div class="filters-row">
+          <input id="searchInput" class="input search-input" type="search" aria-label="ค้นหาข่าวบอร์ดเกม" placeholder="ค้นหาพาดหัว, ประเด็น, ชื่อเกม, แท็ก..." />
+
+          <select id="timeFilter" class="select" aria-label="กรองตามช่วงเวลา">
+            <option value="ALL">ทุกช่วงเวลา</option>
+            <option value="1">24 ชม. ล่าสุด</option>
+            <option value="3">3 วันล่าสุด</option>
+            <option value="7">7 วันล่าสุด</option>
+            <option value="30">30 วันล่าสุด</option>
+          </select>
+
+          <select id="queueFilter" class="select" aria-label="กรองตามสถานะ">
+            <option value="ACTIVE">ข่าวปกติ (ซ่อนที่ข้ามแล้ว)</option>
+            <option value="PINNED">ปักหมุดไว้ทำไลฟ์</option>
+            <option value="UNREAD">ยังไม่ทำคอนเทนต์</option>
+            <option value="DONE">ทำคอนเทนต์แล้ว</option>
+            <option value="HIDDEN">ข่าวที่ซ่อนไว้</option>
+          </select>
+
+          <select id="sourceFilter" class="select" aria-label="กรองตามแหล่งข่าว">
+            <option value="ALL">ทุกแหล่งข่าว</option>
+          </select>
+
+          <select id="minScoreFilter" class="select" aria-label="คะแนนขั้นต่ำ">
+            <option value="0">ทุกคะแนน</option>
+            <option value="8">Score ≥ 8 (เด็ดมาก)</option>
+            <option value="7">Score ≥ 7 (น่าสนใจ)</option>
+            <option value="6">Score ≥ 6</option>
+          </select>
+
+          <select id="sortSelect" class="select" aria-label="เรียงลำดับ">
+            <option value="smart">แนะนำ (ใหม่ + คะแนนสูง)</option>
+            <option value="newest">เรียงตามเวลาล่าสุด</option>
+            <option value="score">เรียงตามคะแนนสูงสุด</option>
+          </select>
         </div>
       </section>
 
+      <div class="results-meta">
+        <span id="resultsCount">แสดง 0 รายการ</span>
+        <div class="results-meta-actions">
+          <div class="view-toggle" role="group" aria-label="รูปแบบการแสดงผล">
+            <button id="viewCompactBtn" class="view-btn" data-view="compact" aria-pressed="false" type="button" title="มุมมองกระชับ สแกนไว">
+              <svg class="icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="8" x2="21" y1="6" y2="6"/><line x1="8" x2="21" y1="12" y2="12"/><line x1="8" x2="21" y1="18" y2="18"/><line x1="3" x2="3.01" y1="6" y2="6"/><line x1="3" x2="3.01" y1="12" y2="12"/><line x1="3" x2="3.01" y1="18" y2="18"/></svg>
+              <span>กระชับ</span>
+            </button>
+            <button id="viewExpandedBtn" class="view-btn active" data-view="expanded" aria-pressed="true" type="button" title="มุมมองการ์ดเต็ม">
+              <svg class="icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="7" height="7" x="3" y="3" rx="1"/><rect width="7" height="7" x="14" y="3" rx="1"/><rect width="7" height="7" x="14" y="14" rx="1"/><rect width="7" height="7" x="3" y="14" rx="1"/></svg>
+              <span>การ์ดเต็ม</span>
+            </button>
+          </div>
+          <button id="resetFilters" class="btn-link" type="button">ล้างตัวกรอง</button>
+        </div>
+      </div>
+
+      <section id="articlesList" class="articles-grid" aria-live="polite"></section>
+      <div id="newsLoadMoreWrap" class="load-more-wrap" hidden>
+        <button id="newsLoadMoreBtn" class="btn btn-load-more" type="button">โหลดข่าวเพิ่ม</button>
+      </div>
+    </div>
+
+    <!-- UPCOMING VIEW -->
+    <div id="upcomingView" role="tabpanel" aria-labelledby="modeUpcomingBtn" hidden>
+      <section class="stats-grid" aria-label="ตัวกรองด่วนจากสถิติเกมออกใหม่">
+        <button class="stat-card" data-up-stat="all" type="button">
+          <span class="stat-label">เกมในเรดาร์ทั้งหมด</span>
+          <strong id="upStatTotal" class="stat-value">0</strong>
+          <span class="stat-hint">คลิกเพื่อดูทั้งหมด</span>
+        </button>
+        <button class="stat-card stat-hot" data-up-stat="Crowdfunding" type="button">
+          <span class="stat-label">Crowdfunding (Kickstarter)</span>
+          <strong id="upStatCrowd" class="stat-value">0</strong>
+          <span class="stat-hint">คลิกเพื่อกรอง</span>
+        </button>
+        <button class="stat-card stat-done" data-up-stat="Publisher" type="button">
+          <span class="stat-label">ประกาศจากค่ายเกม</span>
+          <strong id="upStatPub" class="stat-value">0</strong>
+          <span class="stat-hint">คลิกเพื่อกรอง</span>
+        </button>
+        <button class="stat-card stat-pinned" data-up-stat="pinned" type="button">
+          <span class="stat-label">ปักหมุดติดตาม</span>
+          <strong id="upStatPinned" class="stat-value">0</strong>
+          <span class="stat-hint">คลิกเพื่อดูที่ติดตาม</span>
+        </button>
+      </section>
+
       <section class="controls-panel" aria-label="ตัวกรองเกมออกใหม่">
-        <div class="category-tabs" id="upcomingChannelTabs">
-          <button class="tab active" data-channel="ALL" type="button">ทั้งหมด</button>
-          <button class="tab" data-channel="Crowdfunding" type="button">🚀 Crowdfunding</button>
-          <button class="tab" data-channel="Publisher" type="button">🏢 ค่ายเกมประกาศ</button>
-          <button class="tab" data-channel="Release News" type="button">📢 ข่าวเกมออกใหม่</button>
+        <div class="category-tabs" id="upcomingChannelTabs" role="tablist" aria-label="ช่องทางเกมออกใหม่">
+          <button class="tab active" data-channel="ALL" role="tab" aria-selected="true" type="button">ทั้งหมด</button>
+          <button class="tab" data-channel="Crowdfunding" role="tab" aria-selected="false" type="button">
+            <svg class="icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"/><path d="m12 15-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z"/></svg>
+            Crowdfunding
+          </button>
+          <button class="tab" data-channel="Publisher" role="tab" aria-selected="false" type="button">
+            <svg class="icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="16" height="20" x="4" y="2" rx="2"/><path d="M9 22v-4h6v4M8 6h.01M16 6h.01M12 6h.01M12 10h.01M12 14h.01M16 10h.01M16 14h.01M8 10h.01M8 14h.01"/></svg>
+            ค่ายเกมประกาศ
+          </button>
+          <button class="tab" data-channel="Release News" role="tab" aria-selected="false" type="button">
+            <svg class="icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 11 18-5v12L3 14v-3z"/><path d="M11.6 16.8a3 3 0 1 1-5.8-1.6"/></svg>
+            ข่าวเกมออกใหม่
+          </button>
         </div>
 
         <div class="filters-row upcoming-filters-row">
-          <input id="upSearchInput" class="input search-input" type="search" placeholder="ค้นหาชื่อเกม, ค่ายเกม, Kickstarter..." />
+          <input id="upSearchInput" class="input search-input" type="search" aria-label="ค้นหาเกมออกใหม่" placeholder="ค้นหาชื่อเกม, ค่ายเกม, Kickstarter..." />
 
           <select id="upQueueFilter" class="select" aria-label="กรองตามสถานะติดตาม">
             <option value="ACTIVE">เกมทั้งหมด (ซ่อนที่ข้ามแล้ว)</option>
-            <option value="PINNED">⭐ ปักหมุดติดตาม</option>
-            <option value="HIDDEN">🙈 เกมที่ซ่อนไว้</option>
+            <option value="PINNED">ปักหมุดติดตาม</option>
+            <option value="HIDDEN">เกมที่ซ่อนไว้</option>
           </select>
 
           <select id="upSourceFilter" class="select" aria-label="กรองตามแหล่งข้อมูล">
@@ -152,8 +217,24 @@
       </div>
 
       <section id="upcomingList" class="articles-grid" aria-live="polite"></section>
+      <div id="upLoadMoreWrap" class="load-more-wrap" hidden>
+        <button id="upLoadMoreBtn" class="btn btn-load-more" type="button">โหลดเกมเพิ่ม</button>
+      </div>
     </div>
   </main>
+
+  <!-- DETAIL DRAWER -->
+  <div id="drawerBackdrop" class="drawer-backdrop" hidden></div>
+  <aside id="detailDrawer" class="detail-drawer" role="dialog" aria-modal="true" aria-labelledby="drawerTitle" hidden>
+    <div class="drawer-header">
+      <div id="drawerMeta" class="meta-left"></div>
+      <button id="drawerCloseBtn" class="btn btn-icon-only" type="button" aria-label="ปิดหน้าต่างรายละเอียด">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>
+      </button>
+    </div>
+    <div id="drawerBody" class="drawer-body"></div>
+    <div id="drawerFooter" class="drawer-footer"></div>
+  </aside>
 
   <div id="toast" class="toast" role="status" aria-live="polite"></div>
 
