@@ -1,7 +1,63 @@
 {
-  "updated_at": "2026-12-25T13:56:58.928252+00:00",
+  "updated_at": "2026-12-26T00:07:35.655515+00:00",
   "total_sources": 16,
   "articles": [
+    {
+      "id": "6ce59949264b",
+      "title_th": "รีวิวเกม Fragments: Solara กับไอเดียสุดเจ๋งในการใช้ Tutorial แยกสอนเล่น",
+      "original_title": "Fragments: Solara Game Review",
+      "category": "New Release & Hype",
+      "score": 6,
+      "score_reason": "เป็นรีวิวเกมใหม่ที่มีไอเดียการสอนเล่นน่าสนใจ แต่ยังเป็นวงจำกัดสำหรับคนที่ชอบแนวเนื้อเรื่อง",
+      "summary_bullets": [
+        "Iello และดีไซเนอร์ Yohan Servais เปิดตัวซีรีส์ใหม่ Fragments ด้วยเกม Solara",
+        "มีระบบสอนเล่นแยกต่างหากชื่อ The Greenhouse ที่ช่วยฝึกพื้นฐานก่อนลุยเกมหลัก",
+        "ใช้วิธีแกะ Tile จากแผงกระดาษ (Sprue) เพื่อแทนสถานที่และไอเทมในเรื่องราว"
+      ],
+      "talking_points": [
+        "คุณชอบบอร์ดเกมที่มีระบบ Tutorial แยกสอนเล่นแบบนี้ หรืออยากแกะกล่องแล้วลุยอ่านคู่มือหลักทีเดียวเลยมากกว่า?",
+        "คิดว่าไอเดียการใช้ Booklet เล่าเรื่องร่วมกับแกะ Tile จากแผงพลาสติก/กระดาษ ช่วยเพิ่มความอินได้มากแค่ไหน?"
+      ],
+      "tags": [
+        "Fragments Solara",
+        "Iello",
+        "Board Game Review",
+        "Solo/Narrative"
+      ],
+      "source_id": "meeple-mountain",
+      "source_name": "Meeple Mountain",
+      "url": "https://www.meeplemountain.com/reviews/fragments-solara/",
+      "published_at": "2026-12-25T14:00:21+00:00",
+      "fetched_at": "2026-12-26T00:07:35.655476+00:00"
+    },
+    {
+      "id": "fce51131a666",
+      "title_th": "ส่อง Quick Peaks: สรุปเกมน่าสนใจรอบสัปดาห์ นำโดย Greylune ผลงานใหม่จากผู้สร้าง Caylus",
+      "original_title": "Quick Peaks – Greylune, Bloom Kingdom, Lodge: Hospitality expansion, Dragon Overload, Oath: New Foundations",
+      "category": "New Release & Hype",
+      "score": 7,
+      "score_reason": "รวบรวมเกมใหม่น่าสนใจหลายตัว โดยเฉพาะผลงานจากดีไซเนอร์ดังที่น่าเอามาพูดคุยในคอมมูนิตี้",
+      "summary_bullets": [
+        "William Attia ผู้ออกแบบ Caylus กลับมาพร้อมบอร์ดเกมแนว Worker Placement ตัวใหม่ชื่อ Greylune",
+        "Greylune ผสมผสานระบบจัดการชาวบ้านกับการผจญภัยแนว RPG ได้อย่างลงตัวและเซอร์ไพรส์ผู้เล่น",
+        "ในบทความยังพูดถึงโปรเจกต์อื่นๆ เช่น ภาคเสริมของ Lodge และ Oath: New Foundations"
+      ],
+      "talking_points": [
+        "ใครเคยลองผลงานเก่าของ William Attia อย่าง Caylus มาก่อนบ้าง คาดหวังอะไรกับผลงานแนว Worker Placement ตัวใหม่นี้?",
+        "ระหว่างเกมยูโรจ๋าๆ กับเกมยูโรที่ผสมกลิ่นอายผจญภัย RPG แบบ Greylune คุณชอบแนวไหนมากกว่ากัน?"
+      ],
+      "tags": [
+        "Greylune",
+        "Worker Placement",
+        "William Attia",
+        "New Releases"
+      ],
+      "source_id": "meeple-mountain",
+      "source_name": "Meeple Mountain",
+      "url": "https://www.meeplemountain.com/articles/quick-peaks-december-25-2026/",
+      "published_at": "2026-12-25T13:59:04+00:00",
+      "fetched_at": "2026-12-26T00:07:35.655476+00:00"
+    },
     {
       "id": "44964589e960",
       "title_th": "แจกไอเดียเพ้นท์สี Space Marine ธีมซานตาคลอสสำหรับ Warhammer 40k",
