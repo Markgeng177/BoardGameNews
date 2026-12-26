@@ -1,7 +1,88 @@
 {
-  "updated_at": "2026-12-26T13:15:58.297609+00:00",
+  "updated_at": "2026-12-26T23:43:20.177456+00:00",
   "total_sources": 16,
   "articles": [
+    {
+      "id": "2b0033ef1c5e",
+      "title_th": "เมื่อบอร์ดเกมฉีกกรอบเดิมๆ: รีวิว Microgame สุดแนวที่มาพร้อมเทปคาสเซ็ต",
+      "original_title": "Best Week 2026! Formats!",
+      "category": "New Release & Hype",
+      "score": 8,
+      "score_reason": "เป็นประเด็นรีวิวเก๋ๆ ที่ชวนให้พูดถึงความแปลกใหม่ของฟอร์แมตบอร์ดเกมผสมสื่ออื่น เหมาะทำคอนเทนต์ป้ายยา",
+      "summary_bullets": [
+        "Space-Biff! เปิดซีรีส์บทความ Best Week สรุปเกมที่สร้างความเซอร์ไพรส์ในแง่ของรูปแบบการนำเสนอ",
+        "ไฮไลต์อยู่ที่ Brute Fort เกมไมโครเกม 18 การ์ดที่ให้ประสบการณ์เล่นใหญ่เกินตัว",
+        "ความพีคคือตัวเกมมาพร้อมกับเพลงประกอบบนเทปคาสเซ็ต เพิ่มบรรยากาศดنตรีแนว dungeon ในการเล่น"
+      ],
+      "talking_points": [
+        "ถ้าบอร์ดเกมแถมสื่อยุคเก่าอย่างเทปคาสเซ็ตหรือแผ่นเสียง คุณยังจะเปิดฟังกันอยู่ไหม?",
+        "มีบอร์ดเกมตัวไหนที่คุณคิดว่า 'หลุดกรอบ' รูปแบบเดิมๆ จนน่าประทับใจที่สุด?"
+      ],
+      "tags": [
+        "Space-Biff",
+        "Microgame",
+        "Brute Fort"
+      ],
+      "source_id": "space-biff",
+      "source_name": "Space-Biff!",
+      "url": "https://spacebiff.com/2026/12/26/best-week-2026-day-1/",
+      "published_at": "2026-12-26T15:32:14+00:00",
+      "fetched_at": "2026-12-26T23:43:20.177411+00:00"
+    },
+    {
+      "id": "7b6ba3bc5c1c",
+      "title_th": "เจาะลึกเบื้องหลังซีรีส์ Ecosystem และก้าวใหม่ของสำนักพิมพ์ Genius Games",
+      "original_title": "Designer Diary: A New Year and New Ecosystems",
+      "category": "New Release & Hype",
+      "score": 6,
+      "score_reason": "เป็นบทความไดอารี่นักออกแบบที่เหมาะสำหรับแฟนเกมแนวการศึกษาหรือผู้ติดตามสำนักพิมพ์ แต่ไม่ค่อยมีประเด็นให้ถกเถียงกันในวงกว้าง",
+      "summary_bullets": [
+        "John Coveyou ผู้ก่อตั้ง Genius Games เล่าถึงจุดเริ่มต้นในการทำเกมแนววิทยาศาสตร์และธรรมชาติ",
+        "ซีรีส์ Ecosystem (รวมถึง Coral Reef และ Savanna) ทำยอดขายถล่มทลายกว่า 200,000 ชุดทั่วโลก",
+        "การปรับโฉมงานภาพครั้งใหม่ที่ได้แรงบันดาลใจจากพาร์ทเนอร์ชาวโปแลนด์ เพื่อยกระดับความสวยงามของตัวเกมเวอร์ชัน US"
+      ],
+      "talking_points": [
+        "คุณชอบเกมแนวการศึกษา (Science/Nature theme) ตัวไหนมากที่สุด?",
+        "คิดว่างานภาพที่สวยงามขึ้นมีผลต่อการตัดสินใจซื้อเกมแนว Card Drafting เล็กๆ แค่ไหน?"
+      ],
+      "tags": [
+        "Genius Games",
+        "Ecosystem",
+        "Designer Diary"
+      ],
+      "source_id": "bgg-news-blog",
+      "source_name": "BoardGameGeek News",
+      "url": "https://boardgamegeek.com/blog/1/blogpost/194814/designer-diary-a-new-year-and-new-ecosystems",
+      "published_at": "2026-12-26T15:00:02+00:00",
+      "fetched_at": "2026-12-26T23:43:20.177411+00:00"
+    },
+    {
+      "id": "8869da322f99",
+      "title_th": "ถกกันให้ชัด! นิยามคำว่า 'Programmed Movement' ในบอร์ดเกมคืออะไรกันแน่?",
+      "original_title": "Quagmire Game Review",
+      "category": "Hot Debate",
+      "score": 8,
+      "score_reason": "ประเด็นถกเถียงเรื่อง Mechanic บน BGG เป็นหัวข้อโปรดของสายเก๋าบอร์ดเกมที่ชอบคุยกันยาวๆ",
+      "summary_bullets": [
+        "ผู้รีวิวจาก Meeple Mountain ออกมาตั้งข้อสังเกตและถกเถียงเรื่องการใช้ Mechanic ในเกม Quagmire",
+        "เกมกบกระโดดนี้ถูกแปะป้ายว่าเป็น Programmed Movement แต่ผู้รีวิวแย้งว่ามันไม่ตรงกับนิยามที่แท้จริง",
+        "นิยามดั้งเดิมคือการล็อกอินคำสั่งล่วงหน้า แต่เกมนี้ผู้เล่นยังคงมีสิทธิ์เลือกกระทำในแต่ละตาแบบยืดหยุ่นกว่า"
+      ],
+      "talking_points": [
+        "คุณเห็นด้วยกับผู้รีวิวไหมว่าการแปะป้าย Mechanism บน BGG บางทีก็ชวนสับสน?",
+        "สำหรับคุณ เกมแนว Programmed Movement แบบแท้ๆ ที่ดีที่สุดคือเกมอะไร?"
+      ],
+      "tags": [
+        "Meeple Mountain",
+        "Board Game Mechanics",
+        "BGG"
+      ],
+      "source_id": "meeple-mountain",
+      "source_name": "Meeple Mountain",
+      "url": "https://www.meeplemountain.com/reviews/quagmire/",
+      "published_at": "2026-12-26T14:00:42+00:00",
+      "fetched_at": "2026-12-26T23:43:20.177411+00:00"
+    },
     {
       "id": "3c2af6e0dff8",
       "title_th": "รีวิว The King Is Dead ฉบับพิมพ์ครั้งที่ 2 (2026) เกมสงครามชิงบัลลังก์ที่ยังคงความเข้มข้น",
