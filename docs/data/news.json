@@ -1,7 +1,35 @@
 {
-  "updated_at": "2026-12-26T07:40:57.400925+00:00",
+  "updated_at": "2026-12-26T13:15:58.297609+00:00",
   "total_sources": 16,
   "articles": [
+    {
+      "id": "3c2af6e0dff8",
+      "title_th": "รีวิว The King Is Dead ฉบับพิมพ์ครั้งที่ 2 (2026) เกมสงครามชิงบัลลังก์ที่ยังคงความเข้มข้น",
+      "original_title": "Dale Yu: Review of The King Is Dead (2nd Ed, 2026)",
+      "category": "New Release & Hype",
+      "score": 6,
+      "score_reason": "เป็นบทความรีวิวเกมเก่ามาเล่าใหม่ในเวอร์ชันอัปเดต เหมาะกับคอเกมสายคลาสสิกและแฟนบอร์ดเกมแนวกลยุทธ์",
+      "summary_bullets": [
+        "The King Is Dead ฉบับพิมพ์ครั้งที่ 2 (2026) ออกแบบโดย Peer Sylvester",
+        "รองรับผู้เล่น 2-4 คน ใช้เวลาเล่นกระชับเพียง 45 นาที",
+        "ได้รับตัวเกมสำหรับรีวิวจากทางสำนักพิมพ์ Playte และ Osprey"
+      ],
+      "talking_points": [
+        "ใครเคยเล่น The King Is Dead ภาคแรกบ้าง เวอร์ชันใหม่นี้มีอะไรน่าสนใจขึ้นไหม?",
+        "เกมแนวคุมเสียงข้างมาก (Area Majority) แบบเล่นจบไวใน 45 นาที มีเกมไหนในดวงใจอีกบ้าง?"
+      ],
+      "tags": [
+        "The King Is Dead",
+        "Review",
+        "Eurogame",
+        "Board Game"
+      ],
+      "source_id": "opinionated-gamers",
+      "source_name": "Opinionated Gamers",
+      "url": "https://opinionatedgamers.com/2026/12/26/dale-yu-review-of-the-king-is-dead-2nd-ed-2026/",
+      "published_at": "2026-12-26T06:52:14+00:00",
+      "fetched_at": "2026-12-26T13:15:58.297523+00:00"
+    },
     {
       "id": "9f811acbe269",
       "title_th": "ไวรัลข้ามวงการ! ซูเปอร์สตาร์ NBA 'Victor Wembanyama' และเพื่อนร่วมทีม Spurs นั่งกาง 7 Wonders เล่นบนเครื่องบิน",
@@ -29,6 +57,34 @@
       "url": "https://www.reddit.com/r/boardgames/comments/1ytrs2b/victor_wembanyama_and_harrison_barnes_of_the_san/",
       "published_at": "2026-12-26T04:21:42+00:00",
       "fetched_at": "2026-12-26T07:40:57.400925+00:00"
+    },
+    {
+      "id": "8b167bc39077",
+      "title_th": "เผยโฉม miniatures สุดเอ็กซ์คลูซีฟจาก Warhammer ช่วง Boxing Day โอกาสสุดท้ายในการสะสม",
+      "original_title": "Warhammer Boxing Day miniatures: Where can I buy this year’s figures",
+      "category": "New Release & Hype",
+      "score": 5,
+      "score_reason": "เป็นข่าวเฉพาะกลุ่มสำหรับแฟนคลับ Warhammer และสายโมเดล แต่น่าสนใจสำหรับคนชอบเก็บของหายาก",
+      "summary_bullets": [
+        "เปิดขาย miniatures รุ่นLimited Edition สองตัว ได้แก่ Kettek Throatbite และ First of the Faithful",
+        "เดิมทีโมเดลเหล่านี้เคยมีขายเฉพาะในงานอีเวนต์ Warhammer เท่านั้น",
+        "เปิดให้ซื้อหน้าร้าน 26 ธันวาคมนี้ และเปิดขายออนไลน์ 2 มกราคม 2027 ของหมดแล้วหมดเลย"
+      ],
+      "talking_points": [
+        "สายโมเดล Warhammer ในไทยมีใครเล็งตัวไหนไว้บ้าง หรือฝากหิ้วกันอย่างไร?",
+        "คิดอย่างไรกับนโยบายสินค้า Limited Edition ที่หมดแล้วหมดเลยแบบนี้?"
+      ],
+      "tags": [
+        "Warhammer",
+        "Miniatures",
+        "Tabletop Gaming",
+        "Limited Edition"
+      ],
+      "source_id": "tabletop-gaming",
+      "source_name": "Tabletop Gaming",
+      "url": "https://www.tabletopgaming.co.uk/news/warhammer-boxing-day-miniatures/",
+      "published_at": "2026-12-26T04:20:26+00:00",
+      "fetched_at": "2026-12-26T13:15:58.297523+00:00"
     },
     {
       "id": "6ce59949264b",
