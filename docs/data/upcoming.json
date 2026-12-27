@@ -1,7 +1,27 @@
 {
-  "updated_at": "2026-12-27T13:28:09.586206+00:00",
+  "updated_at": "2026-12-27T23:58:47.559221+00:00",
   "total_sources": 10,
   "items": [
+    {
+      "id": "835a96bdc4a2",
+      "title": "Ladies of Chaos: Requiem",
+      "url": "http://www.kicktraq.com/projects/blackbirdminiatures/ladies-of-chaos-requiem/",
+      "source_id": "kicktraq-hot",
+      "source_name": "Kicktraq Hot (Kickstarter)",
+      "channel": "Crowdfunding",
+      "published_at": "2026-12-27T23:00:03+00:00",
+      "snippet": "High-Detail Female Fantasy Miniatures – STL Files & Physical Resin Miniatures for 3D Printing, Tabletop RPGs, 75mm & 32mm - [currently €993 (199%) of €500 goal]"
+    },
+    {
+      "id": "a7d9aea167f3",
+      "title": "Go-Betwixt!",
+      "url": "http://www.kicktraq.com/projects/gobetwixttyson/go-betwixt/",
+      "source_id": "kicktraq-hot",
+      "source_name": "Kicktraq Hot (Kickstarter)",
+      "channel": "Crowdfunding",
+      "published_at": "2026-12-27T15:25:38+00:00",
+      "snippet": "A fast-paced tabletop game thats super easy to learn and you can take anywhere and play anywhere! - [currently $10 (0%) of $18,000 goal]"
+    },
     {
       "id": "4e88db980b80",
       "title": "X Factor",
@@ -20,7 +40,7 @@
       "source_name": "Kicktraq Hot (Kickstarter)",
       "channel": "Crowdfunding",
       "published_at": "2026-12-26T17:22:32+00:00",
-      "snippet": "A dwarven engine, towable cannon and cart for old-school fantasy wargaming. - [currently £552 (552%) of £100 goal]"
+      "snippet": "A dwarven engine, towable cannon and cart for old-school fantasy wargaming. - [currently £747 (747%) of £100 goal]"
     },
     {
       "id": "a97b8d6350b6",
@@ -70,7 +90,7 @@
       "source_name": "Kicktraq Hot (Kickstarter)",
       "channel": "Crowdfunding",
       "published_at": "2026-12-24T09:57:24+00:00",
-      "snippet": "Meet Tempo Beat! and Tempo Clash! Two competitive card games where rhythm, strategy and clever plays collide in a battle of wits. - [currently $122 (1%) of $15,000 goal]"
+      "snippet": "Meet Tempo Beat! and Tempo Clash! Two competitive card games where rhythm, strategy and clever plays collide in a battle of wits. - [currently $120 (1%) of $15,000 goal]"
     },
     {
       "id": "ea0811a3c452",
@@ -110,7 +130,7 @@
       "source_name": "Kicktraq Hot (Kickstarter)",
       "channel": "Crowdfunding",
       "published_at": "2026-12-23T18:43:58+00:00",
-      "snippet": "3D Printable Fantasy Female Pin-Up Miniatures - STL files for resin 3D printing at 75 mm scale. - [currently €450 (225%) of €200 goal]"
+      "snippet": "3D Printable Fantasy Female Pin-Up Miniatures - STL files for resin 3D printing at 75 mm scale. - [currently €464 (232%) of €200 goal]"
     },
     {
       "id": "63d3b84dbcfb",
@@ -120,7 +140,7 @@
       "source_name": "Kicktraq Hot (Kickstarter)",
       "channel": "Crowdfunding",
       "published_at": "2026-12-23T16:00:02+00:00",
-      "snippet": "Printable 32mm STL miniatures for Cthulhu cosmic horror RPGs and tabletop games: monsters, terrain, scatter and scenic props - [currently €1,778 (119%) of €1,500 goal]"
+      "snippet": "Printable 32mm STL miniatures for Cthulhu cosmic horror RPGs and tabletop games: monsters, terrain, scatter and scenic props - [currently €1,767 (118%) of €1,500 goal]"
     },
     {
       "id": "a1e6757b223f",

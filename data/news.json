@@ -1,7 +1,115 @@
 {
-  "updated_at": "2026-12-27T13:28:04.806813+00:00",
+  "updated_at": "2026-12-27T23:58:43.995731+00:00",
   "total_sources": 16,
   "articles": [
+    {
+      "id": "cc02c0eea02d",
+      "title_th": "เมื่อประวัติศาสตร์ถูกบิดรูปได้: มุมมองการออกแบบบอร์ดเกมสะท้อนสังคมและกาลเวลา",
+      "original_title": "Best Week 2026! Shapes!",
+      "category": "Design & Culture",
+      "score": 7,
+      "score_reason": "บทความวิเคราะห์เชิงลึกที่มองบอร์ดเกมเป็นงานศิลปะและสะท้อนสังคม ชวนให้คิดต่อยอดได้ดี",
+      "summary_bullets": [
+        "บอร์ดเกมยุคใหม่ไม่ได้จำกัดแค่การบันทึกประวัติศาสตร์ แต่ยังมองว่าประวัติศาสตร์เป็นสิ่งที่ยืดหยุ่นและเปลี่ยนแปลงได้",
+        "เกม Keep the Faith จำลองชุมชนทางศาสนาที่ต้องปรับตัวหรือปฏิเสธความเปลี่ยนแปลงท่ามกลางกาลเวลา",
+        "ผสมผสานความเป็นเกมสวมบทบาท (RPG) เข้ากับการทดลองทางความคิดของมนุษย์ในกล่องขนาดกะทัดรัด"
+      ],
+      "talking_points": [
+        "คุณชอบบอร์ดเกมแนวประวัติศาสตร์ที่อิงความจริงเป๊ะๆ หรือแนวที่เปิดโอกาสให้ผู้เล่นเปลี่ยนหน้าประวัติศาสตร์ได้มากกว่า?",
+        "คิดว่าบอร์ดเกมสามารถสะท้อนปัญหาเชิงสังคมหรือวัฒนธรรมได้ดีแค่ไหนเมื่อเทียบกับสื่ออื่นๆ?"
+      ],
+      "tags": [
+        "History",
+        "Game Analysis",
+        "Space-Biff"
+      ],
+      "source_id": "space-biff",
+      "source_name": "Space-Biff!",
+      "url": "https://spacebiff.com/2026/12/27/best-week-2026-day-2/",
+      "image_url": "https://spacebiff.com/wp-content/uploads/2026/12/1.-best-week-2026-header.jpg?w=604",
+      "image_urls": [
+        "https://spacebiff.com/wp-content/uploads/2026/12/1.-best-week-2026-header.jpg?w=604",
+        "https://spacebiff.com/wp-content/uploads/2026/01/2.-wagon-wheel.jpg?w=604",
+        "https://spacebiff.com/wp-content/uploads/2026/02/7.-denouement.jpg?w=604",
+        "https://spacebiff.com/wp-content/uploads/2026/04/2.-issues.jpg?w=604",
+        "https://spacebiff.com/wp-content/uploads/2026/08/4.-legislation.jpg?w=604",
+        "https://spacebiff.com/wp-content/uploads/2026/07/3.-waiting-for-guzman.jpg?w=604"
+      ],
+      "published_at": "2026-12-27T16:33:19+00:00",
+      "fetched_at": "2026-12-27T23:58:43.838082+00:00"
+    },
+    {
+      "id": "e2d6dd719ef2",
+      "title_th": "เบื้องหลังการออกแบบ Risk the Abyss: เกมกล่องจิ๋วที่สร้างมาเพื่อคนเกลียดบอร์ดเกมยาวๆ",
+      "original_title": "Designer Diary: Risk the Abyss",
+      "category": "Design & Culture",
+      "score": 6,
+      "score_reason": "เป็นบทความ Designer Diary ที่อ่านเพลิน ได้แรงบันดาลใจในการออกแบบเกมขนาดเล็ก เหมาะกับคนชอบทำเกมแต่ไม่ใช่กระแสหลัก",
+      "summary_bullets": [
+        "ดีไซเนอร์ตั้งใจทำเกมนี้ให้พี่ชายที่เป็นนักดำน้ำและเกลียดเกมที่ใช้เวลาสอนนานเกิน 5 นาที",
+        "โจทย์คือต้องเป็นเกมกล่องเล็กระดับ Mint Tin ที่พกพาง่าย กติกาเข้าใจไว แต่ยังมีจังหวะให้ลุ้นเสี่ยงโชค",
+        "ใช้เวลาพัฒนากว่า 16 เดือน โดยดึงเอาธีมการดำน้ำมาแปลงเป็นลูกเต๋า 6 หน้าที่มีไอคอนเฉพาะตัว"
+      ],
+      "talking_points": [
+        "คุณมีคนใกล้ตัวที่ไม่ชอบเล่นบอร์ดเกมแนวปวดหัวไหม แล้วมีเกมไหนที่พอจะชวนเขามาเล่นด้วยกันได้บ้าง?",
+        "ระหว่างเกมกล่องใหญ่ที่ระบบลึกซึ้ง กับเกมกล่องจิ๋วพกพาง่าย แบบไหนที่คุณหยิบมาเล่นบ่อยกว่ากัน?"
+      ],
+      "tags": [
+        "Designer Diary",
+        "Mint Tin Game",
+        "Game Design"
+      ],
+      "source_id": "bgg-news-blog",
+      "source_name": "BoardGameGeek News",
+      "url": "https://boardgamegeek.com/blog/1/blogpost/191518/designer-diary-risk-the-abyss",
+      "image_url": "https://cf.geekdo-images.com/nDwHCEvft3hpa7nCbsgNjg__small/img/XuGjtcfG-ai7Hl0xHsRhEU_Ufg0=/fit-in/200x150/filters:strip_icc()/pic9833688.png",
+      "image_urls": [
+        "https://cf.geekdo-images.com/nDwHCEvft3hpa7nCbsgNjg__small/img/XuGjtcfG-ai7Hl0xHsRhEU_Ufg0=/fit-in/200x150/filters:strip_icc()/pic9833688.png",
+        "https://cf.geekdo-images.com/e6S4-Hpq2NNLe2g_B487mQ__small/img/3dUDHobbPunDLjhDKFKUMJoBZRM=/fit-in/200x150/filters:strip_icc()/pic9833606.jpg",
+        "https://cf.geekdo-images.com/wqX6xBEGeD0AEB_kPJMVfA__small/img/pxqa2_BummuukXOcGyERtSBqRts=/fit-in/200x150/filters:strip_icc()/pic9833609.jpg",
+        "https://cf.geekdo-images.com/3M2A6tbOca9u3HO-uhyq_A__small/img/1-1WHI1GL4fxLZCQTNUvYJawmIM=/fit-in/200x150/filters:strip_icc()/pic9833625.jpg",
+        "https://cf.geekdo-images.com/1J4_bmJ3na1NNj5mspXpzw__small/img/HiSqOj9ZBqlRUpkrIsJDs_KkgB4=/fit-in/200x150/filters:strip_icc()/pic9833662.jpg",
+        "https://cf.geekdo-images.com/f-JVerrqWkl3axYgGazf3Q__small/img/QlxPcshfcRMwZjAXhEtEf4eSlu0=/fit-in/200x150/filters:strip_icc()/pic9405098.png"
+      ],
+      "published_at": "2026-12-27T15:00:02+00:00",
+      "fetched_at": "2026-12-27T23:58:43.838082+00:00"
+    },
+    {
+      "id": "2c2a1d946495",
+      "title_th": "รีวิว Carl v. Linné: ยูโรเกมสายวิทย์ระบบแน่น กล่องหนักอึ้งจากงาน SPIEL Essen 2026",
+      "original_title": "Carl v. Linné Game Review",
+      "category": "New Release & Hype",
+      "score": 7,
+      "score_reason": "เป็นรีวิวเกมใหม่แนว Eurogame ที่น่าสนใจ มีระบบซับซ้อนและโปรดักชันจัดเต็ม เหมาะกับคอเกมสายบอร์ดเกมหนักๆ",
+      "summary_bullets": [
+        "Carl v. Linné เป็นยูโรเกมแนว Action Point สำหรับ 1-4 คน ที่เปิดตัวในงาน SPIEL Essen 2026",
+        "ตัวเกมมีความซับซ้อนสูง อัดแน่นด้วยมินิเกมย่อยๆ และโหมดขั้นสูงที่ซ่อนอยู่หลังกระดานตัวละครสองด้าน",
+        "จุดเด่นคือระบบปริศนาที่เชื่อมโยงกันอย่างลงตัว ธีมวิทยาศาสตร์ และโหมดเล่นคนเดียวที่ทำออกมาได้ดี"
+      ],
+      "talking_points": [
+        "ใครที่เป็นสายยูโรเกมแนว Puzzle และชอบคอมโบระบบซับซ้อน เกมนี้อยู่ในเรดาร์ของคุณหรือยัง?",
+        "คุณคาดหวังอะไรมากที่สุดจากเกมแนว Eurogame ธีมวิทยาศาสตร์หรือประวัติศาสตร์ที่ไม่ใช่แฟนตาซี?"
+      ],
+      "tags": [
+        "Eurogame",
+        "Game Review",
+        "SPIEL Essen"
+      ],
+      "source_id": "meeple-mountain",
+      "source_name": "Meeple Mountain",
+      "url": "https://www.meeplemountain.com/reviews/carl-v-linne/",
+      "image_url": "https://www.meeplemountain.com/wp-content/uploads/2026/12/Carl-von-Linne-5-1024x768.jpg",
+      "image_urls": [
+        "https://www.meeplemountain.com/wp-content/uploads/2026/12/Carl-von-Linne-5-1024x768.jpg",
+        "https://www.meeplemountain.com/wp-content/uploads/2026/12/Carl-von-Linne-Sharing.jpeg",
+        "https://www.meeplemountain.com/wp-content/uploads/2026/12/Carl-von-Linne-Sharing-600x338.jpeg?p=337124",
+        "https://b1803394.assetcdn.net/2.0/1803394/wp-content/uploads/2017/06/meeple-mountain-logo.png?lossy=1&strip=1&webp=1",
+        "https://b1803394.assetcdn.net/2.0/1803394/wp-content/uploads/2022/03/meeple-mountain-mini.png?lossy=1&strip=1&webp=1",
+        "https://b1803394.assetcdn.net/2.0/1803394/wp-content/uploads/2026/12/Carl-von-Linne-Header-990x557.jpeg?lossy=1&strip=1&webp=1"
+      ],
+      "published_at": "2026-12-27T14:00:40+00:00",
+      "fetched_at": "2026-12-27T23:58:43.838082+00:00"
+    },
     {
       "id": "c7501c87b185",
       "title_th": "รีวิว North American Railways เกมเทรนสายพันธุ์ใหม่จากดีไซเนอร์ Peer Sylvester",
