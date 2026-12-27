@@ -1,7 +1,37 @@
 {
-  "updated_at": "2026-12-27T07:59:51.536877+00:00",
+  "updated_at": "2026-12-27T13:28:04.806813+00:00",
   "total_sources": 16,
   "articles": [
+    {
+      "id": "c7501c87b185",
+      "title_th": "รีวิว North American Railways เกมเทรนสายพันธุ์ใหม่จากดีไซเนอร์ Peer Sylvester",
+      "original_title": "Dale Yu: Review of North American Railways",
+      "category": "New Release & Hype",
+      "score": 6,
+      "score_reason": "เป็นรีวิวเกมใหม่จากดีไซเนอร์ชื่อดัง เหมาะกับการแนะนำให้คนชอบเกมแนวบริหารหุ้นหรือเทวมหานครรู้จัก แต่ประเด็นยังไม่กว้างพอจะถกเถียงกันในวงกว้าง",
+      "summary_bullets": [
+        "North American Railways เป็นเกมแนวบริหารจัดการหุ้นและเส้นทางรถไฟ รองรับผู้เล่น 3-5 คน",
+        "ออกแบบโดย Peer Sylvester และจัดพิมพ์โดย Playte ใช้เวลาเล่นกระชับประมาณ 45 นาที",
+        "ในเกมจะมีบริษัทรถไฟ 5 แห่ง โดยแต่ละบริษัทจะมีหุ้นทั้งหมด 5 หุ้นให้ผู้เล่นได้แย่งชิงกันลงทุน"
+      ],
+      "talking_points": [
+        "เกมแนวหุ้น (Stock Holding) แบบนี้ มีเกมไหนในดวงใจที่เพื่อนๆ ชอบเล่นกันบ้าง?",
+        "เกมรถไฟใช้เวลาแค่ 45 นาที จะให้ความรู้สึกบลัฟหรือบีบคั้นหัวใจเท่าเกมยูโรหนักๆ หรือไม่?"
+      ],
+      "tags": [
+        "Board Game Review",
+        "Train Game",
+        "Peer Sylvester",
+        "Playte"
+      ],
+      "source_id": "opinionated-gamers",
+      "source_name": "Opinionated Gamers",
+      "url": "https://opinionatedgamers.com/2026/12/27/dale-yu-review-of-north-american-railways/",
+      "image_url": "",
+      "image_urls": [],
+      "published_at": "2026-12-27T07:58:36+00:00",
+      "fetched_at": "2026-12-27T13:28:04.806775+00:00"
+    },
     {
       "id": "8ebbb4d98cef",
       "title_th": "ศึกชนช้างเกมปะทะเดือด! Arcs ปะทะ The Old King's Crown เลือกกล่องไหนดีสำหรับวงสายกลยุทธ์?",
