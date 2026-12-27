@@ -6,8 +6,8 @@
   <title>Board Game News Intelligence — ศูนย์คัดข่าวและประเด็นไลฟ์</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=20261225" />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=Prompt:wght@500;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css?v=20261227e" />
 </head>
 <body>
   <header class="topbar">
@@ -41,6 +41,11 @@
         <span>เรดาร์เกมออกใหม่</span>
         <span id="modeUpcomingCount" class="mode-count">0</span>
       </button>
+      <button id="modeStudioBtn" class="mode-btn mode-btn-studio" data-mode="studio" role="tab" aria-selected="false" aria-controls="studioView" type="button">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg>
+        <span>สร้างโพสต์ Studio</span>
+        <span id="modeStudioCount" class="mode-count">0</span>
+      </button>
     </nav>
 
     <!-- NEWS VIEW -->
@@ -52,9 +57,9 @@
           <span class="stat-hint">คลิกเพื่อดูทั้งหมด</span>
         </button>
         <button class="stat-card stat-hot" data-stat-filter="hot" type="button">
-          <span class="stat-label">ประเด็นเด็ด (Score ≥ 8)</span>
+          <span class="stat-label">ข่าวพร้อมโพสต์ (Score ≥ 7)</span>
           <strong id="statHot" class="stat-value">0</strong>
-          <span class="stat-hint">คลิกเพื่อกรอง 8+</span>
+          <span class="stat-hint">คลิกเพื่อกรอง 7+</span>
         </button>
         <button class="stat-card stat-pinned" data-stat-filter="pinned" type="button">
           <span class="stat-label">ปักหมุดไว้ทำไลฟ์</span>
@@ -221,6 +226,313 @@
         <button id="upLoadMoreBtn" class="btn btn-load-more" type="button">โหลดเกมเพิ่ม</button>
       </div>
     </div>
+
+    <!-- STUDIO VIEW (BGE CONTENT STUDIO) -->
+    <div id="studioView" role="tabpanel" aria-labelledby="modeStudioBtn" hidden>
+      <!-- 4-Pillar Ratio Tracker -->
+      <section class="studio-tracker-card" aria-label="ตัวเช็กสัดส่วนคอนเทนต์ 4 เสาหลัก">
+        <div class="studio-tracker-head">
+          <div>
+            <h2 class="studio-section-title">สัดส่วนคอนเทนต์ 4 เสาหลัก (FB + IG)</h2>
+            <p id="ratioSuggestion" class="studio-muted">ยังไม่มีประวัติโพสต์ — แนะนำเริ่มจากเสาข่าวเกม หรือคำถามชวนคุยครับ</p>
+          </div>
+          <div class="studio-tracker-actions">
+            <span id="ratioTotalPill" class="badge cat-culture">0 โพสต์</span>
+            <button id="ratioHistoryToggle" class="btn btn-subtle" type="button">ดูประวัติ</button>
+          </div>
+        </div>
+        <div id="ratioBars" class="ratio-bars"></div>
+        <div id="ratioHistoryBox" class="ratio-history-box" hidden></div>
+      </section>
+
+      <!-- Main Studio Workspace -->
+      <div class="studio-layout">
+        <!-- LEFT: Controls, Source, AI & Copy -->
+        <div class="studio-controls">
+          <!-- Pillar Selector -->
+          <section class="studio-panel">
+            <div class="studio-panel-head">
+              <span class="studio-step-badge">1</span>
+              <h3>เลือกเสาหลัก &amp; รูปแบบโพสต์</h3>
+            </div>
+            <div class="pillar-tabs" id="studioPillarTabs" role="tablist">
+              <button class="pillar-btn active" data-pillar="news" type="button">
+                <strong>ข่าวเกม</strong>
+                <span>Editorial Cover · 30–35%</span>
+              </button>
+              <button class="pillar-btn" data-pillar="poll" type="button">
+                <strong>คำถาม / โหวต</strong>
+                <span>Editorial Poll · 25–30%</span>
+              </button>
+              <button class="pillar-btn" data-pillar="store" type="button">
+                <strong>เรื่องร้าน O2O</strong>
+                <span>Editorial 5 สาขา · 20–25%</span>
+              </button>
+              <button class="pillar-btn" data-pillar="founder" type="button">
+                <strong>ตัวตนพี่มรรค</strong>
+                <span>Organic ล้วน · 15–20%</span>
+              </button>
+            </div>
+
+            <!-- Quick News Picker (Score >= 7) -->
+            <div id="studioNewsPickerWrap" class="studio-field" style="margin-top:12px;">
+              <label class="studio-label" for="studioNewsSelect">ดึงข่าวพร้อมโพสต์ (Score ≥ 7) หรือพิมพ์เอง</label>
+              <div class="studio-inline-row">
+                <select id="studioNewsSelect" class="select">
+                  <option value="">— เลือกข่าวคะแนน 7+ เพื่อโหลดเข้า Studio —</option>
+                </select>
+                <button id="studioClearSource" class="btn btn-subtle" type="button" title="ล้างข้อมูลข่าวที่เลือก">ล้าง</button>
+              </div>
+              <p id="studioSourceInfo" class="studio-hint-text" hidden></p>
+            </div>
+
+            <!-- Topic / Idea input -->
+            <div class="studio-field" style="margin-top:10px;">
+              <label class="studio-label" for="studioTopicInput">หัวข้อ / บรีฟสั้นๆ ให้ AI ช่วยคิด (ใช้ได้ทุกเสา)</label>
+              <textarea id="studioTopicInput" class="studio-textarea" rows="2" placeholder="เช่น รีวิวเกมใหม่ที่เพิ่งลองเล่นกับเพื่อน, โหวตเกมปาร์ตี้ที่เล่นแล้วเพื่อนแตกหักสุด, โปรมาเล่นก่อนดูหนังที่เซ็นทรัลโคราช..."></textarea>
+            </div>
+          </section>
+
+          <!-- AI Assistant (BYOK + Teachable Style) -->
+          <section class="studio-panel studio-ai-panel">
+            <div class="studio-panel-head">
+              <span class="studio-step-badge studio-step-ai">AI</span>
+              <h3>ผู้ช่วยคิดโพสต์ Gemini (สอนสไตล์ได้เอง)</h3>
+              <button id="aiSettingsToggle" class="btn btn-subtle" type="button" style="margin-left:auto;">ตั้งค่า Key &amp; สอนสไตล์</button>
+            </div>
+
+            <div id="aiSettingsBox" class="ai-settings-box" hidden>
+              <div class="studio-field">
+                <label class="studio-label" for="aiApiKeyInput">Gemini API Key (เก็บเฉพาะในเครื่องนี้ ไม่ขึ้น GitHub)</label>
+                <div class="studio-inline-row">
+                  <input id="aiApiKeyInput" class="input" type="password" autocomplete="off" placeholder="AIzaSy..." />
+                  <button id="aiKeyVisibilityBtn" class="btn btn-subtle" type="button">แสดง</button>
+                </div>
+                <p class="studio-hint-text">ขอฟรีได้ที่ <a href="https://aistudio.google.com/apikey" target="_blank" rel="noopener noreferrer">Google AI Studio</a></p>
+              </div>
+
+              <div class="studio-field">
+                <label class="studio-label" for="aiModelSelect">โมเดล Gemini</label>
+                <select id="aiModelSelect" class="select">
+                  <option value="gemini-3.5-flash-lite">gemini-3.5-flash-lite (แนะนำ — เร็ว ฟรี ภาษาไทยลื่น)</option>
+                  <option value="gemini-3.5-flash">gemini-3.5-flash (ฉลาดขึ้น สำหรับเกลาโพสต์ยาว)</option>
+                  <option value="gemini-2.5-flash-lite">gemini-2.5-flash-lite (รุ่นสำรอง)</option>
+                </select>
+              </div>
+
+              <div class="studio-field">
+                <label class="studio-label" for="aiStyleRulesInput">สอนวิธีเขียน &amp; น้ำเสียง (Brand Voice Rules)</label>
+                <textarea id="aiStyleRulesInput" class="studio-textarea" rows="5"></textarea>
+              </div>
+
+              <div class="studio-field">
+                <label class="studio-label" for="aiFewShotInput">ตัวอย่างโพสต์ที่พี่มรรคชอบ (Few-Shot — แปะ 1–3 โพสต์ให้ AI เลียนแบบจังหวะ)</label>
+                <textarea id="aiFewShotInput" class="studio-textarea" rows="4" placeholder="วางตัวอย่างแคปชันที่เคยโพสต์แล้วชอบตรงนี้ AI จะจับโทนการเว้นวรรคและน้ำเสียงตามตัวอย่าง..."></textarea>
+              </div>
+
+              <div class="ai-settings-footer">
+                <button id="aiSaveSettingsBtn" class="btn btn-primary" type="button">บันทึกสไตล์ AI</button>
+                <button id="aiResetStyleBtn" class="btn btn-subtle" type="button">รีเซ็ตค่าเริ่มต้น</button>
+                <button id="aiExportStyleBtn" class="btn btn-subtle" type="button">Export JSON</button>
+                <label class="btn btn-subtle" style="cursor:pointer;">
+                  Import JSON
+                  <input id="aiImportStyleInput" type="file" accept="application/json" hidden />
+                </label>
+              </div>
+            </div>
+
+            <div class="ai-action-row">
+              <button id="aiGenerateBtn" class="btn btn-studio-primary" type="button">
+                <svg class="icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3-1.912 5.813a2 2 0 0 1-1.275 1.275L3 12l5.813 1.912a2 2 0 0 1 1.275 1.275L12 21l1.912-5.813a2 2 0 0 1 1.275-1.275L21 12l-5.813-1.912a2 2 0 0 1-1.275-1.275L12 3Z"/></svg>
+                <span>ให้ AI คิดพาดหัว + แคปชัน</span>
+              </button>
+              <button id="aiCopyManualPromptBtn" class="btn" type="button" title="กรณีไม่ได้ใส่ API Key กดก๊อป Prompt ไปวางในแชท AI ได้เลย">คัดลอก Prompt</button>
+            </div>
+
+            <div class="ai-refine-wrap">
+              <div class="studio-inline-row">
+                <input id="aiRefineInput" class="input" type="text" placeholder="สั่ง AI เกลาเพิ่ม เช่น สั้นลงครึ่งนึง, กวนขึ้น, เน้นสาขาอุดร..." />
+                <button id="aiRefineBtn" class="btn" type="button">เกลาใหม่</button>
+              </div>
+              <div class="refine-chips">
+                <button class="chip-btn" data-refine="ทำให้สั้นกระชับลงอีก 30% อ่านจบไวขึ้น" type="button">สั้นลง</button>
+                <button class="chip-btn" data-refine="ปรับน้ำเสียงให้เป็นกันเอง กวนนิดๆ สนุกขึ้นเหมือนคุยกับเพื่อน" type="button">เป็นกันเองขึ้น</button>
+                <button class="chip-btn" data-refine="เปลี่ยนคำถามปิดท้ายให้น่าคอมเมนต์และชวนถกเถียงมากขึ้น" type="button">เปลี่ยนคำถาม</button>
+                <button class="chip-btn" data-refine="หยอด CTA ชวนมาลองเล่นที่สาขาในห้างเซ็นทรัล (ขอนแก่น/โคราช/อุดร/อยุธยา) ให้เนียนขึ้น" type="button">เน้น O2O สาขาห้าง</button>
+              </div>
+            </div>
+            <p id="aiStatusMsg" class="studio-hint-text" hidden></p>
+          </section>
+
+          <!-- Visual Card Content Editor (Style A — Full-Bleed Editorial 2027) -->
+          <section id="studioCardEditorPanel" class="studio-panel">
+            <div class="studio-panel-head">
+              <span class="studio-step-badge">2</span>
+              <h3>แต่งปก Editorial 2027 (1080 × 1350 · 4:5)</h3>
+            </div>
+
+            <!-- Main Full-Bleed Photo + AI Image Generator -->
+            <div id="cardPhotoGroup" class="studio-field">
+              <label class="studio-label">ภาพหลักเต็มใบ (Full-Bleed · กด Cmd+V วางรูป, ลากไฟล์, หรือให้ AI เจน)</label>
+              <div id="photoDropZone" class="photo-drop-zone" tabindex="0">
+                <input id="cardPhotoInput" type="file" accept="image/*" hidden />
+                <span id="photoDropLabel">คลิกเลือกรูป, ลากไฟล์มาวาง หรือกด Cmd+V</span>
+                <button id="cardPhotoClearBtn" class="btn btn-subtle" type="button" hidden>ลบรูป</button>
+              </div>
+              <div id="sourceImagesWrap" class="source-images-wrap" hidden>
+                <div class="source-images-head">
+                  <span class="studio-label">รูปจากแหล่งข่าว (คลิกเลือกใช้ได้ทันที)</span>
+                  <div class="source-target-toggle" role="group" aria-label="เลือกตำแหน่งวางรูปข่าว">
+                    <button id="srcTargetMainBtn" class="chip-btn active" type="button">ใส่ภาพหลัก</button>
+                    <button id="srcTargetInsetBtn" class="chip-btn" type="button">ใส่รูปเล็ก (Inset)</button>
+                  </div>
+                </div>
+                <div id="sourceImagesGallery" class="source-images-gallery"></div>
+              </div>
+              <div id="sourceImageNotice" class="source-image-notice" hidden></div>
+
+              <div class="ai-img-row">
+                <button id="aiFindImagesBtn" class="btn btn-studio-inline" type="button">
+                  <svg class="icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+                  <span>ให้ AI หารูปที่ตรงข่าว (สูงสุด 6 รูป)</span>
+                </button>
+                <a id="openGoogleImgBtn" class="btn btn-subtle" href="https://www.google.com/search?tbm=isch&q=board+game" target="_blank" rel="noopener noreferrer">Google Images ↗</a>
+                <a id="openBggImgBtn" class="btn btn-subtle" href="https://boardgamegeek.com/geeksearch.php?action=search&objecttype=boardgame" target="_blank" rel="noopener noreferrer">BGG ↗</a>
+                <button id="aiGenImageBtn" class="btn btn-subtle" type="button" title="ต้องใช้ API Key ที่ผูก Billing">เจนภาพ (API)</button>
+                <button id="copyImgPromptBtn" class="btn btn-subtle" type="button">คัดลอก Prompt เจนรูป</button>
+              </div>
+              <input id="cardImagePromptInput" class="input" type="text" placeholder="พิมพ์ชื่อคน/ชื่อเกมเพื่อหารูป หรือเว้นว่างให้ AI คิดคำค้นให้..." />
+              <div id="imgSearchChips" class="refine-chips" style="margin-top:4px;" hidden></div>
+              <p id="imgGenStatus" class="studio-hint-text" hidden></p>
+
+              <div id="photoAdjustRow" class="studio-grid-2" style="margin-top:6px;" hidden>
+                <label class="studio-range-label">ซูมภาพหลัก <input id="photoZoomRange" type="range" min="1" max="2.2" step="0.05" value="1" /></label>
+                <label class="studio-range-label">เลื่อนภาพขึ้น-ลง <input id="photoOffsetYRange" type="range" min="-100" max="100" step="2" value="0" /></label>
+              </div>
+            </div>
+
+            <!-- Subject Inset / Portrait Bubble (Optional: Richard Garfield, Box Art, etc.) -->
+            <div id="cardInsetGroup" class="studio-field inset-box">
+              <label class="studio-label">รูปบุคคล / กล่องเกมเล็ก (ไม่บังคับ · เช่น รูป Richard Garfield หรือกล่องเกม)</label>
+              <div class="studio-inline-row">
+                <div id="insetDropZone" class="photo-drop-zone" tabindex="0" style="flex:1;">
+                  <input id="cardInsetInput" type="file" accept="image/*" hidden />
+                  <span id="insetDropLabel">คลิก/ลากวางรูปบุคคล หรือโฟกัสช่องนี้แล้ว Cmd+V</span>
+                  <button id="cardInsetClearBtn" class="btn btn-subtle" type="button" hidden>ลบ</button>
+                </div>
+              </div>
+              <div class="studio-grid-2" style="margin-top:6px;">
+                <input id="cardInsetLabelInput" class="input" type="text" placeholder="ป้ายชื่อใต้รูปเล็ก เช่น Richard Garfield" />
+                <select id="cardInsetShapeSelect" class="select" aria-label="ทรงกรอบรูปเล็ก">
+                  <option value="circle">ทรงวงกลม (เหมาะกับหน้าคน)</option>
+                  <option value="rounded">ทรงสี่เหลี่ยมมน (เหมาะกับกล่องเกม)</option>
+                </select>
+              </div>
+            </div>
+
+            <!-- Headline with [[highlight]] support -->
+            <div class="studio-field">
+              <label class="studio-label" for="cardHeadlineInput">พาดหัวใหญ่ (ใส่ [[คำสำคัญ]] เพื่อไฮไลต์สีเขียวไผ่ · แนะนำ 2–3 บรรทัด)</label>
+              <textarea id="cardHeadlineInput" class="studio-textarea" rows="3" placeholder="Richard Garfield เสนอ&#10;[[“เลิกใช้คะแนนรวม”]]&#10;บน BGG ถาวร"></textarea>
+            </div>
+
+            <!-- Single-line editorial sub-hook -->
+            <div id="cardSubhookGroup" class="studio-field">
+              <label class="studio-label" for="cardSubhookInput">ซับพาดหัวสั้น 1 ประโยค (รายละเอียด 3 ข้อให้ไปอยู่ในแคปชัน)</label>
+              <textarea id="cardSubhookInput" class="studio-textarea" rows="2" placeholder="ชี้ตัวเลขเดียวฆ่าความหลากหลายของคนเล่น เสนอระบบใหม่ “Citizen Critic” แทน"></textarea>
+            </div>
+
+            <div id="cardPollOptionsGroup" class="studio-field" hidden>
+              <label class="studio-label" for="cardPollOptionsInput">ตัวเลือกโหวต (ไม่บังคับ · 1 บรรทัด = 1 ตัวเลือก สูงสุด 3 ข้อ)</label>
+              <textarea id="cardPollOptionsInput" class="studio-textarea" rows="3" placeholder="สายวางแผนหนักๆ (Euro / Heavy)&#10;สายปาร์ตี้ฮาๆ หักหลังเพื่อน"></textarea>
+            </div>
+
+            <div class="studio-grid-2">
+              <label class="studio-range-label">ขนาดพาดหัว <input id="cardFontScaleRange" type="range" min="0.78" max="1.22" step="0.02" value="1" /></label>
+              <label class="studio-range-label">ความเข้มเงาด้านล่าง <input id="cardScrimRange" type="range" min="0.55" max="1.2" step="0.05" value="1" /></label>
+            </div>
+            <div class="studio-grid-2" style="margin-top:6px;">
+              <label class="studio-checkbox-label">
+                <input id="cardShowFooterCheck" type="checkbox" checked />
+                <span>แสดงแถบ ร้านบอร์ดเกม BGE 5 สาขา</span>
+              </label>
+              <label class="studio-checkbox-label">
+                <input id="cardGrainCheck" type="checkbox" checked />
+                <span>Film Grain บางๆ สไตล์แมกกาซีน</span>
+              </label>
+            </div>
+          </section>
+
+          <!-- Caption & First Comment -->
+          <section class="studio-panel">
+            <div class="studio-panel-head">
+              <span class="studio-step-badge">3</span>
+              <h3>แคปชันพร้อมโพสต์ &amp; คอมเมนต์แรก</h3>
+            </div>
+
+            <div class="studio-field">
+              <div class="studio-label-row">
+                <label class="studio-label" for="studioCaptionInput">แคปชันหลัก (FB + IG · ห้ามใส่ลิงก์นอก)</label>
+                <button id="copyCaptionBtn" class="btn btn-primary" type="button">คัดลอกแคปชัน</button>
+              </div>
+              <textarea id="studioCaptionInput" class="studio-textarea" rows="6" placeholder="แคปชันโทนพี่มรรค + คำถามชวนคอมเมนต์ + CTA เนียนๆ เข้า 5 สาขา..."></textarea>
+            </div>
+
+            <div class="studio-field">
+              <div class="studio-label-row">
+                <label class="studio-label" for="studioFirstCommentInput">คอมเมนต์แรก (วางลิงก์ที่มา / พิกัดร้าน)</label>
+                <button id="copyFirstCommentBtn" class="btn" type="button">คัดลอกคอมเมนต์แรก</button>
+              </div>
+              <textarea id="studioFirstCommentInput" class="studio-textarea" rows="2" placeholder="อ่านข่าวต้นฉบับเพิ่มเติมได้ที่นี่ครับ 👉 https://..."></textarea>
+            </div>
+
+            <div class="studio-log-row">
+              <button id="studioLogPostBtn" class="btn btn-active-done" type="button">บันทึกเข้าตัวเช็กสัดส่วน 4 เสา</button>
+            </div>
+          </section>
+        </div>
+
+        <!-- RIGHT: Live 1080x1350 Preview -->
+        <div class="studio-preview-col">
+          <div class="studio-preview-sticky">
+            <div id="canvasPreviewBox" class="studio-panel studio-preview-panel">
+              <div class="studio-preview-head">
+                <div>
+                  <h3>พรีวิวภาพจริง (4:5)</h3>
+                  <span class="studio-muted">1080 × 1350 px · FB + IG</span>
+                </div>
+                <button id="downloadPngBtn" class="btn btn-studio-primary" type="button">ดาวน์โหลด .PNG</button>
+              </div>
+              <div class="canvas-stage">
+                <canvas id="studioCanvas" width="1080" height="1350"></canvas>
+              </div>
+            </div>
+
+            <!-- Organic Founder Preview Box -->
+            <div id="organicPreviewBox" class="studio-panel studio-preview-panel" hidden>
+              <div class="studio-preview-head">
+                <div>
+                  <h3>โหมดตัวตนพี่มรรค (Organic 100%)</h3>
+                  <span class="studio-muted">ไม่ใส่โลโก้ · ไม่ครอบ Template</span>
+                </div>
+              </div>
+              <div class="organic-guide-card">
+                <div id="organicPhotoPreview" class="organic-photo-frame">
+                  <span>วางรูปพี่มรรคถ่ายคู่เกม / บรรยากาศงานจริง (4:5)<br/>เพื่อเช็กฟีลคู่กับแคปชัน (กด Cmd+V หรือคลิก)</span>
+                  <input id="organicPhotoInput" type="file" accept="image/*" hidden />
+                </div>
+                <ul class="organic-checklist">
+                  <li>รูปแรกเป็นรูปพี่มรรคถ่ายคู่กล่องเกม หรือบรรยากาศจริงแบบคลีนๆ</li>
+                  <li>ไม่ใส่โลโก้ ไม่ใส่กรอบ เพื่อให้อัลกอริทึม FB/IG มองเป็นโพสต์ Organic</li>
+                  <li>สื่อความเป็นแบรนด์ผ่านน้ำเสียงเล่าเรื่อง + ลงท้าย <code>— มรรค</code></li>
+                  <li>ถ้าเกมนั้นมีให้เล่นที่ร้าน ค่อยหยอดชวนมาลองทั้ง 5 สาขาในแคปชัน</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
   </main>
 
   <!-- DETAIL DRAWER -->
@@ -238,6 +550,7 @@
 
   <div id="toast" class="toast" role="status" aria-live="polite"></div>
 
-  <script src="app.js?v=20261225"></script>
+  <script src="app.js?v=20261227e"></script>
+  <script src="studio.js?v=20261227e"></script>
 </body>
 </html>

@@ -20,6 +20,8 @@
     check: `<svg class="icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>`,
     eyeOff: `<svg class="icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.88 9.88a3 3 0 1 0 4.24 4.24"/><path d="M10.73 5.08A10.43 10.43 0 0 1 12 5c7 0 10 7 10 7a13.16 13.16 0 0 1-1.67 2.68"/><path d="M6.61 6.61A13.526 13.526 0 0 0 2 12s3 7 10 7a9.74 9.74 0 0 0 5.39-1.61"/><line x1="2" x2="22" y1="2" y2="22"/></svg>`,
     copy: `<svg class="icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="14" height="14" x="8" y="8" rx="2" ry="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg>`,
+    sparkle: `<svg class="icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg>`,
+    image: `<svg class="icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="18" height="18" x="3" y="3" rx="2" ry="2"/><circle cx="9" cy="9" r="2"/><path d="m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21"/></svg>`,
     external: `<svg class="icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" x2="21" y1="14" y2="3"/></svg>`,
     sun: `<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>`,
     moon: `<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>`,
@@ -59,10 +61,13 @@
     themeToggle: document.getElementById("themeToggle"),
     modeNewsBtn: document.getElementById("modeNewsBtn"),
     modeUpcomingBtn: document.getElementById("modeUpcomingBtn"),
+    modeStudioBtn: document.getElementById("modeStudioBtn"),
     modeNewsCount: document.getElementById("modeNewsCount"),
     modeUpcomingCount: document.getElementById("modeUpcomingCount"),
+    modeStudioCount: document.getElementById("modeStudioCount"),
     newsView: document.getElementById("newsView"),
     upcomingView: document.getElementById("upcomingView"),
+    studioView: document.getElementById("studioView"),
     statTotal: document.getElementById("statTotal"),
     statHot: document.getElementById("statHot"),
     statPinned: document.getElementById("statPinned"),
@@ -252,8 +257,10 @@
   }
 
   function updateStats() {
+    const readyCount = allArticles.filter((a) => (a.score || 0) >= 7).length;
     el.statTotal.textContent = allArticles.length;
-    el.statHot.textContent = allArticles.filter((a) => (a.score || 0) >= 8).length;
+    el.statHot.textContent = readyCount;
+    if (el.modeStudioCount) el.modeStudioCount.textContent = readyCount;
     el.statPinned.textContent = allArticles.filter((a) => getStatus(a.id).pinned).length;
     el.statDone.textContent = allArticles.filter((a) => getStatus(a.id).done).length;
     syncStatCardHighlights();
@@ -266,7 +273,7 @@
       const f = btn.dataset.statFilter;
       const active =
         (f === "all" && q === "ACTIVE" && minScore === 0) ||
-        (f === "hot" && q === "ACTIVE" && minScore >= 8) ||
+        (f === "hot" && q === "ACTIVE" && minScore >= 7) ||
         (f === "pinned" && q === "PINNED") ||
         (f === "done" && q === "DONE");
       btn.classList.toggle("is-active", active);
@@ -345,7 +352,8 @@
     return list;
   }
 
-  function renderArticleActions(a, st) {
+  function renderArticleActions(a, st, forceStudio = false) {
+    const showStudio = forceStudio || (a.score || 0) >= 7;
     return `
       <div class="actions-group">
         <button class="btn ${st.pinned ? "btn-active-pin" : ""}" data-action="pin" aria-pressed="${st.pinned}" type="button">
@@ -362,6 +370,14 @@
         </button>
       </div>
       <div class="actions-group">
+        ${
+          showStudio
+            ? `<button class="btn btn-studio-inline" data-action="studio" type="button">
+                ${ICONS.sparkle}
+                <span>สร้างโพสต์</span>
+              </button>`
+            : ""
+        }
         <button class="btn btn-primary" data-action="copy" type="button">
           ${ICONS.copy}
           <span>คัดลอก Prompt</span>
@@ -372,6 +388,19 @@
         </a>
       </div>
     `;
+  }
+
+  function getArticleImageCount(a) {
+    const urls = Array.isArray(a.image_urls) ? a.image_urls.filter(Boolean) : [];
+    if (urls.length) return urls.length;
+    return a.ai_image || a.image_url ? 1 : 0;
+  }
+
+  function renderImageBadge(a) {
+    const cnt = getArticleImageCount(a);
+    if (!cnt) return "";
+    const label = cnt > 1 ? `${cnt} รูป` : "มีรูป";
+    return `<span class="badge badge-has-img" title="ข่าวนี้มีรูปจากแหล่งข่าวเก็บไว้แล้ว ${cnt} รูป">${ICONS.image} ${label}</span>`;
   }
 
   function render() {
@@ -397,8 +426,9 @@
       .map((a) => {
         const meta = CATEGORY_META[a.category] || { icon: ICONS.bulb, cls: "cat-culture" };
         const st = getStatus(a.id);
-        const scoreHigh = (a.score || 0) >= 8 ? "high" : "";
+        const scoreHigh = (a.score || 0) >= 7 ? "high" : "";
         const freshBadge = isFreshArticle(a) ? `<span class="badge badge-new">NEW</span>` : "";
+        const imgBadge = renderImageBadge(a);
 
         if (viewMode === "compact") {
           return `
@@ -407,6 +437,7 @@
                 <div class="meta-left">
                   <span class="badge ${meta.cls}">${meta.icon} ${escapeHtml(a.category)}</span>
                   ${freshBadge}
+                  ${imgBadge}
                   <span class="source-meta">${escapeHtml(a.source_name)} · ${escapeHtml(formatThaiDate(a.published_at))}</span>
                 </div>
                 <span class="score-pill ${scoreHigh}">Score ${escapeHtml(a.score)}/10</span>
@@ -435,6 +466,7 @@
               <div class="meta-left">
                 <span class="badge ${meta.cls}">${meta.icon} ${escapeHtml(a.category)}</span>
                 ${freshBadge}
+                ${imgBadge}
                 <span class="source-meta">${escapeHtml(a.source_name)} · ${escapeHtml(formatThaiDate(a.published_at))}</span>
               </div>
               <span class="score-pill ${scoreHigh}">Score ${escapeHtml(a.score)}/10</span>
@@ -483,13 +515,14 @@
   function renderDrawerContent(article) {
     const meta = CATEGORY_META[article.category] || { icon: ICONS.bulb, cls: "cat-culture" };
     const st = getStatus(article.id);
-    const scoreHigh = (article.score || 0) >= 8 ? "high" : "";
+    const scoreHigh = (article.score || 0) >= 7 ? "high" : "";
     const bulletsHtml = (article.summary_bullets || []).map((b) => `<li>${escapeHtml(b)}</li>`).join("");
     const talkingHtml = (article.talking_points || []).map((t) => `<li>${escapeHtml(t)}</li>`).join("");
     const tagsHtml = (article.tags || []).map((t) => `<span class="tag">#${escapeHtml(t)}</span>`).join("");
 
     el.drawerMeta.innerHTML = `
       <span class="badge ${meta.cls}">${meta.icon} ${escapeHtml(article.category)}</span>
+      ${renderImageBadge(article)}
       <span class="score-pill ${scoreHigh}">Score ${escapeHtml(article.score)}/10</span>
     `;
 
@@ -516,7 +549,7 @@
     `;
 
     el.drawerFooter.dataset.id = article.id;
-    el.drawerFooter.innerHTML = renderArticleActions(article, st);
+    el.drawerFooter.innerHTML = renderArticleActions(article, st, true);
   }
 
   function openDrawer(articleId, triggerEl) {
@@ -705,6 +738,10 @@
                 </button>
               </div>
               <div class="actions-group">
+                <button class="btn btn-studio-inline" data-action="studio-upcoming" type="button">
+                  ${ICONS.sparkle}
+                  <span>สร้างโพสต์</span>
+                </button>
                 <button class="btn btn-primary" data-action="copy" type="button">
                   ${ICONS.copy}
                   <span>คัดลอก Prompt</span>
@@ -731,13 +768,23 @@
   function setMode(mode) {
     currentMode = mode;
     const isNews = mode === "news";
+    const isUp = mode === "upcoming";
+    const isStudio = mode === "studio";
     el.newsView.hidden = !isNews;
-    el.upcomingView.hidden = isNews;
+    el.upcomingView.hidden = !isUp;
+    if (el.studioView) el.studioView.hidden = !isStudio;
     el.modeNewsBtn.classList.toggle("active", isNews);
     el.modeNewsBtn.setAttribute("aria-selected", String(isNews));
-    el.modeUpcomingBtn.classList.toggle("active", !isNews);
-    el.modeUpcomingBtn.setAttribute("aria-selected", String(!isNews));
+    el.modeUpcomingBtn.classList.toggle("active", isUp);
+    el.modeUpcomingBtn.setAttribute("aria-selected", String(isUp));
+    if (el.modeStudioBtn) {
+      el.modeStudioBtn.classList.toggle("active", isStudio);
+      el.modeStudioBtn.setAttribute("aria-selected", String(isStudio));
+    }
     updateLastUpdatedBadge();
+    if (isStudio && window.BGEStudio && typeof window.BGEStudio.onTabVisible === "function") {
+      window.BGEStudio.onTabVisible();
+    }
   }
 
   async function handleArticleAction(id, action, triggerEl) {
@@ -753,6 +800,15 @@
     } else if (action === "hide") {
       toggleStatus(id, "hidden");
       showToast("อัปเดตการซ่อนข่าวแล้ว");
+    } else if (action === "studio") {
+      const art = allArticles.find((a) => a.id === id);
+      if (!art) return;
+      closeDrawer();
+      setMode("studio");
+      if (window.BGEStudio && typeof window.BGEStudio.loadArticle === "function") {
+        window.BGEStudio.loadArticle(art);
+      }
+      window.scrollTo({ top: 0, behavior: "smooth" });
     } else if (action === "copy") {
       const art = allArticles.find((a) => a.id === id);
       if (!art) return;
@@ -768,6 +824,7 @@
   function bindEvents() {
     el.modeNewsBtn.addEventListener("click", () => setMode("news"));
     el.modeUpcomingBtn.addEventListener("click", () => setMode("upcoming"));
+    if (el.modeStudioBtn) el.modeStudioBtn.addEventListener("click", () => setMode("studio"));
 
     el.viewCompactBtn.addEventListener("click", () => setViewMode("compact"));
     el.viewExpandedBtn.addEventListener("click", () => setViewMode("expanded"));
@@ -782,7 +839,7 @@
           el.minScoreFilter.value = "0";
         } else if (f === "hot") {
           el.queueFilter.value = "ACTIVE";
-          el.minScoreFilter.value = "8";
+          el.minScoreFilter.value = "7";
         } else if (f === "pinned") {
           el.queueFilter.value = "PINNED";
           el.minScoreFilter.value = "0";
@@ -947,6 +1004,14 @@
       } else if (action === "hide") {
         toggleUpcomingStatus(id, "hidden");
         showToast("อัปเดตการซ่อนเกมแล้ว");
+      } else if (action === "studio-upcoming") {
+        const item = allUpcoming.find((i) => i.id === id);
+        if (!item) return;
+        setMode("studio");
+        if (window.BGEStudio && typeof window.BGEStudio.loadUpcoming === "function") {
+          window.BGEStudio.loadUpcoming(item);
+        }
+        window.scrollTo({ top: 0, behavior: "smooth" });
       } else if (action === "copy") {
         const item = allUpcoming.find((i) => i.id === id);
         if (!item) return;
@@ -959,6 +1024,17 @@
       }
     });
   }
+
+  window.BGNewsBridge = {
+    getArticles: () => allArticles,
+    getUpcoming: () => allUpcoming,
+    setMode,
+    showToast,
+    markArticleDone: (id) => {
+      const st = getStatus(id);
+      if (!st.done) toggleStatus(id, "done");
+    },
+  };
 
   async function init() {
     initTheme();
@@ -976,6 +1052,9 @@
       populateSources();
       updateStats();
       render();
+      if (window.BGEStudio && typeof window.BGEStudio.refreshNewsList === "function") {
+        window.BGEStudio.refreshNewsList();
+      }
     } catch {
       el.lastUpdated.textContent = "โหลดข้อมูลไม่สำเร็จ";
       el.articlesList.innerHTML = `

@@ -92,6 +92,69 @@ def local_tag(tag: str) -> str:
     return tag.rsplit("}", 1)[-1].lower()
 
 
+IMG_SRC_RX = re.compile(r'<img[^>]+src=["\'](https?://[^"\']+)["\']', re.IGNORECASE)
+OG_IMAGE_RX = re.compile(
+    r'<meta[^>]+(?:property|name)=["\'](?:og:image|twitter:image)["\'][^>]+content=["\'](https?://[^"\']+)["\']|'
+    r'<meta[^>]+content=["\'](https?://[^"\']+)["\'][^>]+(?:property|name)=["\'](?:og:image|twitter:image)["\']',
+    re.IGNORECASE,
+)
+BAD_IMG_PATTERNS = (
+    "pixel", "1x1", "gravatar", "emoji", "favicon", "sprite", "doubleclick",
+    "scorecardresearch", "ads.", "/ads/", "avatar", "logo-small", ".svg", "data:image",
+)
+
+
+def is_valid_image_url(url: str) -> bool:
+    u = (url or "").strip()
+    if not u.startswith(("http://", "https://")):
+        return False
+    low = u.lower()
+    return not any(bad in low for bad in BAD_IMG_PATTERNS)
+
+
+def dedupe_images(urls: list[str], limit: int = 6) -> list[str]:
+    out: list[str] = []
+    seen_u: set[str] = set()
+    for raw in urls:
+        u = html.unescape((raw or "").strip())
+        if not is_valid_image_url(u) or u in seen_u:
+            continue
+        seen_u.add(u)
+        out.append(u)
+        if len(out) >= limit:
+            break
+    return out
+
+
+def extract_images_from_html(html_text: str, limit: int = 6) -> list[str]:
+    if not html_text:
+        return []
+    found = IMG_SRC_RX.findall(html_text)
+    return dedupe_images(found, limit=limit)
+
+
+def fetch_page_images(url: str, limit: int = 6) -> list[str]:
+    if not url or not url.startswith("http"):
+        return []
+    try:
+        req = urllib.request.Request(
+            url,
+            headers={"User-Agent": USER_AGENT, "Accept": "text/html,*/*;q=0.8"},
+        )
+        with urllib.request.urlopen(req, timeout=8) as resp:
+            head_bytes = resp.read(160000)
+        text = head_bytes.decode("utf-8", errors="ignore")
+        found: list[str] = []
+        for m in OG_IMAGE_RX.finditer(text):
+            u = (m.group(1) or m.group(2) or "").strip()
+            if u:
+                found.append(u)
+        found.extend(IMG_SRC_RX.findall(text))
+        return dedupe_images(found, limit=limit)
+    except Exception:  # noqa: BLE001
+        return []
+
+
 def fetch_url(url: str) -> bytes:
     header_profiles = [
         {
@@ -356,6 +419,7 @@ def parse_feed(xml_bytes: bytes, source: dict[str, Any]) -> list[dict[str, Any]]
             link = ""
             content = ""
             published = ""
+            raw_images: list[str] = []
             for child in entry:
                 cname = local_tag(child.tag)
                 if cname == "title" and child.text:
@@ -370,10 +434,17 @@ def parse_feed(xml_bytes: bytes, source: dict[str, Any]) -> list[dict[str, Any]]
                         content = child.text
                 elif cname == "group":
                     for sub in child:
-                        if local_tag(sub.tag) == "description" and sub.text and len(sub.text) > len(content):
+                        sub_name = local_tag(sub.tag)
+                        if sub_name == "description" and sub.text and len(sub.text) > len(content):
                             content = sub.text
+                        elif sub_name in ("thumbnail", "content") and sub.attrib.get("url"):
+                            raw_images.append(sub.attrib.get("url", "").strip())
+                elif cname in ("thumbnail", "content") and child.attrib.get("url"):
+                    raw_images.append(child.attrib.get("url", "").strip())
                 elif cname in ("published", "updated") and child.text and not published:
                     published = child.text
+            raw_images.extend(extract_images_from_html(content))
+            image_urls = dedupe_images(raw_images, limit=6)
             if title and link:
                 items.append(
                     {
@@ -386,6 +457,8 @@ def parse_feed(xml_bytes: bytes, source: dict[str, Any]) -> list[dict[str, Any]]
                         "source_priority": int(source.get("priority", 5)),
                         "published_at": parse_date(published),
                         "content_snippet": clean_html(content, 1800),
+                        "image_url": image_urls[0] if image_urls else "",
+                        "image_urls": image_urls,
                     }
                 )
             if len(items) >= MAX_ITEMS_PER_SOURCE:
@@ -408,6 +481,7 @@ def parse_feed(xml_bytes: bytes, source: dict[str, Any]) -> list[dict[str, Any]]
         description = ""
         encoded = ""
         pub_date = ""
+        raw_images: list[str] = []
         for child in elem:
             cname = local_tag(child.tag)
             if cname == "title" and child.text:
@@ -420,7 +494,14 @@ def parse_feed(xml_bytes: bytes, source: dict[str, Any]) -> list[dict[str, Any]]
                 encoded = child.text
             elif cname in ("pubdate", "date", "published") and child.text:
                 pub_date = child.text
+            elif cname in ("thumbnail", "content", "enclosure"):
+                u = child.attrib.get("url", "").strip()
+                t = child.attrib.get("type", "").lower()
+                if u and (not t or t.startswith("image/") or cname == "thumbnail"):
+                    raw_images.append(u)
         body = encoded if len(encoded) > len(description) else description
+        raw_images.extend(extract_images_from_html(body))
+        image_urls = dedupe_images(raw_images, limit=6)
         if title and link:
             items.append(
                 {
@@ -433,6 +514,8 @@ def parse_feed(xml_bytes: bytes, source: dict[str, Any]) -> list[dict[str, Any]]
                     "source_priority": int(source.get("priority", 5)),
                     "published_at": parse_date(pub_date),
                     "content_snippet": clean_html(body, 1800),
+                    "image_url": image_urls[0] if image_urls else "",
+                    "image_urls": image_urls,
                 }
             )
         if len(items) >= MAX_ITEMS_PER_SOURCE:
@@ -566,6 +649,13 @@ def merge_ai_results(
         if not isinstance(tags, list):
             tags = []
 
+        image_urls = list(raw.get("image_urls") or [])
+        if raw.get("image_url") and raw["image_url"] not in image_urls:
+            image_urls.insert(0, raw["image_url"])
+        if score >= 7 and len(image_urls) < 2:
+            image_urls = dedupe_images(image_urls + fetch_page_images(raw["url"], limit=6), limit=6)
+        image_url = image_urls[0] if image_urls else ""
+
         merged.append(
             {
                 "id": raw["id"],
@@ -580,6 +670,8 @@ def merge_ai_results(
                 "source_id": raw["source_id"],
                 "source_name": raw["source_name"],
                 "url": raw["url"],
+                "image_url": image_url,
+                "image_urls": image_urls,
                 "published_at": raw["published_at"],
                 "fetched_at": fetched_at,
             }
