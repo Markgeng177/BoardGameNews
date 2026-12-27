@@ -27,7 +27,16 @@
       "source_name": "Space-Biff!",
       "url": "https://spacebiff.com/2026/12/26/best-week-2026-day-1/",
       "published_at": "2026-12-26T15:32:14+00:00",
-      "fetched_at": "2026-12-26T23:43:20.177411+00:00"
+      "fetched_at": "2026-12-26T23:43:20.177411+00:00",
+      "image_urls": [
+        "https://spacebiff.com/wp-content/uploads/2026/12/1.-best-week-2026-header.jpg",
+        "https://spacebiff.com/wp-content/uploads/2026/12/1.-best-week-2026-header.jpg?w=1200",
+        "https://spacebiff.com/wp-content/uploads/2026/09/3.-other-cards.jpg?w=604",
+        "https://spacebiff.com/wp-content/uploads/2026/11/4.-where-to-go.jpg?w=604",
+        "https://spacebiff.com/wp-content/uploads/2026/05/5.-desert.jpg?w=604",
+        "https://spacebiff.com/wp-content/uploads/2026/03/3.-cool-hound.jpg?w=604"
+      ],
+      "image_url": "https://spacebiff.com/wp-content/uploads/2026/12/1.-best-week-2026-header.jpg"
     },
     {
       "id": "7b6ba3bc5c1c",
@@ -81,7 +90,16 @@
       "source_name": "Meeple Mountain",
       "url": "https://www.meeplemountain.com/reviews/quagmire/",
       "published_at": "2026-12-26T14:00:42+00:00",
-      "fetched_at": "2026-12-26T23:43:20.177411+00:00"
+      "fetched_at": "2026-12-26T23:43:20.177411+00:00",
+      "image_urls": [
+        "https://www.meeplemountain.com/wp-content/uploads/2026/12/quagmire-review-header.jpg",
+        "https://www.meeplemountain.com/wp-content/uploads/2026/12/quagmire-review-header-600x338.jpg?p=337002",
+        "https://b1803394.assetcdn.net/2.0/1803394/wp-content/uploads/2017/06/meeple-mountain-logo.png?lossy=1&strip=1&webp=1",
+        "https://b1803394.assetcdn.net/2.0/1803394/wp-content/uploads/2022/03/meeple-mountain-mini.png?lossy=1&strip=1&webp=1",
+        "https://b1803394.assetcdn.net/2.0/1803394/wp-content/uploads/2026/12/quagmire-review-header-990x557.jpg?lossy=1&strip=1&webp=1",
+        "https://b1803394.assetcdn.net/2.0/1803394/wp-content/uploads/2026/12/IMG_3092-1024x768.jpeg?lossy=1&strip=1&webp=1"
+      ],
+      "image_url": "https://www.meeplemountain.com/wp-content/uploads/2026/12/quagmire-review-header.jpg"
     },
     {
       "id": "3c2af6e0dff8",
@@ -221,7 +239,16 @@
       "source_name": "Meeple Mountain",
       "url": "https://www.meeplemountain.com/articles/quick-peaks-december-25-2026/",
       "published_at": "2026-12-25T13:59:04+00:00",
-      "fetched_at": "2026-12-26T00:07:35.655476+00:00"
+      "fetched_at": "2026-12-26T00:07:35.655476+00:00",
+      "image_urls": [
+        "https://www.meeplemountain.com/wp-content/uploads/2026/12/quick-peaks-2026-12-25-sharing.jpg",
+        "https://www.meeplemountain.com/wp-content/uploads/2026/12/quick-peaks-2026-12-25-sharing-600x338.jpg?p=337293",
+        "https://b1803394.assetcdn.net/2.0/1803394/wp-content/uploads/2017/06/meeple-mountain-logo.png?lossy=1&strip=1&webp=1",
+        "https://b1803394.assetcdn.net/2.0/1803394/wp-content/uploads/2022/03/meeple-mountain-mini.png?lossy=1&strip=1&webp=1",
+        "https://b1803394.assetcdn.net/2.0/1803394/wp-content/uploads/2026/12/quick-peaks-2026-12-25-header-990x557.jpg?lossy=1&strip=1&webp=1",
+        "https://m.media-amazon.com/images/I/415zUALRtSL._SL300_.jpg"
+      ],
+      "image_url": "https://www.meeplemountain.com/wp-content/uploads/2026/12/quick-peaks-2026-12-25-sharing.jpg"
     },
     {
       "id": "44964589e960",
@@ -329,7 +356,16 @@
       "source_name": "Stonemaier Games Blog",
       "url": "https://stonemaiergames.com/results-of-our-2026-experiments/",
       "published_at": "2026-12-24T17:57:46+00:00",
-      "fetched_at": "2026-12-25T13:56:53.957761+00:00"
+      "fetched_at": "2026-12-25T13:56:53.957761+00:00",
+      "image_urls": [
+        "https://stonemaiergames.com/wp-content/uploads/2026/12/SM-2026-Releases.jpeg",
+        "https://stonemaiergames.com/wp-content/uploads/2026/12/SM-2026-Releases.jpeg?w=1200",
+        "https://stonemaiergames.com/wp-content/uploads/2026/12/comprehensive-infographic-new-6-150x150.jpg",
+        "https://stonemaiergames.com/wp-content/uploads/2026/12/deluxe-components-150x150.jpg",
+        "https://stonemaiergames.com/wp-content/uploads/2026/12/game-on-table-6-150x150.jpg",
+        "https://stonemaiergames.com/wp-content/uploads/2026/12/Pivotal-Decisions-Graphic-7-150x150.jpg"
+      ],
+      "image_url": "https://stonemaiergames.com/wp-content/uploads/2026/12/SM-2026-Releases.jpeg"
     },
     {
       "id": "444ef1400cef",
@@ -384,7 +420,16 @@
       "source_name": "Wargamer",
       "url": "https://www.wargamer.com/dnd/mcdonalds",
       "published_at": "2026-12-24T09:30:12+00:00",
-      "fetched_at": "2026-12-24T13:59:27.107941+00:00"
+      "fetched_at": "2026-12-24T13:59:27.107941+00:00",
+      "image_urls": [
+        "https://www.wargamer.com/wp-content/sites/wargamer/2026/12/dnd-mcdonalds.jpg",
+        "https://www.wargamer.com/wp-content/sites/wargamer/2026/12/dnd-mcdonalds-550x309.jpg",
+        "https://www.wargamer.com/wp-content/sites/wargamer/2023/09/Mollie_Russell_WG-96x96.jpg",
+        "https://www.wargamer.com/wp-content/sites/wargamer/2026/12/dnd-srd-5-2-skeletons-550x309.jpg",
+        "https://www.wargamer.com/wp-content/sites/wargamer/2026/12/dnd-adventures-in-faerun-review-2-550x309.jpg",
+        "https://www.wargamer.com/wp-content/sites/wargamer/2026/12/dnd-errata-digital-combat-550x309.jpg"
+      ],
+      "image_url": "https://www.wargamer.com/wp-content/sites/wargamer/2026/12/dnd-mcdonalds.jpg"
     },
     {
       "id": "894682d66a1b",
@@ -440,7 +485,16 @@
       "source_name": "Wargamer",
       "url": "https://www.wargamer.com/miniature-wargames/flames-of-war-creator-battlefront-announces-a-new-american-civil-war-wargame",
       "published_at": "2026-12-23T23:00:20+00:00",
-      "fetched_at": "2026-12-24T00:27:21.310612+00:00"
+      "fetched_at": "2026-12-24T00:27:21.310612+00:00",
+      "image_urls": [
+        "https://www.wargamer.com/wp-content/sites/wargamer/2026/12/american-civil-war-wargame-volley-and-charge.jpg",
+        "https://www.wargamer.com/wp-content/sites/wargamer/2026/12/american-civil-war-wargame-volley-and-charge-550x309.jpg",
+        "https://www.wargamer.com/wp-content/sites/wargamer/2023/09/Tim_Linward_WG-96x96.jpg",
+        "https://www.wargamer.com/wp-content/sites/wargamer/2026/12/american-civil-war-wargame-volley-and-charge-battlefield-550x309.jpg",
+        "https://www.wargamer.com/wp-content/sites/wargamer/2026/12/american-civil-war-wargame-volley-and-charge-battlefield-in-a-box-550x309.jpg",
+        "https://www.wargamer.com/wp-content/sites/wargamer/2026/12/american-civil-war-wargame-volley-and-charge-confederate-blisters-550x309.jpg"
+      ],
+      "image_url": "https://www.wargamer.com/wp-content/sites/wargamer/2026/12/american-civil-war-wargame-volley-and-charge.jpg"
     },
     {
       "id": "4ead7bf606a0",
@@ -467,7 +521,16 @@
       "source_name": "Space-Biff!",
       "url": "https://spacebiff.com/2026/12/23/guerrilla-generation-5/",
       "published_at": "2026-12-23T22:09:26+00:00",
-      "fetched_at": "2026-12-24T00:27:13.081532+00:00"
+      "fetched_at": "2026-12-24T00:27:13.081532+00:00",
+      "image_urls": [
+        "https://spacebiff.com/wp-content/uploads/2026/09/1.-the-guerrilla-header.jpg?w=604",
+        "https://spacebiff.com/wp-content/uploads/2026/09/1.-the-guerrilla-header.jpg?w=1200",
+        "https://spacebiff.com/wp-content/uploads/2026/12/2.-big-stuff.jpg?w=604",
+        "https://spacebiff.com/wp-content/uploads/2026/12/3.-there-he-is-the-old-fuck.jpg?w=604",
+        "https://spacebiff.com/wp-content/uploads/2026/12/4.-problems.jpg?w=604",
+        "https://spacebiff.com/wp-content/uploads/2026/12/5.-courage.jpg?w=604"
+      ],
+      "image_url": "https://spacebiff.com/wp-content/uploads/2026/09/1.-the-guerrilla-header.jpg?w=604"
     },
     {
       "id": "0c1444ff7a4a",
@@ -632,7 +695,11 @@
       "source_name": "The Dice Tower",
       "url": "https://dicetower.com/video/voting-games-w-anthropomorphic-animals",
       "published_at": "2026-12-23T16:12:24+00:00",
-      "fetched_at": "2026-12-25T13:56:53.957761+00:00"
+      "fetched_at": "2026-12-25T13:56:53.957761+00:00",
+      "image_urls": [
+        "https://dicetower.com/sites/default/files/styles/landscape_large/public/youtube_images/hqdefault.jpg%3Fv%3D6b2be89c.jpg?h=144d094f&itok=hPy4atT_"
+      ],
+      "image_url": "https://dicetower.com/sites/default/files/styles/landscape_large/public/youtube_images/hqdefault.jpg%3Fv%3D6b2be89c.jpg?h=144d094f&itok=hPy4atT_"
     },
     {
       "id": "c94c6a415ebb",
@@ -713,7 +780,16 @@
       "source_name": "Rascal News",
       "url": "https://www.rascal.news/2026-wrapped-khee-hoon-chan/",
       "published_at": "2026-12-23T15:00:00+00:00",
-      "fetched_at": "2026-12-24T00:27:13.081532+00:00"
+      "fetched_at": "2026-12-24T00:27:13.081532+00:00",
+      "image_urls": [
+        "https://storage.ghost.io/c/ef/f6/eff60224-32f0-4628-a535-9939a71e5a38/content/images/2026/12/Rascal-Canva-Cover-1--1.png",
+        "https://storage.ghost.io/c/ef/f6/eff60224-32f0-4628-a535-9939a71e5a38/content/images/2024/02/logo-1.webp",
+        "https://storage.ghost.io/c/ef/f6/eff60224-32f0-4628-a535-9939a71e5a38/content/images/size/w160/2025/09/WhatsApp-Image-2025-09-02-at-9.31.15-AM-1.jpeg",
+        "https://storage.ghost.io/c/ef/f6/eff60224-32f0-4628-a535-9939a71e5a38/content/images/size/w1200/2026/12/Rascal-Canva-Cover-1--1.png",
+        "https://storage.ghost.io/c/ef/f6/eff60224-32f0-4628-a535-9939a71e5a38/content/images/icon/Untitled-design--1--6127d1f2-1030-4bff-926b-91f9fe91633e.png",
+        "https://storage.ghost.io/c/ef/f6/eff60224-32f0-4628-a535-9939a71e5a38/content/images/thumbnail/Rascal-Canva-Cover-2--1-3dd1c59f-b470-4d34-ae41-80f2255e9bb8.png"
+      ],
+      "image_url": "https://storage.ghost.io/c/ef/f6/eff60224-32f0-4628-a535-9939a71e5a38/content/images/2026/12/Rascal-Canva-Cover-1--1.png"
     },
     {
       "id": "5330d857bbb7",
@@ -767,7 +843,16 @@
       "source_name": "Meeple Mountain",
       "url": "https://www.meeplemountain.com/reviews/oil-rock/",
       "published_at": "2026-12-23T14:00:43+00:00",
-      "fetched_at": "2026-12-24T00:27:13.081532+00:00"
+      "fetched_at": "2026-12-24T00:27:13.081532+00:00",
+      "image_urls": [
+        "https://www.meeplemountain.com/wp-content/uploads/2026/12/Oil-Rock-Header.jpeg",
+        "https://www.meeplemountain.com/wp-content/uploads/2026/12/Oil-Rock-Header-600x338.jpeg?p=337097",
+        "https://b1803394.assetcdn.net/2.0/1803394/wp-content/uploads/2017/06/meeple-mountain-logo.png?lossy=1&strip=1&webp=1",
+        "https://b1803394.assetcdn.net/2.0/1803394/wp-content/uploads/2022/03/meeple-mountain-mini.png?lossy=1&strip=1&webp=1",
+        "https://b1803394.assetcdn.net/2.0/1803394/wp-content/uploads/2026/12/Oil-Rock-Header-990x557.jpeg?lossy=1&strip=1&webp=1",
+        "https://b1803394.assetcdn.net/2.0/1803394/wp-content/uploads/2026/12/Oil-Rock-2-1024x768.jpg?lossy=1&strip=1&webp=1"
+      ],
+      "image_url": "https://www.meeplemountain.com/wp-content/uploads/2026/12/Oil-Rock-Header.jpeg"
     },
     {
       "id": "bc39f5ff3eb1",
@@ -794,7 +879,16 @@
       "source_name": "Board Game Quest",
       "url": "https://www.boardgamequest.com/my-christmas-wish-for-the-top-10-games-i-played-10x-or-more-in-2026/",
       "published_at": "2026-12-23T13:29:15+00:00",
-      "fetched_at": "2026-12-23T13:56:52.565291+00:00"
+      "fetched_at": "2026-12-23T13:56:52.565291+00:00",
+      "image_urls": [
+        "https://www.boardgamequest.com/wp-content/uploads/2026/06/Toy-Battle-Gameplay.jpg",
+        "https://www.boardgamequest.com/wp-content/uploads/2025/12/Header-Logo.png",
+        "https://www.boardgamequest.com/wp-content/uploads/2025/12/Header-Logo-Mobile.png",
+        "https://www.boardgamequest.com/wp-content/uploads/2026/06/Toy-Battle-Gameplay-180x135.jpg",
+        "https://www.boardgamequest.com/wp-content/uploads/2023/02/Holly-Jolly-Gameplay-180x135.jpg",
+        "https://www.boardgamequest.com/wp-content/uploads/2024/06/Turing-Machine-Card-180x135.jpg"
+      ],
+      "image_url": "https://www.boardgamequest.com/wp-content/uploads/2026/06/Toy-Battle-Gameplay.jpg"
     },
     {
       "id": "126d0aaeb7dd",
@@ -877,7 +971,16 @@
       "source_name": "Wargamer",
       "url": "https://www.wargamer.com/magic-the-gathering/mtg-release-schedule",
       "published_at": "2026-12-23T12:53:26+00:00",
-      "fetched_at": "2026-12-23T13:56:52.565291+00:00"
+      "fetched_at": "2026-12-23T13:56:52.565291+00:00",
+      "image_urls": [
+        "https://www.wargamer.com/wp-content/sites/wargamer/2025/11/magic-the-gathering-mtg-release-schedule-nauctis-eagle-ray.jpg",
+        "https://www.wargamer.com/wp-content/sites/wargamer/2025/11/magic-the-gathering-mtg-release-schedule-nauctis-eagle-ray-550x309.jpg",
+        "https://www.wargamer.com/wp-content/sites/wargamer/2023/09/Matt_Bassil_WG-96x96.jpg",
+        "https://www.wargamer.com/wp-content/sites/wargamer/2025/11/magic-the-gathering-mtg-release-schedule-nauctis-crab-guy-550x309.jpg",
+        "https://www.wargamer.com/wp-content/sites/wargamer/2025/11/magic-the-gathering-mtg-release-schedule-nauctis-evil-octopus-550x309.jpg",
+        "https://www.wargamer.com/wp-content/sites/wargamer/2025/11/magic-the-gathering-mtg-release-schedule-nauctis-lovely-lobster-550x309.jpg"
+      ],
+      "image_url": "https://www.wargamer.com/wp-content/sites/wargamer/2025/11/magic-the-gathering-mtg-release-schedule-nauctis-eagle-ray.jpg"
     },
     {
       "id": "e3c5d5bcb702",
@@ -931,7 +1034,15 @@
       "source_name": "Wargamer",
       "url": "https://www.wargamer.com/pokemon-trading-card-game/dragons-exalted-price-spikes",
       "published_at": "2026-12-23T12:18:03+00:00",
-      "fetched_at": "2026-12-24T00:27:21.310612+00:00"
+      "fetched_at": "2026-12-24T00:27:21.310612+00:00",
+      "image_urls": [
+        "https://www.wargamer.com/wp-content/sites/wargamer/2026/12/pokemon-trading-card-game-dragons-exalted-price-spikes.jpg",
+        "https://www.wargamer.com/wp-content/sites/wargamer/2026/12/pokemon-trading-card-game-dragons-exalted-price-spikes-550x309.jpg",
+        "https://www.wargamer.com/wp-content/sites/wargamer/2023/09/Matt_Bassil_WG-96x96.jpg",
+        "https://www.wargamer.com/wp-content/sites/wargamer/2026/12/pokemon-trading-card-game-dragons-exalted-price-spikes-rayquaza-550x309.jpg",
+        "https://www.wargamer.com/wp-content/sites/wargamer/2026/12/pokemon-trading-card-game-dragons-exalted-price-spikes-full-arts-550x309.jpg"
+      ],
+      "image_url": "https://www.wargamer.com/wp-content/sites/wargamer/2026/12/pokemon-trading-card-game-dragons-exalted-price-spikes.jpg"
     },
     {
       "id": "e164bb815b45",
@@ -958,7 +1069,13 @@
       "source_name": "Wargamer",
       "url": "https://www.wargamer.com/dnd/chilling-fog-nerf",
       "published_at": "2026-12-23T12:09:16+00:00",
-      "fetched_at": "2026-12-24T00:27:21.310612+00:00"
+      "fetched_at": "2026-12-24T00:27:21.310612+00:00",
+      "image_urls": [
+        "https://www.wargamer.com/wp-content/sites/wargamer/2026/12/dnd-mounted-combat-dragon.jpg",
+        "https://www.wargamer.com/wp-content/sites/wargamer/2026/12/dnd-mounted-combat-dragon-550x309.jpg",
+        "https://www.wargamer.com/wp-content/sites/wargamer/2023/09/Mollie_Russell_WG-96x96.jpg"
+      ],
+      "image_url": "https://www.wargamer.com/wp-content/sites/wargamer/2026/12/dnd-mounted-combat-dragon.jpg"
     },
     {
       "id": "a96e00b19957",
@@ -985,7 +1102,15 @@
       "source_name": "Wargamer",
       "url": "https://www.wargamer.com/warhammer-40k/dark-mechanicum-wishlist",
       "published_at": "2026-12-23T11:59:37+00:00",
-      "fetched_at": "2026-12-23T13:56:52.565291+00:00"
+      "fetched_at": "2026-12-23T13:56:52.565291+00:00",
+      "image_urls": [
+        "https://www.wargamer.com/wp-content/sites/wargamer/2026/12/warhammer-40k-dark-mechanicum.jpg",
+        "https://www.wargamer.com/wp-content/sites/wargamer/2026/12/warhammer-40k-dark-mechanicum-550x309.jpg",
+        "https://www.wargamer.com/wp-content/sites/wargamer/2023/09/Tim_Linward_WG-96x96.jpg",
+        "https://www.wargamer.com/wp-content/sites/wargamer/2026/12/warhammer-40k-dark-mechanicum-art-550x309.jpg",
+        "https://www.wargamer.com/wp-content/sites/wargamer/2026/12/warhammer-40k-dark-mechanicum-negavolt-cultist-550x309.jpg"
+      ],
+      "image_url": "https://www.wargamer.com/wp-content/sites/wargamer/2026/12/warhammer-40k-dark-mechanicum.jpg"
     },
     {
       "id": "c447cc5366e8",
@@ -1177,7 +1302,16 @@
       "source_name": "Wargamer",
       "url": "https://www.wargamer.com/board-games/designer-credit",
       "published_at": "2026-12-22T17:49:05+00:00",
-      "fetched_at": "2026-12-23T00:32:53.307239+00:00"
+      "fetched_at": "2026-12-23T00:32:53.307239+00:00",
+      "image_urls": [
+        "https://www.wargamer.com/wp-content/sites/wargamer/2026/12/board-games-designer-credit.jpg",
+        "https://www.wargamer.com/wp-content/sites/wargamer/2026/12/board-games-designer-credit-550x309.jpg",
+        "https://www.wargamer.com/wp-content/sites/wargamer/2023/09/Mollie_Russell_WG-96x96.jpg",
+        "https://www.wargamer.com/wp-content/sites/wargamer/2026/12/board-game-designer-credit-2-550x309.jpg",
+        "https://www.wargamer.com/wp-content/sites/wargamer/2026/12/dnd-board-game-designer-credit-1-550x309.jpg",
+        "https://www.wargamer.com/wp-content/sites/wargamer/2026/12/magical-athlete-board-game-2-550x309.jpg"
+      ],
+      "image_url": "https://www.wargamer.com/wp-content/sites/wargamer/2026/12/board-games-designer-credit.jpg"
     },
     {
       "id": "387954974151",
@@ -1232,7 +1366,15 @@
       "source_name": "Wargamer",
       "url": "https://www.wargamer.com/turnip28/swill-expansion",
       "published_at": "2026-12-22T16:44:12+00:00",
-      "fetched_at": "2026-12-23T00:33:06.170102+00:00"
+      "fetched_at": "2026-12-23T00:33:06.170102+00:00",
+      "image_urls": [
+        "https://www.wargamer.com/wp-content/sites/wargamer/2026/12/turnip28-swill-expansion.jpg",
+        "https://www.wargamer.com/wp-content/sites/wargamer/2026/12/turnip28-swill-expansion-550x309.jpg",
+        "https://www.wargamer.com/wp-content/sites/wargamer/2023/09/Matt_Bassil_WG-96x96.jpg",
+        "https://www.wargamer.com/wp-content/sites/wargamer/2026/12/turnip28-swill-expansion-minis-550x309.jpg",
+        "https://www.wargamer.com/wp-content/sites/wargamer/2026/12/turnip28-swill-expansion-whalefall-siren-550x309.jpg"
+      ],
+      "image_url": "https://www.wargamer.com/wp-content/sites/wargamer/2026/12/turnip28-swill-expansion.jpg"
     },
     {
       "id": "64372141c4b4",
@@ -1287,7 +1429,15 @@
       "source_name": "Wargamer",
       "url": "https://www.wargamer.com/tabletop-rpgs/mace-of-the-monkey-king",
       "published_at": "2026-12-22T15:38:17+00:00",
-      "fetched_at": "2026-12-23T00:33:01.459000+00:00"
+      "fetched_at": "2026-12-23T00:33:01.459000+00:00",
+      "image_urls": [
+        "https://www.wargamer.com/wp-content/sites/wargamer/2026/12/ttrpg-mace-of-the-monkey-king-logo-1.jpg",
+        "https://www.wargamer.com/wp-content/sites/wargamer/2026/12/ttrpg-mace-of-the-monkey-king-logo-1-550x309.jpg",
+        "https://www.wargamer.com/wp-content/sites/wargamer/2023/09/Tim_Linward_WG-96x96.jpg",
+        "https://www.wargamer.com/wp-content/sites/wargamer/2026/12/ttrpg-mace-of-the-monkey-king-puppets-550x309.jpg",
+        "https://www.wargamer.com/wp-content/sites/wargamer/2026/12/ttrpg-mace-of-the-monkey-king-shadow-puppets-550x309.jpg"
+      ],
+      "image_url": "https://www.wargamer.com/wp-content/sites/wargamer/2026/12/ttrpg-mace-of-the-monkey-king-logo-1.jpg"
     },
     {
       "id": "59f77d84147e",
@@ -1343,7 +1493,16 @@
       "source_name": "Rascal News",
       "url": "https://www.rascal.news/draw-steels-virtual-tabletop-is-at-the-center-of-a-generative-ai-dispute/",
       "published_at": "2026-12-22T14:15:52+00:00",
-      "fetched_at": "2026-12-23T00:32:53.307239+00:00"
+      "fetched_at": "2026-12-23T00:32:53.307239+00:00",
+      "image_urls": [
+        "https://storage.ghost.io/c/ef/f6/eff60224-32f0-4628-a535-9939a71e5a38/content/images/2026/12/DelianTomb_cover_preview_Draw-Steel-1.jpg",
+        "https://storage.ghost.io/c/ef/f6/eff60224-32f0-4628-a535-9939a71e5a38/content/images/2024/02/logo-1.webp",
+        "https://storage.ghost.io/c/ef/f6/eff60224-32f0-4628-a535-9939a71e5a38/content/images/size/w160/2025/09/WhatsApp-Image-2025-09-02-at-9.31.15-AM-1.jpeg",
+        "https://storage.ghost.io/c/ef/f6/eff60224-32f0-4628-a535-9939a71e5a38/content/images/size/w160/2024/02/Untitled-design--1--1.png",
+        "https://storage.ghost.io/c/ef/f6/eff60224-32f0-4628-a535-9939a71e5a38/content/images/size/w1200/2026/12/DelianTomb_cover_preview_Draw-Steel-1.jpg",
+        "https://storage.ghost.io/c/ef/f6/eff60224-32f0-4628-a535-9939a71e5a38/content/images/2026/12/draw-steel-codex-GitHub-repository--lines-committed--Screengrabbed-2026-12-12-0758HRS-GMT.png"
+      ],
+      "image_url": "https://storage.ghost.io/c/ef/f6/eff60224-32f0-4628-a535-9939a71e5a38/content/images/2026/12/DelianTomb_cover_preview_Draw-Steel-1.jpg"
     },
     {
       "id": "405c494e9e80",
@@ -1370,7 +1529,16 @@
       "source_name": "Meeple Mountain",
       "url": "https://www.meeplemountain.com/reviews/one-in-a-million/",
       "published_at": "2026-12-22T14:00:08+00:00",
-      "fetched_at": "2026-12-23T00:32:53.307239+00:00"
+      "fetched_at": "2026-12-23T00:32:53.307239+00:00",
+      "image_urls": [
+        "https://www.meeplemountain.com/wp-content/uploads/2026/12/one-in-a-million-review-sharing.jpg",
+        "https://www.meeplemountain.com/wp-content/uploads/2026/12/one-in-a-million-review-sharing-600x338.jpg?p=337158",
+        "https://b1803394.assetcdn.net/2.0/1803394/wp-content/uploads/2017/06/meeple-mountain-logo.png?lossy=1&strip=1&webp=1",
+        "https://b1803394.assetcdn.net/2.0/1803394/wp-content/uploads/2022/03/meeple-mountain-mini.png?lossy=1&strip=1&webp=1",
+        "https://b1803394.assetcdn.net/2.0/1803394/wp-content/uploads/2026/12/one-in-a-million-review-header-990x557.jpg?lossy=1&strip=1&webp=1",
+        "https://b1803394.assetcdn.net/2.0/1803394/wp-content/uploads/2026/12/oiam-cover-1024x892.jpg?lossy=1&strip=1&webp=1"
+      ],
+      "image_url": "https://www.meeplemountain.com/wp-content/uploads/2026/12/one-in-a-million-review-sharing.jpg"
     },
     {
       "id": "f214e2572df1",
@@ -1397,7 +1565,16 @@
       "source_name": "Board Game Quest",
       "url": "https://www.boardgamequest.com/inventions-evolution-of-ideas-review/",
       "published_at": "2026-12-22T13:20:47+00:00",
-      "fetched_at": "2026-12-23T00:33:01.459000+00:00"
+      "fetched_at": "2026-12-23T00:33:01.459000+00:00",
+      "image_urls": [
+        "https://www.boardgamequest.com/wp-content/uploads/2026/12/Inventions.jpg",
+        "https://www.boardgamequest.com/wp-content/uploads/2025/12/Header-Logo.png",
+        "https://www.boardgamequest.com/wp-content/uploads/2025/12/Header-Logo-Mobile.png",
+        "https://www.boardgamequest.com/wp-content/uploads/2026/06/Toy-Battle-Gameplay-180x135.jpg",
+        "https://www.boardgamequest.com/wp-content/uploads/2023/02/Holly-Jolly-Gameplay-180x135.jpg",
+        "https://www.boardgamequest.com/wp-content/uploads/2024/06/Turing-Machine-Card-180x135.jpg"
+      ],
+      "image_url": "https://www.boardgamequest.com/wp-content/uploads/2026/12/Inventions.jpg"
     },
     {
       "id": "22f040fa7961",
@@ -1479,7 +1656,15 @@
       "source_name": "Wargamer",
       "url": "https://www.wargamer.com/magic-the-gathering/badgey-price-spike",
       "published_at": "2026-12-22T12:45:59+00:00",
-      "fetched_at": "2026-12-23T00:33:01.459000+00:00"
+      "fetched_at": "2026-12-23T00:33:01.459000+00:00",
+      "image_urls": [
+        "https://www.wargamer.com/wp-content/sites/wargamer/2026/12/magic-the-gathering-badgey-price-spike.jpg",
+        "https://www.wargamer.com/wp-content/sites/wargamer/2026/12/magic-the-gathering-badgey-price-spike-550x309.jpg",
+        "https://www.wargamer.com/wp-content/sites/wargamer/2023/09/Matt_Bassil_WG-96x96.jpg",
+        "https://www.wargamer.com/wp-content/sites/wargamer/2026/12/magic-the-gathering-badgey-price-spike-malicious-glitch-550x309.jpg",
+        "https://www.wargamer.com/wp-content/sites/wargamer/2026/12/magic-the-gathering-badgey-price-spike-combo-550x309.jpg"
+      ],
+      "image_url": "https://www.wargamer.com/wp-content/sites/wargamer/2026/12/magic-the-gathering-badgey-price-spike.jpg"
     },
     {
       "id": "2f9416eb1f87",
@@ -1560,7 +1745,13 @@
       "source_name": "Wargamer",
       "url": "https://www.wargamer.com/warhammer-40k/meta-moving-against-space-marines",
       "published_at": "2026-12-22T10:27:06+00:00",
-      "fetched_at": "2026-12-22T14:12:50.841832+00:00"
+      "fetched_at": "2026-12-22T14:12:50.841832+00:00",
+      "image_urls": [
+        "https://www.wargamer.com/wp-content/sites/wargamer/2026/12/warhammer-40k-meta-turns-against-space-marines.jpg",
+        "https://www.wargamer.com/wp-content/sites/wargamer/2026/12/warhammer-40k-meta-turns-against-space-marines-550x309.jpg",
+        "https://www.wargamer.com/wp-content/sites/wargamer/2023/09/Tim_Linward_WG-96x96.jpg"
+      ],
+      "image_url": "https://www.wargamer.com/wp-content/sites/wargamer/2026/12/warhammer-40k-meta-turns-against-space-marines.jpg"
     },
     {
       "id": "38b6960bb13c",
@@ -1614,7 +1805,16 @@
       "source_name": "Space-Biff!",
       "url": "https://spacebiff.com/2026/12/21/gunsen/",
       "published_at": "2026-12-22T01:02:28+00:00",
-      "fetched_at": "2026-12-22T02:12:49.467110+00:00"
+      "fetched_at": "2026-12-22T02:12:49.467110+00:00",
+      "image_urls": [
+        "https://spacebiff.com/wp-content/uploads/2026/12/1.-gun-header-sun.jpg?w=604",
+        "https://spacebiff.com/wp-content/uploads/2026/12/1.-gun-header-sun.jpg?w=1200",
+        "https://spacebiff.com/wp-content/uploads/2026/12/2.-mecatol-ranbo.jpg?w=604",
+        "https://spacebiff.com/wp-content/uploads/2026/12/3.-cool-card-system.jpg?w=604",
+        "https://spacebiff.com/wp-content/uploads/2026/12/4.-battle.jpg?w=604",
+        "https://spacebiff.com/wp-content/uploads/2026/12/5.-objectives.jpg?w=604"
+      ],
+      "image_url": "https://spacebiff.com/wp-content/uploads/2026/12/1.-gun-header-sun.jpg?w=604"
     },
     {
       "id": "8b4447339110",
@@ -1667,7 +1867,11 @@
       "source_name": "The Dice Tower",
       "url": "https://dicetower.com/video/top-10-games-2026-board-game-arena",
       "published_at": "2026-12-21T19:11:49+00:00",
-      "fetched_at": "2026-12-22T02:12:27.835563+00:00"
+      "fetched_at": "2026-12-22T02:12:27.835563+00:00",
+      "image_urls": [
+        "https://dicetower.com/sites/default/files/styles/landscape_large/public/youtube_images/hqdefault_23041.jpg?h=144d094f&itok=eJlZPwWA"
+      ],
+      "image_url": "https://dicetower.com/sites/default/files/styles/landscape_large/public/youtube_images/hqdefault_23041.jpg?h=144d094f&itok=eJlZPwWA"
     },
     {
       "id": "938fe5961612",
@@ -1721,7 +1925,14 @@
       "source_name": "Stonemaier Games Blog",
       "url": "https://stonemaiergames.com/creating-the-potential-for-community-world-of-warcraft-pokemon-go-and-mahjong/",
       "published_at": "2026-12-21T18:52:56+00:00",
-      "fetched_at": "2026-12-22T02:12:27.835563+00:00"
+      "fetched_at": "2026-12-22T02:12:27.835563+00:00",
+      "image_urls": [
+        "https://stonemaiergames.com/wp-content/uploads/2026/12/2026-12-21_11-13-38.png",
+        "https://stonemaiergames.com/wp-content/uploads/2026/12/2026-12-21_11-13-38.png?w=1200",
+        "https://stonemaiergames.com/wp-content/uploads/2026/12/Cover.jpg",
+        "https://stonemaiergames.com/wp-content/uploads/2015/08/Cover.jpg"
+      ],
+      "image_url": "https://stonemaiergames.com/wp-content/uploads/2026/12/2026-12-21_11-13-38.png"
     },
     {
       "id": "08a6f79d9180",
@@ -1749,7 +1960,16 @@
       "source_name": "Wargamer",
       "url": "https://www.wargamer.com/board-games/shugendo-review",
       "published_at": "2026-12-21T17:25:40+00:00",
-      "fetched_at": "2026-12-22T02:12:49.467110+00:00"
+      "fetched_at": "2026-12-22T02:12:49.467110+00:00",
+      "image_urls": [
+        "https://www.wargamer.com/wp-content/sites/wargamer/2026/12/shugendo-board-game-review.jpg",
+        "https://www.wargamer.com/wp-content/sites/wargamer/2026/12/shugendo-board-game-review-550x309.jpg",
+        "https://www.wargamer.com/wp-content/sites/wargamer/2023/09/Mollie_Russell_WG-96x96.jpg",
+        "https://www.wargamer.com/wp-content/sites/wargamer/2026/12/shugendo-board-game-review-1-550x309.jpg",
+        "https://www.wargamer.com/wp-content/sites/wargamer/2026/12/shugendo-board-game-review-2-550x309.jpg",
+        "https://www.wargamer.com/wp-content/sites/wargamer/2026/12/shugendo-board-game-review-3-550x309.jpg"
+      ],
+      "image_url": "https://www.wargamer.com/wp-content/sites/wargamer/2026/12/shugendo-board-game-review.jpg"
     },
     {
       "id": "610a6020ef47",
@@ -1888,7 +2108,13 @@
       "source_name": "Wargamer",
       "url": "https://www.wargamer.com/dnd/critical-role-campaign-4-factions",
       "published_at": "2026-12-21T15:51:31+00:00",
-      "fetched_at": "2026-12-22T02:12:49.467110+00:00"
+      "fetched_at": "2026-12-22T02:12:49.467110+00:00",
+      "image_urls": [
+        "https://www.wargamer.com/wp-content/sites/wargamer/2026/12/dnd-critical-role-factions-1.jpg",
+        "https://www.wargamer.com/wp-content/sites/wargamer/2026/12/dnd-critical-role-factions-1-550x309.jpg",
+        "https://www.wargamer.com/wp-content/sites/wargamer/2023/09/Mollie_Russell_WG-96x96.jpg"
+      ],
+      "image_url": "https://www.wargamer.com/wp-content/sites/wargamer/2026/12/dnd-critical-role-factions-1.jpg"
     },
     {
       "id": "1dc8e8567349",
@@ -1969,7 +2195,16 @@
       "source_name": "Meeple Mountain",
       "url": "https://www.meeplemountain.com/reviews/hideous-abomination/",
       "published_at": "2026-12-21T14:00:29+00:00",
-      "fetched_at": "2026-12-21T15:35:56.436531+00:00"
+      "fetched_at": "2026-12-21T15:35:56.436531+00:00",
+      "image_urls": [
+        "https://www.meeplemountain.com/wp-content/uploads/2026/12/hideous-abomination-review-header.jpg",
+        "https://www.meeplemountain.com/wp-content/uploads/2026/12/hideous-abomination-review-header-600x338.jpg?p=337076",
+        "https://b1803394.assetcdn.net/2.0/1803394/wp-content/uploads/2017/06/meeple-mountain-logo.png?lossy=1&strip=1&webp=1",
+        "https://b1803394.assetcdn.net/2.0/1803394/wp-content/uploads/2022/03/meeple-mountain-mini.png?lossy=1&strip=1&webp=1",
+        "https://b1803394.assetcdn.net/2.0/1803394/wp-content/uploads/2026/12/hideous-abomination-review-header-990x557.jpg?lossy=1&strip=1&webp=1",
+        "https://b1803394.assetcdn.net/2.0/1803394/wp-content/uploads/2026/12/ha-monster-1024x768.jpg?lossy=1&strip=1&webp=1"
+      ],
+      "image_url": "https://www.meeplemountain.com/wp-content/uploads/2026/12/hideous-abomination-review-header.jpg"
     },
     {
       "id": "8f3fea97b312",
@@ -2133,7 +2368,13 @@
       "source_name": "Wargamer",
       "url": "https://www.wargamer.com/magic-the-gathering/dnd-unions-landslide-victory",
       "published_at": "2026-12-21T11:14:43+00:00",
-      "fetched_at": "2026-12-21T15:36:11.357844+00:00"
+      "fetched_at": "2026-12-21T15:36:11.357844+00:00",
+      "image_urls": [
+        "https://www.wargamer.com/wp-content/sites/wargamer/2026/06/mtg-union-workers-union-vote.jpg",
+        "https://www.wargamer.com/wp-content/sites/wargamer/2026/06/mtg-union-workers-union-vote-550x309.jpg",
+        "https://www.wargamer.com/wp-content/sites/wargamer/2023/09/Tim_Linward_WG-96x96.jpg"
+      ],
+      "image_url": "https://www.wargamer.com/wp-content/sites/wargamer/2026/06/mtg-union-workers-union-vote.jpg"
     },
     {
       "id": "e5702cce8047",
@@ -2271,7 +2512,16 @@
       "source_name": "Rascal News",
       "url": "https://www.rascal.news/smile-police-2084-is-now-open-for-public-playtesting/",
       "published_at": "2026-12-20T23:29:39+00:00",
-      "fetched_at": "2026-12-21T03:52:53.396649+00:00"
+      "fetched_at": "2026-12-21T03:52:53.396649+00:00",
+      "image_urls": [
+        "https://storage.ghost.io/c/ef/f6/eff60224-32f0-4628-a535-9939a71e5a38/content/images/size/w1200/2026/12/cover_horiz-3.png",
+        "https://storage.ghost.io/c/ef/f6/eff60224-32f0-4628-a535-9939a71e5a38/content/images/2024/02/logo-1.webp",
+        "https://storage.ghost.io/c/ef/f6/eff60224-32f0-4628-a535-9939a71e5a38/content/images/size/w600/2026/12/Rascal-Canva-Cover-1--1.png",
+        "https://storage.ghost.io/c/ef/f6/eff60224-32f0-4628-a535-9939a71e5a38/content/images/size/w600/2026/12/Rascal-Canva-Cover-1--2.png",
+        "https://storage.ghost.io/c/ef/f6/eff60224-32f0-4628-a535-9939a71e5a38/content/images/size/w600/2026/12/DelianTomb_cover_preview_Draw-Steel-1.jpg",
+        "https://storage.ghost.io/c/ef/f6/eff60224-32f0-4628-a535-9939a71e5a38/content/images/size/w600/2026/12/Untitled-Design.png"
+      ],
+      "image_url": "https://storage.ghost.io/c/ef/f6/eff60224-32f0-4628-a535-9939a71e5a38/content/images/size/w1200/2026/12/cover_horiz-3.png"
     },
     {
       "id": "bc9df881caca",
@@ -2298,7 +2548,11 @@
       "source_name": "The Dice Tower",
       "url": "https://dicetower.com/video/top-10-games-2025-revisited",
       "published_at": "2026-12-20T22:11:37+00:00",
-      "fetched_at": "2026-12-22T02:12:35.221481+00:00"
+      "fetched_at": "2026-12-22T02:12:35.221481+00:00",
+      "image_urls": [
+        "https://dicetower.com/sites/default/files/styles/landscape_large/public/youtube_images/hqdefault_23036.jpg?h=144d094f&itok=hInUgfSy"
+      ],
+      "image_url": "https://dicetower.com/sites/default/files/styles/landscape_large/public/youtube_images/hqdefault_23036.jpg?h=144d094f&itok=hInUgfSy"
     },
     {
       "id": "e2aacf144d59",
@@ -2467,7 +2721,16 @@
       "source_name": "Meeple Mountain",
       "url": "https://www.meeplemountain.com/reviews/ashes-ascendancy/",
       "published_at": "2026-12-20T14:00:37+00:00",
-      "fetched_at": "2026-12-20T14:34:16.921452+00:00"
+      "fetched_at": "2026-12-20T14:34:16.921452+00:00",
+      "image_urls": [
+        "https://www.meeplemountain.com/wp-content/uploads/2026/12/ashes-ascendancy-review-sharing.jpg",
+        "https://www.meeplemountain.com/wp-content/uploads/2026/12/ashes-ascendancy-review-sharing-600x338.jpg?p=337014",
+        "https://b1803394.assetcdn.net/2.0/1803394/wp-content/uploads/2017/06/meeple-mountain-logo.png?lossy=1&strip=1&webp=1",
+        "https://b1803394.assetcdn.net/2.0/1803394/wp-content/uploads/2022/03/meeple-mountain-mini.png?lossy=1&strip=1&webp=1",
+        "https://b1803394.assetcdn.net/2.0/1803394/wp-content/uploads/2026/12/ashes-ascendancy-review-header-990x557.jpg?lossy=1&strip=1&webp=1",
+        "https://m.media-amazon.com/images/I/41GaKWkQ36L._SL300_.jpg"
+      ],
+      "image_url": "https://www.meeplemountain.com/wp-content/uploads/2026/12/ashes-ascendancy-review-sharing.jpg"
     },
     {
       "id": "2a67ec7a02cb",
@@ -2578,7 +2841,16 @@
       "source_name": "Meeple Mountain",
       "url": "https://www.meeplemountain.com/reviews/game-of-thrones-masters-of-intrigue/",
       "published_at": "2026-12-19T14:00:27+00:00",
-      "fetched_at": "2026-12-19T15:53:29.795302+00:00"
+      "fetched_at": "2026-12-19T15:53:29.795302+00:00",
+      "image_urls": [
+        "https://www.meeplemountain.com/wp-content/uploads/2026/12/game-of-thrones-masters-of-intrigue-review-header.jpg",
+        "https://www.meeplemountain.com/wp-content/uploads/2026/12/game-of-thrones-masters-of-intrigue-review-header-600x338.jpg?p=336815",
+        "https://b1803394.assetcdn.net/2.0/1803394/wp-content/uploads/2017/06/meeple-mountain-logo.png?lossy=1&strip=1&webp=1",
+        "https://b1803394.assetcdn.net/2.0/1803394/wp-content/uploads/2022/03/meeple-mountain-mini.png?lossy=1&strip=1&webp=1",
+        "https://b1803394.assetcdn.net/2.0/1803394/wp-content/uploads/2026/12/game-of-thrones-masters-of-intrigue-review-header-990x557.jpg?lossy=1&strip=1&webp=1",
+        "https://b1803394.assetcdn.net/2.0/1803394/wp-content/uploads/2026/12/got-3-768x1024.jpg?lossy=1&strip=1&webp=1"
+      ],
+      "image_url": "https://www.meeplemountain.com/wp-content/uploads/2026/12/game-of-thrones-masters-of-intrigue-review-header.jpg"
     },
     {
       "id": "97a9bc3a6692",
@@ -2661,7 +2933,16 @@
       "source_name": "Rascal News",
       "url": "https://www.rascal.news/play-as-star-spanged-vampires-feeding-on-nazis/",
       "published_at": "2026-12-19T01:00:00+00:00",
-      "fetched_at": "2026-12-19T19:19:24.347840+00:00"
+      "fetched_at": "2026-12-19T19:19:24.347840+00:00",
+      "image_urls": [
+        "https://storage.ghost.io/c/ef/f6/eff60224-32f0-4628-a535-9939a71e5a38/content/images/2026/12/Vampd-American-Reinforcements-Cover---Square.png",
+        "https://storage.ghost.io/c/ef/f6/eff60224-32f0-4628-a535-9939a71e5a38/content/images/2024/02/logo-1.webp",
+        "https://storage.ghost.io/c/ef/f6/eff60224-32f0-4628-a535-9939a71e5a38/content/images/size/w1200/2026/12/Vampd-American-Reinforcements-Cover---Square.png",
+        "https://storage.ghost.io/c/ef/f6/eff60224-32f0-4628-a535-9939a71e5a38/content/images/2026/12/The-Captain-JPG.png",
+        "https://storage.ghost.io/c/ef/f6/eff60224-32f0-4628-a535-9939a71e5a38/content/images/size/w600/2026/12/Rascal-Canva-Cover-1--1.png",
+        "https://storage.ghost.io/c/ef/f6/eff60224-32f0-4628-a535-9939a71e5a38/content/images/size/w600/2026/12/Rascal-Canva-Cover-1--2.png"
+      ],
+      "image_url": "https://storage.ghost.io/c/ef/f6/eff60224-32f0-4628-a535-9939a71e5a38/content/images/2026/12/Vampd-American-Reinforcements-Cover---Square.png"
     },
     {
       "id": "d1c04cd3fce9",
@@ -2688,7 +2969,16 @@
       "source_name": "Rascal News",
       "url": "https://www.rascal.news/states-of-myth-a-free-atlas-of-200-american-myths/",
       "published_at": "2026-12-18T23:00:00+00:00",
-      "fetched_at": "2026-12-19T19:19:24.347840+00:00"
+      "fetched_at": "2026-12-19T19:19:24.347840+00:00",
+      "image_urls": [
+        "https://storage.ghost.io/c/ef/f6/eff60224-32f0-4628-a535-9939a71e5a38/content/images/2026/12/og.png",
+        "https://storage.ghost.io/c/ef/f6/eff60224-32f0-4628-a535-9939a71e5a38/content/images/2024/02/logo-1.webp",
+        "https://storage.ghost.io/c/ef/f6/eff60224-32f0-4628-a535-9939a71e5a38/content/images/size/w160/2026/12/new-profile-pic-cropped.jpg",
+        "https://storage.ghost.io/c/ef/f6/eff60224-32f0-4628-a535-9939a71e5a38/content/images/size/w1200/2026/12/og.png",
+        "https://storage.ghost.io/c/ef/f6/eff60224-32f0-4628-a535-9939a71e5a38/content/images/size/w600/2026/12/Rascal-Canva-Cover-1--1.png",
+        "https://storage.ghost.io/c/ef/f6/eff60224-32f0-4628-a535-9939a71e5a38/content/images/size/w600/2026/12/Rascal-Canva-Cover-1--2.png"
+      ],
+      "image_url": "https://storage.ghost.io/c/ef/f6/eff60224-32f0-4628-a535-9939a71e5a38/content/images/2026/12/og.png"
     },
     {
       "id": "bd86ea097906",
@@ -2742,7 +3032,16 @@
       "source_name": "Rascal News",
       "url": "https://www.rascal.news/3-day-millionaires-a-ttrpg-about-the-trawlermen-of-hull/",
       "published_at": "2026-12-18T19:00:00+00:00",
-      "fetched_at": "2026-12-19T19:19:24.347840+00:00"
+      "fetched_at": "2026-12-19T19:19:24.347840+00:00",
+      "image_urls": [
+        "https://storage.ghost.io/c/ef/f6/eff60224-32f0-4628-a535-9939a71e5a38/content/images/size/w1200/2026/12/3DM-Newspaper---Mockup-Banner-2.png",
+        "https://storage.ghost.io/c/ef/f6/eff60224-32f0-4628-a535-9939a71e5a38/content/images/2024/02/logo-1.webp",
+        "https://storage.ghost.io/c/ef/f6/eff60224-32f0-4628-a535-9939a71e5a38/content/images/size/w160/2025/01/291308639_10159818769258971_2210205490687074489_n.jpg",
+        "https://storage.ghost.io/c/ef/f6/eff60224-32f0-4628-a535-9939a71e5a38/content/images/2026/12/3dm-project-image-1.png",
+        "https://storage.ghost.io/c/ef/f6/eff60224-32f0-4628-a535-9939a71e5a38/content/images/size/w600/2026/12/Rascal-Canva-Cover-1--1.png",
+        "https://storage.ghost.io/c/ef/f6/eff60224-32f0-4628-a535-9939a71e5a38/content/images/size/w600/2026/12/Rascal-Canva-Cover-1--2.png"
+      ],
+      "image_url": "https://storage.ghost.io/c/ef/f6/eff60224-32f0-4628-a535-9939a71e5a38/content/images/size/w1200/2026/12/3DM-Newspaper---Mockup-Banner-2.png"
     },
     {
       "id": "41d79b11c8e2",
@@ -2824,7 +3123,16 @@
       "source_name": "Wargamer",
       "url": "https://www.wargamer.com/warhammer-40k/astartes-2",
       "published_at": "2026-12-18T17:00:46+00:00",
-      "fetched_at": "2026-12-19T06:10:35.755790+00:00"
+      "fetched_at": "2026-12-19T06:10:35.755790+00:00",
+      "image_urls": [
+        "https://www.wargamer.com/wp-content/sites/wargamer/2025/01/warhammer-40k-astartes-2a.jpg",
+        "https://www.wargamer.com/wp-content/sites/wargamer/2025/01/warhammer-40k-astartes-2a-550x309.jpg",
+        "https://www.wargamer.com/wp-content/sites/wargamer/2023/09/Tim_Linward_WG-96x96.jpg",
+        "https://www.wargamer.com/wp-content/sites/wargamer/2025/02/warhammer-40k-astartes-2-guide-scythes-of-the-emperor-marine-550x309.jpg",
+        "https://www.wargamer.com/wp-content/sites/wargamer/2025/02/warhammer-40k-astartes-2-guide-helmetless-marine-and-dreadnought-550x309.jpg",
+        "https://www.wargamer.com/wp-content/sites/wargamer/2025/11/warhammer-40k-astartes-2-mortifactor-550x309.jpg"
+      ],
+      "image_url": "https://www.wargamer.com/wp-content/sites/wargamer/2025/01/warhammer-40k-astartes-2a.jpg"
     },
     {
       "id": "30583fbbbf9b",
@@ -2907,7 +3215,16 @@
       "source_name": "Wargamer",
       "url": "https://www.wargamer.com/pokemon-trading-card-game/rare-pokemon-cards",
       "published_at": "2026-12-18T16:25:47+00:00",
-      "fetched_at": "2026-12-19T06:10:22.324782+00:00"
+      "fetched_at": "2026-12-19T06:10:22.324782+00:00",
+      "image_urls": [
+        "https://www.wargamer.com/wp-content/sites/wargamer/2024/05/rare-and-most-expensive-pokemon-cards.jpg",
+        "https://www.wargamer.com/wp-content/sites/wargamer/2024/05/rare-and-most-expensive-pokemon-cards-550x309.jpg",
+        "https://www.wargamer.com/wp-content/sites/wargamer/2023/09/Matt_Bassil_WG-96x96.jpg",
+        "https://www.wargamer.com/wp-content/sites/wargamer/2025/08/rare-pokemon-cards-shining-magikarp-550x309.jpg",
+        "https://www.wargamer.com/wp-content/sites/wargamer/2025/10/most-expensive-rare-pokemon-cards-squirtle-29-boundaries-crossed-reverse-holo-psa-10-550x309.jpg",
+        "https://www.wargamer.com/wp-content/sites/wargamer/2023/10/rare-pokemon-cards-shining-charizard-550x309.jpg"
+      ],
+      "image_url": "https://www.wargamer.com/wp-content/sites/wargamer/2024/05/rare-and-most-expensive-pokemon-cards.jpg"
     },
     {
       "id": "1dcbbfe9d2ef",
@@ -2934,7 +3251,14 @@
       "source_name": "Wargamer",
       "url": "https://www.wargamer.com/pokemon-trading-card-game/ai-tournament-japan",
       "published_at": "2026-12-18T16:12:05+00:00",
-      "fetched_at": "2026-12-19T05:43:27.060332+00:00"
+      "fetched_at": "2026-12-19T05:43:27.060332+00:00",
+      "image_urls": [
+        "https://www.wargamer.com/wp-content/sites/wargamer/2026/12/pokemon-trading-card-game-ai-tournament-japan.jpg",
+        "https://www.wargamer.com/wp-content/sites/wargamer/2026/12/pokemon-trading-card-game-ai-tournament-japan-550x309.jpg",
+        "https://www.wargamer.com/wp-content/sites/wargamer/2023/09/Matt_Bassil_WG-96x96.jpg",
+        "https://img.youtube.com/vi/LDFkMyIntV8/sddefault.jpg"
+      ],
+      "image_url": "https://www.wargamer.com/wp-content/sites/wargamer/2026/12/pokemon-trading-card-game-ai-tournament-japan.jpg"
     },
     {
       "id": "c7f7c048d3c5",
@@ -2989,7 +3313,16 @@
       "source_name": "Wargamer",
       "url": "https://www.wargamer.com/best-board-games",
       "published_at": "2026-12-18T15:29:24+00:00",
-      "fetched_at": "2026-12-19T06:10:22.324782+00:00"
+      "fetched_at": "2026-12-19T06:10:22.324782+00:00",
+      "image_urls": [
+        "https://www.wargamer.com/wp-content/sites/wargamer/2025/10/best-board-games-1-scaled.jpg",
+        "https://www.wargamer.com/wp-content/sites/wargamer/2025/10/best-board-games-1-550x309.jpg",
+        "https://www.wargamer.com/wp-content/sites/wargamer/2023/09/Mollie_Russell_WG-96x96.jpg",
+        "https://www.wargamer.com/wp-content/sites/wargamer/2025/10/best-board-games-queens-dilemma-550x309.jpg",
+        "https://www.wargamer.com/wp-content/sites/wargamer/2025/10/best-board-games-schadenfreude-550x309.jpg",
+        "https://www.wargamer.com/wp-content/sites/wargamer/2025/10/best-board-games-lord-of-the-rings-trick-taking-550x309.jpg"
+      ],
+      "image_url": "https://www.wargamer.com/wp-content/sites/wargamer/2025/10/best-board-games-1-scaled.jpg"
     },
     {
       "id": "7822a9682876",
@@ -3044,7 +3377,16 @@
       "source_name": "Rascal News",
       "url": "https://www.rascal.news/lacuna-review-2/",
       "published_at": "2026-12-18T15:00:00+00:00",
-      "fetched_at": "2026-12-19T19:19:16.813869+00:00"
+      "fetched_at": "2026-12-19T19:19:16.813869+00:00",
+      "image_urls": [
+        "https://storage.ghost.io/c/ef/f6/eff60224-32f0-4628-a535-9939a71e5a38/content/images/2026/12/Rascal-Canva-Cover.png",
+        "https://storage.ghost.io/c/ef/f6/eff60224-32f0-4628-a535-9939a71e5a38/content/images/2024/02/logo-1.webp",
+        "https://storage.ghost.io/c/ef/f6/eff60224-32f0-4628-a535-9939a71e5a38/content/images/size/w160/2026/12/discordprofile---Copy.png",
+        "https://storage.ghost.io/c/ef/f6/eff60224-32f0-4628-a535-9939a71e5a38/content/images/size/w1200/2026/12/Rascal-Canva-Cover.png",
+        "https://storage.ghost.io/c/ef/f6/eff60224-32f0-4628-a535-9939a71e5a38/content/images/2026/12/image-27.png",
+        "https://storage.ghost.io/c/ef/f6/eff60224-32f0-4628-a535-9939a71e5a38/content/images/2026/12/image-24.png"
+      ],
+      "image_url": "https://storage.ghost.io/c/ef/f6/eff60224-32f0-4628-a535-9939a71e5a38/content/images/2026/12/Rascal-Canva-Cover.png"
     },
     {
       "id": "a4f105df229b",
@@ -3127,7 +3469,16 @@
       "source_name": "Meeple Mountain",
       "url": "https://www.meeplemountain.com/reviews/wireless/",
       "published_at": "2026-12-18T14:00:35+00:00",
-      "fetched_at": "2026-12-19T05:43:04.689946+00:00"
+      "fetched_at": "2026-12-19T05:43:04.689946+00:00",
+      "image_urls": [
+        "https://www.meeplemountain.com/wp-content/uploads/2026/11/Wireless-Sharing.jpeg",
+        "https://www.meeplemountain.com/wp-content/uploads/2026/11/Wireless-Sharing-600x338.jpeg?p=336633",
+        "https://b1803394.assetcdn.net/2.0/1803394/wp-content/uploads/2017/06/meeple-mountain-logo.png?lossy=1&strip=1&webp=1",
+        "https://b1803394.assetcdn.net/2.0/1803394/wp-content/uploads/2022/03/meeple-mountain-mini.png?lossy=1&strip=1&webp=1",
+        "https://b1803394.assetcdn.net/2.0/1803394/wp-content/uploads/2026/11/Wireless-Header-990x557.jpeg?lossy=1&strip=1&webp=1",
+        "https://b1803394.assetcdn.net/2.0/1803394/wp-content/uploads/2026/11/Wireless-2-1024x768.jpg?lossy=1&strip=1&webp=1"
+      ],
+      "image_url": "https://www.meeplemountain.com/wp-content/uploads/2026/11/Wireless-Sharing.jpeg"
     },
     {
       "id": "e8242ef6b3c5",
@@ -3314,7 +3665,14 @@
       "source_name": "Wargamer",
       "url": "https://www.wargamer.com/magic-the-gathering/avengers-doomsday-marvel-promo",
       "published_at": "2026-12-18T12:42:36+00:00",
-      "fetched_at": "2026-12-19T06:10:14.326052+00:00"
+      "fetched_at": "2026-12-19T06:10:14.326052+00:00",
+      "image_urls": [
+        "https://www.wargamer.com/wp-content/sites/wargamer/2026/12/magic-the-gathering-avengers-doomsday-marvel-promo-art.jpg",
+        "https://www.wargamer.com/wp-content/sites/wargamer/2026/12/magic-the-gathering-avengers-doomsday-marvel-promo-art-550x309.jpg",
+        "https://www.wargamer.com/wp-content/sites/wargamer/2023/09/Matt_Bassil_WG-96x96.jpg",
+        "https://www.wargamer.com/wp-content/sites/wargamer/2026/12/magic-the-gathering-avengers-doomsday-marvel-promo-550x309.jpg"
+      ],
+      "image_url": "https://www.wargamer.com/wp-content/sites/wargamer/2026/12/magic-the-gathering-avengers-doomsday-marvel-promo-art.jpg"
     },
     {
       "id": "dba3b2504848",
@@ -3342,7 +3700,13 @@
       "source_name": "Wargamer",
       "url": "https://www.wargamer.com/warhammer-40k-dark-heresy/ttrpg-bundle-deal",
       "published_at": "2026-12-18T12:16:58+00:00",
-      "fetched_at": "2026-12-19T06:10:28.324531+00:00"
+      "fetched_at": "2026-12-19T06:10:28.324531+00:00",
+      "image_urls": [
+        "https://www.wargamer.com/wp-content/sites/wargamer/2026/12/tabletop-rpgs-rogue-trader-dark-heresy-2e.jpg",
+        "https://www.wargamer.com/wp-content/sites/wargamer/2026/12/tabletop-rpgs-rogue-trader-dark-heresy-2e-550x309.jpg",
+        "https://www.wargamer.com/wp-content/sites/wargamer/2023/09/Tim_Linward_WG-96x96.jpg"
+      ],
+      "image_url": "https://www.wargamer.com/wp-content/sites/wargamer/2026/12/tabletop-rpgs-rogue-trader-dark-heresy-2e.jpg"
     },
     {
       "id": "e16693d80ea2",
@@ -3424,7 +3788,16 @@
       "source_name": "Wargamer",
       "url": "https://www.wargamer.com/tabletop-rpgs-ai-art",
       "published_at": "2026-12-18T11:16:58+00:00",
-      "fetched_at": "2026-12-18T13:58:05.816644+00:00"
+      "fetched_at": "2026-12-18T13:58:05.816644+00:00",
+      "image_urls": [
+        "https://www.wargamer.com/wp-content/sites/wargamer/2023/06/tabletop-rpgs-ai-art-blade-runner-1.jpg",
+        "https://www.wargamer.com/wp-content/sites/wargamer/2023/06/tabletop-rpgs-ai-art-blade-runner-1-550x309.jpg",
+        "https://www.wargamer.com/wp-content/sites/wargamer/2023/09/Mollie_Russell_WG-96x96.jpg",
+        "https://www.wargamer.com/wp-content/sites/wargamer/2023/06/tabletop-rpgs-ai-art-blade-runner-550x309.jpg",
+        "https://www.wargamer.com/wp-content/sites/wargamer/2023/06/tabletop-rpgs-ai-art-starfinder-1-550x309.jpg",
+        "https://www.wargamer.com/wp-content/sites/wargamer/2023/06/tabletop-rpgs-ai-art-cyborg-2-550x309.jpg"
+      ],
+      "image_url": "https://www.wargamer.com/wp-content/sites/wargamer/2023/06/tabletop-rpgs-ai-art-blade-runner-1.jpg"
     },
     {
       "id": "94892572b49d",
@@ -3451,7 +3824,16 @@
       "source_name": "Rascal News",
       "url": "https://www.rascal.news/60-word-rpg-jam/",
       "published_at": "2026-12-18T11:00:00+00:00",
-      "fetched_at": "2026-12-19T19:19:35.605631+00:00"
+      "fetched_at": "2026-12-19T19:19:35.605631+00:00",
+      "image_urls": [
+        "https://storage.ghost.io/c/ef/f6/eff60224-32f0-4628-a535-9939a71e5a38/content/images/2026/12/60-word-RPG-Jam-Graphics_3.jpg",
+        "https://storage.ghost.io/c/ef/f6/eff60224-32f0-4628-a535-9939a71e5a38/content/images/2024/02/logo-1.webp",
+        "https://storage.ghost.io/c/ef/f6/eff60224-32f0-4628-a535-9939a71e5a38/content/images/size/w160/2024/02/profile-pic-eggshell-bg_1---square.jpg",
+        "https://storage.ghost.io/c/ef/f6/eff60224-32f0-4628-a535-9939a71e5a38/content/images/size/w1200/2026/12/60-word-RPG-Jam-Graphics_3.jpg",
+        "https://storage.ghost.io/c/ef/f6/eff60224-32f0-4628-a535-9939a71e5a38/content/images/2026/12/Screenshot-2026-12-17-144831.png",
+        "https://storage.ghost.io/c/ef/f6/eff60224-32f0-4628-a535-9939a71e5a38/content/images/size/w600/2026/12/Rascal-Canva-Cover-1--1.png"
+      ],
+      "image_url": "https://storage.ghost.io/c/ef/f6/eff60224-32f0-4628-a535-9939a71e5a38/content/images/2026/12/60-word-RPG-Jam-Graphics_3.jpg"
     },
     {
       "id": "a8de0eedd118",
@@ -3588,7 +3970,16 @@
       "source_name": "Space-Biff!",
       "url": "https://spacebiff.com/2026/12/17/complex-scion/",
       "published_at": "2026-12-17T19:58:57+00:00",
-      "fetched_at": "2026-12-19T05:43:19.737126+00:00"
+      "fetched_at": "2026-12-19T05:43:19.737126+00:00",
+      "image_urls": [
+        "https://spacebiff.com/wp-content/uploads/2026/12/1.-complex-scions-header.jpg?w=604",
+        "https://spacebiff.com/wp-content/uploads/2026/12/1.-complex-scions-header.jpg?w=1200",
+        "https://spacebiff.com/wp-content/uploads/2026/12/2.-complex-stuff.jpg?w=604",
+        "https://spacebiff.com/wp-content/uploads/2026/12/3.-complex-acquisitions.jpg?w=604",
+        "https://spacebiff.com/wp-content/uploads/2026/12/4.-scion-standing.jpg?w=604",
+        "https://spacebiff.com/wp-content/uploads/2026/12/5.-scion-turn-order.jpg?w=604"
+      ],
+      "image_url": "https://spacebiff.com/wp-content/uploads/2026/12/1.-complex-scions-header.jpg?w=604"
     },
     {
       "id": "1f60a57e6712",
@@ -3642,7 +4033,14 @@
       "source_name": "Wargamer",
       "url": "https://www.wargamer.com/magic-the-gathering/griselbrand-price-spike",
       "published_at": "2026-12-17T17:35:27+00:00",
-      "fetched_at": "2026-12-18T13:59:02.416307+00:00"
+      "fetched_at": "2026-12-18T13:59:02.416307+00:00",
+      "image_urls": [
+        "https://www.wargamer.com/wp-content/sites/wargamer/2026/12/magic-the-gathering-griselbrand-spike.jpg",
+        "https://www.wargamer.com/wp-content/sites/wargamer/2026/12/magic-the-gathering-griselbrand-spike-550x309.jpg",
+        "https://www.wargamer.com/wp-content/sites/wargamer/2023/09/Matt_Bassil_WG-96x96.jpg",
+        "https://www.wargamer.com/wp-content/sites/wargamer/2026/12/magic-the-gathering-griselbrand-sylvan-primordial-unbanned-griselbrand-550x309.jpg"
+      ],
+      "image_url": "https://www.wargamer.com/wp-content/sites/wargamer/2026/12/magic-the-gathering-griselbrand-spike.jpg"
     },
     {
       "id": "e9d667709714",
@@ -3697,7 +4095,13 @@
       "source_name": "Stonemaier Games Blog",
       "url": "https://stonemaiergames.com/how-do-you-learn-games/",
       "published_at": "2026-12-17T16:28:39+00:00",
-      "fetched_at": "2026-12-19T05:43:19.737126+00:00"
+      "fetched_at": "2026-12-19T05:43:19.737126+00:00",
+      "image_urls": [
+        "https://stonemaiergames.com/wp-content/uploads/2026/12/2026-12-17_10-16-43.png",
+        "https://stonemaiergames.com/wp-content/uploads/2026/12/2026-12-17_10-16-43.png?w=1200",
+        "https://stonemaiergames.com/wp-content/uploads/2015/08/Cover.jpg"
+      ],
+      "image_url": "https://stonemaiergames.com/wp-content/uploads/2026/12/2026-12-17_10-16-43.png"
     },
     {
       "id": "552db5fc2f75",
@@ -3724,7 +4128,15 @@
       "source_name": "Wargamer",
       "url": "https://www.wargamer.com/magic-the-gathering/data-combo",
       "published_at": "2026-12-17T16:27:16+00:00",
-      "fetched_at": "2026-12-18T08:46:56.872531+00:00"
+      "fetched_at": "2026-12-18T08:46:56.872531+00:00",
+      "image_urls": [
+        "https://www.wargamer.com/wp-content/sites/wargamer/2026/12/magic-the-gathering-data-combo.jpg",
+        "https://www.wargamer.com/wp-content/sites/wargamer/2026/12/magic-the-gathering-data-combo-550x309.jpg",
+        "https://www.wargamer.com/wp-content/sites/wargamer/2023/09/Matt_Bassil_WG-96x96.jpg",
+        "https://www.wargamer.com/wp-content/sites/wargamer/2026/12/magic-the-gathering-data-combo-posotronic-mind-550x309.jpg",
+        "https://www.wargamer.com/wp-content/sites/wargamer/2026/12/magic-the-gathering-data-combo-unwinding-clock-combo-cards-550x309.jpg"
+      ],
+      "image_url": "https://www.wargamer.com/wp-content/sites/wargamer/2026/12/magic-the-gathering-data-combo.jpg"
     },
     {
       "id": "e6f9345a655e",
@@ -3809,7 +4221,13 @@
       "source_name": "Wargamer",
       "url": "https://www.wargamer.com/disney-lorcana/new-tcg-at-ravensburger",
       "published_at": "2026-12-17T14:29:35+00:00",
-      "fetched_at": "2026-12-18T08:46:56.872531+00:00"
+      "fetched_at": "2026-12-18T08:46:56.872531+00:00",
+      "image_urls": [
+        "https://www.wargamer.com/wp-content/sites/wargamer/2026/12/disney-lorcana-creator-new-tcg.jpg",
+        "https://www.wargamer.com/wp-content/sites/wargamer/2026/12/disney-lorcana-creator-new-tcg-550x309.jpg",
+        "https://www.wargamer.com/wp-content/sites/wargamer/2023/09/Tim_Linward_WG-96x96.jpg"
+      ],
+      "image_url": "https://www.wargamer.com/wp-content/sites/wargamer/2026/12/disney-lorcana-creator-new-tcg.jpg"
     },
     {
       "id": "9cb56fcaafe4",
@@ -3836,7 +4254,16 @@
       "source_name": "Meeple Mountain",
       "url": "https://www.meeplemountain.com/articles/how-to-turn-casual-christmas-gaming-into-a-lifelong-hobby/",
       "published_at": "2026-12-17T14:00:57+00:00",
-      "fetched_at": "2026-12-18T13:59:02.416307+00:00"
+      "fetched_at": "2026-12-18T13:59:02.416307+00:00",
+      "image_urls": [
+        "https://www.meeplemountain.com/wp-content/uploads/2026/12/converting-christmas-gamers-header.jpg",
+        "https://www.meeplemountain.com/wp-content/uploads/2026/12/converting-christmas-gamers-header-600x338.jpg?p=336971",
+        "https://b1803394.assetcdn.net/2.0/1803394/wp-content/uploads/2017/06/meeple-mountain-logo.png?lossy=1&strip=1&webp=1",
+        "https://b1803394.assetcdn.net/2.0/1803394/wp-content/uploads/2022/03/meeple-mountain-mini.png?lossy=1&strip=1&webp=1",
+        "https://b1803394.assetcdn.net/2.0/1803394/wp-content/uploads/2026/12/converting-christmas-gamers-header-990x557.jpg?lossy=1&strip=1&webp=1",
+        "https://b1803394.assetcdn.net/2.0/1803394/wp-content/uploads/2026/12/betexion-santa-claus-3871760_1920.jpg?lossy=1&strip=1&webp=1"
+      ],
+      "image_url": "https://www.meeplemountain.com/wp-content/uploads/2026/12/converting-christmas-gamers-header.jpg"
     },
     {
       "id": "6391780e39a9",
@@ -4169,7 +4596,16 @@
       "source_name": "Rascal News",
       "url": "https://www.rascal.news/big-wizards-dont-cry-a-7-part-review-of-7-part-pact/",
       "published_at": "2026-12-16T15:48:59+00:00",
-      "fetched_at": "2026-12-19T19:19:16.813869+00:00"
+      "fetched_at": "2026-12-19T19:19:16.813869+00:00",
+      "image_urls": [
+        "https://storage.ghost.io/c/ef/f6/eff60224-32f0-4628-a535-9939a71e5a38/content/images/2026/12/Sketch-from-Justine-Jones-1.png",
+        "https://storage.ghost.io/c/ef/f6/eff60224-32f0-4628-a535-9939a71e5a38/content/images/2024/02/logo-1.webp",
+        "https://storage.ghost.io/c/ef/f6/eff60224-32f0-4628-a535-9939a71e5a38/content/images/size/w160/2026/12/andy.webp",
+        "https://storage.ghost.io/c/ef/f6/eff60224-32f0-4628-a535-9939a71e5a38/content/images/size/w1200/2026/12/Sketch-from-Justine-Jones-1.png",
+        "https://storage.ghost.io/c/ef/f6/eff60224-32f0-4628-a535-9939a71e5a38/content/images/2026/12/data-src-image-ef76bce9-dce0-4a82-babf-736bcfff05e8.png",
+        "https://storage.ghost.io/c/ef/f6/eff60224-32f0-4628-a535-9939a71e5a38/content/images/2026/12/data-src-image-7525bd06-0d74-4b9d-98e5-49738a0002f6.png"
+      ],
+      "image_url": "https://storage.ghost.io/c/ef/f6/eff60224-32f0-4628-a535-9939a71e5a38/content/images/2026/12/Sketch-from-Justine-Jones-1.png"
     },
     {
       "id": "8ac93ad22139",
@@ -4197,7 +4633,16 @@
       "source_name": "Opinionated Gamers",
       "url": "https://opinionatedgamers.com/2026/12/16/2026-opinionated-gamers-quick-takes-part-3-of-4-l-to-r/",
       "published_at": "2026-12-16T14:02:15+00:00",
-      "fetched_at": "2026-12-19T15:53:29.795302+00:00"
+      "fetched_at": "2026-12-19T15:53:29.795302+00:00",
+      "image_urls": [
+        "https://opinionatedgamers.com/wp-content/uploads/2026/10/medico.png",
+        "https://opinionatedgamers.com/wp-content/uploads/2026/10/medico.png?w=1200",
+        "https://opinionatedgamers.com/wp-content/uploads/2016/03/cropped-og-logo6.jpg",
+        "https://i0.wp.com/opinionatedgamers.com/wp-content/uploads/2026/10/medico.png?resize=544%2C800&ssl=1",
+        "https://i0.wp.com/opinionatedgamers.com/wp-content/uploads/2026/10/minikin-city.webp?resize=409%2C600&ssl=1",
+        "https://i0.wp.com/opinionatedgamers.com/wp-content/uploads/2026/09/nijar.webp?resize=469%2C600&ssl=1"
+      ],
+      "image_url": "https://opinionatedgamers.com/wp-content/uploads/2026/10/medico.png"
     },
     {
       "id": "80db1e257cb2",
@@ -4752,7 +5197,16 @@
       "source_name": "Stonemaier Games Blog",
       "url": "https://stonemaiergames.com/new-icons-for-game-boxes-human-made-and-language-independent/",
       "published_at": "2026-12-14T16:21:16+00:00",
-      "fetched_at": "2026-12-18T08:25:00+00:00"
+      "fetched_at": "2026-12-18T08:25:00+00:00",
+      "image_urls": [
+        "https://stonemaiergames.com/wp-content/uploads/2026/12/IMG_1481.jpeg",
+        "https://stonemaiergames.com/wp-content/uploads/2026/12/IMG_1481.jpeg?w=1200",
+        "https://stonemaiergames.com/wp-content/uploads/2026/12/2026-12-14_09-14-20.png",
+        "https://stonemaiergames.com/wp-content/uploads/2026/12/2026-12-14_09-11-51.png",
+        "https://i.ytimg.com/vi/dBqE50gjDxU/hqdefault.jpg",
+        "https://stonemaiergames.com/wp-content/uploads/2015/08/Cover.jpg"
+      ],
+      "image_url": "https://stonemaiergames.com/wp-content/uploads/2026/12/IMG_1481.jpeg"
     },
     {
       "id": "a257d33381f0",
@@ -4807,7 +5261,16 @@
       "source_name": "Meeple Mountain",
       "url": "https://www.meeplemountain.com/reviews/adventure-party-the-role-playing-party-game/",
       "published_at": "2026-12-14T14:00:23+00:00",
-      "fetched_at": "2026-12-19T05:43:33.934457+00:00"
+      "fetched_at": "2026-12-19T05:43:33.934457+00:00",
+      "image_urls": [
+        "https://www.meeplemountain.com/wp-content/uploads/2026/12/adventure-party-the-role-playing-party-game-review-header.jpg",
+        "https://www.meeplemountain.com/wp-content/uploads/2026/12/adventure-party-the-role-playing-party-game-review-header-600x338.jpg?p=336996",
+        "https://b1803394.assetcdn.net/2.0/1803394/wp-content/uploads/2017/06/meeple-mountain-logo.png?lossy=1&strip=1&webp=1",
+        "https://b1803394.assetcdn.net/2.0/1803394/wp-content/uploads/2022/03/meeple-mountain-mini.png?lossy=1&strip=1&webp=1",
+        "https://b1803394.assetcdn.net/2.0/1803394/wp-content/uploads/2026/12/adventure-party-the-role-playing-party-game-review-header-990x557.jpg?lossy=1&strip=1&webp=1",
+        "https://m.media-amazon.com/images/I/41dzIMPRgIL._SL300_.jpg"
+      ],
+      "image_url": "https://www.meeplemountain.com/wp-content/uploads/2026/12/adventure-party-the-role-playing-party-game-review-header.jpg"
     },
     {
       "id": "9a78dfb17e86",
@@ -4834,7 +5297,16 @@
       "source_name": "Board Game Quest",
       "url": "https://www.boardgamequest.com/crowdfunding-campaigns-of-the-week-12-14-26/",
       "published_at": "2026-12-14T13:51:12+00:00",
-      "fetched_at": "2026-12-19T06:10:00.780922+00:00"
+      "fetched_at": "2026-12-19T06:10:00.780922+00:00",
+      "image_urls": [
+        "https://www.boardgamequest.com/wp-content/uploads/2026/12/CCotW-1214.jpg",
+        "https://www.boardgamequest.com/wp-content/uploads/2025/12/Header-Logo.png",
+        "https://www.boardgamequest.com/wp-content/uploads/2025/12/Header-Logo-Mobile.png",
+        "https://www.boardgamequest.com/wp-content/uploads/2026/06/Toy-Battle-Gameplay-180x135.jpg",
+        "https://www.boardgamequest.com/wp-content/uploads/2023/02/Holly-Jolly-Gameplay-180x135.jpg",
+        "https://www.boardgamequest.com/wp-content/uploads/2024/06/Turing-Machine-Card-180x135.jpg"
+      ],
+      "image_url": "https://www.boardgamequest.com/wp-content/uploads/2026/12/CCotW-1214.jpg"
     },
     {
       "id": "0ce570ab8ab6",
@@ -4969,7 +5441,16 @@
       "source_name": "Meeple Mountain",
       "url": "https://www.meeplemountain.com/reviews/the-adventure-store/",
       "published_at": "2026-12-13T14:00:08+00:00",
-      "fetched_at": "2026-12-19T05:43:33.934457+00:00"
+      "fetched_at": "2026-12-19T05:43:33.934457+00:00",
+      "image_urls": [
+        "https://www.meeplemountain.com/wp-content/uploads/2026/12/the-adventure-store-review-header.jpg",
+        "https://www.meeplemountain.com/wp-content/uploads/2026/12/the-adventure-store-review-header-600x338.jpg?p=336825",
+        "https://b1803394.assetcdn.net/2.0/1803394/wp-content/uploads/2017/06/meeple-mountain-logo.png?lossy=1&strip=1&webp=1",
+        "https://b1803394.assetcdn.net/2.0/1803394/wp-content/uploads/2022/03/meeple-mountain-mini.png?lossy=1&strip=1&webp=1",
+        "https://b1803394.assetcdn.net/2.0/1803394/wp-content/uploads/2026/12/the-adventure-store-review-header-990x557.jpg?lossy=1&strip=1&webp=1",
+        "https://b1803394.assetcdn.net/2.0/1803394/wp-content/uploads/2026/12/astore-2.png?lossy=1&strip=1&webp=1"
+      ],
+      "image_url": "https://www.meeplemountain.com/wp-content/uploads/2026/12/the-adventure-store-review-header.jpg"
     },
     {
       "id": "1e6a33b0aa96",
@@ -5247,7 +5728,16 @@
       "source_name": "Meeple Mountain",
       "url": "https://www.meeplemountain.com/articles/quick-peaks-december-11-2026/",
       "published_at": "2026-12-11T13:59:04+00:00",
-      "fetched_at": "2026-12-19T06:10:35.755790+00:00"
+      "fetched_at": "2026-12-19T06:10:35.755790+00:00",
+      "image_urls": [
+        "https://www.meeplemountain.com/wp-content/uploads/2026/12/quick-peaks-2026-12-04-sharing.jpg",
+        "https://www.meeplemountain.com/wp-content/uploads/2026/12/quick-peaks-2026-12-04-sharing-600x338.jpg?p=336984",
+        "https://b1803394.assetcdn.net/2.0/1803394/wp-content/uploads/2017/06/meeple-mountain-logo.png?lossy=1&strip=1&webp=1",
+        "https://b1803394.assetcdn.net/2.0/1803394/wp-content/uploads/2022/03/meeple-mountain-mini.png?lossy=1&strip=1&webp=1",
+        "https://b1803394.assetcdn.net/2.0/1803394/wp-content/uploads/2026/12/quick-peaks-2026-12-11-header-990x557.jpg?lossy=1&strip=1&webp=1",
+        "https://m.media-amazon.com/images/I/41930n+yvcL._SL300_.jpg"
+      ],
+      "image_url": "https://www.meeplemountain.com/wp-content/uploads/2026/12/quick-peaks-2026-12-04-sharing.jpg"
     },
     {
       "id": "988f58ac5479",
@@ -5304,7 +5794,16 @@
       "source_name": "BoardGameWire",
       "url": "https://boardgamewire.com/index.php/2026/12/11/chaosium-scraps-770000-old-ones-origins-crowdfund-following-designers-conviction-for-child-sex-offences/",
       "published_at": "2026-12-11T11:14:05+00:00",
-      "fetched_at": "2026-12-18T08:25:00+00:00"
+      "fetched_at": "2026-12-18T08:25:00+00:00",
+      "image_urls": [
+        "https://boardgamewire.com/wp-content/uploads/2023/08/BoardGameWire-header.png",
+        "https://boardgamewire.com/wp-content/uploads/2023/04/cropped-logo-3-1.png",
+        "https://boardgamewire.com/wp-content/uploads/2024/07/Artboard-1-300x170.png",
+        "https://boardgamewire.com/wp-content/uploads/2026/11/GE-Display-Ads-BGW-03.png",
+        "https://boardgamewire.com/wp-content/uploads/2026/05/26005_BGWire-Sponsorship-Banner_WIP01_2200x440.png",
+        "https://boardgamewire.com/wp-content/uploads/2026/11/2200x440广告Banner-白骨精-1-1.jpg"
+      ],
+      "image_url": "https://boardgamewire.com/wp-content/uploads/2023/08/BoardGameWire-header.png"
     },
     {
       "id": "c31797e002ad",
@@ -5358,7 +5857,13 @@
       "source_name": "Stonemaier Games Blog",
       "url": "https://stonemaiergames.com/unexpected-generosity-and-its-limits/",
       "published_at": "2026-12-10T17:10:42+00:00",
-      "fetched_at": "2026-12-19T05:43:27.060332+00:00"
+      "fetched_at": "2026-12-19T05:43:27.060332+00:00",
+      "image_urls": [
+        "https://stonemaiergames.com/wp-content/uploads/2026/12/slm_364374__20240531_144736_crop_700.jpg",
+        "https://stonemaiergames.com/wp-content/uploads/2026/12/slm_364374__20240531_144736_crop_700.jpg?w=1200",
+        "https://stonemaiergames.com/wp-content/uploads/2015/08/Cover.jpg"
+      ],
+      "image_url": "https://stonemaiergames.com/wp-content/uploads/2026/12/slm_364374__20240531_144736_crop_700.jpg"
     },
     {
       "id": "0ff583edfd82",
@@ -5385,7 +5890,16 @@
       "source_name": "Meeple Mountain",
       "url": "https://www.meeplemountain.com/reviews/sky-5/",
       "published_at": "2026-12-10T14:00:41+00:00",
-      "fetched_at": "2026-12-19T05:43:33.934457+00:00"
+      "fetched_at": "2026-12-19T05:43:33.934457+00:00",
+      "image_urls": [
+        "https://www.meeplemountain.com/wp-content/uploads/2026/12/sky-5-review-header.jpg",
+        "https://www.meeplemountain.com/wp-content/uploads/2026/12/sky-5-review-header-600x338.jpg?p=336806",
+        "https://b1803394.assetcdn.net/2.0/1803394/wp-content/uploads/2017/06/meeple-mountain-logo.png?lossy=1&strip=1&webp=1",
+        "https://b1803394.assetcdn.net/2.0/1803394/wp-content/uploads/2022/03/meeple-mountain-mini.png?lossy=1&strip=1&webp=1",
+        "https://b1803394.assetcdn.net/2.0/1803394/wp-content/uploads/2026/12/sky-5-review-header-990x557.jpg?lossy=1&strip=1&webp=1",
+        "https://b1803394.assetcdn.net/2.0/1803394/wp-content/uploads/2026/12/AllPlayCarousel2-1024x1024.jpg?lossy=1&strip=1&webp=1"
+      ],
+      "image_url": "https://www.meeplemountain.com/wp-content/uploads/2026/12/sky-5-review-header.jpg"
     },
     {
       "id": "7669fa78d160",
@@ -5440,7 +5954,16 @@
       "source_name": "Board Game Quest",
       "url": "https://www.boardgamequest.com/disney-lorcana-hyperia-city-review/",
       "published_at": "2026-12-10T13:46:38+00:00",
-      "fetched_at": "2026-12-19T06:10:14.326052+00:00"
+      "fetched_at": "2026-12-19T06:10:14.326052+00:00",
+      "image_urls": [
+        "https://www.boardgamequest.com/wp-content/uploads/2026/12/Hyperia-City.jpg",
+        "https://www.boardgamequest.com/wp-content/uploads/2025/12/Header-Logo.png",
+        "https://www.boardgamequest.com/wp-content/uploads/2025/12/Header-Logo-Mobile.png",
+        "https://www.boardgamequest.com/wp-content/uploads/2026/06/Toy-Battle-Gameplay-180x135.jpg",
+        "https://www.boardgamequest.com/wp-content/uploads/2023/02/Holly-Jolly-Gameplay-180x135.jpg",
+        "https://www.boardgamequest.com/wp-content/uploads/2024/06/Turing-Machine-Card-180x135.jpg"
+      ],
+      "image_url": "https://www.boardgamequest.com/wp-content/uploads/2026/12/Hyperia-City.jpg"
     },
     {
       "id": "0e5c596fff92",
@@ -5468,7 +5991,16 @@
       "source_name": "BoardGameWire",
       "url": "https://boardgamewire.com/index.php/2026/12/10/hachette-follows-asmodee-into-online-board-gaming-with-deal-for-majority-stake-in-game-park/",
       "published_at": "2026-12-10T11:14:31+00:00",
-      "fetched_at": "2026-12-18T08:46:37.053579+00:00"
+      "fetched_at": "2026-12-18T08:46:37.053579+00:00",
+      "image_urls": [
+        "https://boardgamewire.com/wp-content/uploads/2023/08/BoardGameWire-header.png",
+        "https://boardgamewire.com/wp-content/uploads/2023/04/cropped-logo-3-1.png",
+        "https://boardgamewire.com/wp-content/uploads/2024/07/Artboard-1-300x170.png",
+        "https://boardgamewire.com/wp-content/uploads/2026/11/GE-Display-Ads-BGW-03.png",
+        "https://boardgamewire.com/wp-content/uploads/2026/05/26005_BGWire-Sponsorship-Banner_WIP01_2200x440.png",
+        "https://boardgamewire.com/wp-content/uploads/2026/11/2200x440广告Banner-白骨精-1-1.jpg"
+      ],
+      "image_url": "https://boardgamewire.com/wp-content/uploads/2023/08/BoardGameWire-header.png"
     },
     {
       "id": "6e2f8011e1c4",
@@ -5609,7 +6141,16 @@
       "source_name": "Space-Biff!",
       "url": "https://spacebiff.com/2026/12/09/tganfs/",
       "published_at": "2026-12-09T14:47:31+00:00",
-      "fetched_at": "2026-12-18T13:58:51.537421+00:00"
+      "fetched_at": "2026-12-18T13:58:51.537421+00:00",
+      "image_urls": [
+        "https://spacebiff.com/wp-content/uploads/2026/12/1.-you-wouldnt-steal-this-header.png?w=604",
+        "https://spacebiff.com/wp-content/uploads/2026/12/1.-you-wouldnt-steal-this-header.png?w=1200",
+        "https://spacebiff.com/wp-content/uploads/2026/12/2.-okay-eros.jpg?w=604",
+        "https://spacebiff.com/wp-content/uploads/2026/12/3.-divine-right.jpg?w=604",
+        "https://spacebiff.com/wp-content/uploads/2026/12/4.-hovercraft.jpg?w=604",
+        "https://spacebiff.com/wp-content/uploads/2026/12/5.-love-potion-explosion.jpg?w=604"
+      ],
+      "image_url": "https://spacebiff.com/wp-content/uploads/2026/12/1.-you-wouldnt-steal-this-header.png?w=604"
     },
     {
       "id": "e8270919273d",
@@ -5636,7 +6177,16 @@
       "source_name": "Meeple Mountain",
       "url": "https://www.meeplemountain.com/reviews/points-for-everything/",
       "published_at": "2026-12-09T14:00:28+00:00",
-      "fetched_at": "2026-12-19T05:43:41.557010+00:00"
+      "fetched_at": "2026-12-19T05:43:41.557010+00:00",
+      "image_urls": [
+        "https://www.meeplemountain.com/wp-content/uploads/2026/11/Points-for-Everything-Sharing.jpeg",
+        "https://www.meeplemountain.com/wp-content/uploads/2026/11/Points-for-Everything-Sharing-600x338.jpeg?p=336666",
+        "https://b1803394.assetcdn.net/2.0/1803394/wp-content/uploads/2017/06/meeple-mountain-logo.png?lossy=1&strip=1&webp=1",
+        "https://b1803394.assetcdn.net/2.0/1803394/wp-content/uploads/2022/03/meeple-mountain-mini.png?lossy=1&strip=1&webp=1",
+        "https://b1803394.assetcdn.net/2.0/1803394/wp-content/uploads/2026/11/Points-for-Everything-Header-990x557.jpeg?lossy=1&strip=1&webp=1",
+        "https://m.media-amazon.com/images/I/51HpYBjLH6L._SL300_.jpg"
+      ],
+      "image_url": "https://www.meeplemountain.com/wp-content/uploads/2026/11/Points-for-Everything-Sharing.jpeg"
     },
     {
       "id": "15f0769ebced",
@@ -5663,7 +6213,16 @@
       "source_name": "Board Game Quest",
       "url": "https://www.boardgamequest.com/harmonies-crescendo-expansion-review/",
       "published_at": "2026-12-09T13:47:15+00:00",
-      "fetched_at": "2026-12-19T06:10:00.780922+00:00"
+      "fetched_at": "2026-12-19T06:10:00.780922+00:00",
+      "image_urls": [
+        "https://www.boardgamequest.com/wp-content/uploads/2026/11/Harmonies-Crescendo.jpg",
+        "https://www.boardgamequest.com/wp-content/uploads/2025/12/Header-Logo.png",
+        "https://www.boardgamequest.com/wp-content/uploads/2025/12/Header-Logo-Mobile.png",
+        "https://www.boardgamequest.com/wp-content/uploads/2026/06/Toy-Battle-Gameplay-180x135.jpg",
+        "https://www.boardgamequest.com/wp-content/uploads/2023/02/Holly-Jolly-Gameplay-180x135.jpg",
+        "https://www.boardgamequest.com/wp-content/uploads/2024/06/Turing-Machine-Card-180x135.jpg"
+      ],
+      "image_url": "https://www.boardgamequest.com/wp-content/uploads/2026/11/Harmonies-Crescendo.jpg"
     },
     {
       "id": "5c8acd175977",
@@ -5691,7 +6250,16 @@
       "source_name": "BoardGameWire",
       "url": "https://boardgamewire.com/index.php/2026/12/09/pax-unplugged-hits-record-attendance-exhibitor-numbers-ahead-of-houston-expansion/",
       "published_at": "2026-12-09T12:10:32+00:00",
-      "fetched_at": "2026-12-18T08:47:10.228291+00:00"
+      "fetched_at": "2026-12-18T08:47:10.228291+00:00",
+      "image_urls": [
+        "https://boardgamewire.com/wp-content/uploads/2023/08/BoardGameWire-header.png",
+        "https://boardgamewire.com/wp-content/uploads/2023/04/cropped-logo-3-1.png",
+        "https://boardgamewire.com/wp-content/uploads/2024/07/Artboard-1-300x170.png",
+        "https://boardgamewire.com/wp-content/uploads/2026/11/GE-Display-Ads-BGW-03.png",
+        "https://boardgamewire.com/wp-content/uploads/2026/05/26005_BGWire-Sponsorship-Banner_WIP01_2200x440.png",
+        "https://boardgamewire.com/wp-content/uploads/2026/11/2200x440广告Banner-白骨精-1-1.jpg"
+      ],
+      "image_url": "https://boardgamewire.com/wp-content/uploads/2023/08/BoardGameWire-header.png"
     },
     {
       "id": "ad663103a381",
@@ -5856,7 +6424,16 @@
       "source_name": "Stonemaier Games Blog",
       "url": "https://stonemaiergames.com/5-insights-from-our-2026-demographic-survey/",
       "published_at": "2026-12-07T16:35:48+00:00",
-      "fetched_at": "2026-12-18T08:46:45.217561+00:00"
+      "fetched_at": "2026-12-18T08:46:45.217561+00:00",
+      "image_urls": [
+        "https://stonemaiergames.com/wp-content/uploads/2026/12/2026-12-06_22-12-25.png",
+        "https://stonemaiergames.com/wp-content/uploads/2026/12/2026-12-06_22-12-25.png?w=1200",
+        "https://stonemaiergames.com/wp-content/uploads/2026/12/2026-12-06_22-13-06.png",
+        "https://stonemaiergames.com/wp-content/uploads/2026/12/2026-12-06_22-11-37.png",
+        "https://stonemaiergames.com/wp-content/uploads/2026/12/2026-12-06_22-13-38.png",
+        "https://stonemaiergames.com/wp-content/uploads/2026/12/2026-12-06_22-14-15.png"
+      ],
+      "image_url": "https://stonemaiergames.com/wp-content/uploads/2026/12/2026-12-06_22-12-25.png"
     },
     {
       "id": "079f4c778e84",
@@ -5883,7 +6460,16 @@
       "source_name": "Punchboard",
       "url": "https://punchboard.co.uk/braided-skies-review/",
       "published_at": "2026-12-07T13:16:02+00:00",
-      "fetched_at": "2026-12-19T19:19:43.109561+00:00"
+      "fetched_at": "2026-12-19T19:19:43.109561+00:00",
+      "image_urls": [
+        "https://punchboard.co.uk/wp-content/uploads/2026/12/PXL_20261203_184713819.jpg",
+        "https://punchboard.co.uk/wp-content/uploads/2026/02/punchboard-logo-combined.png",
+        "https://punchboard.co.uk/wp-content/uploads/2026/12/PXL_20261205_204050137-1024x768.jpg",
+        "https://punchboard.co.uk/wp-content/uploads/2026/12/PXL_20261203_184713819-1024x768.jpg",
+        "https://punchboard.co.uk/wp-content/uploads/2026/12/PXL_20261203_202600580-1024x768.jpg",
+        "https://punchboard.co.uk/wp-content/uploads/2026/12/PXL_20261205_201121449-1024x768.jpg"
+      ],
+      "image_url": "https://punchboard.co.uk/wp-content/uploads/2026/12/PXL_20261203_184713819.jpg"
     },
     {
       "id": "4c2e630343bf",
@@ -6212,7 +6798,12 @@
       "source_name": "Shut Up & Sit Down (YouTube)",
       "url": "https://www.youtube.com/watch?v=3glZDrRaaPM",
       "published_at": "2026-12-03T17:13:07+00:00",
-      "fetched_at": "2026-12-19T19:19:43.109561+00:00"
+      "fetched_at": "2026-12-19T19:19:43.109561+00:00",
+      "image_urls": [
+        "https://i.ytimg.com/vi/3glZDrRaaPM/maxresdefault.jpg",
+        "https://i.ytimg.com/vi/3glZDrRaaPM/hqdefault.jpg"
+      ],
+      "image_url": "https://i.ytimg.com/vi/3glZDrRaaPM/maxresdefault.jpg"
     },
     {
       "id": "149e14bccf78",
@@ -6239,7 +6830,13 @@
       "source_name": "Stonemaier Games Blog",
       "url": "https://stonemaiergames.com/card-sleeves-lets-talk-about-how-we-talk-about-this-divisive-topic/",
       "published_at": "2026-12-03T16:26:13+00:00",
-      "fetched_at": "2026-12-18T08:46:45.217561+00:00"
+      "fetched_at": "2026-12-18T08:46:45.217561+00:00",
+      "image_urls": [
+        "https://stonemaiergames.com/wp-content/uploads/2026/12/2026-12-03_09-32-29.png",
+        "https://stonemaiergames.com/wp-content/uploads/2026/12/2026-12-03_09-32-29.png?w=1200",
+        "https://stonemaiergames.com/wp-content/uploads/2015/08/Cover.jpg"
+      ],
+      "image_url": "https://stonemaiergames.com/wp-content/uploads/2026/12/2026-12-03_09-32-29.png"
     },
     {
       "id": "b10287fcb92e",
@@ -6295,7 +6892,16 @@
       "source_name": "BoardGameWire",
       "url": "https://boardgamewire.com/index.php/2026/12/03/asmodee-continues-acquisitions-push-with-e10m-revenue-bomb-busters-trio-publisher-cocktail-games/",
       "published_at": "2026-12-03T13:11:36+00:00",
-      "fetched_at": "2026-12-18T08:25:00+00:00"
+      "fetched_at": "2026-12-18T08:25:00+00:00",
+      "image_urls": [
+        "https://boardgamewire.com/wp-content/uploads/2023/08/BoardGameWire-header.png",
+        "https://boardgamewire.com/wp-content/uploads/2023/04/cropped-logo-3-1.png",
+        "https://boardgamewire.com/wp-content/uploads/2024/07/Artboard-1-300x170.png",
+        "https://boardgamewire.com/wp-content/uploads/2026/11/GE-Display-Ads-BGW-03.png",
+        "https://boardgamewire.com/wp-content/uploads/2026/05/26005_BGWire-Sponsorship-Banner_WIP01_2200x440.png",
+        "https://boardgamewire.com/wp-content/uploads/2026/11/2200x440广告Banner-白骨精-1-1.jpg"
+      ],
+      "image_url": "https://boardgamewire.com/wp-content/uploads/2023/08/BoardGameWire-header.png"
     },
     {
       "id": "13ff91596e86",
@@ -6408,7 +7014,16 @@
       "source_name": "Space-Biff!",
       "url": "https://spacebiff.com/2026/12/02/neon-hope/",
       "published_at": "2026-12-03T01:41:07+00:00",
-      "fetched_at": "2026-12-18T13:58:51.537421+00:00"
+      "fetched_at": "2026-12-18T13:58:51.537421+00:00",
+      "image_urls": [
+        "https://spacebiff.com/wp-content/uploads/2026/12/1.-neon-header.jpg?w=604",
+        "https://spacebiff.com/wp-content/uploads/2026/12/1.-neon-header.jpg?w=1200",
+        "https://spacebiff.com/wp-content/uploads/2026/12/2.-hacking-and-talking.jpg?w=604",
+        "https://spacebiff.com/wp-content/uploads/2026/12/3.-pool.jpg?w=604",
+        "https://spacebiff.com/wp-content/uploads/2026/12/4.-foes.jpg?w=604",
+        "https://spacebiff.com/wp-content/uploads/2026/12/5.-hey-the-game-designer-is-in-there.jpg?w=604"
+      ],
+      "image_url": "https://spacebiff.com/wp-content/uploads/2026/12/1.-neon-header.jpg?w=604"
     },
     {
       "id": "bf33c0180b86",
@@ -6436,7 +7051,16 @@
       "source_name": "BoardGameWire",
       "url": "https://boardgamewire.com/index.php/2026/12/02/tom-brewster-leaves-shut-up-sit-down-after-disagreement-over-business-direction-unveils-new-channel-trusty-store/",
       "published_at": "2026-12-02T15:59:10+00:00",
-      "fetched_at": "2026-12-18T08:46:37.053579+00:00"
+      "fetched_at": "2026-12-18T08:46:37.053579+00:00",
+      "image_urls": [
+        "https://boardgamewire.com/wp-content/uploads/2023/08/BoardGameWire-header.png",
+        "https://boardgamewire.com/wp-content/uploads/2023/04/cropped-logo-3-1.png",
+        "https://boardgamewire.com/wp-content/uploads/2024/07/Artboard-1-300x170.png",
+        "https://boardgamewire.com/wp-content/uploads/2026/11/GE-Display-Ads-BGW-03.png",
+        "https://boardgamewire.com/wp-content/uploads/2026/05/26005_BGWire-Sponsorship-Banner_WIP01_2200x440.png",
+        "https://boardgamewire.com/wp-content/uploads/2026/11/2200x440广告Banner-白骨精-1-1.jpg"
+      ],
+      "image_url": "https://boardgamewire.com/wp-content/uploads/2023/08/BoardGameWire-header.png"
     },
     {
       "id": "1d0dd7dd15f4",
@@ -6494,7 +7118,16 @@
       "source_name": "Shut Up & Sit Down",
       "url": "https://www.shutupandsitdown.com/update-regarding-toms-departure/",
       "published_at": "2026-12-02T11:16:59+00:00",
-      "fetched_at": "2026-12-19T05:43:12.306193+00:00"
+      "fetched_at": "2026-12-19T05:43:12.306193+00:00",
+      "image_urls": [
+        "https://www.shutupandsitdown.com/wp-content/uploads/2022/06/cropped-Website-Logo.png",
+        "https://www.shutupandsitdown.com/wp-content/uploads/2019/01/shut-up-logo@2x.png",
+        "https://www.shutupandsitdown.com/wp-content/uploads/2019/01/logo-solid-stacked@2x.png",
+        "https://www.shutupandsitdown.com/wp-content/uploads/2019/06/75084439aaa0d8af66430f11dcb54379-1024x541.jpg",
+        "https://www.shutupandsitdown.com/wp-content/uploads/2019/06/IMG_1325-1-1024x664.jpg",
+        "https://www.shutupandsitdown.com/wp-content/uploads/2021/10/faked-1024x571.png"
+      ],
+      "image_url": "https://www.shutupandsitdown.com/wp-content/uploads/2022/06/cropped-Website-Logo.png"
     },
     {
       "id": "380739e3dda5",
@@ -6521,7 +7154,16 @@
       "source_name": "Space-Biff!",
       "url": "https://spacebiff.com/2026/12/01/primrose/",
       "published_at": "2026-12-01T21:24:20+00:00",
-      "fetched_at": "2026-12-18T13:58:51.537421+00:00"
+      "fetched_at": "2026-12-18T13:58:51.537421+00:00",
+      "image_urls": [
+        "https://spacebiff.com/wp-content/uploads/2026/12/1.-primheader.jpg?w=604",
+        "https://spacebiff.com/wp-content/uploads/2026/12/1.-primheader.jpg?w=1200",
+        "https://spacebiff.com/wp-content/uploads/2026/12/2.-wheel.jpg?w=604",
+        "https://spacebiff.com/wp-content/uploads/2026/12/3.-zodiac-spirits.jpg?w=604",
+        "https://spacebiff.com/wp-content/uploads/2026/12/4.-stuff-happens.jpg?w=604",
+        "https://spacebiff.com/wp-content/uploads/2026/12/5.-uh-oh-the-phantom-zone.jpg?w=604"
+      ],
+      "image_url": "https://spacebiff.com/wp-content/uploads/2026/12/1.-primheader.jpg?w=604"
     },
     {
       "id": "e1358c04a8bf",
@@ -6577,7 +7219,16 @@
       "source_name": "Space-Biff!",
       "url": "https://spacebiff.com/2026/11/30/chummy-sculpt-juxtafruit/",
       "published_at": "2026-12-01T00:25:29+00:00",
-      "fetched_at": "2026-12-18T08:46:45.217561+00:00"
+      "fetched_at": "2026-12-18T08:46:45.217561+00:00",
+      "image_urls": [
+        "https://spacebiff.com/wp-content/uploads/2026/11/1.-worst-header-yet.jpg?w=604",
+        "https://spacebiff.com/wp-content/uploads/2026/11/1.-worst-header-yet.jpg?w=1200",
+        "https://spacebiff.com/wp-content/uploads/2026/11/2.-shark.jpg?w=604",
+        "https://spacebiff.com/wp-content/uploads/2026/11/3.-mo-shark.jpg?w=604",
+        "https://spacebiff.com/wp-content/uploads/2026/11/4.-sculpt-this.jpg?w=604",
+        "https://spacebiff.com/wp-content/uploads/2026/11/5.-uhh.jpg?w=604"
+      ],
+      "image_url": "https://spacebiff.com/wp-content/uploads/2026/11/1.-worst-header-yet.jpg?w=604"
     },
     {
       "id": "bd1824b4c978",
@@ -6604,7 +7255,15 @@
       "source_name": "Stonemaier Games Blog",
       "url": "https://stonemaiergames.com/an-anchor-and-a-twist-what-makes-your-game-stand-out-in-2026/",
       "published_at": "2026-11-30T19:53:37+00:00",
-      "fetched_at": "2026-12-19T05:43:04.689946+00:00"
+      "fetched_at": "2026-12-19T05:43:04.689946+00:00",
+      "image_urls": [
+        "https://stonemaiergames.com/wp-content/uploads/2026/11/IMG_8089-scaled.jpeg",
+        "https://stonemaiergames.com/wp-content/uploads/2026/11/IMG_8089-scaled.jpeg?w=1200",
+        "https://stonemaiergames.com/wp-content/uploads/2026/11/IMG_8089-225x300.jpeg",
+        "https://stonemaiergames.com/wp-content/uploads/2026/11/803D3FCD-AE13-44FA-B6C8-6AB17234B5C1-300x225.jpg",
+        "https://stonemaiergames.com/wp-content/uploads/2015/08/Cover.jpg"
+      ],
+      "image_url": "https://stonemaiergames.com/wp-content/uploads/2026/11/IMG_8089-scaled.jpeg"
     },
     {
       "id": "88e6e29d73c0",
@@ -6632,7 +7291,16 @@
       "source_name": "Player Elimination",
       "url": "https://playerelimination.com/2026/11/30/two-councils-and-a-constitution-contemplations-on-coalition-councils-of-the-republic/",
       "published_at": "2026-11-30T14:00:00+00:00",
-      "fetched_at": "2026-12-20T05:37:08.555725+00:00"
+      "fetched_at": "2026-12-20T05:37:08.555725+00:00",
+      "image_urls": [
+        "https://playerelimination.com/wp-content/uploads/2026/11/pic9859885.png",
+        "https://playerelimination.com/wp-content/uploads/2026/11/pic9859885.png?w=1200",
+        "https://playerelimination.com/wp-content/uploads/2018/03/cropped-2018-03-10.jpg",
+        "https://playerelimination.com/wp-content/uploads/2026/11/pic9859885.png?w=850",
+        "https://playerelimination.com/wp-content/uploads/2026/11/1000012534.jpg?w=636",
+        "https://playerelimination.com/wp-content/uploads/2026/11/1000012618.jpg?w=980"
+      ],
+      "image_url": "https://playerelimination.com/wp-content/uploads/2026/11/pic9859885.png"
     },
     {
       "id": "bd93814d2c3a",
@@ -6825,7 +7493,16 @@
       "source_name": "Space-Biff!",
       "url": "https://spacebiff.com/2026/11/26/lunarpunk-midnight/",
       "published_at": "2026-11-26T19:23:42+00:00",
-      "fetched_at": "2026-12-18T13:57:54.659322+00:00"
+      "fetched_at": "2026-12-18T13:57:54.659322+00:00",
+      "image_urls": [
+        "https://spacebiff.com/wp-content/uploads/2026/11/1.-midnight-header.jpg?w=604",
+        "https://spacebiff.com/wp-content/uploads/2026/11/1.-midnight-header.jpg?w=1200",
+        "https://spacebiff.com/wp-content/uploads/2026/11/2.-bad-behavior.jpg?w=604",
+        "https://spacebiff.com/wp-content/uploads/2026/11/3.-vault-cracking.jpg?w=604",
+        "https://spacebiff.com/wp-content/uploads/2026/11/4.-crabs.jpg?w=604",
+        "https://spacebiff.com/wp-content/uploads/2026/11/5.-crabs-with-different-tablecloth.jpg?w=604"
+      ],
+      "image_url": "https://spacebiff.com/wp-content/uploads/2026/11/1.-midnight-header.jpg?w=604"
     },
     {
       "id": "79f6ed28a136",
@@ -6879,7 +7556,16 @@
       "source_name": "BoardGameWire",
       "url": "https://boardgamewire.com/index.php/2026/11/25/gama-pledges-to-rebuild-member-confidence-after-almost-half-its-board-resigns-in-less-than-a-month/",
       "published_at": "2026-11-25T13:36:16+00:00",
-      "fetched_at": "2026-12-18T08:46:37.053579+00:00"
+      "fetched_at": "2026-12-18T08:46:37.053579+00:00",
+      "image_urls": [
+        "https://boardgamewire.com/wp-content/uploads/2023/08/BoardGameWire-header.png",
+        "https://boardgamewire.com/wp-content/uploads/2023/04/cropped-logo-3-1.png",
+        "https://boardgamewire.com/wp-content/uploads/2024/07/Artboard-1-300x170.png",
+        "https://boardgamewire.com/wp-content/uploads/2026/11/GE-Display-Ads-BGW-03.png",
+        "https://boardgamewire.com/wp-content/uploads/2026/05/26005_BGWire-Sponsorship-Banner_WIP01_2200x440.png",
+        "https://boardgamewire.com/wp-content/uploads/2026/11/2200x440广告Banner-白骨精-1-1.jpg"
+      ],
+      "image_url": "https://boardgamewire.com/wp-content/uploads/2023/08/BoardGameWire-header.png"
     },
     {
       "id": "f8f079374ea3",
@@ -6907,7 +7593,16 @@
       "source_name": "BoardGameWire",
       "url": "https://boardgamewire.com/index.php/2026/11/25/asmodee-hit-take-time-continues-2026-awards-run-with-gouden-ludo-win-bomb-busters-and-men-nefer-also-triumph/",
       "published_at": "2026-11-25T10:00:00+00:00",
-      "fetched_at": "2026-12-18T08:25:00+00:00"
+      "fetched_at": "2026-12-18T08:25:00+00:00",
+      "image_urls": [
+        "https://boardgamewire.com/wp-content/uploads/2023/08/BoardGameWire-header.png",
+        "https://boardgamewire.com/wp-content/uploads/2023/04/cropped-logo-3-1.png",
+        "https://boardgamewire.com/wp-content/uploads/2024/07/Artboard-1-300x170.png",
+        "https://boardgamewire.com/wp-content/uploads/2026/11/GE-Display-Ads-BGW-03.png",
+        "https://boardgamewire.com/wp-content/uploads/2026/05/26005_BGWire-Sponsorship-Banner_WIP01_2200x440.png",
+        "https://boardgamewire.com/wp-content/uploads/2026/11/2200x440广告Banner-白骨精-1-1.jpg"
+      ],
+      "image_url": "https://boardgamewire.com/wp-content/uploads/2023/08/BoardGameWire-header.png"
     },
     {
       "id": "641ed2ec5793",
@@ -6934,7 +7629,16 @@
       "source_name": "Space-Biff!",
       "url": "https://spacebiff.com/2026/11/24/community-cats/",
       "published_at": "2026-11-25T04:00:12+00:00",
-      "fetched_at": "2026-12-18T13:58:51.537421+00:00"
+      "fetched_at": "2026-12-18T13:58:51.537421+00:00",
+      "image_urls": [
+        "https://spacebiff.com/wp-content/uploads/2026/11/1.-community-headercats.png?w=604",
+        "https://spacebiff.com/wp-content/uploads/2026/11/1.-community-headercats.png?w=1200",
+        "https://spacebiff.com/wp-content/uploads/2026/11/4.-close-up.jpg?w=604",
+        "https://spacebiff.com/wp-content/uploads/2026/11/3.-tools.jpg?w=604",
+        "https://spacebiff.com/wp-content/uploads/2026/11/2.-wide-shot.jpg?w=604",
+        "https://spacebiff.com/wp-content/uploads/2026/11/5.-kid.jpg?w=604"
+      ],
+      "image_url": "https://spacebiff.com/wp-content/uploads/2026/11/1.-community-headercats.png?w=604"
     },
     {
       "id": "70bbde148a73",
@@ -6988,7 +7692,16 @@
       "source_name": "Space-Biff!",
       "url": "https://spacebiff.com/2026/11/23/sdhistcon-2026/",
       "published_at": "2026-11-24T02:07:47+00:00",
-      "fetched_at": "2026-12-18T13:58:51.537421+00:00"
+      "fetched_at": "2026-12-18T13:58:51.537421+00:00",
+      "image_urls": [
+        "https://spacebiff.com/wp-content/uploads/2026/11/1.sdheadercon.jpg?w=604",
+        "https://spacebiff.com/wp-content/uploads/2026/11/1.sdheadercon.jpg?w=1200",
+        "https://spacebiff.com/wp-content/uploads/2026/11/2.-skunks.jpg?w=604",
+        "https://spacebiff.com/wp-content/uploads/2026/11/2.1-bobby.jpg?w=604",
+        "https://spacebiff.com/wp-content/uploads/2026/11/3.-shower.jpg?w=604",
+        "https://spacebiff.com/wp-content/uploads/2026/11/4.-ideas.jpg?w=604"
+      ],
+      "image_url": "https://spacebiff.com/wp-content/uploads/2026/11/1.sdheadercon.jpg?w=604"
     },
     {
       "id": "d6c66c77217f",
@@ -7015,7 +7728,13 @@
       "source_name": "Stonemaier Games Blog",
       "url": "https://stonemaiergames.com/from-a-single-store-to-23-million-subscribers/",
       "published_at": "2026-11-23T21:06:27+00:00",
-      "fetched_at": "2026-12-18T13:59:02.416307+00:00"
+      "fetched_at": "2026-12-18T13:59:02.416307+00:00",
+      "image_urls": [
+        "https://stonemaiergames.com/wp-content/uploads/2026/11/2026-11-23_08-57-48.png",
+        "https://stonemaiergames.com/wp-content/uploads/2026/11/2026-11-23_08-57-48.png?w=1200",
+        "https://stonemaiergames.com/wp-content/uploads/2015/08/Cover.jpg"
+      ],
+      "image_url": "https://stonemaiergames.com/wp-content/uploads/2026/11/2026-11-23_08-57-48.png"
     },
     {
       "id": "0ed590392152",
@@ -7042,7 +7761,16 @@
       "source_name": "BoardGameWire",
       "url": "https://boardgamewire.com/index.php/2026/11/23/steamforged-seeks-outside-investment-after-8-6m-loss-with-auditors-unable-to-determine-whether-it-can-meet-liabilities/",
       "published_at": "2026-11-23T17:39:11+00:00",
-      "fetched_at": "2026-12-18T13:57:18.608183+00:00"
+      "fetched_at": "2026-12-18T13:57:18.608183+00:00",
+      "image_urls": [
+        "https://boardgamewire.com/wp-content/uploads/2023/08/BoardGameWire-header.png",
+        "https://boardgamewire.com/wp-content/uploads/2023/04/cropped-logo-3-1.png",
+        "https://boardgamewire.com/wp-content/uploads/2024/07/Artboard-1-300x170.png",
+        "https://boardgamewire.com/wp-content/uploads/2026/11/GE-Display-Ads-BGW-03.png",
+        "https://boardgamewire.com/wp-content/uploads/2026/05/26005_BGWire-Sponsorship-Banner_WIP01_2200x440.png",
+        "https://boardgamewire.com/wp-content/uploads/2026/11/2200x440广告Banner-白骨精-1-1.jpg"
+      ],
+      "image_url": "https://boardgamewire.com/wp-content/uploads/2023/08/BoardGameWire-header.png"
     },
     {
       "id": "73d35fa9acba",
@@ -7070,7 +7798,16 @@
       "source_name": "BoardGameWire",
       "url": "https://boardgamewire.com/index.php/2026/11/23/renegade-mounts-major-dungeon-crawler-carl-retail-push-apologises-to-frustrated-backers-of-13-3m-crowdfunding-campaign/",
       "published_at": "2026-11-23T16:42:11+00:00",
-      "fetched_at": "2026-12-19T06:09:54.012143+00:00"
+      "fetched_at": "2026-12-19T06:09:54.012143+00:00",
+      "image_urls": [
+        "https://boardgamewire.com/wp-content/uploads/2023/08/BoardGameWire-header.png",
+        "https://boardgamewire.com/wp-content/uploads/2023/04/cropped-logo-3-1.png",
+        "https://boardgamewire.com/wp-content/uploads/2024/07/Artboard-1-300x170.png",
+        "https://boardgamewire.com/wp-content/uploads/2026/11/GE-Display-Ads-BGW-03.png",
+        "https://boardgamewire.com/wp-content/uploads/2026/05/26005_BGWire-Sponsorship-Banner_WIP01_2200x440.png",
+        "https://boardgamewire.com/wp-content/uploads/2026/11/2200x440广告Banner-白骨精-1-1.jpg"
+      ],
+      "image_url": "https://boardgamewire.com/wp-content/uploads/2023/08/BoardGameWire-header.png"
     },
     {
       "id": "d3fa15a3932e",
@@ -7151,7 +7888,16 @@
       "source_name": "Space-Biff!",
       "url": "https://spacebiff.com/2026/11/19/tiger/",
       "published_at": "2026-11-20T00:35:08+00:00",
-      "fetched_at": "2026-12-18T13:57:54.659322+00:00"
+      "fetched_at": "2026-12-18T13:57:54.659322+00:00",
+      "image_urls": [
+        "https://spacebiff.com/wp-content/uploads/2026/11/1.-tyger.jpg?w=604",
+        "https://spacebiff.com/wp-content/uploads/2026/11/1.-tyger.jpg?w=1200",
+        "https://spacebiff.com/wp-content/uploads/2026/11/2.-jungle.jpg?w=604",
+        "https://spacebiff.com/wp-content/uploads/2026/11/3.-order-of-death.jpg?w=604",
+        "https://spacebiff.com/wp-content/uploads/2026/11/4.-where-to-go.jpg?w=604",
+        "https://s.wordpress.com/wp-includes/images/rss.png?m=1354137473i"
+      ],
+      "image_url": "https://spacebiff.com/wp-content/uploads/2026/11/1.-tyger.jpg?w=604"
     },
     {
       "id": "d60449b89ecc",
@@ -7178,7 +7924,12 @@
       "source_name": "Shut Up & Sit Down (YouTube)",
       "url": "https://www.youtube.com/watch?v=gjv1QFZxUFw",
       "published_at": "2026-11-19T20:56:06+00:00",
-      "fetched_at": "2026-12-19T19:20:09.100694+00:00"
+      "fetched_at": "2026-12-19T19:20:09.100694+00:00",
+      "image_urls": [
+        "https://i.ytimg.com/vi/gjv1QFZxUFw/maxresdefault.jpg",
+        "https://i.ytimg.com/vi/gjv1QFZxUFw/hqdefault.jpg"
+      ],
+      "image_url": "https://i.ytimg.com/vi/gjv1QFZxUFw/maxresdefault.jpg"
     },
     {
       "id": "4edd4cd344f8",
@@ -7205,7 +7956,13 @@
       "source_name": "Stonemaier Games Blog",
       "url": "https://stonemaiergames.com/namiji-is-here/",
       "published_at": "2026-11-19T15:14:36+00:00",
-      "fetched_at": "2026-12-18T13:57:18.608183+00:00"
+      "fetched_at": "2026-12-18T13:57:18.608183+00:00",
+      "image_urls": [
+        "http://img.youtube.com/vi/tmndyIoZKhQ/0.jpg",
+        "https://i.ytimg.com/vi/tmndyIoZKhQ/hqdefault.jpg",
+        "https://stonemaiergames.com/wp-content/uploads/2015/08/Cover.jpg"
+      ],
+      "image_url": "http://img.youtube.com/vi/tmndyIoZKhQ/0.jpg"
     },
     {
       "id": "a616ac482e04",
@@ -7232,7 +7989,16 @@
       "source_name": "Player Elimination",
       "url": "https://playerelimination.com/2026/11/17/bleeding-magenta-a-hilt-review/",
       "published_at": "2026-11-17T15:01:39+00:00",
-      "fetched_at": "2026-12-19T19:19:35.605631+00:00"
+      "fetched_at": "2026-12-19T19:19:35.605631+00:00",
+      "image_urls": [
+        "https://playerelimination.com/wp-content/uploads/2026/11/pic9929705.png",
+        "https://playerelimination.com/wp-content/uploads/2026/11/pic9929705.png?w=1200",
+        "https://playerelimination.com/wp-content/uploads/2018/03/cropped-2018-03-10.jpg",
+        "https://playerelimination.com/wp-content/uploads/2026/11/pic9929705.png?w=478",
+        "https://playerelimination.com/wp-content/uploads/2026/11/1000012496.jpg?w=694",
+        "https://playerelimination.com/wp-content/uploads/2026/11/1000012495.jpg?w=480"
+      ],
+      "image_url": "https://playerelimination.com/wp-content/uploads/2026/11/pic9929705.png"
     },
     {
       "id": "f34e32ebf89f",
@@ -7259,7 +8025,14 @@
       "source_name": "Stonemaier Games Blog",
       "url": "https://stonemaiergames.com/top-lessons-learned-from-our-2026-releases/",
       "published_at": "2026-11-16T16:58:20+00:00",
-      "fetched_at": "2026-12-18T13:57:54.659322+00:00"
+      "fetched_at": "2026-12-18T13:57:54.659322+00:00",
+      "image_urls": [
+        "https://stonemaiergames.com/wp-content/uploads/2026/11/auction-items-2026.jpg",
+        "https://stonemaiergames.com/wp-content/uploads/2026/11/auction-items-2026.jpg?w=1200",
+        "https://stonemaiergames.com/wp-content/uploads/2026/11/auction-items-2026-1024x569.jpg",
+        "https://stonemaiergames.com/wp-content/uploads/2015/08/Cover.jpg"
+      ],
+      "image_url": "https://stonemaiergames.com/wp-content/uploads/2026/11/auction-items-2026.jpg"
     },
     {
       "id": "979cc9079d28",
@@ -7286,7 +8059,16 @@
       "source_name": "Player Elimination",
       "url": "https://playerelimination.com/2026/11/16/race-to-adventure-a-stardriven-gateway-review/",
       "published_at": "2026-11-16T14:16:59+00:00",
-      "fetched_at": "2026-12-19T19:20:02.299434+00:00"
+      "fetched_at": "2026-12-19T19:20:02.299434+00:00",
+      "image_urls": [
+        "https://playerelimination.com/wp-content/uploads/2026/11/sd_box.png",
+        "https://playerelimination.com/wp-content/uploads/2026/11/sd_box.png?w=1200",
+        "https://playerelimination.com/wp-content/uploads/2018/03/cropped-2018-03-10.jpg",
+        "https://playerelimination.com/wp-content/uploads/2026/11/1000012296.jpg?w=694",
+        "https://playerelimination.com/wp-content/uploads/2026/11/1000012297.jpg?w=694",
+        "https://playerelimination.com/wp-content/uploads/2026/11/1000012482.jpg?w=637"
+      ],
+      "image_url": "https://playerelimination.com/wp-content/uploads/2026/11/sd_box.png"
     },
     {
       "id": "c3fa12d9bd1a",
@@ -7556,7 +8338,16 @@
       "source_name": "Punchboard",
       "url": "https://punchboard.co.uk/decko-review/",
       "published_at": "2026-10-27T16:57:07+00:00",
-      "fetched_at": "2026-12-20T05:37:01.413442+00:00"
+      "fetched_at": "2026-12-20T05:37:01.413442+00:00",
+      "image_urls": [
+        "https://punchboard.co.uk/wp-content/uploads/2026/10/PXL_20261027_163114255.jpg",
+        "https://punchboard.co.uk/wp-content/uploads/2026/02/punchboard-logo-combined.png",
+        "https://punchboard.co.uk/wp-content/uploads/2026/10/PXL_20261027_163114255-1024x768.jpg",
+        "https://punchboard.co.uk/wp-content/uploads/2026/10/PXL_20261027_163342887-1024x768.jpg",
+        "https://punchboard.co.uk/wp-content/uploads/2026/10/PXL_20261027_163208444-1024x768.jpg",
+        "https://punchboard.co.uk/wp-content/uploads/2026/10/PXL_20261027_162923657-1024x768.jpg"
+      ],
+      "image_url": "https://punchboard.co.uk/wp-content/uploads/2026/10/PXL_20261027_163114255.jpg"
     },
     {
       "id": "682fbef55ed2",
@@ -7583,7 +8374,16 @@
       "source_name": "Player Elimination",
       "url": "https://playerelimination.com/2026/10/27/a-wavelength-1-10-review/",
       "published_at": "2026-10-27T13:00:00+00:00",
-      "fetched_at": "2026-12-19T19:19:43.109561+00:00"
+      "fetched_at": "2026-12-19T19:19:43.109561+00:00",
+      "image_urls": [
+        "https://playerelimination.com/wp-content/uploads/2026/10/ywalpqdg.jpeg",
+        "https://playerelimination.com/wp-content/uploads/2026/10/ywalpqdg.jpeg?w=640",
+        "https://playerelimination.com/wp-content/uploads/2018/03/cropped-2018-03-10.jpg",
+        "https://playerelimination.com/wp-content/uploads/2026/10/ywalpqdg.jpeg?w=615",
+        "https://playerelimination.com/wp-content/uploads/2026/10/1000012262.jpg?w=740",
+        "https://playerelimination.com/wp-content/uploads/2026/10/wavelength7010-square.jpg?w=423"
+      ],
+      "image_url": "https://playerelimination.com/wp-content/uploads/2026/10/ywalpqdg.jpeg"
     },
     {
       "id": "e455a8056917",
@@ -7639,7 +8439,16 @@
       "source_name": "Punchboard",
       "url": "https://punchboard.co.uk/chicago-northwestern-review/",
       "published_at": "2026-10-19T15:43:54+00:00",
-      "fetched_at": "2026-12-20T05:37:08.555725+00:00"
+      "fetched_at": "2026-12-20T05:37:08.555725+00:00",
+      "image_urls": [
+        "https://punchboard.co.uk/wp-content/uploads/2026/10/PXL_20261006_184332921.jpg",
+        "https://punchboard.co.uk/wp-content/uploads/2026/02/punchboard-logo-combined.png",
+        "https://punchboard.co.uk/wp-content/uploads/2026/10/PXL_20261006_184307485-1024x768.jpg",
+        "https://punchboard.co.uk/wp-content/uploads/2026/10/PXL_20261006_185027239-1024x768.jpg",
+        "https://punchboard.co.uk/wp-content/uploads/2026/10/PXL_20261006_184314025-1024x768.jpg",
+        "https://punchboard.co.uk/wp-content/uploads/2026/10/PXL_20261006_184301108-1024x768.jpg"
+      ],
+      "image_url": "https://punchboard.co.uk/wp-content/uploads/2026/10/PXL_20261006_184332921.jpg"
     },
     {
       "id": "6641cd71fa59",
@@ -7667,7 +8476,16 @@
       "source_name": "Punchboard",
       "url": "https://punchboard.co.uk/zenith-board-game-review/",
       "published_at": "2026-10-14T16:00:29+00:00",
-      "fetched_at": "2026-12-20T05:37:08.555725+00:00"
+      "fetched_at": "2026-12-20T05:37:08.555725+00:00",
+      "image_urls": [
+        "https://punchboard.co.uk/wp-content/uploads/2026/10/PXL_20260806_181136615.jpg",
+        "https://punchboard.co.uk/wp-content/uploads/2026/02/punchboard-logo-combined.png",
+        "https://punchboard.co.uk/wp-content/uploads/2026/10/PXL_20260806_181136615-1024x768.jpg",
+        "https://punchboard.co.uk/wp-content/uploads/2026/10/PXL_20260709_194537938.MP_-1024x665.jpg",
+        "https://punchboard.co.uk/wp-content/uploads/2026/10/PXL_20260709_194559505-1024x768.jpg",
+        "https://punchboard.co.uk/wp-content/uploads/2026/10/the-simpsons-student.gif"
+      ],
+      "image_url": "https://punchboard.co.uk/wp-content/uploads/2026/10/PXL_20260806_181136615.jpg"
     },
     {
       "id": "7ac6f9ee1b14",
@@ -8014,7 +8832,16 @@
       "source_name": "Player Elimination",
       "url": "https://playerelimination.com/2026/10/12/an-abroad-review/",
       "published_at": "2026-10-12T13:00:00+00:00",
-      "fetched_at": "2026-12-19T19:20:09.100694+00:00"
+      "fetched_at": "2026-12-19T19:20:09.100694+00:00",
+      "image_urls": [
+        "https://playerelimination.com/wp-content/uploads/2026/10/abroad_cover.png",
+        "https://playerelimination.com/wp-content/uploads/2026/10/abroad_cover.png?w=1200",
+        "https://playerelimination.com/wp-content/uploads/2018/03/cropped-2018-03-10.jpg",
+        "https://playerelimination.com/wp-content/uploads/2026/10/abroad_cover.png?w=765",
+        "https://playerelimination.com/wp-content/uploads/2026/10/1000011646.jpg?w=694",
+        "https://playerelimination.com/wp-content/uploads/2026/10/1000011645.jpg?w=694"
+      ],
+      "image_url": "https://playerelimination.com/wp-content/uploads/2026/10/abroad_cover.png"
     },
     {
       "id": "aeedf5ab7320",
@@ -8119,7 +8946,12 @@
       "source_name": "Shut Up & Sit Down (YouTube)",
       "url": "https://www.youtube.com/watch?v=33SCac9x_zc",
       "published_at": "2026-08-20T20:41:50+00:00",
-      "fetched_at": "2026-12-19T19:19:43.109561+00:00"
+      "fetched_at": "2026-12-19T19:19:43.109561+00:00",
+      "image_urls": [
+        "https://i.ytimg.com/vi/33SCac9x_zc/maxresdefault.jpg",
+        "https://i.ytimg.com/vi/33SCac9x_zc/hqdefault.jpg"
+      ],
+      "image_url": "https://i.ytimg.com/vi/33SCac9x_zc/maxresdefault.jpg"
     },
     {
       "id": "d29a37cd4abc",
@@ -8313,7 +9145,16 @@
       "source_name": "Shut Up & Sit Down",
       "url": "https://www.shutupandsitdown.com/susd-tariffs-and-sponsored-content/",
       "published_at": "2025-04-24T15:19:18+00:00",
-      "fetched_at": "2026-12-19T05:43:12.306193+00:00"
+      "fetched_at": "2026-12-19T05:43:12.306193+00:00",
+      "image_urls": [
+        "https://www.shutupandsitdown.com/wp-content/uploads/2022/06/cropped-Website-Logo.png",
+        "https://www.shutupandsitdown.com/wp-content/uploads/2019/01/shut-up-logo@2x.png",
+        "https://www.shutupandsitdown.com/wp-content/uploads/2019/01/logo-solid-stacked@2x.png",
+        "https://www.shutupandsitdown.com/wp-content/uploads/2020/12/pic5742040-1024x683.jpg",
+        "https://www.shutupandsitdown.com/wp-content/uploads/2019/06/5ee383dd79a86eaf0f83a448640e6f9e-1024x535.jpg",
+        "https://www.shutupandsitdown.com/wp-content/uploads/2019/06/Untitled-1-2-1024x454.jpg"
+      ],
+      "image_url": "https://www.shutupandsitdown.com/wp-content/uploads/2022/06/cropped-Website-Logo.png"
     },
     {
       "id": "64d5c141969d",
@@ -8341,7 +9182,16 @@
       "source_name": "Shut Up & Sit Down",
       "url": "https://www.shutupandsitdown.com/were-partnering-with-play-to-z-to-launch-exciting-new-games/",
       "published_at": "2024-11-27T00:00:08+00:00",
-      "fetched_at": "2026-12-19T05:43:19.737126+00:00"
+      "fetched_at": "2026-12-19T05:43:19.737126+00:00",
+      "image_urls": [
+        "https://www.shutupandsitdown.com/wp-content/uploads/2024/12/playtoz.png",
+        "https://www.shutupandsitdown.com/wp-content/uploads/2022/06/cropped-Website-Logo.png",
+        "https://www.shutupandsitdown.com/wp-content/uploads/2019/01/shut-up-logo@2x.png",
+        "https://www.shutupandsitdown.com/wp-content/uploads/2019/01/logo-solid-stacked@2x.png",
+        "https://www.shutupandsitdown.com/wp-content/uploads/2019/06/Pauls-big-collection-1024x770.jpg",
+        "https://www.shutupandsitdown.com/wp-content/uploads/2019/06/cc95a31ae563cb550d996833b55672db-1024x544.jpg"
+      ],
+      "image_url": "https://www.shutupandsitdown.com/wp-content/uploads/2024/12/playtoz.png"
     },
     {
       "id": "9c3ef4e52440",
@@ -8369,7 +9219,16 @@
       "source_name": "Shut Up & Sit Down",
       "url": "https://www.shutupandsitdown.com/shut-up-sit-down-quinns-quest-and-the-year-ahead/",
       "published_at": "2024-02-01T14:29:08+00:00",
-      "fetched_at": "2026-12-19T05:43:49.685271+00:00"
+      "fetched_at": "2026-12-19T05:43:49.685271+00:00",
+      "image_urls": [
+        "https://www.shutupandsitdown.com/wp-content/uploads/2024/02/2024-Update-Header-Image.jpg",
+        "https://www.shutupandsitdown.com/wp-content/uploads/2022/06/cropped-Website-Logo.png",
+        "https://www.shutupandsitdown.com/wp-content/uploads/2019/01/shut-up-logo@2x.png",
+        "https://www.shutupandsitdown.com/wp-content/uploads/2019/01/logo-solid-stacked@2x.png",
+        "https://www.shutupandsitdown.com/wp-content/uploads/2019/06/pic3485540_lg-1024x610.png",
+        "https://www.shutupandsitdown.com/wp-content/uploads/2019/06/98aec1a99f5683405e9484c1a70acea9-1024x766.jpg"
+      ],
+      "image_url": "https://www.shutupandsitdown.com/wp-content/uploads/2024/02/2024-Update-Header-Image.jpg"
     },
     {
       "id": "6e9c55120b56",
