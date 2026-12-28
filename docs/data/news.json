@@ -1,7 +1,256 @@
 {
-  "updated_at": "2026-12-27T23:58:43.995731+00:00",
+  "updated_at": "2026-12-28T16:50:50.440650+00:00",
   "total_sources": 16,
   "articles": [
+    {
+      "id": "542712116828",
+      "title_th": "Jamey Stegmaier ชวนมองอนาคต: คำถามสะท้อนตัวตนและการสร้างสรรค์ในวงการบอร์ดเกมสำหรับปี 2027",
+      "original_title": "Meaningful Creations, Play, Elevation, and Connections (2026-2027)",
+      "category": "Design & Culture",
+      "score": 8,
+      "score_reason": "บทความสะท้อนความคิดจากคนดังในวงการอย่าง Jamey ช่วยกระตุ้นให้ครีเอเตอร์และผู้เล่นหันมาทบทวนเป้าหมายและการเข้าสังคมผ่านบอร์ดเกมได้ดี",
+      "summary_bullets": [
+        "Jamey Stegmaier จาก Stonemaier Games แชร์มุมมองผ่านคำถาม 4 ข้อเพื่อมองย้อนอดีตและก้าวสู่อนาคตในปี 2027",
+        "พูดถึงการสร้างสรรค์ผลงาน การเลือกเกมที่จะเล่นโดยเน้น 'คนที่ร่วมเล่นและสถานที่' มากกว่าตัวเกม รวมถึงรายชื่อเกมใหม่ที่เขาสนใจอยากลอง",
+        "เน้นย้ำถึงความสำคัญของการสร้างคอมมูนิตี้ที่โอบกอดความหลากหลาย เห็นอกเห็นใจผู้อื่น และใช้ความเมตตานำทางในสังคม"
+      ],
+      "talking_points": [
+        "ถ้าให้ตั้งเป้าหมายเกี่ยวกับบอร์ดเกมในปี 2027 ของตัวเอง เพื่อนๆ อยากสร้าง, อยากเล่น หรืออยากสนับสนุนอะไรมากที่สุด?",
+        "สำหรับเพื่อนๆ การเลือกเล่นบอร์ดเกมสักครั้ง องค์ประกอบระหว่าง 'ตัวเกมที่ชอบ' กับ 'คนที่นั่งล้อมวงด้วย' อะไรมีผลกับความสุขมากกว่ากัน?"
+      ],
+      "tags": [
+        "Stonemaier Games",
+        "Jamey Stegmaier",
+        "Board Game Community",
+        "Reflection"
+      ],
+      "source_id": "stonemaier",
+      "source_name": "Stonemaier Games Blog",
+      "url": "https://stonemaiergames.com/meaningful-creations-play-elevation-and-connections-2026-2027/",
+      "image_url": "https://stonemaiergames.com/wp-content/uploads/2026/12/Photo-Nov-06-2026-10-16-51-AM-225x300.jpg",
+      "image_urls": [
+        "https://stonemaiergames.com/wp-content/uploads/2026/12/Photo-Nov-06-2026-10-16-51-AM-225x300.jpg",
+        "https://stonemaiergames.com/wp-content/uploads/2026/12/Photo-Sep-28-2026-2-22-33-PM-1-scaled.jpg",
+        "https://stonemaiergames.com/wp-content/uploads/2026/12/Photo-Sep-28-2026-2-22-33-PM-1-scaled.jpg?w=1200",
+        "https://stonemaiergames.com/wp-content/uploads/2015/08/Cover.jpg"
+      ],
+      "published_at": "2026-12-28T15:30:24+00:00",
+      "fetched_at": "2026-12-28T16:50:49.915318+00:00"
+    },
+    {
+      "id": "f67ffca7aed3",
+      "title_th": "สรุปประเด็นน่าสนใจปี 2026 จาก Rascal News: ตั้งแต่ Larp ธีม Cthulhu ยันเบื้องหลัง TTRPG",
+      "original_title": "2026 Wrapped: Thomas Manuel",
+      "category": "Design & Culture",
+      "score": 7,
+      "score_reason": "รวมเกร็ดความรู้และเรื่องราวเบื้องหลังวงการ TTRPG ที่อ่านสนุกและเปิดประเด็นคุยได้หลากหลาย",
+      "summary_bullets": [
+        "Rascal News เผยแพร่บทความสรุปประเด็นเด่นประจำปี 2026 โดย Thomas Manuel",
+        "ไฮไลต์เรื่องเล่าการทำ Live-Action Roleplay (LARP) ธีม H.P. Lovecraft และการใช้ TTRPG บำบัดกลุ่มเยาวชน",
+        "มีเรื่องราวเบื้องหลังวงการน่าสนใจ เช่น ประวัติศาสตร์เกม Fate และดีลลับของ RPG ที่ดัดแปลงจากซีรีส์ดัง"
+      ],
+      "talking_points": [
+        "ถ้าให้เลือก TTRPG มาปรับเล่นนอกรอบแบบ LARP คุณอยากลองเล่นธีมไหนมากที่สุด?",
+        "คิดว่าบอร์ดเกมหรือ TTRPG มีส่วนช่วยในการเข้าสังคมหรือบำบัดจิตใจผู้เล่นได้จริงแค่ไหน?"
+      ],
+      "tags": [
+        "Rascal News",
+        "TTRPG",
+        "Roleplay",
+        "Industry Trends"
+      ],
+      "source_id": "rascal-news",
+      "source_name": "Rascal News",
+      "url": "https://www.rascal.news/2026-wrapped-thomas-manuel/",
+      "image_url": "https://storage.ghost.io/c/ef/f6/eff60224-32f0-4628-a535-9939a71e5a38/content/images/2026/12/Rascal-Canva-Cover-1-.png",
+      "image_urls": [
+        "https://storage.ghost.io/c/ef/f6/eff60224-32f0-4628-a535-9939a71e5a38/content/images/2026/12/Rascal-Canva-Cover-1-.png",
+        "https://storage.ghost.io/c/ef/f6/eff60224-32f0-4628-a535-9939a71e5a38/content/images/2024/02/logo-1.webp",
+        "https://storage.ghost.io/c/ef/f6/eff60224-32f0-4628-a535-9939a71e5a38/content/images/size/w160/2025/10/bafkreidyvj5yyqqocdcxprgpat3ax3bubcc5ugofyq6eau3nixiaov6sbq-1.jpg",
+        "https://storage.ghost.io/c/ef/f6/eff60224-32f0-4628-a535-9939a71e5a38/content/images/size/w1200/2026/12/Rascal-Canva-Cover-1-.png",
+        "https://storage.ghost.io/c/ef/f6/eff60224-32f0-4628-a535-9939a71e5a38/content/images/size/w600/2026/12/Rascal-Canva-Cover-1--1.png",
+        "https://storage.ghost.io/c/ef/f6/eff60224-32f0-4628-a535-9939a71e5a38/content/images/size/w600/2026/12/Rascal-Canva-Cover-1--2.png"
+      ],
+      "published_at": "2026-12-28T15:00:00+00:00",
+      "fetched_at": "2026-12-28T16:50:33.785762+00:00"
+    },
+    {
+      "id": "cd787778eec1",
+      "title_th": "Red Panda Surprise: การ์ดเกมเบาสองหน้าที่สร้างวงดราม่าบนโต๊ะอาหารได้ตั้งแต่ตาแรก",
+      "original_title": "Red Panda Surprise Game Review",
+      "category": "New Release & Hype",
+      "score": 7,
+      "score_reason": "รีวิวเกมปาร์ตี้/การ์ดเกมน้ำหนักเบาที่เล่นง่าย เหมาะกับช่วงเทศกาลและวงบอร์ดเกมทั่วไป",
+      "summary_bullets": [
+        "เกมการ์ดน้ำหนักเบาที่พกพาสะดวกและสอนง่าย เหมาะกับการเล่นช่วงเทศกาลหรือเปิดวงบอร์ดเกม",
+        "ผู้เล่นแต่ละคนมีเดอร์การ์ด 10 ใบ เป้าหมายคือการทิ้งการ์ดในมือให้หมด",
+        "ระบบการเล่นที่ให้ลงการ์ดคว่ำและตัดสินจากแต้ม สร้างปฏิสัมพันธ์และจิตวิทยาในกลุ่มผู้เล่นได้ทันทีตั้งแต่ตาแรก"
+      ],
+      "talking_points": [
+        "ใครชอบเกมแนว Hand Management เบาๆ ที่บลัฟเพื่อนและสร้างเสียงหัวเราะบนโต๊ะอาหารบ้าง?",
+        "คุณมีเกมการ์ดกล่องเล็กเกมไหนที่เป็นเกมโปรดเวลาเอาไปเล่นกับเพื่อนใหม่?"
+      ],
+      "tags": [
+        "Red Panda Surprise",
+        "Card Game",
+        "Party Game",
+        "Meeple Mountain"
+      ],
+      "source_id": "meeple-mountain",
+      "source_name": "Meeple Mountain",
+      "url": "https://www.meeplemountain.com/reviews/red-panda-surprise/",
+      "image_url": "https://www.meeplemountain.com/wp-content/uploads/2026/12/Red-Panda-Surprise-1-768x1024.jpg",
+      "image_urls": [
+        "https://www.meeplemountain.com/wp-content/uploads/2026/12/Red-Panda-Surprise-1-768x1024.jpg",
+        "https://www.meeplemountain.com/wp-content/uploads/2026/12/Red-Panda-Surprise-Sharing.jpeg",
+        "https://www.meeplemountain.com/wp-content/uploads/2026/12/Red-Panda-Surprise-Sharing-600x338.jpeg?p=337117",
+        "https://b1803394.assetcdn.net/2.0/1803394/wp-content/uploads/2017/06/meeple-mountain-logo.png?lossy=1&strip=1&webp=1",
+        "https://b1803394.assetcdn.net/2.0/1803394/wp-content/uploads/2022/03/meeple-mountain-mini.png?lossy=1&strip=1&webp=1",
+        "https://b1803394.assetcdn.net/2.0/1803394/wp-content/uploads/2026/12/Red-Panda-Surprise-Header-990x557.jpeg?lossy=1&strip=1&webp=1"
+      ],
+      "published_at": "2026-12-28T14:00:11+00:00",
+      "fetched_at": "2026-12-28T16:50:33.785762+00:00"
+    },
+    {
+      "id": "30f9897578ec",
+      "title_th": "เจาะลึก Seas of Havoc: เมื่อเกมแนวผสมผสานระบบดันออกมาได้ลงตัวเกินคาด",
+      "original_title": "Under the Jolly Roger – A Seas of Havoc Review",
+      "category": "New Release & Hype",
+      "score": 7,
+      "score_reason": "บทวิเคราะห์เกมน่าสนใจสำหรับคนที่ชอบเกมธีมโจรสลัดและการผสมผสานระบบเมคานิกที่หลากหลาย",
+      "summary_bullets": [
+        "เกมที่นำระบบหลากหลายมาผสมกันมักจะเสี่ยงต่อความรู้สึกกระจัดกระจายและไม่กลมกล่อม",
+        "Seas of Havoc พิสูจน์ให้เห็นว่าสามารถนำระบบต่างๆ มาผสมผสานกันได้อย่างมีเอกลักษณ์เฉพาะตัว",
+        "แม้ดีไซน์จะไม่ใช่แนวคลีนๆ เรียบง่าย แต่มีความโฟกัสที่ชัดเจนในแต่ละส่วนของเกม"
+      ],
+      "talking_points": [
+        "คุณชอบเกมแนว Mashup ที่รวมหลายๆ เมคานิกไว้ด้วยกัน หรือชอบเกมที่โฟกัสระบบเดียวเน้นๆ มากกว่า?",
+        "เกมแนวโจรสลัดเรื่องไหนที่คุณคิดว่าทำระบบผสมผสานออกมาได้ดีที่สุด"
+      ],
+      "tags": [
+        "Seas of Havoc",
+        "Board Game Review",
+        "Thematic Game",
+        "Mechanics"
+      ],
+      "source_id": "player-elimination",
+      "source_name": "Player Elimination",
+      "url": "https://playerelimination.com/2026/12/28/a-seas-of-havoc-review/",
+      "image_url": "https://playerelimination.com/wp-content/uploads/2026/12/seasofhavoc_box.png",
+      "image_urls": [
+        "https://playerelimination.com/wp-content/uploads/2026/12/seasofhavoc_box.png",
+        "https://playerelimination.com/wp-content/uploads/2026/12/seasofhavoc_box.png?w=900",
+        "https://playerelimination.com/wp-content/uploads/2026/12/71psz14h4gl._ac_sl1500_.png?w=961",
+        "https://playerelimination.com/wp-content/uploads/2026/12/1000012381.jpg",
+        "https://playerelimination.com/wp-content/uploads/2026/12/1000012501.jpg?w=694",
+        "https://playerelimination.com/wp-content/uploads/2026/12/1000012502.jpg?w=694"
+      ],
+      "published_at": "2026-12-28T14:00:00+00:00",
+      "fetched_at": "2026-12-28T16:50:33.785762+00:00"
+    },
+    {
+      "id": "a6b145d37889",
+      "title_th": "ทำไมการทะเลาะกันเพราะเกมเศรษฐี (Monopoly) ถึงเป็นจิตวิญญาณที่แท้จริงของวันคริสต์มาส",
+      "original_title": "Monopoly arguments are the true spirit of Christmas",
+      "category": "Hot Debate",
+      "score": 8,
+      "score_reason": "ประเด็นชวนคุยสนุกๆ เกี่ยวกับวัฒนธรรมป๊อปและบอร์ดเกมคลาสสิกที่ทุกคนอินและมีประสบการณ์ร่วม",
+      "summary_bullets": [
+        "Monopoly กลายเป็นประเพณีช่วงฤดูหนาวในตะวันตกที่มักจบลงด้วยการทะเลาะกันในครอบครัว",
+        "แม้แต่นักรีวิวบอร์ดเกมสายฮาร์ดคอร์ก็ยังมองเห็นเสน่ห์บางอย่างที่ซ่อนอยู่เบื้องหลังดีไซน์ที่ถูกวิจารณ์มาตลอด",
+        "การปะทะคารมกันบนโต๊ะอาหารอาจเป็นจุดประสงค์ที่แท้จริงที่ทำให้เกมนี้ยังคงอยู่"
+      ],
+      "talking_points": [
+        "บ้านเรามีใครเคยวงแตกหรือโกรธกันจริงๆ เพราะเกม Monopoly หรือบอร์ดเกมแนวปะทะเดือดๆ แบบนี้บ้างไหม?",
+        "คุณคิดว่าเกมอย่าง Monopoly ควรถูกมองข้ามในฐานะเกมโบราณ หรือควรค่าแก่การหยิบมาเล่นเอาฮาในวงญาติ?"
+      ],
+      "tags": [
+        "Monopoly",
+        "Family Game",
+        "Board Game Culture",
+        "Hot Debate"
+      ],
+      "source_id": "wargamer",
+      "source_name": "Wargamer",
+      "url": "https://www.wargamer.com/monopoly/christmas-arguments",
+      "image_url": "https://www.wargamer.com/wp-content/sites/wargamer/2026/12/monopoly-christmas-board-game.jpg",
+      "image_urls": [
+        "https://www.wargamer.com/wp-content/sites/wargamer/2026/12/monopoly-christmas-board-game.jpg",
+        "https://www.wargamer.com/wp-content/sites/wargamer/2026/12/monopoly-christmas-board-game-550x309.jpg",
+        "https://www.wargamer.com/wp-content/sites/wargamer/2023/09/Tim_Linward_WG-96x96.jpg",
+        "https://www.wargamer.com/wp-content/sites/wargamer/2026/12/christmas-midwinter-festival-550x309.jpg",
+        "https://www.wargamer.com/wp-content/sites/wargamer/2026/12/monopoly-argument-550x309.jpg"
+      ],
+      "published_at": "2026-12-28T09:40:11+00:00",
+      "fetched_at": "2026-12-28T16:50:33.785762+00:00"
+    },
+    {
+      "id": "690d3de7a198",
+      "title_th": "พลังของโต๊ะเดโมที่ดี: ประสบการณ์เปลี่ยนชีวิตเกมเมอร์และการค้นพบนอกกระแส",
+      "original_title": "A Great Demo Table Changes Everything",
+      "category": "New Release & Hype",
+      "score": 7,
+      "score_reason": "เป็นบทความสะท้อนมุมมองการลองเกมใหม่ที่น่าสนใจและตรงใจสายบอร์ดเกมแต่งบน้อยหรือชอบลุ้นเกมม้ามืด",
+      "summary_bullets": [
+        "ผู้เขียนเล่าประสบการณ์การเดินงาน SPIEL Essen แล้วเสี่ยงดวงลองเดโมเกมแนวเศรษฐกิจ 'Ports of Call' จากสำนักพิมพ์ที่ไม่เคยรู้จัก",
+        "ชี้ให้เห็นว่าองค์ประกอบของโต๊ะเดโมที่ดี ทั้งกฏที่เข้าใจง่าย ทีมงาน และ 'Vibes' สามารถพลิกเกมจากโนเนมให้กลายเป็นเกมที่น่าสนใจได้ทันที",
+        "เน้นย้ำเสน่ห์ของการไปงานอีเวนต์บอร์ดเกมที่การเปิดใจลองอะไรใหม่ๆ มักให้ผลลัพธ์ที่คาดไม่ถึง"
+      ],
+      "talking_points": [
+        "เพื่อนๆ เคยตัดสินใจซื้อบอร์ดเกมสักเกมเพียงเพราะได้ลองเล่นที่โต๊ะเดโมในงานอีเวนต์ไหม? เล่าให้ฟังหน่อย",
+        "มีเกมม้ามืดตัวไหนบ้างไหม ที่ตอนแรกไม่ได้อยู่ในเรดาร์เลย แต่พอลองเดโมแล้วโดนป้ายยาจนต้องเสียเงินซื้อกลับบ้าน?"
+      ],
+      "tags": [
+        "SPIEL Essen",
+        "Board Game Demo",
+        "Tabletop Gaming",
+        "Publisher"
+      ],
+      "source_id": "bgg-news-blog",
+      "source_name": "BoardGameGeek News",
+      "url": "https://boardgamegeek.com/blog/1/blogpost/195021/a-great-demo-table-changes-everything",
+      "image_url": "https://cf.geekdo-images.com/Ln0pJ3oW9iqPi2RoYPNeDw__small/img/_14AZrY3J2AO_X2tjGbmxh2uILI=/fit-in/200x150/filters:strip_icc()/pic9991882.jpg",
+      "image_urls": [
+        "https://cf.geekdo-images.com/Ln0pJ3oW9iqPi2RoYPNeDw__small/img/_14AZrY3J2AO_X2tjGbmxh2uILI=/fit-in/200x150/filters:strip_icc()/pic9991882.jpg",
+        "https://cf.geekdo-images.com/wKGstcyzWci_5AjrRaplDg__small/img/N7-zMXHvRFk4hPzqyC1W5ERf5gU=/fit-in/200x150/filters:strip_icc()/pic9991883.jpg",
+        "https://cf.geekdo-images.com/KjPmNcXsVRPGN5PYSV8Rug__small/img/xywtMNUoCqJe0Wmvs8-2wh510_I=/fit-in/200x150/filters:strip_icc()/pic9991884.jpg",
+        "https://cf.geekdo-images.com/-BcxXYt1U6iU9DBXw6tKDw__small/img/m8GHB7lUznhqyEHa_xmpRZY9GIg=/fit-in/200x150/filters:strip_icc()/pic9991885.jpg",
+        "https://cf.geekdo-images.com/CBZbEWbiIB6Jbttcfzl41w__small/img/2Uozr07mbvw43lw7o-3iM2wCyLE=/fit-in/200x150/filters:strip_icc()/pic9991886.jpg",
+        "https://cf.geekdo-images.com/j7BMgqK1J28Fw9plyPP1PQ__small/img/MoDFKrMGLfBdhAEfxUaqJGgTDGY=/fit-in/200x150/filters:strip_icc()/pic9991887.jpg"
+      ],
+      "published_at": "2026-12-28T07:00:02+00:00",
+      "fetched_at": "2026-12-28T16:50:49.915318+00:00"
+    },
+    {
+      "id": "761e3cc8030f",
+      "title_th": "รีวิว Carolus Magnus: คลาสสิกเกมวางแผนจาก Leo Colovini ที่ยังน่าสนใจ",
+      "original_title": "Dale Yu: Review of Carolus Magnus",
+      "category": "New Release & Hype",
+      "score": 6,
+      "score_reason": "เป็นการรีวิวเกมเก่า/เกมคลาสสิก เหมาะกับกลุ่มผู้เล่นเฉพาะกลุ่มที่ชอบแนว Eurogame ดั้งเดิม",
+      "summary_bullets": [
+        "Carolus Magnus เป็นผลงานการออกแบบโดย Leo Colovini จัดจำหน่ายโดย Playte",
+        "รองรับผู้เล่น 2-4 คน ใช้เวลาเล่นประมาณ 60 นาที เหมาะสำหรับอายุ 14 ปีขึ้นไป",
+        "ระบบการเล่นใช้การบริหารจัดการกลุ่มบล็อกทรงหกเหลี่ยมขนาดเล็กและตัวหมาก Paladins"
+      ],
+      "talking_points": [
+        "ใครเคยเล่นเกมคลาสสิกของ Leo Colovini อย่าง Carolus Magnusโหวตกันหน่อยว่ากลไกยุคเก่าแบบนี้ยังสนุกในยุคนี้ไหม",
+        "คุณชอบเกมแนว Area Control ยุคเก่าที่เซ็ตอัพเรียบง่ายแบบนี้หรือเปล่า"
+      ],
+      "tags": [
+        "Carolus Magnus",
+        "Leo Colovini",
+        "Eurogame",
+        "Board Game Review"
+      ],
+      "source_id": "opinionated-gamers",
+      "source_name": "Opinionated Gamers",
+      "url": "https://opinionatedgamers.com/2026/12/28/dale-yu-review-of-carolus-magnus/",
+      "image_url": "",
+      "image_urls": [],
+      "published_at": "2026-12-28T06:16:33+00:00",
+      "fetched_at": "2026-12-28T16:50:33.785762+00:00"
+    },
     {
       "id": "cc02c0eea02d",
       "title_th": "เมื่อประวัติศาสตร์ถูกบิดรูปได้: มุมมองการออกแบบบอร์ดเกมสะท้อนสังคมและกาลเวลา",
@@ -555,6 +804,37 @@
       "url": "https://opinionatedgamers.com/2026/12/25/dale-yu-review-of-the-birth-of-the-post/",
       "published_at": "2026-12-25T07:47:20+00:00",
       "fetched_at": "2026-12-25T13:56:53.957761+00:00"
+    },
+    {
+      "id": "3a4659558ddb",
+      "title_th": "The Dice Tower ปล่อยคลิป Yule Log ต้อนรับคริสต์มาส ให้แฟนๆ เปิดคลอแต่งบรรยากาศ",
+      "original_title": "The Dice Tower Yule Log (add your own music)",
+      "category": "Design & Culture",
+      "score": 3,
+      "score_reason": "เป็นวิดีโอแบ็คกราวด์ช่วงเทศกาลทั่วไป ไม่มีประเด็นให้นำไปถกเถียงหรือทำคอนเทนต์เชิงลึก",
+      "summary_bullets": [
+        "The Dice Tower ทำวิดีโอแบ็คกราวด์ Yule Log สำหรับเปิดในช่วงวันคริสต์มาส",
+        "เนื่องจากปัญหาเรื่องลิขสิทธิ์เพลง จึงไม่มีเพลงประกอบมาให้ ผู้ชมต้องใส่เพลงเองตามชอบ",
+        "เป็นการส่งความสุขและคำอวยพรวันคริสต์มาสให้กับคอมมูนิตี้คนรักบอร์ดเกม"
+      ],
+      "talking_points": [
+        "ปกติเวลาเพื่อนๆ นั่งเล่นบอร์ดเกมหรือจัดโต๊ะช่วงเทศกาล ชอบเปิดเพลงแนวไหนคลอไปด้วย?"
+      ],
+      "tags": [
+        "The Dice Tower",
+        "Christmas",
+        "Yule Log",
+        "Community"
+      ],
+      "source_id": "dicetower",
+      "source_name": "The Dice Tower",
+      "url": "https://dicetower.com/video/dice-tower-yule-log-add-your-own-music",
+      "image_url": "https://dicetower.com/sites/default/files/youtube_images/hqdefault.jpg%3Fv%3D7",
+      "image_urls": [
+        "https://dicetower.com/sites/default/files/youtube_images/hqdefault.jpg%3Fv%3D7"
+      ],
+      "published_at": "2026-12-25T01:12:46+00:00",
+      "fetched_at": "2026-12-28T16:50:49.915318+00:00"
     },
     {
       "id": "7a1636f5f850",
