@@ -105,6 +105,10 @@
     }
 
     if (img) {
+      if (zoom < 1) {
+        ctx.fillStyle = "#121714";
+        ctx.fillRect(x, y, w, h);
+      }
       const ir = img.width / img.height;
       const br = w / h;
       let dw, dh;
@@ -116,7 +120,7 @@
         dh = dw / ir;
       }
       const dx = x + (w - dw) / 2;
-      const maxShiftY = Math.max(40, (dh - h) / 2 + 40);
+      const maxShiftY = Math.max(40, Math.abs(dh - h) / 2 + 40);
       const dy = y + (h - dh) / 2 + offsetPct * maxShiftY;
       ctx.drawImage(img, dx, dy, dw, dh);
     } else {
