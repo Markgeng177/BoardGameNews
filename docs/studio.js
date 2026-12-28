@@ -159,6 +159,7 @@
     organicPhotoInput: document.getElementById("organicPhotoInput"),
     canvas: document.getElementById("studioCanvas"),
     canvasSwapHint: document.getElementById("canvasSwapHint"),
+    previewSizeToggleBtn: document.getElementById("previewSizeToggleBtn"),
     downloadPngBtn: document.getElementById("downloadPngBtn"),
   };
 
@@ -2234,6 +2235,16 @@ ${refineBlock}
     });
 
     el.downloadPngBtn.addEventListener("click", downloadPng);
+
+    // Mobile sticky preview expand/compact toggle
+    if (el.previewSizeToggleBtn) {
+      el.previewSizeToggleBtn.addEventListener("click", () => {
+        const col = el.canvasPreviewBox?.closest(".studio-preview-col");
+        if (!col) return;
+        const expanded = col.classList.toggle("is-mobile-expanded");
+        el.previewSizeToggleBtn.textContent = expanded ? "ย่อพรีวิว" : "ขยายใหญ่";
+      });
+    }
 
     // 4-Pillar Tracker Log
     el.logPostBtn.addEventListener("click", () => {

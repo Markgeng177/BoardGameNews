@@ -7,7 +7,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=Prompt:wght@500;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=20261228" />
+  <link rel="stylesheet" href="styles.css?v=20261228b" />
 </head>
 <body>
   <header class="topbar">
@@ -554,7 +554,10 @@
                   <h3>พรีวิวภาพจริง (4:5)</h3>
                   <span class="studio-muted">1080 × 1350 px · FB + IG</span>
                 </div>
-                <button id="downloadPngBtn" class="btn btn-studio-primary" type="button">ดาวน์โหลด .PNG</button>
+                <div class="preview-head-actions">
+                  <button id="previewSizeToggleBtn" class="btn btn-subtle mobile-only-btn" type="button">ขยายใหญ่</button>
+                  <button id="downloadPngBtn" class="btn btn-studio-primary" type="button">ดาวน์โหลด .PNG</button>
+                </div>
               </div>
               <div class="canvas-stage">
                 <canvas id="studioCanvas" width="1080" height="1350"></canvas>
@@ -604,8 +607,8 @@
 
   <div id="toast" class="toast" role="status" aria-live="polite"></div>
 
-  <script src="app.js?v=20261228"></script>
-  <script src="store-templates.js?v=20261228"></script>
-  <script src="studio.js?v=20261228"></script>
+  <script src="app.js?v=20261228b"></script>
+  <script src="store-templates.js?v=20261228b"></script>
+  <script src="studio.js?v=20261228b"></script>
 </body>
 </html>

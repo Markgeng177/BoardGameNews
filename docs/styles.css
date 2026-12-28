@@ -991,8 +991,12 @@ body.drawer-open {
   display: grid;
   grid-template-columns: minmax(0, 1.08fr) minmax(340px, 0.92fr);
   gap: 20px;
-  align-items: start;
+  align-items: stretch;
   padding-bottom: 48px;
+}
+
+.studio-preview-col {
+  align-self: stretch;
 }
 
 .studio-controls {
@@ -1570,7 +1574,7 @@ body.drawer-open {
 /* Preview Column */
 .studio-preview-sticky {
   position: sticky;
-  top: 78px;
+  top: 82px;
 }
 
 .studio-preview-head {
@@ -1579,6 +1583,16 @@ body.drawer-open {
   justify-content: space-between;
   gap: 10px;
   margin-bottom: 12px;
+}
+
+.preview-head-actions {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.mobile-only-btn {
+  display: none;
 }
 
 .studio-preview-head h3 {
@@ -1593,12 +1607,16 @@ body.drawer-open {
   border: 1px solid var(--border);
   background: #101418;
   box-shadow: 0 12px 32px rgba(0, 0, 0, 0.3);
+  display: flex;
+  justify-content: center;
 }
 
 #studioCanvas {
   display: block;
   width: 100%;
   height: auto;
+  max-height: calc(100vh - 205px);
+  object-fit: contain;
   aspect-ratio: 4 / 5;
 }
 
@@ -1652,18 +1670,58 @@ body.drawer-open {
   }
   .studio-preview-col {
     order: -1;
+    position: sticky;
+    top: 62px;
+    z-index: 15;
   }
   .studio-preview-sticky {
     position: static;
   }
+  .mobile-only-btn {
+    display: inline-flex;
+  }
+  .studio-preview-panel {
+    padding: 10px 12px;
+    box-shadow: 0 10px 26px rgba(0, 0, 0, 0.38);
+    backdrop-filter: blur(10px);
+  }
+  .studio-preview-head {
+    margin-bottom: 8px;
+  }
+  .studio-preview-head .studio-muted {
+    display: none;
+  }
   .canvas-stage,
   .organic-photo-frame {
-    max-width: 360px;
+    max-width: 340px;
     margin: 0 auto;
+    transition: max-width 0.2s ease;
+  }
+  /* Compact sticky mobile dock by default so preview glides with scroll without blocking editing */
+  .studio-preview-col:not(.is-mobile-expanded) .canvas-stage {
+    max-width: 175px;
+  }
+  .studio-preview-col:not(.is-mobile-expanded) #studioCanvas {
+    max-height: 220px;
+  }
+  .studio-preview-col:not(.is-mobile-expanded) #canvasSwapHint {
+    display: none;
+  }
+  .studio-preview-col.is-mobile-expanded .canvas-stage {
+    max-width: 340px;
+  }
+  .studio-preview-col.is-mobile-expanded #studioCanvas {
+    max-height: 60vh;
   }
 }
 
 @media (max-width: 640px) {
+  .topbar {
+    position: static;
+  }
+  .studio-preview-col {
+    top: 8px;
+  }
   .mode-switcher {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));

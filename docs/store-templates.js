@@ -302,35 +302,87 @@
     const hlColor = opts.hlColor || ACCENT;
     const hlBg = opts.hlBg || null;
     const align = opts.align || "left";
+    const pillPadX = hlBg ? 14 : 0;
+    const pillGap = hlBg ? 8 : 0;
 
     ctx.save();
-    if (opts.shadow) {
-      ctx.shadowColor = opts.shadow;
-      ctx.shadowBlur = 22;
-      ctx.shadowOffsetY = 6;
-    }
     ctx.textAlign = "left";
     ctx.textBaseline = "top";
 
     lines.forEach((tokens, idx) => {
       const ly = y + idx * lineH;
-      const totalW = tokens.reduce((acc, t) => acc + ctx.measureText(t.text).width, 0);
-      let dx = align === "center" ? x - totalW / 2 : x;
 
+      // Merge consecutive tokens with same highlight state so [[เปิดทุกวัน]] renders as ONE clean pill!
+      const runs = [];
       for (const tok of tokens) {
-        const tw = ctx.measureText(tok.text).width;
-        if (tok.highlight && hlBg) {
-          ctx.save();
-          ctx.shadowColor = "transparent";
-          roundRectPath(ctx, dx - 10, ly - 4, tw + 20, lineH * 0.94, 12);
-          ctx.fillStyle = hlBg;
-          ctx.fill();
-          ctx.restore();
+        if (!tok.text) continue;
+        const prev = runs[runs.length - 1];
+        if (prev && prev.highlight === tok.highlight) {
+          prev.text += tok.text;
+        } else {
+          runs.push({ text: tok.text, highlight: tok.highlight });
         }
-        ctx.fillStyle = tok.highlight ? hlColor : baseColor;
-        ctx.fillText(tok.text, dx, ly);
-        dx += tw;
       }
+
+      // Compute exact width including pill padding & spacing
+      const runWidths = runs.map((r) => ctx.measureText(r.text).width);
+      let totalW = 0;
+      runs.forEach((r, i) => {
+        if (r.highlight && hlBg) {
+          totalW += pillPadX * 2 + runWidths[i];
+          if (i > 0) totalW += pillGap;
+          if (i < runs.length - 1) totalW += pillGap;
+        } else {
+          totalW += runWidths[i];
+        }
+      });
+
+      const startX = align === "center" ? x - totalW / 2 : x;
+
+      // Pass 1: Draw all highlight pill backgrounds FIRST (never covers any text!)
+      if (hlBg) {
+        let dx = startX;
+        runs.forEach((r, i) => {
+          const rw = runWidths[i];
+          if (r.highlight) {
+            if (i > 0) dx += pillGap;
+            ctx.save();
+            ctx.shadowColor = "transparent";
+            roundRectPath(ctx, dx, ly - 2, rw + pillPadX * 2, lineH * 0.9, 12);
+            ctx.fillStyle = hlBg;
+            ctx.fill();
+            ctx.restore();
+            dx += rw + pillPadX * 2;
+            if (i < runs.length - 1) dx += pillGap;
+          } else {
+            dx += rw;
+          }
+        });
+      }
+
+      // Pass 2: Draw all crisp text on top
+      let dx = startX;
+      runs.forEach((r, i) => {
+        const rw = runWidths[i];
+        ctx.save();
+        if (opts.shadow && !(r.highlight && hlBg)) {
+          ctx.shadowColor = opts.shadow;
+          ctx.shadowBlur = 22;
+          ctx.shadowOffsetY = 6;
+        }
+        if (r.highlight && hlBg) {
+          if (i > 0) dx += pillGap;
+          ctx.fillStyle = hlColor;
+          ctx.fillText(r.text, dx + pillPadX, ly);
+          dx += rw + pillPadX * 2;
+          if (i < runs.length - 1) dx += pillGap;
+        } else {
+          ctx.fillStyle = r.highlight ? hlColor : baseColor;
+          ctx.fillText(r.text, dx, ly);
+          dx += rw;
+        }
+        ctx.restore();
+      });
     });
     ctx.restore();
   }
@@ -739,9 +791,18 @@
       ctx.fillText("Board Game Everyday", padX + 86, 81);
       if (badge) drawPill(ctx, W - padX, 59, badge, { alignRight: true, bg: "rgba(149,228,73,0.16)", border: ACCENT, color: ACCENT });
 
-      // Collage dominates upper-middle 64%
+      // Dynamically measure text block so collage & typography NEVER overlap
+      const hs = Math.round(58 * fontScale);
+      const hlh = Math.round(hs * 1.18);
+      ctx.font = `800 ${hs}px "Prompt", "IBM Plex Sans Thai", sans-serif`;
+      const hLines = wrapRichLines(ctx, headRaw, innerW, 2);
+      ctx.font = `500 25px "IBM Plex Sans Thai", sans-serif`;
+      const sLines = subRaw ? wrapPlainLines(ctx, subRaw, innerW, 2) : [];
+
+      const footH = showFooter ? 150 : 48;
+      const textBlockH = hLines.length * hlh + (sLines.length ? sLines.length * 34 + 10 : 0) + 34;
       const gridTop = 140;
-      const gridH = 740;
+      const gridH = Math.max(420, H - gridTop - footH - textBlockH);
       const hitboxes = drawCollageRegion(ctx, photos, { x: padX, y: gridTop, w: innerW, h: gridH }, {
         ...commonCollage,
         gap: 14,
@@ -751,16 +812,13 @@
         showTags: true,
       });
 
-      const hs = Math.round(58 * fontScale);
-      const hlh = Math.round(hs * 1.18);
+      const headY = gridTop + gridH + 24;
       ctx.font = `800 ${hs}px "Prompt", "IBM Plex Sans Thai", sans-serif`;
-      const hLines = wrapRichLines(ctx, headRaw, innerW, 2);
-      drawRichHeadline(ctx, hLines, padX, gridTop + gridH + 28, hlh, { baseColor: "#FFFFFF", hlColor: ACCENT });
+      drawRichHeadline(ctx, hLines, padX, headY, hlh, { baseColor: "#FFFFFF", hlColor: ACCENT });
 
-      let sy = gridTop + gridH + 28 + hLines.length * hlh + 8;
-      if (subRaw) {
+      let sy = headY + hLines.length * hlh + 8;
+      if (sLines.length) {
         ctx.font = `500 25px "IBM Plex Sans Thai", sans-serif`;
-        const sLines = wrapPlainLines(ctx, subRaw, innerW, 2);
         ctx.fillStyle = "rgba(235,244,236,0.78)";
         ctx.textAlign = "left";
         ctx.textBaseline = "top";
@@ -772,7 +830,7 @@
     }
 
     // ---------------------------------------------------------
-    // 5. CLEAN WHITE MAGAZINE (Kinfolk / Monocle 68% Photo Field)
+    // 5. CLEAN WHITE MAGAZINE (Kinfolk / Monocle Photo Field)
     // ---------------------------------------------------------
     if (templateId === "kinfolk") {
       ctx.fillStyle = "#FFFFFF";
@@ -795,24 +853,32 @@
       ctx.fillStyle = "#141915";
       ctx.fillRect(padX, 118, innerW, 2);
 
-      // Huge crisp square-cornered magazine collage
-      const hitboxes = drawCollageRegion(ctx, photos, { x: padX, y: 140, w: innerW, h: 770 }, {
+      const hs = Math.round(58 * fontScale);
+      const hlh = Math.round(hs * 1.18);
+      ctx.font = `800 ${hs}px "Prompt", "IBM Plex Sans Thai", sans-serif`;
+      const hLines = wrapRichLines(ctx, headRaw, innerW, 2);
+      ctx.font = `500 24px "IBM Plex Sans Thai", sans-serif`;
+      const sLines = subRaw ? wrapPlainLines(ctx, subRaw, innerW, 2) : [];
+
+      const footH = showFooter ? 150 : 48;
+      const textBlockH = hLines.length * hlh + (sLines.length ? sLines.length * 34 + 10 : 0) + 34;
+      const gridTop = 140;
+      const gridH = Math.max(420, H - gridTop - footH - textBlockH);
+
+      const hitboxes = drawCollageRegion(ctx, photos, { x: padX, y: gridTop, w: innerW, h: gridH }, {
         ...commonCollage,
         gap: 12,
         radius: 6,
         showTags: false,
       });
 
-      const hs = Math.round(58 * fontScale);
-      const hlh = Math.round(hs * 1.18);
+      const headY = gridTop + gridH + 24;
       ctx.font = `800 ${hs}px "Prompt", "IBM Plex Sans Thai", sans-serif`;
-      const hLines = wrapRichLines(ctx, headRaw, innerW, 2);
-      drawRichHeadline(ctx, hLines, padX, 938, hlh, { baseColor: "#141915", hlColor: BAMBOO });
+      drawRichHeadline(ctx, hLines, padX, headY, hlh, { baseColor: "#141915", hlColor: BAMBOO });
 
-      const sy = 938 + hLines.length * hlh + 8;
-      if (subRaw) {
+      const sy = headY + hLines.length * hlh + 8;
+      if (sLines.length) {
         ctx.font = `500 24px "IBM Plex Sans Thai", sans-serif`;
-        const sLines = wrapPlainLines(ctx, subRaw, innerW, 2);
         ctx.fillStyle = "#525E54";
         ctx.textAlign = "left";
         ctx.textBaseline = "top";
@@ -827,7 +893,19 @@
     // 6. VIBRANT SPLIT BAMBOO (Top edge-to-edge photos, bottom deep bamboo band)
     // ---------------------------------------------------------
     if (templateId === "split_green") {
-      const splitY = 760;
+      const px = 60;
+      const iw = W - px * 2;
+      const hs = Math.round(58 * fontScale);
+      const hlh = Math.round(hs * 1.18);
+      ctx.font = `800 ${hs}px "Prompt", "IBM Plex Sans Thai", sans-serif`;
+      const hLines = wrapRichLines(ctx, headRaw, iw, 2);
+      ctx.font = `500 25px "IBM Plex Sans Thai", sans-serif`;
+      const sLines = subRaw ? wrapPlainLines(ctx, subRaw, iw, 2) : [];
+
+      const sheetContentH = 40 + hLines.length * hlh + (sLines.length ? sLines.length * 35 + 14 : 10) + 74 + (showFooter ? 142 : 44);
+      const sheetY = Math.min(730, H - sheetContentH);
+      const splitY = sheetY + 30;
+
       const hitboxes = drawCollageRegion(ctx, photos, { x: 0, y: 0, w: W, h: splitY }, {
         ...commonCollage,
         gap: photos.length > 1 ? 8 : 0,
@@ -851,7 +929,6 @@
       if (badge) drawPill(ctx, W - 44, 52, badge, { alignRight: true, bg: "#141915", color: ACCENT, h: 44 });
 
       // Bottom vibrant bamboo sheet
-      const sheetY = splitY - 30;
       const sg = ctx.createLinearGradient(0, sheetY, W, H);
       sg.addColorStop(0, "#245C20");
       sg.addColorStop(1, "#123214");
@@ -862,26 +939,22 @@
       ctx.restore();
       drawGrain(ctx, grainPattern, W, H, showGrain);
 
-      const px = 60;
-      const iw = W - px * 2;
-      const hs = Math.round(60 * fontScale);
-      const hlh = Math.round(hs * 1.18);
       ctx.font = `800 ${hs}px "Prompt", "IBM Plex Sans Thai", sans-serif`;
-      const hLines = wrapRichLines(ctx, headRaw, iw, 2);
-      drawRichHeadline(ctx, hLines, px, sheetY + 40, hlh, { baseColor: "#FFFFFF", hlColor: "#D8FF8D" });
+      drawRichHeadline(ctx, hLines, px, sheetY + 38, hlh, { baseColor: "#FFFFFF", hlColor: "#D8FF8D" });
 
-      let cy = sheetY + 40 + hLines.length * hlh + 12;
-      if (subRaw) {
+      let cy = sheetY + 38 + hLines.length * hlh + 10;
+      if (sLines.length) {
         ctx.font = `500 25px "IBM Plex Sans Thai", sans-serif`;
-        const sLines = wrapPlainLines(ctx, subRaw, iw, 2);
         ctx.fillStyle = "rgba(240,255,235,0.88)";
         ctx.textAlign = "left";
         ctx.textBaseline = "top";
         sLines.forEach((l, i) => ctx.fillText(l, px, cy + i * 35));
-        cy += sLines.length * 35 + 22;
+        cy += sLines.length * 35 + 20;
+      } else {
+        cy += 16;
       }
 
-      drawKeysStrip(ctx, px, Math.min(cy, H - 208), iw, "solid");
+      drawKeysStrip(ctx, px, cy, iw, "solid");
       if (showFooter) drawTwoLineBranchFooter(ctx, px, H - 134, iw, false);
       return hitboxes;
     }
@@ -1029,9 +1102,18 @@
       ctx.fillText("Board Game Everyday", padX + 86, 81);
       if (badge) drawPill(ctx, W - padX, 59, badge, { alignRight: true, bg: "#193112", color: ACCENT });
 
-      // White framed photo collage
+      // Dynamically measure text block so collage & typography NEVER overlap
+      const hs = Math.round(58 * fontScale);
+      const hlh = Math.round(hs * 1.18);
+      ctx.font = `800 ${hs}px "Prompt", "IBM Plex Sans Thai", sans-serif`;
+      const hLines = wrapRichLines(ctx, headRaw, innerW, 2);
+      ctx.font = `500 24px "IBM Plex Sans Thai", sans-serif`;
+      const sLines = subRaw ? wrapPlainLines(ctx, subRaw, innerW, 2) : [];
+
+      const footH = showFooter ? 160 : 48;
+      const textBlockH = hLines.length * hlh + (sLines.length ? sLines.length * 34 + 10 : 0) + 36;
       const gridTop = 138;
-      const gridH = 710;
+      const gridH = Math.max(400, H - gridTop - footH - textBlockH);
       const hitboxes = drawCollageRegion(ctx, photos, { x: padX, y: gridTop, w: innerW, h: gridH }, {
         ...commonCollage,
         gap: 16,
@@ -1042,16 +1124,13 @@
         shadow: "rgba(25, 49, 18, 0.14)",
       });
 
-      const hs = Math.round(58 * fontScale);
-      const hlh = Math.round(hs * 1.18);
+      const headY = gridTop + gridH + 24;
       ctx.font = `800 ${hs}px "Prompt", "IBM Plex Sans Thai", sans-serif`;
-      const hLines = wrapRichLines(ctx, headRaw, innerW, 2);
-      drawRichHeadline(ctx, hLines, padX, gridTop + gridH + 28, hlh, { baseColor: "#172D11", hlColor: "#FFFFFF", hlBg: BAMBOO });
+      drawRichHeadline(ctx, hLines, padX, headY, hlh, { baseColor: "#172D11", hlColor: "#FFFFFF", hlBg: BAMBOO });
 
-      let cy = gridTop + gridH + 28 + hLines.length * hlh + 12;
-      if (subRaw) {
+      let cy = headY + hLines.length * hlh + 10;
+      if (sLines.length) {
         ctx.font = `500 24px "IBM Plex Sans Thai", sans-serif`;
-        const sLines = wrapPlainLines(ctx, subRaw, innerW, 2);
         ctx.fillStyle = "#3B5234";
         ctx.textAlign = "left";
         ctx.textBaseline = "top";
