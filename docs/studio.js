@@ -61,6 +61,11 @@
     canvasDragSrcIdx: -1,
     canvasDragOverIdx: -1,
     stripDragSrcIdx: -1,
+    mosaics: [], // Array of { id, shape: 'circle'|'rect', mode: 'mosaic'|'blur', cx, cy, w, h, strength }
+    selectedMosaicId: null,
+    overlays: [], // Array of { id, img, src, cx, cy, w, h, rotate, opacity }
+    selectedOverlayId: null,
+    pointerAction: null, // { type: 'mosaic-move'|'mosaic-resize'|'overlay-move'|'overlay-resize'|'swap', id, startX, startY, origCx, origCy, origW, origH }
     insetImg: null,
     logoImg: null,
     customLogoImg: null,
@@ -163,6 +168,29 @@
     resetStudioDefaultsBtn: document.getElementById("resetStudioDefaultsBtn"),
     cardShowFooterCheck: document.getElementById("cardShowFooterCheck"),
     cardGrainCheck: document.getElementById("cardGrainCheck"),
+
+    addMosaicCircleBtn: document.getElementById("addMosaicCircleBtn"),
+    addMosaicRectBtn: document.getElementById("addMosaicRectBtn"),
+    mosaicList: document.getElementById("mosaicList"),
+    mosaicControls: document.getElementById("mosaicControls"),
+    mosaicShapeSelect: document.getElementById("mosaicShapeSelect"),
+    mosaicModeSelect: document.getElementById("mosaicModeSelect"),
+    mosaicStrengthRange: document.getElementById("mosaicStrengthRange"),
+    mosaicWidthRange: document.getElementById("mosaicWidthRange"),
+    mosaicHeightRange: document.getElementById("mosaicHeightRange"),
+    deleteMosaicBtn: document.getElementById("deleteMosaicBtn"),
+    clearAllMosaicBtn: document.getElementById("clearAllMosaicBtn"),
+
+    addOverlayBtn: document.getElementById("addOverlayBtn"),
+    overlayUploadInput: document.getElementById("overlayUploadInput"),
+    overlayList: document.getElementById("overlayList"),
+    overlayControls: document.getElementById("overlayControls"),
+    overlaySizeRange: document.getElementById("overlaySizeRange"),
+    overlayRotateRange: document.getElementById("overlayRotateRange"),
+    overlayOpacityRange: document.getElementById("overlayOpacityRange"),
+    overlayFrontBtn: document.getElementById("overlayFrontBtn"),
+    deleteOverlayBtn: document.getElementById("deleteOverlayBtn"),
+    clearAllOverlayBtn: document.getElementById("clearAllOverlayBtn"),
 
     captionInput: document.getElementById("studioCaptionInput"),
     firstCommentInput: document.getElementById("studioFirstCommentInput"),
@@ -941,15 +969,247 @@
     });
   }
 
-  function renderCanvas() {
+  /* =====================================================
+     MOSAIC / BLUR PRIVACY ZONES & IMAGE OVERLAY LAYERS
+     ===================================================== */
+  const mosaicOffscreen = document.createElement("canvas");
+  const mosaicOffCtx = mosaicOffscreen.getContext("2d");
+
+  function drawMosaicZones() {
+    if (!state.mosaics.length) return;
+    state.mosaics.forEach((m) => {
+      const left = Math.max(0, Math.round(m.cx - m.w / 2));
+      const top = Math.max(0, Math.round(m.cy - m.h / 2));
+      const right = Math.min(CANVAS_W, Math.round(m.cx + m.w / 2));
+      const bot = Math.min(CANVAS_H, Math.round(m.cy + m.h / 2));
+      const rw = right - left;
+      const rh = bot - top;
+      if (rw <= 2 || rh <= 2) return;
+
+      const block = Math.max(4, Math.min(50, Number(m.strength || 18)));
+      const sw = Math.max(2, Math.round(rw / block));
+      const sh = Math.max(2, Math.round(rh / block));
+
+      mosaicOffscreen.width = sw;
+      mosaicOffscreen.height = sh;
+      mosaicOffCtx.imageSmoothingEnabled = m.mode === "blur";
+      mosaicOffCtx.clearRect(0, 0, sw, sh);
+      mosaicOffCtx.drawImage(el.canvas, left, top, rw, rh, 0, 0, sw, sh);
+
+      ctx.save();
+      ctx.beginPath();
+      if (m.shape === "circle") {
+        ctx.ellipse(m.cx, m.cy, m.w / 2, m.h / 2, 0, 0, Math.PI * 2);
+      } else {
+        roundRectPath(ctx, m.cx - m.w / 2, m.cy - m.h / 2, m.w, m.h, 14);
+      }
+      ctx.clip();
+
+      ctx.imageSmoothingEnabled = m.mode === "blur";
+      ctx.drawImage(mosaicOffscreen, 0, 0, sw, sh, left, top, rw, rh);
+      ctx.restore();
+    });
+    ctx.imageSmoothingEnabled = true;
+  }
+
+  function drawOverlayLayers() {
+    if (!state.overlays.length) return;
+    state.overlays.forEach((ov) => {
+      if (!ov.img) return;
+      ctx.save();
+      ctx.globalAlpha = Math.max(0.1, Math.min(1, Number(ov.opacity ?? 1)));
+      ctx.translate(ov.cx, ov.cy);
+      ctx.rotate(((ov.rotate || 0) * Math.PI) / 180);
+      ctx.drawImage(ov.img, -ov.w / 2, -ov.h / 2, ov.w, ov.h);
+      ctx.restore();
+    });
+  }
+
+  function getHandlePos(item) {
+    return {
+      x: item.cx + item.w / 2,
+      y: item.cy + item.h / 2,
+    };
+  }
+
+  function drawSelectionHandles() {
+    const drawBox = (item, isCircle = false) => {
+      if (!item) return;
+      ctx.save();
+      ctx.strokeStyle = ACCENT;
+      ctx.lineWidth = 4;
+      ctx.setLineDash([12, 8]);
+      ctx.beginPath();
+      if (isCircle) {
+        ctx.ellipse(item.cx, item.cy, item.w / 2, item.h / 2, 0, 0, Math.PI * 2);
+      } else {
+        ctx.rect(item.cx - item.w / 2, item.cy - item.h / 2, item.w, item.h);
+      }
+      ctx.stroke();
+      ctx.setLineDash([]);
+
+      // Resize handle (bottom-right)
+      const h = getHandlePos(item);
+      ctx.fillStyle = ACCENT;
+      ctx.strokeStyle = "#101A0C";
+      ctx.lineWidth = 3;
+      ctx.beginPath();
+      ctx.arc(h.x, h.y, 18, 0, Math.PI * 2);
+      ctx.fill();
+      ctx.stroke();
+
+      // Diagonal arrow hint inside handle
+      ctx.strokeStyle = "#101A0C";
+      ctx.lineWidth = 2.5;
+      ctx.beginPath();
+      ctx.moveTo(h.x - 6, h.y - 6);
+      ctx.lineTo(h.x + 6, h.y + 6);
+      ctx.moveTo(h.x + 1, h.y + 6);
+      ctx.lineTo(h.x + 6, h.y + 6);
+      ctx.lineTo(h.x + 6, h.y + 1);
+      ctx.stroke();
+      ctx.restore();
+    };
+
+    const selM = state.mosaics.find((m) => m.id === state.selectedMosaicId);
+    if (selM) drawBox(selM, selM.shape === "circle");
+    const selO = state.overlays.find((o) => o.id === state.selectedOverlayId);
+    if (selO) drawBox(selO, false);
+  }
+
+  function renderMosaicUI() {
+    if (!el.mosaicList || !el.mosaicControls) return;
+    if (!state.mosaics.length) {
+      el.mosaicList.hidden = true;
+      el.mosaicControls.hidden = true;
+      return;
+    }
+    el.mosaicList.hidden = false;
+    el.mosaicList.innerHTML = state.mosaics
+      .map(
+        (m, i) => `
+        <button class="layer-chip ${m.id === state.selectedMosaicId ? "active" : ""}" data-select-mosaic="${m.id}" type="button">
+          <span>${m.shape === "circle" ? "●" : "■"} ${m.mode === "blur" ? "Blur" : "Mosaic"} #${i + 1}</span>
+        </button>`
+      )
+      .join("");
+
+    const sel = state.mosaics.find((m) => m.id === state.selectedMosaicId);
+    el.mosaicControls.hidden = !sel;
+    if (sel) {
+      el.mosaicShapeSelect.value = sel.shape;
+      el.mosaicModeSelect.value = sel.mode;
+      el.mosaicStrengthRange.value = String(sel.strength);
+      el.mosaicWidthRange.value = String(Math.round(sel.w));
+      el.mosaicHeightRange.value = String(Math.round(sel.h));
+    }
+  }
+
+  function renderOverlayUI() {
+    if (!el.overlayList || !el.overlayControls) return;
+    if (!state.overlays.length) {
+      el.overlayList.hidden = true;
+      el.overlayControls.hidden = true;
+      return;
+    }
+    el.overlayList.hidden = false;
+    el.overlayList.innerHTML = state.overlays
+      .map(
+        (o, i) => `
+        <button class="layer-chip ${o.id === state.selectedOverlayId ? "active" : ""}" data-select-overlay="${o.id}" type="button">
+          <img src="${o.src}" alt="" />
+          <span>Overlay #${i + 1}</span>
+        </button>`
+      )
+      .join("");
+
+    const sel = state.overlays.find((o) => o.id === state.selectedOverlayId);
+    el.overlayControls.hidden = !sel;
+    if (sel) {
+      el.overlaySizeRange.value = String(Math.round(Math.max(sel.w, sel.h)));
+      el.overlayRotateRange.value = String(Math.round(sel.rotate || 0));
+      el.overlayOpacityRange.value = String(sel.opacity ?? 1);
+    }
+  }
+
+  function addMosaic(shape) {
+    const m = {
+      id: "m_" + Date.now() + "_" + Math.floor(Math.random() * 999),
+      shape,
+      mode: "mosaic",
+      cx: CANVAS_W / 2,
+      cy: CANVAS_H * 0.45,
+      w: shape === "circle" ? 180 : 220,
+      h: shape === "circle" ? 180 : 140,
+      strength: 18,
+    };
+    state.mosaics.push(m);
+    state.selectedMosaicId = m.id;
+    state.selectedOverlayId = null;
+    renderMosaicUI();
+    renderOverlayUI();
+    renderCanvas();
+    toast("เพิ่มจุด Mosaic แล้ว ลากย้ายหรือดึงมุมวงกลมเขียวเพื่อปรับขนาดบนภาพได้เลย");
+  }
+
+  function loadOverlayFiles(fileList) {
+    const files = Array.from(fileList || []).filter((f) => f && f.type && f.type.startsWith("image/"));
+    if (!files.length) return;
+    files.forEach((file, idx) => {
+      const reader = new FileReader();
+      reader.onload = (e) => {
+        const src = e.target.result;
+        const img = new Image();
+        img.onload = () => {
+          const maxDim = 280;
+          const ratio = img.width / img.height;
+          const w = ratio >= 1 ? maxDim : maxDim * ratio;
+          const h = ratio >= 1 ? maxDim / ratio : maxDim;
+          const ov = {
+            id: "ov_" + Date.now() + "_" + idx + "_" + Math.floor(Math.random() * 999),
+            img,
+            src,
+            cx: CANVAS_W / 2 + idx * 36,
+            cy: CANVAS_H / 2 + idx * 36,
+            w,
+            h,
+            rotate: 0,
+            opacity: 1,
+          };
+          state.overlays.push(ov);
+          state.selectedOverlayId = ov.id;
+          state.selectedMosaicId = null;
+          renderOverlayUI();
+          renderMosaicUI();
+          renderCanvas();
+        };
+        img.src = src;
+      };
+      reader.readAsDataURL(file);
+    });
+    toast(`เพิ่มรูป Overlay ${files.length} รูปแล้ว ลากย้าย & ดึงมุมขยายได้อิสระเลย!`);
+  }
+
+  function renderCanvas(isExporting = false) {
     if (state.pillar === "founder") return;
     if (state.pillar === "store") renderStoreTemplateOnCanvas();
     else if (state.pillar === "poll") renderPollStyleA();
     else renderNewsStyleA();
 
+    // Apply privacy Mosaic / Blur zones over base image + template
+    drawMosaicZones();
+    // Draw free-floating Overlay image layers on top
+    drawOverlayLayers();
+    // Draw dashed selection box & resize handle only in live preview (never in exported PNG!)
+    if (!isExporting) {
+      drawSelectionHandles();
+    }
+
+    const hasLayers = state.mosaics.length > 0 || state.overlays.length > 0;
     const canSwap = state.photos.length >= 2 && state.activeHitboxes.length >= 2;
-    el.canvas.classList.toggle("is-swappable", canSwap);
-    if (el.canvasSwapHint) el.canvasSwapHint.hidden = !canSwap;
+    el.canvas.classList.toggle("is-swappable", canSwap && !hasLayers);
+    el.canvas.classList.toggle("has-active-layer", Boolean(state.selectedMosaicId || state.selectedOverlayId));
+    if (el.canvasSwapHint) el.canvasSwapHint.hidden = !(canSwap || hasLayers);
   }
 
   /* =====================================================
@@ -1827,7 +2087,7 @@ ${refineBlock}
   }
 
   function downloadPng() {
-    renderCanvas();
+    renderCanvas(true);
     const link = document.createElement("a");
     const cleanHead = (el.cardHeadlineInput.value || state.pillar).replace(/\[\[|\]\]/g, "").trim();
     const slug = cleanHead
@@ -1838,6 +2098,7 @@ ${refineBlock}
     link.download = `BGE-${state.pillar}-${stamp}-${slug || "post"}.png`;
     link.href = el.canvas.toDataURL("image/png");
     link.click();
+    renderCanvas(false);
     toast("ดาวน์โหลดภาพ 1080×1350 (.PNG) เรียบร้อย!");
   }
 
@@ -1999,12 +2260,125 @@ ${refineBlock}
       });
     }
 
-    // Direct Canvas Drag-to-Swap (Click & drag photo slot directly on preview!)
-    const hitSlotAt = (clientX, clientY) => {
+    // Mosaic / Blur Privacy Controls
+    if (el.addMosaicCircleBtn) el.addMosaicCircleBtn.addEventListener("click", () => addMosaic("circle"));
+    if (el.addMosaicRectBtn) el.addMosaicRectBtn.addEventListener("click", () => addMosaic("rect"));
+    if (el.mosaicList) {
+      el.mosaicList.addEventListener("click", (e) => {
+        const btn = e.target.closest("[data-select-mosaic]");
+        if (!btn) return;
+        state.selectedMosaicId = btn.dataset.selectMosaic;
+        state.selectedOverlayId = null;
+        renderMosaicUI();
+        renderOverlayUI();
+        renderCanvas();
+      });
+    }
+    const updateSelectedMosaic = (fn) => {
+      const m = state.mosaics.find((x) => x.id === state.selectedMosaicId);
+      if (!m) return;
+      fn(m);
+      renderMosaicUI();
+      renderCanvas();
+    };
+    if (el.mosaicShapeSelect) el.mosaicShapeSelect.addEventListener("change", (e) => updateSelectedMosaic((m) => (m.shape = e.target.value)));
+    if (el.mosaicModeSelect) el.mosaicModeSelect.addEventListener("change", (e) => updateSelectedMosaic((m) => (m.mode = e.target.value)));
+    if (el.mosaicStrengthRange) el.mosaicStrengthRange.addEventListener("input", (e) => updateSelectedMosaic((m) => (m.strength = Number(e.target.value))));
+    if (el.mosaicWidthRange) el.mosaicWidthRange.addEventListener("input", (e) => updateSelectedMosaic((m) => (m.w = Number(e.target.value))));
+    if (el.mosaicHeightRange) el.mosaicHeightRange.addEventListener("input", (e) => updateSelectedMosaic((m) => (m.h = Number(e.target.value))));
+    if (el.deleteMosaicBtn) {
+      el.deleteMosaicBtn.addEventListener("click", () => {
+        state.mosaics = state.mosaics.filter((m) => m.id !== state.selectedMosaicId);
+        state.selectedMosaicId = state.mosaics.length ? state.mosaics[state.mosaics.length - 1].id : null;
+        renderMosaicUI();
+        renderCanvas();
+      });
+    }
+    if (el.clearAllMosaicBtn) {
+      el.clearAllMosaicBtn.addEventListener("click", () => {
+        state.mosaics = [];
+        state.selectedMosaicId = null;
+        renderMosaicUI();
+        renderCanvas();
+      });
+    }
+
+    // Image Overlay Controls
+    if (el.addOverlayBtn && el.overlayUploadInput) {
+      el.addOverlayBtn.addEventListener("click", () => el.overlayUploadInput.click());
+      el.overlayUploadInput.addEventListener("change", (e) => {
+        loadOverlayFiles(e.target.files);
+        el.overlayUploadInput.value = "";
+      });
+    }
+    if (el.overlayList) {
+      el.overlayList.addEventListener("click", (e) => {
+        const btn = e.target.closest("[data-select-overlay]");
+        if (!btn) return;
+        state.selectedOverlayId = btn.dataset.selectOverlay;
+        state.selectedMosaicId = null;
+        renderOverlayUI();
+        renderMosaicUI();
+        renderCanvas();
+      });
+    }
+    const updateSelectedOverlay = (fn) => {
+      const o = state.overlays.find((x) => x.id === state.selectedOverlayId);
+      if (!o) return;
+      fn(o);
+      renderCanvas();
+    };
+    if (el.overlaySizeRange) {
+      el.overlaySizeRange.addEventListener("input", (e) =>
+        updateSelectedOverlay((o) => {
+          const targetMax = Number(e.target.value);
+          const ratio = o.img.width / o.img.height;
+          o.w = ratio >= 1 ? targetMax : targetMax * ratio;
+          o.h = ratio >= 1 ? targetMax / ratio : targetMax;
+        })
+      );
+    }
+    if (el.overlayRotateRange) el.overlayRotateRange.addEventListener("input", (e) => updateSelectedOverlay((o) => (o.rotate = Number(e.target.value))));
+    if (el.overlayOpacityRange) el.overlayOpacityRange.addEventListener("input", (e) => updateSelectedOverlay((o) => (o.opacity = Number(e.target.value))));
+    if (el.overlayFrontBtn) {
+      el.overlayFrontBtn.addEventListener("click", () => {
+        const idx = state.overlays.findIndex((o) => o.id === state.selectedOverlayId);
+        if (idx === -1 || idx === state.overlays.length - 1) return;
+        const [item] = state.overlays.splice(idx, 1);
+        state.overlays.push(item);
+        renderOverlayUI();
+        renderCanvas();
+      });
+    }
+    if (el.deleteOverlayBtn) {
+      el.deleteOverlayBtn.addEventListener("click", () => {
+        state.overlays = state.overlays.filter((o) => o.id !== state.selectedOverlayId);
+        state.selectedOverlayId = state.overlays.length ? state.overlays[state.overlays.length - 1].id : null;
+        renderOverlayUI();
+        renderCanvas();
+      });
+    }
+    if (el.clearAllOverlayBtn) {
+      el.clearAllOverlayBtn.addEventListener("click", () => {
+        state.overlays = [];
+        state.selectedOverlayId = null;
+        renderOverlayUI();
+        renderCanvas();
+      });
+    }
+
+    // Unified Canvas Pointer Handler:
+    // Priority: 1) Selected Resize Handle  2) Overlay Move  3) Mosaic Move  4) Collage Drag-to-Swap
+    const getCanvasCoords = (clientX, clientY) => {
       const rect = el.canvas.getBoundingClientRect();
-      const cx = ((clientX - rect.left) / rect.width) * CANVAS_W;
-      const cy = ((clientY - rect.top) / rect.height) * CANVAS_H;
-      // Search top-most first (reverse order for overlapping Polaroids)
+      return {
+        x: ((clientX - rect.left) / rect.width) * CANVAS_W,
+        y: ((clientY - rect.top) / rect.height) * CANVAS_H,
+      };
+    };
+
+    const hitSlotAt = (clientX, clientY) => {
+      const { x: cx, y: cy } = getCanvasCoords(clientX, clientY);
       for (let i = state.activeHitboxes.length - 1; i >= 0; i--) {
         const b = state.activeHitboxes[i];
         if (cx >= b.x && cx <= b.x + b.w && cy >= b.y && cy <= b.y + b.h) {
@@ -2014,41 +2388,151 @@ ${refineBlock}
       return -1;
     };
 
+    const hitItem = (item, px, py) =>
+      px >= item.cx - item.w / 2 && px <= item.cx + item.w / 2 && py >= item.cy - item.h / 2 && py <= item.cy + item.h / 2;
+
+    const hitHandle = (item, px, py) => {
+      if (!item) return false;
+      const h = getHandlePos(item);
+      return Math.hypot(px - h.x, py - h.y) <= 34;
+    };
+
     el.canvas.addEventListener("pointerdown", (e) => {
+      const pt = getCanvasCoords(e.clientX, e.clientY);
+
+      // 1) Resize handle on selected overlay or mosaic
+      const selO = state.overlays.find((o) => o.id === state.selectedOverlayId);
+      if (hitHandle(selO, pt.x, pt.y)) {
+        state.pointerAction = { type: "overlay-resize", id: selO.id, startX: pt.x, startY: pt.y, origW: selO.w, origH: selO.h };
+        try { el.canvas.setPointerCapture(e.pointerId); } catch {}
+        return;
+      }
+      const selM = state.mosaics.find((m) => m.id === state.selectedMosaicId);
+      if (hitHandle(selM, pt.x, pt.y)) {
+        state.pointerAction = { type: "mosaic-resize", id: selM.id, startX: pt.x, startY: pt.y, origW: selM.w, origH: selM.h };
+        try { el.canvas.setPointerCapture(e.pointerId); } catch {}
+        return;
+      }
+
+      // 2) Hit any Overlay (topmost first)
+      for (let i = state.overlays.length - 1; i >= 0; i--) {
+        const o = state.overlays[i];
+        if (hitItem(o, pt.x, pt.y)) {
+          state.selectedOverlayId = o.id;
+          state.selectedMosaicId = null;
+          state.pointerAction = { type: "overlay-move", id: o.id, startX: pt.x, startY: pt.y, origCx: o.cx, origCy: o.cy };
+          renderOverlayUI();
+          renderMosaicUI();
+          try { el.canvas.setPointerCapture(e.pointerId); } catch {}
+          renderCanvas();
+          return;
+        }
+      }
+
+      // 3) Hit any Mosaic (topmost first)
+      for (let i = state.mosaics.length - 1; i >= 0; i--) {
+        const m = state.mosaics[i];
+        if (hitItem(m, pt.x, pt.y)) {
+          state.selectedMosaicId = m.id;
+          state.selectedOverlayId = null;
+          state.pointerAction = { type: "mosaic-move", id: m.id, startX: pt.x, startY: pt.y, origCx: m.cx, origCy: m.cy };
+          renderMosaicUI();
+          renderOverlayUI();
+          try { el.canvas.setPointerCapture(e.pointerId); } catch {}
+          renderCanvas();
+          return;
+        }
+      }
+
+      // Deselect layers if clicked outside
+      if (state.selectedMosaicId || state.selectedOverlayId) {
+        state.selectedMosaicId = null;
+        state.selectedOverlayId = null;
+        renderMosaicUI();
+        renderOverlayUI();
+        renderCanvas();
+      }
+
+      // 4) Fallback: Collage Drag-to-Swap
       if (state.photos.length < 2 || state.activeHitboxes.length < 2) return;
       const idx = hitSlotAt(e.clientX, e.clientY);
       if (idx === -1 || idx >= state.photos.length) return;
       state.canvasDragSrcIdx = idx;
       state.canvasDragOverIdx = idx;
+      state.pointerAction = { type: "swap" };
       el.canvas.classList.add("is-swapping");
-      try {
-        el.canvas.setPointerCapture(e.pointerId);
-      } catch {}
+      try { el.canvas.setPointerCapture(e.pointerId); } catch {}
       renderCanvas();
     });
+
     el.canvas.addEventListener("pointermove", (e) => {
-      if (state.canvasDragSrcIdx === -1) return;
-      const over = hitSlotAt(e.clientX, e.clientY);
-      if (over !== state.canvasDragOverIdx) {
-        state.canvasDragOverIdx = over;
-        renderCanvas();
+      if (!state.pointerAction) return;
+      const pt = getCanvasCoords(e.clientX, e.clientY);
+      const act = state.pointerAction;
+
+      if (act.type === "overlay-move") {
+        const o = state.overlays.find((x) => x.id === act.id);
+        if (o) {
+          o.cx = act.origCx + (pt.x - act.startX);
+          o.cy = act.origCy + (pt.y - act.startY);
+          renderCanvas();
+        }
+      } else if (act.type === "overlay-resize") {
+        const o = state.overlays.find((x) => x.id === act.id);
+        if (o && o.img) {
+          const halfW = Math.max(30, Math.abs(pt.x - o.cx));
+          const halfH = Math.max(30, Math.abs(pt.y - o.cy));
+          const ratio = o.img.width / o.img.height;
+          const targetMax = Math.min(980, Math.max(60, Math.max(halfW, halfH) * 2));
+          o.w = ratio >= 1 ? targetMax : targetMax * ratio;
+          o.h = ratio >= 1 ? targetMax / ratio : targetMax;
+          if (el.overlaySizeRange) el.overlaySizeRange.value = String(Math.round(targetMax));
+          renderCanvas();
+        }
+      } else if (act.type === "mosaic-move") {
+        const m = state.mosaics.find((x) => x.id === act.id);
+        if (m) {
+          m.cx = act.origCx + (pt.x - act.startX);
+          m.cy = act.origCy + (pt.y - act.startY);
+          renderCanvas();
+        }
+      } else if (act.type === "mosaic-resize") {
+        const m = state.mosaics.find((x) => x.id === act.id);
+        if (m) {
+          m.w = Math.min(840, Math.max(50, Math.abs(pt.x - m.cx) * 2));
+          m.h = Math.min(840, Math.max(50, Math.abs(pt.y - m.cy) * 2));
+          if (el.mosaicWidthRange) el.mosaicWidthRange.value = String(Math.round(m.w));
+          if (el.mosaicHeightRange) el.mosaicHeightRange.value = String(Math.round(m.h));
+          renderCanvas();
+        }
+      } else if (act.type === "swap" && state.canvasDragSrcIdx !== -1) {
+        const over = hitSlotAt(e.clientX, e.clientY);
+        if (over !== state.canvasDragOverIdx) {
+          state.canvasDragOverIdx = over;
+          renderCanvas();
+        }
       }
     });
-    const finishCanvasSwap = () => {
-      if (state.canvasDragSrcIdx === -1) return;
-      const src = state.canvasDragSrcIdx;
-      const dst = state.canvasDragOverIdx;
-      state.canvasDragSrcIdx = -1;
-      state.canvasDragOverIdx = -1;
-      el.canvas.classList.remove("is-swapping");
-      if (dst !== -1 && dst !== src && dst < state.photos.length) {
-        swapPhotos(src, dst);
-      } else {
-        renderCanvas();
+
+    const finishCanvasPointer = () => {
+      if (!state.pointerAction) return;
+      const wasSwap = state.pointerAction.type === "swap";
+      state.pointerAction = null;
+      if (wasSwap && state.canvasDragSrcIdx !== -1) {
+        const src = state.canvasDragSrcIdx;
+        const dst = state.canvasDragOverIdx;
+        state.canvasDragSrcIdx = -1;
+        state.canvasDragOverIdx = -1;
+        el.canvas.classList.remove("is-swapping");
+        if (dst !== -1 && dst !== src && dst < state.photos.length) {
+          swapPhotos(src, dst);
+        } else {
+          renderCanvas();
+        }
       }
     };
-    el.canvas.addEventListener("pointerup", finishCanvasSwap);
-    el.canvas.addEventListener("pointercancel", finishCanvasSwap);
+    el.canvas.addEventListener("pointerup", finishCanvasPointer);
+    el.canvas.addEventListener("pointercancel", finishCanvasPointer);
 
     // Main photo dropzone (supports 1..6 multiple files)
     el.photoDropZone.addEventListener("focus", () => (state.pasteTarget = "main"));

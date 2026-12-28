@@ -1539,6 +1539,66 @@ body.drawer-open {
 #studioCanvas.is-swapping {
   cursor: grabbing;
 }
+#studioCanvas.has-active-layer {
+  touch-action: none;
+  cursor: move;
+}
+
+/* Mosaic & Image Overlay Tool Cards */
+.tool-card-box {
+  padding: 12px;
+  border-radius: 10px;
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+}
+.tool-btn-group {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+.layer-chip-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 8px;
+}
+.layer-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 10px;
+  border-radius: 99px;
+  border: 1.5px solid var(--border);
+  background: var(--surface);
+  color: var(--text);
+  font-size: 0.76rem;
+  cursor: pointer;
+}
+.layer-chip img {
+  width: 20px;
+  height: 20px;
+  border-radius: 4px;
+  object-fit: cover;
+}
+.layer-chip.active {
+  border-color: #95e449;
+  background: rgba(123, 193, 66, 0.2);
+  font-weight: 600;
+}
+.tool-controls-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-top: 10px;
+  padding-top: 10px;
+  border-top: 1px solid var(--border);
+}
+.tool-footer-row {
+  display: flex;
+  justify-content: flex-end;
+  gap: 6px;
+  flex-wrap: wrap;
+}
 
 .studio-range-label {
   display: flex;
