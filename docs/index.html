@@ -501,16 +501,22 @@
             </div>
 
             <div class="studio-grid-2">
-              <label class="studio-range-label">ขนาดพาดหัว <input id="cardFontScaleRange" type="range" min="0.78" max="1.22" step="0.02" value="1" /></label>
-              <label class="studio-range-label">ความเข้มเงาด้านล่าง <input id="cardScrimRange" type="range" min="0.55" max="1.2" step="0.05" value="1" /></label>
+              <label class="studio-range-label">ขนาดพาดหัว <input id="cardFontScaleRange" type="range" min="0.78" max="1.22" step="0.02" value="1" autocomplete="off" /></label>
+              <label class="studio-range-label">ขนาดโลโก้ + ชื่อร้านมุมบนซ้าย <input id="cardHeaderScaleRange" type="range" min="0.85" max="1.45" step="0.05" value="1" autocomplete="off" /></label>
+            </div>
+            <div class="studio-grid-2" style="margin-top:6px;">
+              <label class="studio-range-label">ความเข้มเงาด้านล่าง <input id="cardScrimRange" type="range" min="0.55" max="1.2" step="0.05" value="1" autocomplete="off" /></label>
+              <div style="display:flex;align-items:flex-end;justify-content:flex-end;">
+                <button id="resetStudioDefaultsBtn" class="btn btn-subtle" type="button">รีเซ็ตค่าดีฟอลต์ทั้งหมด</button>
+              </div>
             </div>
             <div class="studio-grid-2" style="margin-top:6px;">
               <label class="studio-checkbox-label">
-                <input id="cardShowFooterCheck" type="checkbox" checked />
+                <input id="cardShowFooterCheck" type="checkbox" checked autocomplete="off" />
                 <span>แสดงแถบ ร้านบอร์ดเกม BGE 5 สาขา</span>
               </label>
               <label class="studio-checkbox-label">
-                <input id="cardGrainCheck" type="checkbox" checked />
+                <input id="cardGrainCheck" type="checkbox" checked autocomplete="off" />
                 <span>Film Grain บางๆ สไตล์แมกกาซีน</span>
               </label>
             </div>
@@ -607,8 +613,8 @@
 
   <div id="toast" class="toast" role="status" aria-live="polite"></div>
 
-  <script src="app.js?v=20261228b"></script>
-  <script src="store-templates.js?v=20261228b"></script>
-  <script src="studio.js?v=20261228b"></script>
+  <script src="app.js?v=20261228c"></script>
+  <script src="store-templates.js?v=20261228c"></script>
+  <script src="studio.js?v=20261228c"></script>
 </body>
 </html>

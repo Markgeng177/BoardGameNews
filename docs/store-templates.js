@@ -387,30 +387,47 @@
     ctx.restore();
   }
 
-  function drawPill(ctx, x, y, text, opts = {}) {
-    const font = opts.font || `700 17px "Space Mono", "Prompt", sans-serif`;
-    ctx.save();
-    ctx.font = font;
-    const tw = ctx.measureText(text).width;
-    const padX = opts.padX ?? 20;
-    const h = opts.h ?? 42;
-    const w = tw + padX * 2;
-    const drawX = opts.alignRight ? x - w : opts.alignCenter ? x - w / 2 : x;
+  // Modern 2027 Editorial Top-Right Tag (NO generic AI bubble/pill!)
+  function drawEditorialTag(ctx, rightX, centerY, text, opts = {}) {
+    const label = String(text || "").trim().toUpperCase();
+    if (!label) return;
+    const scale = opts.scale || 1;
+    const fontSize = Math.round(18 * Math.min(1.25, Math.max(0.9, scale)));
+    const barColor = opts.barColor || BAMBOO;
+    const textColor = opts.color || "#151B16";
+    const barH = Math.round(22 * Math.min(1.2, scale));
 
-    roundRectPath(ctx, drawX, y, w, h, 999);
-    ctx.fillStyle = opts.bg || BAMBOO;
-    ctx.fill();
-    if (opts.border) {
-      ctx.strokeStyle = opts.border;
-      ctx.lineWidth = 1.5;
-      ctx.stroke();
+    ctx.save();
+    ctx.font = `700 ${fontSize}px "Prompt", "IBM Plex Sans Thai", sans-serif`;
+    if (opts.shadow) {
+      ctx.shadowColor = "rgba(0, 0, 0, 0.45)";
+      ctx.shadowBlur = 10;
+      ctx.shadowOffsetY = 2;
     }
-    ctx.fillStyle = opts.color || "#FFFFFF";
-    ctx.textAlign = "center";
+    const tw = ctx.measureText(label).width;
+    const textX = rightX - tw;
+
+    // Crisp architectural vertical accent bar to the left of the tag
+    ctx.fillStyle = barColor;
+    roundRectPath(ctx, textX - 14, centerY - barH / 2, 4, barH, 2);
+    ctx.fill();
+
+    ctx.fillStyle = textColor;
+    ctx.textAlign = "right";
     ctx.textBaseline = "middle";
-    ctx.fillText(text, drawX + w / 2, y + h / 2 + 1);
+    ctx.fillText(label, rightX, centerY + 1);
     ctx.restore();
-    return w;
+  }
+
+  function drawPill(ctx, x, y, text, opts = {}) {
+    // Route all store top-right badges through the modern editorial tag style
+    const centerY = y + (opts.h ? opts.h / 2 : 21);
+    drawEditorialTag(ctx, x, centerY, text.replace(/^[●•\s]+/, ""), {
+      barColor: opts.barColor || (opts.color === "#101A0C" || opts.color === "#141915" ? ACCENT : BAMBOO),
+      color: opts.textColor || (opts.bg === BAMBOO || opts.bg === "#193112" ? "#151B16" : "#FFFFFF"),
+      shadow: opts.shadow,
+      scale: opts.scale || 1,
+    });
   }
 
   function drawDarkFooterBox(ctx, x, y, w, opts = {}) {
@@ -512,16 +529,22 @@
   function renderStoreTemplate(ctx, params) {
     const {
       W, H, templateId, photos, layoutId, headline, subhook, badgeText,
-      photoTags, fontScale, scrimStrength, showFooter, showGrain,
+      photoTags, fontScale, headerScale = 1, scrimStrength, showFooter, showGrain,
       logoImg, logoStyle, grainPattern, zoom, offsetY,
       wrapRichLines, wrapPlainLines, dragSourceIdx, dragOverIdx,
     } = params;
+
+    const hsBrand = Math.max(0.85, Math.min(1.45, Number(headerScale || 1)));
+    const logoR = Math.round(34 * hsBrand);
+    const brandFs = Math.round(29 * hsBrand);
+    const headerCenterY = 44 + logoR;
+    const headerLineY = headerCenterY + logoR + 18;
 
     const padX = 56;
     const innerW = W - padX * 2;
     const headRaw = headline || "ปีใหม่นี้ [[เปิดทุกวัน]] ทั้ง 5 สาขา!";
     const subRaw = subhook || "31 ธ.ค. – 1 ม.ค. เปิดให้บริการปกติ ชวนเพื่อน แฟน หรือครอบครัวมาสนุกกันได้เลย";
-    const badge = (badgeText || "OPEN EVERYDAY").trim();
+    const badge = (badgeText || "").trim();
     const commonCollage = { layoutId, photoTags, zoom, offsetY, dragSourceIdx, dragOverIdx };
 
     // ---------------------------------------------------------
@@ -533,24 +556,25 @@
       drawGrain(ctx, grainPattern, W, H, showGrain);
 
       // Top bar
-      drawLogo(ctx, logoImg, padX + 34, 80, 34, { logoStyle, ringColor: BAMBOO });
+      drawLogo(ctx, logoImg, padX + logoR, headerCenterY, logoR, { logoStyle, ringColor: BAMBOO });
       ctx.fillStyle = "#151B16";
-      ctx.font = `800 29px "Prompt", sans-serif`;
+      ctx.font = `800 ${brandFs}px "Prompt", sans-serif`;
       ctx.textAlign = "left";
       ctx.textBaseline = "middle";
-      ctx.fillText("Board Game Everyday", padX + 86, 81);
-      if (badge) drawPill(ctx, W - padX, 59, `● ${badge}`, { alignRight: true, bg: BAMBOO, color: "#fff" });
+      ctx.fillText("Board Game Everyday", padX + logoR * 2 + 18, headerCenterY + 1);
+      if (badge) drawEditorialTag(ctx, W - padX, headerCenterY, badge, { barColor: BAMBOO, color: "#2D3A2F", scale: hsBrand });
       ctx.fillStyle = "rgba(21,27,22,0.14)";
-      ctx.fillRect(padX, 130, innerW, 1.5);
+      ctx.fillRect(padX, headerLineY, innerW, 1.5);
 
       // Headline + sub
       const hs = Math.round(60 * fontScale);
       const hlh = Math.round(hs * 1.2);
       ctx.font = `800 ${hs}px "Prompt", "IBM Plex Sans Thai", sans-serif`;
       const hLines = wrapRichLines(ctx, headRaw, innerW, 2);
-      drawRichHeadline(ctx, hLines, padX, 156, hlh, { baseColor: "#141915", hlColor: "#101A0C", hlBg: BAMBOO_LIGHT });
+      const headTopY = headerLineY + 24;
+      drawRichHeadline(ctx, hLines, padX, headTopY, hlh, { baseColor: "#141915", hlColor: "#101A0C", hlBg: BAMBOO_LIGHT });
 
-      let curY = 156 + hLines.length * hlh + 10;
+      let curY = headTopY + hLines.length * hlh + 10;
       if (subRaw) {
         ctx.font = `500 25px "IBM Plex Sans Thai", sans-serif`;
         const sLines = wrapPlainLines(ctx, subRaw, innerW, 2);
@@ -596,22 +620,23 @@
       drawGrain(ctx, grainPattern, W, H, showGrain);
 
       // Header
-      drawLogo(ctx, logoImg, padX + 34, 80, 34, { logoStyle, ringColor: "#FFFFFF" });
+      drawLogo(ctx, logoImg, padX + logoR, headerCenterY, logoR, { logoStyle, ringColor: "#FFFFFF" });
       ctx.fillStyle = "#FFFFFF";
-      ctx.font = `800 29px "Prompt", sans-serif`;
+      ctx.font = `800 ${brandFs}px "Prompt", sans-serif`;
       ctx.textAlign = "left";
       ctx.textBaseline = "middle";
-      ctx.fillText("Board Game Everyday", padX + 86, 81);
-      if (badge) drawPill(ctx, W - padX, 59, badge, { alignRight: true, bg: "rgba(12,34,15,0.45)", border: "rgba(255,255,255,0.38)", color: "#fff" });
+      ctx.fillText("Board Game Everyday", padX + logoR * 2 + 18, headerCenterY + 1);
+      if (badge) drawEditorialTag(ctx, W - padX, headerCenterY, badge, { barColor: "#DCFF96", color: "#FFFFFF", shadow: true, scale: hsBrand });
 
       // Centered festive headline
       const hs = Math.round(64 * fontScale);
       const hlh = Math.round(hs * 1.18);
       ctx.font = `800 ${hs}px "Prompt", "IBM Plex Sans Thai", sans-serif`;
       const hLines = wrapRichLines(ctx, headRaw, innerW, 2);
-      drawRichHeadline(ctx, hLines, W / 2, 146, hlh, { align: "center", baseColor: "#FFFFFF", hlColor: "#DCFF96", shadow: "rgba(0,0,0,0.22)" });
+      const headTopY = headerLineY + 14;
+      drawRichHeadline(ctx, hLines, W / 2, headTopY, hlh, { align: "center", baseColor: "#FFFFFF", hlColor: "#DCFF96", shadow: "rgba(0,0,0,0.22)" });
 
-      let curY = 146 + hLines.length * hlh + 8;
+      let curY = headTopY + hLines.length * hlh + 8;
       if (subRaw) {
         ctx.font = `500 25px "IBM Plex Sans Thai", sans-serif`;
         const sLines = wrapPlainLines(ctx, subRaw, innerW - 40, 2);
@@ -728,15 +753,17 @@
       // Masthead
       const px = 64;
       const iw = W - px * 2;
-      drawLogo(ctx, logoImg, px + 36, 84, 36, { logoStyle, ringColor: ACCENT });
+      const cLogoR = Math.round(36 * hsBrand);
+      const cCenterY = 46 + cLogoR;
+      drawLogo(ctx, logoImg, px + cLogoR, cCenterY, cLogoR, { logoStyle, ringColor: ACCENT });
       ctx.fillStyle = "#FFFFFF";
-      ctx.font = `800 31px "Prompt", sans-serif`;
+      ctx.font = `800 ${Math.round(31 * hsBrand)}px "Prompt", sans-serif`;
       ctx.textAlign = "left";
       ctx.textBaseline = "middle";
-      ctx.fillText("Board Game Everyday", px + 92, 85);
-      if (badge) drawPill(ctx, W - px, 63, badge, { alignRight: true, bg: ACCENT, color: "#101A0C" });
+      ctx.fillText("Board Game Everyday", px + cLogoR * 2 + 20, cCenterY + 1);
+      if (badge) drawEditorialTag(ctx, W - px, cCenterY, badge, { barColor: ACCENT, color: "#FFFFFF", shadow: true, scale: hsBrand });
       ctx.fillStyle = "rgba(255,255,255,0.22)";
-      ctx.fillRect(px, 140, iw, 1.5);
+      ctx.fillRect(px, cCenterY + cLogoR + 18, iw, 1.5);
 
       // Bottom-up editorial stack
       let botY = H - 52;
@@ -783,13 +810,13 @@
       ctx.fillRect(0, 0, W, H);
       drawGrain(ctx, grainPattern, W, H, showGrain);
 
-      drawLogo(ctx, logoImg, padX + 34, 80, 34, { logoStyle, ringColor: ACCENT });
+      drawLogo(ctx, logoImg, padX + logoR, headerCenterY, logoR, { logoStyle, ringColor: ACCENT });
       ctx.fillStyle = "#FFFFFF";
-      ctx.font = `800 29px "Prompt", sans-serif`;
+      ctx.font = `800 ${brandFs}px "Prompt", sans-serif`;
       ctx.textAlign = "left";
       ctx.textBaseline = "middle";
-      ctx.fillText("Board Game Everyday", padX + 86, 81);
-      if (badge) drawPill(ctx, W - padX, 59, badge, { alignRight: true, bg: "rgba(149,228,73,0.16)", border: ACCENT, color: ACCENT });
+      ctx.fillText("Board Game Everyday", padX + logoR * 2 + 18, headerCenterY + 1);
+      if (badge) drawEditorialTag(ctx, W - padX, headerCenterY, badge, { barColor: ACCENT, color: "#E9F5E3", scale: hsBrand });
 
       // Dynamically measure text block so collage & typography NEVER overlap
       const hs = Math.round(58 * fontScale);
@@ -801,7 +828,7 @@
 
       const footH = showFooter ? 150 : 48;
       const textBlockH = hLines.length * hlh + (sLines.length ? sLines.length * 34 + 10 : 0) + 34;
-      const gridTop = 140;
+      const gridTop = headerLineY + 12;
       const gridH = Math.max(420, H - gridTop - footH - textBlockH);
       const hitboxes = drawCollageRegion(ctx, photos, { x: padX, y: gridTop, w: innerW, h: gridH }, {
         ...commonCollage,
@@ -838,20 +865,18 @@
       drawGrain(ctx, grainPattern, W, H, showGrain);
 
       // Minimal editorial header
-      drawLogo(ctx, logoImg, padX + 30, 74, 30, { logoStyle, ringColor: "#141915", shadow: false });
+      const kLogoR = Math.round(30 * hsBrand);
+      const kCenterY = 44 + kLogoR;
+      const kLineY = kCenterY + kLogoR + 14;
+      drawLogo(ctx, logoImg, padX + kLogoR, kCenterY, kLogoR, { logoStyle, ringColor: "#141915", shadow: false });
       ctx.fillStyle = "#141915";
-      ctx.font = `800 26px "Prompt", sans-serif`;
+      ctx.font = `800 ${Math.round(26 * hsBrand)}px "Prompt", sans-serif`;
       ctx.textAlign = "left";
       ctx.textBaseline = "middle";
-      ctx.fillText("BOARD GAME EVERYDAY", padX + 76, 75);
-      if (badge) {
-        ctx.fillStyle = BAMBOO;
-        ctx.font = `700 19px "Space Mono", "Prompt", sans-serif`;
-        ctx.textAlign = "right";
-        ctx.fillText(badge, W - padX, 75);
-      }
+      ctx.fillText("BOARD GAME EVERYDAY", padX + kLogoR * 2 + 16, kCenterY + 1);
+      if (badge) drawEditorialTag(ctx, W - padX, kCenterY, badge, { barColor: BAMBOO, color: "#141915", scale: hsBrand });
       ctx.fillStyle = "#141915";
-      ctx.fillRect(padX, 118, innerW, 2);
+      ctx.fillRect(padX, kLineY, innerW, 2);
 
       const hs = Math.round(58 * fontScale);
       const hlh = Math.round(hs * 1.18);
@@ -862,7 +887,7 @@
 
       const footH = showFooter ? 150 : 48;
       const textBlockH = hLines.length * hlh + (sLines.length ? sLines.length * 34 + 10 : 0) + 34;
-      const gridTop = 140;
+      const gridTop = kLineY + 20;
       const gridH = Math.max(420, H - gridTop - footH - textBlockH);
 
       const hitboxes = drawCollageRegion(ctx, photos, { x: padX, y: gridTop, w: innerW, h: gridH }, {
@@ -912,21 +937,19 @@
         radius: 0,
       });
 
-      // Floating top logo pill over bright photo
-      ctx.save();
-      ctx.shadowColor = "rgba(0,0,0,0.22)";
-      ctx.shadowBlur = 20;
-      roundRectPath(ctx, 44, 40, 386, 68, 999);
-      ctx.fillStyle = "rgba(255,255,255,0.96)";
-      ctx.fill();
-      ctx.restore();
-      drawLogo(ctx, logoImg, 78, 74, 26, { logoStyle, ringColor: BAMBOO, shadow: false });
-      ctx.fillStyle = "#141915";
-      ctx.font = `800 23px "Prompt", sans-serif`;
+      // Subtle top scrim & clean floating brand header
+      const topS6 = ctx.createLinearGradient(0, 0, 0, 180);
+      topS6.addColorStop(0, "rgba(0,0,0,0.52)");
+      topS6.addColorStop(1, "rgba(0,0,0,0)");
+      ctx.fillStyle = topS6;
+      ctx.fillRect(0, 0, W, 180);
+      drawLogo(ctx, logoImg, 48 + logoR, headerCenterY, logoR, { logoStyle, ringColor: ACCENT });
+      ctx.fillStyle = "#FFFFFF";
+      ctx.font = `800 ${brandFs}px "Prompt", sans-serif`;
       ctx.textAlign = "left";
       ctx.textBaseline = "middle";
-      ctx.fillText("Board Game Everyday", 118, 75);
-      if (badge) drawPill(ctx, W - 44, 52, badge, { alignRight: true, bg: "#141915", color: ACCENT, h: 44 });
+      ctx.fillText("Board Game Everyday", 48 + logoR * 2 + 18, headerCenterY + 1);
+      if (badge) drawEditorialTag(ctx, W - 48, headerCenterY, badge, { barColor: ACCENT, color: "#FFFFFF", shadow: true, scale: hsBrand });
 
       // Bottom vibrant bamboo sheet
       const sg = ctx.createLinearGradient(0, sheetY, W, H);
@@ -968,22 +991,23 @@
       drawGrain(ctx, grainPattern, W, H, showGrain);
 
       // Header
-      drawLogo(ctx, logoImg, padX + 34, 78, 34, { logoStyle, ringColor: ACCENT });
+      drawLogo(ctx, logoImg, padX + logoR, headerCenterY, logoR, { logoStyle, ringColor: ACCENT });
       ctx.fillStyle = "#FFFFFF";
-      ctx.font = `800 28px "Prompt", sans-serif`;
+      ctx.font = `800 ${brandFs}px "Prompt", sans-serif`;
       ctx.textAlign = "left";
       ctx.textBaseline = "middle";
-      ctx.fillText("Board Game Everyday", padX + 86, 79);
-      if (badge) drawPill(ctx, W - padX, 57, `REC ● ${badge}`, { alignRight: true, bg: "#1E2620", border: "rgba(149,228,73,0.45)", color: ACCENT });
+      ctx.fillText("Board Game Everyday", padX + logoR * 2 + 18, headerCenterY + 1);
+      if (badge) drawEditorialTag(ctx, W - padX, headerCenterY, badge, { barColor: ACCENT, color: "#FFFFFF", scale: hsBrand });
 
       // Headline top
       const hs = Math.round(62 * fontScale);
       const hlh = Math.round(hs * 1.18);
       ctx.font = `800 ${hs}px "Prompt", "IBM Plex Sans Thai", sans-serif`;
       const hLines = wrapRichLines(ctx, headRaw, innerW, 2);
-      drawRichHeadline(ctx, hLines, padX, 144, hlh, { baseColor: "#FFFFFF", hlColor: ACCENT });
+      const fHeadY = headerLineY + 12;
+      drawRichHeadline(ctx, hLines, padX, fHeadY, hlh, { baseColor: "#FFFFFF", hlColor: ACCENT });
 
-      let filmTop = 144 + hLines.length * hlh + 14;
+      let filmTop = fHeadY + hLines.length * hlh + 14;
       if (subRaw) {
         ctx.font = `500 24px "IBM Plex Sans Thai", sans-serif`;
         ctx.fillStyle = "rgba(255,255,255,0.75)";
@@ -1035,13 +1059,13 @@
       ctx.fillStyle = topS;
       ctx.fillRect(0, 0, W, 200);
 
-      drawLogo(ctx, logoImg, 92, 80, 36, { logoStyle, ringColor: ACCENT });
+      drawLogo(ctx, logoImg, padX + logoR, headerCenterY, logoR, { logoStyle, ringColor: ACCENT });
       ctx.fillStyle = "#FFFFFF";
-      ctx.font = `800 30px "Prompt", sans-serif`;
+      ctx.font = `800 ${brandFs}px "Prompt", sans-serif`;
       ctx.textAlign = "left";
       ctx.textBaseline = "middle";
-      ctx.fillText("Board Game Everyday", 146, 81);
-      if (badge) drawPill(ctx, W - 56, 59, badge, { alignRight: true, bg: ACCENT, color: "#101A0C" });
+      ctx.fillText("Board Game Everyday", padX + logoR * 2 + 18, headerCenterY + 1);
+      if (badge) drawEditorialTag(ctx, W - padX, headerCenterY, badge, { barColor: ACCENT, color: "#FFFFFF", shadow: true, scale: hsBrand });
 
       // Bold full-width editorial cream ribbon near lower third
       const hs = Math.round(58 * fontScale);
@@ -1093,14 +1117,14 @@
       ctx.fillRect(0, 0, W, H);
       drawGrain(ctx, grainPattern, W, H, showGrain);
 
-      // Header centered panda badge + brand
-      drawLogo(ctx, logoImg, padX + 34, 80, 34, { logoStyle, ringColor: BAMBOO });
+      // Header panda badge + brand
+      drawLogo(ctx, logoImg, padX + logoR, headerCenterY, logoR, { logoStyle, ringColor: BAMBOO });
       ctx.fillStyle = "#193112";
-      ctx.font = `800 29px "Prompt", sans-serif`;
+      ctx.font = `800 ${brandFs}px "Prompt", sans-serif`;
       ctx.textAlign = "left";
       ctx.textBaseline = "middle";
-      ctx.fillText("Board Game Everyday", padX + 86, 81);
-      if (badge) drawPill(ctx, W - padX, 59, badge, { alignRight: true, bg: "#193112", color: ACCENT });
+      ctx.fillText("Board Game Everyday", padX + logoR * 2 + 18, headerCenterY + 1);
+      if (badge) drawEditorialTag(ctx, W - padX, headerCenterY, badge, { barColor: BAMBOO, color: "#193112", scale: hsBrand });
 
       // Dynamically measure text block so collage & typography NEVER overlap
       const hs = Math.round(58 * fontScale);
@@ -1112,7 +1136,7 @@
 
       const footH = showFooter ? 160 : 48;
       const textBlockH = hLines.length * hlh + (sLines.length ? sLines.length * 34 + 10 : 0) + 36;
-      const gridTop = 138;
+      const gridTop = headerLineY + 10;
       const gridH = Math.max(400, H - gridTop - footH - textBlockH);
       const hitboxes = drawCollageRegion(ctx, photos, { x: padX, y: gridTop, w: innerW, h: gridH }, {
         ...commonCollage,
@@ -1156,13 +1180,13 @@
     ctx.fillStyle = topScrim;
     ctx.fillRect(0, 0, W, 210);
 
-    drawLogo(ctx, logoImg, 90, 80, 36, { logoStyle, ringColor: ACCENT });
+    drawLogo(ctx, logoImg, padX + logoR, headerCenterY, logoR, { logoStyle, ringColor: ACCENT });
     ctx.fillStyle = "#FFFFFF";
-    ctx.font = `800 30px "Prompt", sans-serif`;
+    ctx.font = `800 ${brandFs}px "Prompt", sans-serif`;
     ctx.textAlign = "left";
     ctx.textBaseline = "middle";
-    ctx.fillText("Board Game Everyday", 144, 81);
-    if (badge) drawPill(ctx, W - 56, 59, badge, { alignRight: true, bg: "rgba(255,255,255,0.92)", color: "#141915" });
+    ctx.fillText("Board Game Everyday", padX + logoR * 2 + 18, headerCenterY + 1);
+    if (badge) drawEditorialTag(ctx, W - padX, headerCenterY, badge, { barColor: ACCENT, color: "#FFFFFF", shadow: true, scale: hsBrand });
 
     // Floating Frosted White Card anchored cleanly at bottom
     const cardX = 48;

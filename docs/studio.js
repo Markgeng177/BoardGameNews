@@ -7,6 +7,21 @@
   const ACCENT = "#95E449";
   const MAX_PHOTOS = 6;
 
+  // Brand-consistent defaults restored on every fresh page load / refresh
+  const STUDIO_DEFAULTS = {
+    fontScale: "1",
+    headerScale: "1",
+    scrimStrength: "1",
+    photoZoom: "1",
+    photoOffsetY: "0",
+    logoStyle: "circle",
+    storeBadge: "OPEN EVERYDAY",
+    storePhotoTags: "นัดแก๊งเพื่อน, มาเดท 2 คน, มาทั้งครอบครัว",
+    storeTemplateId: "bento",
+    showFooter: true,
+    showGrain: true,
+  };
+
   const PILLARS = [
     { id: "news", label: "ข่าวเกม", targetMin: 30, targetMax: 35, targetMid: 32.5, color: "#7bc142" },
     { id: "poll", label: "คำถาม/โหวต", targetMin: 25, targetMax: 30, targetMid: 27.5, color: "#f59e0b" },
@@ -143,7 +158,9 @@
     cardPollOptionsGroup: document.getElementById("cardPollOptionsGroup"),
     cardPollOptionsInput: document.getElementById("cardPollOptionsInput"),
     cardFontScaleRange: document.getElementById("cardFontScaleRange"),
+    cardHeaderScaleRange: document.getElementById("cardHeaderScaleRange"),
     cardScrimRange: document.getElementById("cardScrimRange"),
+    resetStudioDefaultsBtn: document.getElementById("resetStudioDefaultsBtn"),
     cardShowFooterCheck: document.getElementById("cardShowFooterCheck"),
     cardGrainCheck: document.getElementById("cardGrainCheck"),
 
@@ -223,6 +240,14 @@
      ASSETS: LOGO & PROCEDURAL FILM GRAIN
      ===================================================== */
   function loadLogo() {
+    // Always start with default BGE logo on fresh load/refresh (festival logos are per-session only)
+    try {
+      localStorage.removeItem(CUSTOM_LOGO_KEY);
+    } catch {}
+    state.customLogoImg = null;
+    if (el.activeLogoPreview) el.activeLogoPreview.src = "assets/bge-logo.png?v=20261226";
+    if (el.resetLogoBtn) el.resetLogoBtn.hidden = true;
+
     const img = new Image();
     img.crossOrigin = "anonymous";
     img.onload = () => {
@@ -230,23 +255,27 @@
       renderCanvas();
     };
     img.src = "assets/bge-logo.png?v=20261226";
+  }
 
-    // Restore custom festival logo if previously saved
-    try {
-      const savedDataUrl = localStorage.getItem(CUSTOM_LOGO_KEY);
-      if (savedDataUrl) {
-        const cImg = new Image();
-        cImg.onload = () => {
-          state.customLogoImg = cImg;
-          if (el.activeLogoPreview) el.activeLogoPreview.src = savedDataUrl;
-          if (el.resetLogoBtn) el.resetLogoBtn.hidden = false;
-          renderCanvas();
-        };
-        cImg.src = savedDataUrl;
-      }
-    } catch {
-      // ignore
-    }
+  function applyStudioDefaults(silent = false) {
+    state.storeTemplateId = STUDIO_DEFAULTS.storeTemplateId;
+    state.customLogoImg = null;
+    if (el.activeLogoPreview) el.activeLogoPreview.src = "assets/bge-logo.png?v=20261226";
+    if (el.resetLogoBtn) el.resetLogoBtn.hidden = true;
+    if (el.customLogoInput) el.customLogoInput.value = "";
+    if (el.cardFontScaleRange) el.cardFontScaleRange.value = STUDIO_DEFAULTS.fontScale;
+    if (el.cardHeaderScaleRange) el.cardHeaderScaleRange.value = STUDIO_DEFAULTS.headerScale;
+    if (el.cardScrimRange) el.cardScrimRange.value = STUDIO_DEFAULTS.scrimStrength;
+    if (el.photoZoomRange) el.photoZoomRange.value = STUDIO_DEFAULTS.photoZoom;
+    if (el.photoOffsetYRange) el.photoOffsetYRange.value = STUDIO_DEFAULTS.photoOffsetY;
+    if (el.logoStyleSelect) el.logoStyleSelect.value = STUDIO_DEFAULTS.logoStyle;
+    if (el.storeBadgeInput) el.storeBadgeInput.value = STUDIO_DEFAULTS.storeBadge;
+    if (el.storePhotoTagsInput) el.storePhotoTagsInput.value = STUDIO_DEFAULTS.storePhotoTags;
+    if (el.cardShowFooterCheck) el.cardShowFooterCheck.checked = STUDIO_DEFAULTS.showFooter;
+    if (el.cardGrainCheck) el.cardGrainCheck.checked = STUDIO_DEFAULTS.showGrain;
+    renderStoreTemplatePicker();
+    renderCanvas();
+    if (!silent) toast("รีเซ็ตขนาดฟอนต์ โลโก้ และค่าตั้งต้นทั้งหมดกลับเป็นค่าดีฟอลต์แล้ว!");
   }
 
   function initFilmGrain() {
@@ -544,20 +573,22 @@
     ctx.restore();
   }
 
-  // Ultra-clean top masthead: Bigger Panda emblem + "Board Game Everyday NEWS" (per user spec)
+  // Ultra-clean top masthead: Scalable Panda emblem + "Board Game Everyday NEWS" (per user spec)
   function drawMasthead(showNewsSuffix = true) {
+    const hs = Math.max(0.85, Math.min(1.45, Number(el.cardHeaderScaleRange?.value || 1)));
     const padX = 64;
     const topY = 46;
-    const emblemR = 38;
+    const emblemR = Math.round(38 * hs);
+    const fontSize = Math.round(32 * hs);
 
     drawPandaEmblem(padX + emblemR, topY + emblemR, emblemR);
 
-    const textX = padX + emblemR * 2 + 22;
+    const textX = padX + emblemR * 2 + Math.round(22 * hs);
     const textY = topY + emblemR;
     ctx.save();
     ctx.textAlign = "left";
     ctx.textBaseline = "middle";
-    ctx.font = `700 32px "Prompt", "IBM Plex Sans Thai", sans-serif`;
+    ctx.font = `700 ${fontSize}px "Prompt", "IBM Plex Sans Thai", sans-serif`;
     ctx.fillStyle = "#FFFFFF";
     const mainTitle = "Board Game Everyday";
     ctx.fillText(mainTitle, textX, textY + 1);
@@ -565,8 +596,8 @@
     if (showNewsSuffix) {
       const wMain = ctx.measureText(mainTitle).width;
       ctx.fillStyle = ACCENT;
-      ctx.font = `800 32px "Prompt", sans-serif`;
-      ctx.fillText("NEWS", textX + wMain + 14, textY + 1);
+      ctx.font = `800 ${fontSize}px "Prompt", sans-serif`;
+      ctx.fillText("NEWS", textX + wMain + Math.round(14 * hs), textY + 1);
     }
     ctx.restore();
 
@@ -894,6 +925,7 @@
       badgeText: el.storeBadgeInput ? el.storeBadgeInput.value : "OPEN EVERYDAY",
       photoTags: tags,
       fontScale: Number(el.cardFontScaleRange.value || 1),
+      headerScale: Number(el.cardHeaderScaleRange?.value || 1),
       scrimStrength: Number(el.cardScrimRange.value || 1),
       showFooter: el.cardShowFooterCheck.checked,
       showGrain: el.cardGrainCheck.checked,
@@ -1769,13 +1801,8 @@ ${refineBlock}
         state.customLogoImg = img;
         if (el.activeLogoPreview) el.activeLogoPreview.src = dataUrl;
         if (el.resetLogoBtn) el.resetLogoBtn.hidden = false;
-        try {
-          localStorage.setItem(CUSTOM_LOGO_KEY, dataUrl);
-        } catch {
-          // ignore if image is too large for localStorage
-        }
         renderCanvas();
-        toast("เปลี่ยนโลโก้เทศกาลสำหรับโพสร้านแล้ว!");
+        toast("ใช้โลโก้เทศกาลเฉพาะรอบนี้แล้ว (รีเฟรชจะกลับเป็นโลโก้หลักอัตโนมัติ)");
       };
       img.src = dataUrl;
     };
@@ -1867,6 +1894,7 @@ ${refineBlock}
       el.photoZoomRange,
       el.photoOffsetYRange,
       el.cardFontScaleRange,
+      el.cardHeaderScaleRange,
       el.cardScrimRange,
       el.cardShowFooterCheck,
       el.cardGrainCheck,
@@ -1875,6 +1903,10 @@ ${refineBlock}
       node.addEventListener("input", renderCanvas);
       node.addEventListener("change", renderCanvas);
     });
+
+    if (el.resetStudioDefaultsBtn) {
+      el.resetStudioDefaultsBtn.addEventListener("click", () => applyStudioDefaults(false));
+    }
 
     // Store 10-Template Picker
     if (el.storeTemplateGrid) {
@@ -2286,7 +2318,7 @@ ${refineBlock}
   function init() {
     initFilmGrain();
     syncAiSettingsUI();
-    renderStoreTemplatePicker();
+    applyStudioDefaults(true);
     renderCollageControls();
     bindEvents();
     renderTracker();
