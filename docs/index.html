@@ -7,7 +7,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=Prompt:wght@500;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=20261227e" />
+  <link rel="stylesheet" href="styles.css?v=20261228" />
 </head>
 <body>
   <header class="topbar">
@@ -265,8 +265,8 @@
                 <span>Editorial Poll · 25–30%</span>
               </button>
               <button class="pillar-btn" data-pillar="store" type="button">
-                <strong>เรื่องร้าน O2O</strong>
-                <span>Editorial 5 สาขา · 20–25%</span>
+                <strong>โพสเกี่ยวกับร้าน</strong>
+                <span>10 Templates · 1–6 รูป</span>
               </button>
               <button class="pillar-btn" data-pillar="founder" type="button">
                 <strong>ตัวตนพี่มรรค</strong>
@@ -364,26 +364,79 @@
             <p id="aiStatusMsg" class="studio-hint-text" hidden></p>
           </section>
 
-          <!-- Visual Card Content Editor (Style A — Full-Bleed Editorial 2027) -->
+          <!-- Visual Card Content Editor (Style A News + 10 Store Templates + 1-6 Photo Collage) -->
           <section id="studioCardEditorPanel" class="studio-panel">
             <div class="studio-panel-head">
               <span class="studio-step-badge">2</span>
-              <h3>แต่งปก Editorial 2027 (1080 × 1350 · 4:5)</h3>
+              <h3 id="studioEditorTitle">แต่งปก Editorial 2027 (1080 × 1350 · 4:5)</h3>
             </div>
 
-            <!-- Main Full-Bleed Photo + AI Image Generator -->
-            <div id="cardPhotoGroup" class="studio-field">
-              <label class="studio-label">ภาพหลักเต็มใบ (Full-Bleed · กด Cmd+V วางรูป, ลากไฟล์, หรือให้ AI เจน)</label>
-              <div id="photoDropZone" class="photo-drop-zone" tabindex="0">
-                <input id="cardPhotoInput" type="file" accept="image/*" hidden />
-                <span id="photoDropLabel">คลิกเลือกรูป, ลากไฟล์มาวาง หรือกด Cmd+V</span>
-                <button id="cardPhotoClearBtn" class="btn btn-subtle" type="button" hidden>ลบรูป</button>
+            <!-- Store 10-Template Picker & Festival Logo (visible on Store pillar) -->
+            <div id="storeTemplateSection" class="store-template-section" hidden>
+              <div class="studio-field">
+                <label class="studio-label">เลือก Template โพสร้าน (10 แบบโมเดิร์น · ปรับแต่งได้ทั้งหมด)</label>
+                <div id="storeTemplateGrid" class="store-template-grid"></div>
               </div>
+
+              <div class="studio-grid-2">
+                <div class="studio-field">
+                  <label class="studio-label" for="storeBadgeInput">ป้ายมุมขวาบน (เทศกาล / สถานะ)</label>
+                  <input id="storeBadgeInput" class="input" type="text" value="OPEN EVERYDAY" placeholder="เช่น OPEN EVERYDAY, NEW YEAR 2027, PRO" />
+                </div>
+                <div class="studio-field">
+                  <label class="studio-label" for="storePhotoTagsInput">ป้ายชื่อใต้แต่ละรูป (คั่นด้วยลูกน้ำ , ไม่บังคับ)</label>
+                  <input id="storePhotoTagsInput" class="input" type="text" value="นัดแก๊งเพื่อน, มาเดท 2 คน, มาทั้งครอบครัว" placeholder="เช่น นัดแก๊งเพื่อน, มาเดท 2 คน, ครอบครัว" />
+                </div>
+              </div>
+
+              <!-- Custom Store Logo (Default panda, replaceable for Christmas/New Year/Songkran) -->
+              <div class="studio-field logo-custom-box">
+                <label class="studio-label">โลโก้ร้านบนโพส (ค่าเริ่มต้น = โลโก้หลัก · เปลี่ยนตามเทศกาลได้)</label>
+                <div class="logo-custom-row">
+                  <img id="activeLogoPreview" class="logo-mini-preview" src="assets/bge-logo.png?v=20261226" alt="BGE Logo" />
+                  <input id="customLogoInput" type="file" accept="image/*" hidden />
+                  <button id="uploadLogoBtn" class="btn btn-studio-inline" type="button">เปลี่ยนโลโก้เทศกาล</button>
+                  <select id="logoStyleSelect" class="select" aria-label="รูปแบบกรอบโลโก้" style="max-width:165px;">
+                    <option value="circle">กรอบวงกลม (แนะนำ)</option>
+                    <option value="clean">ไร้กรอบ (พื้นใส)</option>
+                  </select>
+                  <button id="resetLogoBtn" class="btn btn-subtle" type="button" hidden>ใช้โลโก้หลัก</button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Main Photo(s) 1-6 + Collage Layout Picker + Drag-to-Swap Strip -->
+            <div id="cardPhotoGroup" class="studio-field">
+              <div class="studio-label-row">
+                <label class="studio-label">รูปภาพบนโพส (รองรับ 1–6 รูป · เลือกหลายไฟล์พร้อมกัน, ลากวาง, หรือ Cmd+V เพิ่มรูป)</label>
+                <span id="photoCountBadge" class="badge cat-culture">0 / 6 รูป</span>
+              </div>
+              <div id="photoDropZone" class="photo-drop-zone" tabindex="0">
+                <input id="cardPhotoInput" type="file" accept="image/*" multiple hidden />
+                <span id="photoDropLabel">คลิกเลือกรูป (เลือกได้ทีละ 1–6 รูป), ลากไฟล์วาง หรือกด Cmd+V</span>
+                <button id="cardPhotoClearBtn" class="btn btn-subtle" type="button" hidden>ล้างทั้งหมด</button>
+              </div>
+
+              <!-- Active Photos Strip (Drag-to-Swap + Mobile Arrows + Remove) -->
+              <div id="photoSlotsWrap" class="photo-slots-wrap" hidden>
+                <div class="photo-slots-head">
+                  <span class="studio-hint-text">ลากรูปทับกัน (หรือคลิกลากบนภาพพรีวิว) เพื่อสลับตำแหน่ง โดยขนาดกรอบ Collage คงเดิม</span>
+                </div>
+                <div id="photoSlotsList" class="photo-slots-list"></div>
+              </div>
+
+              <!-- Collage Layout Picker (2..6 photos, portrait & landscape) -->
+              <div id="collageLayoutWrap" class="collage-layout-wrap" hidden>
+                <label class="studio-label">รูปแบบ Collage (รองรับแนวตั้ง-แนวนอน · สลับได้ทันที)</label>
+                <div id="collageLayoutButtons" class="collage-layout-buttons"></div>
+              </div>
+
               <div id="sourceImagesWrap" class="source-images-wrap" hidden>
                 <div class="source-images-head">
                   <span class="studio-label">รูปจากแหล่งข่าว (คลิกเลือกใช้ได้ทันที)</span>
                   <div class="source-target-toggle" role="group" aria-label="เลือกตำแหน่งวางรูปข่าว">
-                    <button id="srcTargetMainBtn" class="chip-btn active" type="button">ใส่ภาพหลัก</button>
+                    <button id="srcTargetMainBtn" class="chip-btn active" type="button">ใส่/แทนรูป 1</button>
+                    <button id="srcTargetAddBtn" class="chip-btn" type="button">+ เพิ่มเข้า Collage</button>
                     <button id="srcTargetInsetBtn" class="chip-btn" type="button">ใส่รูปเล็ก (Inset)</button>
                   </div>
                 </div>
@@ -406,8 +459,8 @@
               <p id="imgGenStatus" class="studio-hint-text" hidden></p>
 
               <div id="photoAdjustRow" class="studio-grid-2" style="margin-top:6px;" hidden>
-                <label class="studio-range-label">ซูมภาพหลัก <input id="photoZoomRange" type="range" min="1" max="2.2" step="0.05" value="1" /></label>
-                <label class="studio-range-label">เลื่อนภาพขึ้น-ลง <input id="photoOffsetYRange" type="range" min="-100" max="100" step="2" value="0" /></label>
+                <label class="studio-range-label">ซูมภาพที่ 1 <input id="photoZoomRange" type="range" min="1" max="2.2" step="0.05" value="1" /></label>
+                <label class="studio-range-label">เลื่อนภาพที่ 1 ขึ้น-ลง <input id="photoOffsetYRange" type="range" min="-100" max="100" step="2" value="0" /></label>
               </div>
             </div>
 
@@ -506,6 +559,7 @@
               <div class="canvas-stage">
                 <canvas id="studioCanvas" width="1080" height="1350"></canvas>
               </div>
+              <p id="canvasSwapHint" class="studio-hint-text" style="margin-top:8px;text-align:center;" hidden>ลากรูปบนภาพพรีวิวไปปล่อยทับอีกรูปเพื่อสลับตำแหน่งได้ทันที</p>
             </div>
 
             <!-- Organic Founder Preview Box -->
@@ -550,7 +604,8 @@
 
   <div id="toast" class="toast" role="status" aria-live="polite"></div>
 
-  <script src="app.js?v=20261227e"></script>
-  <script src="studio.js?v=20261227e"></script>
+  <script src="app.js?v=20261228"></script>
+  <script src="store-templates.js?v=20261228"></script>
+  <script src="studio.js?v=20261228"></script>
 </body>
 </html>

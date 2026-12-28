@@ -1,9 +1,11 @@
 (() => {
   const AI_CONFIG_KEY = "bge_studio_ai_config_v1";
   const HISTORY_KEY = "bge_studio_history_v1";
+  const CUSTOM_LOGO_KEY = "bge_studio_custom_logo_v1";
   const CANVAS_W = 1080;
   const CANVAS_H = 1350;
   const ACCENT = "#95E449";
+  const MAX_PHOTOS = 6;
 
   const PILLARS = [
     { id: "news", label: "ข่าวเกม", targetMin: 30, targetMax: 35, targetMid: 32.5, color: "#7bc142" },
@@ -37,12 +39,19 @@
   const state = {
     pillar: "news",
     sourceItem: null,
-    photoImg: null,
+    photos: [], // Array of { id, img, src } up to 6
+    collageLayoutId: "",
+    storeTemplateId: "bento",
+    activeHitboxes: [],
+    canvasDragSrcIdx: -1,
+    canvasDragOverIdx: -1,
+    stripDragSrcIdx: -1,
     insetImg: null,
     logoImg: null,
+    customLogoImg: null,
     grainPattern: null,
     pasteTarget: "main", // "main" | "inset"
-    sourceImageTarget: "main", // "main" | "inset"
+    sourceImageTarget: "main", // "main" | "add" | "inset"
     selectedSourceImgUrl: "",
     aiConfig: loadAiConfig(),
     history: loadHistory(),
@@ -82,13 +91,30 @@
     aiStatusMsg: document.getElementById("aiStatusMsg"),
 
     cardEditorPanel: document.getElementById("studioCardEditorPanel"),
+    studioEditorTitle: document.getElementById("studioEditorTitle"),
+    storeTemplateSection: document.getElementById("storeTemplateSection"),
+    storeTemplateGrid: document.getElementById("storeTemplateGrid"),
+    storeBadgeInput: document.getElementById("storeBadgeInput"),
+    storePhotoTagsInput: document.getElementById("storePhotoTagsInput"),
+    activeLogoPreview: document.getElementById("activeLogoPreview"),
+    customLogoInput: document.getElementById("customLogoInput"),
+    uploadLogoBtn: document.getElementById("uploadLogoBtn"),
+    logoStyleSelect: document.getElementById("logoStyleSelect"),
+    resetLogoBtn: document.getElementById("resetLogoBtn"),
+
+    photoCountBadge: document.getElementById("photoCountBadge"),
     photoDropZone: document.getElementById("photoDropZone"),
     cardPhotoInput: document.getElementById("cardPhotoInput"),
     photoDropLabel: document.getElementById("photoDropLabel"),
     cardPhotoClearBtn: document.getElementById("cardPhotoClearBtn"),
+    photoSlotsWrap: document.getElementById("photoSlotsWrap"),
+    photoSlotsList: document.getElementById("photoSlotsList"),
+    collageLayoutWrap: document.getElementById("collageLayoutWrap"),
+    collageLayoutButtons: document.getElementById("collageLayoutButtons"),
     sourceImagesWrap: document.getElementById("sourceImagesWrap"),
     sourceImagesGallery: document.getElementById("sourceImagesGallery"),
     srcTargetMainBtn: document.getElementById("srcTargetMainBtn"),
+    srcTargetAddBtn: document.getElementById("srcTargetAddBtn"),
     srcTargetInsetBtn: document.getElementById("srcTargetInsetBtn"),
     sourceImageNotice: document.getElementById("sourceImageNotice"),
     aiFindImagesBtn: document.getElementById("aiFindImagesBtn"),
@@ -132,6 +158,7 @@
     organicPhotoPreview: document.getElementById("organicPhotoPreview"),
     organicPhotoInput: document.getElementById("organicPhotoInput"),
     canvas: document.getElementById("studioCanvas"),
+    canvasSwapHint: document.getElementById("canvasSwapHint"),
     downloadPngBtn: document.getElementById("downloadPngBtn"),
   };
 
@@ -202,6 +229,23 @@
       renderCanvas();
     };
     img.src = "assets/bge-logo.png?v=20261226";
+
+    // Restore custom festival logo if previously saved
+    try {
+      const savedDataUrl = localStorage.getItem(CUSTOM_LOGO_KEY);
+      if (savedDataUrl) {
+        const cImg = new Image();
+        cImg.onload = () => {
+          state.customLogoImg = cImg;
+          if (el.activeLogoPreview) el.activeLogoPreview.src = savedDataUrl;
+          if (el.resetLogoBtn) el.resetLogoBtn.hidden = false;
+          renderCanvas();
+        };
+        cImg.src = savedDataUrl;
+      }
+    } catch {
+      // ignore
+    }
   }
 
   function initFilmGrain() {
@@ -365,28 +409,24 @@
   }
 
   function drawFullBleedBackdrop() {
-    if (state.photoImg) {
-      const img = state.photoImg;
-      const zoom = Number(el.photoZoomRange.value || 1);
-      const offsetPct = Number(el.photoOffsetYRange.value || 0) / 100;
-      const imgRatio = img.width / img.height;
-      const boxRatio = CANVAS_W / CANVAS_H;
-
-      let drawW, drawH;
-      if (imgRatio > boxRatio) {
-        drawH = CANVAS_H * zoom;
-        drawW = drawH * imgRatio;
-      } else {
-        drawW = CANVAS_W * zoom;
-        drawH = drawW / imgRatio;
-      }
-      const dx = (CANVAS_W - drawW) / 2;
-      const maxShiftY = Math.max(120, (drawH - CANVAS_H) / 2 + 120);
-      const dy = (CANVAS_H - drawH) / 2 + offsetPct * maxShiftY;
-
+    state.activeHitboxes = [];
+    if (state.photos.length > 0 && window.BGEStoreTemplates) {
       ctx.fillStyle = "#0A0D10";
       ctx.fillRect(0, 0, CANVAS_W, CANVAS_H);
-      ctx.drawImage(img, dx, dy, drawW, drawH);
+      state.activeHitboxes = window.BGEStoreTemplates.drawCollageRegion(
+        ctx,
+        state.photos,
+        { x: 0, y: 0, w: CANVAS_W, h: CANVAS_H },
+        {
+          layoutId: state.collageLayoutId,
+          gap: state.photos.length > 1 ? 8 : 0,
+          radius: 0,
+          zoom: Number(el.photoZoomRange.value || 1),
+          offsetY: Number(el.photoOffsetYRange.value || 0),
+          dragSourceIdx: state.canvasDragSrcIdx,
+          dragOverIdx: state.canvasDragOverIdx,
+        }
+      );
     } else {
       // Moody Editorial Obsidian Studio Backdrop (when no image yet)
       const bg = ctx.createLinearGradient(0, 0, CANVAS_W, CANVAS_H);
@@ -760,7 +800,7 @@
 
     const topSafe = 170;
     const botSafe = CANVAS_H - footerH - 36;
-    let y = state.photoImg
+    let y = state.photos.length > 0
       ? botSafe - totalH
       : topSafe + Math.max(20, (botSafe - topSafe - totalH) / 2);
 
@@ -833,124 +873,169 @@
   }
 
   /* =====================================================
-     PILLAR 3: STORE PROMO O2O 5 BRANCHES (STYLE A)
+     PILLAR 3: STORE POSTS (10 MODERN TEMPLATES + 1-6 COLLAGE)
      ===================================================== */
-  function renderStoreStyleA() {
-    drawFullBleedBackdrop();
-    drawMasthead(false);
+  function renderStoreTemplateOnCanvas() {
+    if (!window.BGEStoreTemplates) return;
+    const tags = (el.storePhotoTagsInput?.value || "")
+      .split(",")
+      .map((s) => s.trim())
+      .filter(Boolean);
 
-    const padX = 64;
-    const innerW = CANVAS_W - padX * 2;
-    const fontScale = Number(el.cardFontScaleRange.value || 1);
-
-    const rawHead = el.cardHeadlineInput.value.trim() || "อยากลองเล่นจริงก่อนซื้อ?\nแวะมาได้ทั้ง [[5 สาขา]]";
-    const headSize = Math.round(62 * fontScale);
-    const headLineH = Math.round(headSize * 1.18);
-    ctx.font = `800 ${headSize}px "Prompt", "IBM Plex Sans Thai", sans-serif`;
-    const headLines = wrapRichLines(ctx, rawHead, innerW, 3);
-
-    const subText = el.cardSubhookInput.value.trim() || "มือใหม่ไม่เคยเล่นก็มาได้เลย มี GM คอยแนะนำทุกโต๊ะ!";
-    ctx.font = `500 27px "IBM Plex Sans Thai", sans-serif`;
-    const subLines = wrapPlainLines(ctx, subText, innerW, 2);
-
-    // Anchor branch grid cleanly at bottom
-    const colGap = 14;
-    const colW = (innerW - colGap) / 2;
-    const rowH = 84;
-    const gridH = rowH * 3 + 14 * 2;
-    const gridTop = CANVAS_H - 56 - gridH;
-
-    // 3 Core Pillars strip right above grid
-    const chipH = 54;
-    const chipTop = gridTop - chipH - 22;
-
-    // Headline + Subhook right above chips
-    const subH = subLines.length * 38;
-    const subTop = chipTop - subH - 22;
-    const headTop = subTop - headLines.length * headLineH - 14;
-
-    if (state.insetImg) {
-      drawInsetPortrait(padX, headTop - 22);
-    }
-
-    // Headline
-    ctx.save();
-    ctx.font = `800 ${headSize}px "Prompt", "IBM Plex Sans Thai", sans-serif`;
-    ctx.shadowColor = "rgba(0,0,0,0.55)";
-    ctx.shadowBlur = 24;
-    ctx.shadowOffsetY = 6;
-    headLines.forEach((lineTokens, idx) => {
-      drawRichLine(lineTokens, padX, headTop + idx * headLineH, "left");
-    });
-    ctx.restore();
-
-    // Subhook
-    ctx.save();
-    ctx.font = `500 27px "IBM Plex Sans Thai", sans-serif`;
-    ctx.fillStyle = "rgba(236, 242, 238, 0.88)";
-    ctx.textAlign = "left";
-    ctx.textBaseline = "top";
-    subLines.forEach((l, i) => ctx.fillText(l, padX, subTop + i * 38));
-    ctx.restore();
-
-    // 3 Core Feature Chips
-    const features = ["มี GM สอนเล่นมือใหม่", "1,000+ บอร์ดเกม", "Nintendo Switch"];
-    const chipGap = 12;
-    const chipW = (innerW - chipGap * 2) / 3;
-    features.forEach((feat, i) => {
-      const cx = padX + i * (chipW + chipGap);
-      ctx.save();
-      roundRectPath(ctx, cx, chipTop, chipW, chipH, 14);
-      ctx.fillStyle = ACCENT;
-      ctx.fill();
-      ctx.fillStyle = "#0E160A";
-      ctx.font = `700 21px "Prompt", "IBM Plex Sans Thai", sans-serif`;
-      ctx.textAlign = "center";
-      ctx.textBaseline = "middle";
-      ctx.fillText(feat, cx + chipW / 2, chipTop + chipH / 2 + 1);
-      ctx.restore();
-    });
-
-    // 5 Branches Glass Grid
-    BRANCHES.forEach((br, idx) => {
-      const isLast = idx === 4;
-      const col = idx % 2;
-      const row = Math.floor(idx / 2);
-      const bx = isLast ? padX : padX + col * (colW + colGap);
-      const bw = isLast ? innerW : colW;
-      const by = gridTop + row * (rowH + 14);
-
-      ctx.save();
-      roundRectPath(ctx, bx, by, bw, rowH, 18);
-      ctx.fillStyle = "rgba(18, 25, 22, 0.82)";
-      ctx.fill();
-      ctx.lineWidth = 1.5;
-      ctx.strokeStyle = "rgba(255, 255, 255, 0.14)";
-      ctx.stroke();
-
-      ctx.beginPath();
-      ctx.arc(bx + 26, by + rowH / 2, 6, 0, Math.PI * 2);
-      ctx.fillStyle = ACCENT;
-      ctx.fill();
-
-      ctx.textAlign = "left";
-      ctx.textBaseline = "top";
-      ctx.fillStyle = "#FFFFFF";
-      ctx.font = `700 23px "Prompt", "IBM Plex Sans Thai", sans-serif`;
-      ctx.fillText(br.name, bx + 44, by + 15);
-
-      ctx.fillStyle = "rgba(255, 255, 255, 0.72)";
-      ctx.font = `500 18px "IBM Plex Sans Thai", sans-serif`;
-      ctx.fillText(br.detail, bx + 44, by + 48);
-      ctx.restore();
+    state.activeHitboxes = window.BGEStoreTemplates.renderStoreTemplate(ctx, {
+      W: CANVAS_W,
+      H: CANVAS_H,
+      templateId: state.storeTemplateId,
+      photos: state.photos,
+      layoutId: state.collageLayoutId,
+      headline: el.cardHeadlineInput.value.trim(),
+      subhook: el.cardSubhookInput.value.trim(),
+      badgeText: el.storeBadgeInput ? el.storeBadgeInput.value : "OPEN EVERYDAY",
+      photoTags: tags,
+      fontScale: Number(el.cardFontScaleRange.value || 1),
+      scrimStrength: Number(el.cardScrimRange.value || 1),
+      showFooter: el.cardShowFooterCheck.checked,
+      showGrain: el.cardGrainCheck.checked,
+      logoImg: state.customLogoImg || state.logoImg,
+      logoStyle: el.logoStyleSelect ? el.logoStyleSelect.value : "circle",
+      grainPattern: state.grainPattern,
+      zoom: Number(el.photoZoomRange.value || 1),
+      offsetY: Number(el.photoOffsetYRange.value || 0),
+      wrapRichLines,
+      wrapPlainLines,
+      dragSourceIdx: state.canvasDragSrcIdx,
+      dragOverIdx: state.canvasDragOverIdx,
     });
   }
 
   function renderCanvas() {
     if (state.pillar === "founder") return;
-    if (state.pillar === "store") renderStoreStyleA();
+    if (state.pillar === "store") renderStoreTemplateOnCanvas();
     else if (state.pillar === "poll") renderPollStyleA();
     else renderNewsStyleA();
+
+    const canSwap = state.photos.length >= 2 && state.activeHitboxes.length >= 2;
+    el.canvas.classList.toggle("is-swappable", canSwap);
+    if (el.canvasSwapHint) el.canvasSwapHint.hidden = !canSwap;
+  }
+
+  /* =====================================================
+     MULTI-PHOTO COLLAGE MANAGER & STORE TEMPLATE PICKER UI
+     ===================================================== */
+  function renderStoreTemplatePicker() {
+    if (!el.storeTemplateGrid || !window.BGEStoreTemplates) return;
+    el.storeTemplateGrid.innerHTML = window.BGEStoreTemplates.STORE_TEMPLATES.map(
+      (t) => `
+        <button class="tpl-card-btn ${state.storeTemplateId === t.id ? "active" : ""}" data-store-tpl="${t.id}" type="button">
+          <div class="tpl-card-head">
+            <strong>${escapeHtml(t.name)}</strong>
+            <span class="tpl-card-badge">${escapeHtml(t.badge)}</span>
+          </div>
+          <span class="tpl-card-desc">${escapeHtml(t.desc)}</span>
+        </button>
+      `
+    ).join("");
+  }
+
+  function renderLayoutMiniSvg(rects) {
+    const boxes = rects
+      .map(
+        (r) =>
+          `<rect x="${(r[0] * 20 + 1).toFixed(1)}" y="${(r[1] * 20 + 1).toFixed(1)}" width="${Math.max(
+            2,
+            r[2] * 20 - 1.6
+          ).toFixed(1)}" height="${Math.max(2, r[3] * 20 - 1.6).toFixed(1)}" rx="1.5" fill="currentColor" opacity="0.82"/>`
+      )
+      .join("");
+    return `<svg class="layout-mini-svg" viewBox="0 0 22 22" aria-hidden="true">${boxes}</svg>`;
+  }
+
+  function renderCollageControls() {
+    const count = state.photos.length;
+    if (el.photoCountBadge) el.photoCountBadge.textContent = `${count} / ${MAX_PHOTOS} รูป`;
+    if (el.cardPhotoClearBtn) el.cardPhotoClearBtn.hidden = count === 0;
+    if (el.photoAdjustRow) el.photoAdjustRow.hidden = count === 0;
+    if (el.photoDropLabel) {
+      el.photoDropLabel.textContent =
+        count === 0
+          ? "คลิกเลือกรูป (เลือกได้ทีละ 1–6 รูป), ลากไฟล์วาง หรือกด Cmd+V"
+          : count < MAX_PHOTOS
+            ? `มีแล้ว ${count} รูป — คลิกเพิ่มรูปได้อีก (สูงสุด ${MAX_PHOTOS} รูป) หรือ Cmd+V`
+            : `ครบ ${MAX_PHOTOS} รูปแล้ว (ลบบางรูปก่อนเพื่อเพิ่มใหม่)`;
+    }
+
+    // Active photo slots strip
+    if (el.photoSlotsWrap && el.photoSlotsList) {
+      el.photoSlotsWrap.hidden = count === 0;
+      el.photoSlotsList.innerHTML = state.photos
+        .map(
+          (p, idx) => `
+            <div class="photo-slot-card" draggable="true" data-slot-idx="${idx}">
+              <img class="photo-slot-img" src="${p.src}" alt="รูปที่ ${idx + 1}" />
+              <span class="photo-slot-num">${idx + 1}</span>
+              <button class="photo-slot-del" data-del-slot="${idx}" type="button" title="ลบรูปนี้">×</button>
+              <div class="photo-slot-bar">
+                <button class="slot-move-btn" data-swap-left="${idx}" type="button" title="สลับไปซ้าย" ${idx === 0 ? "disabled" : ""}>←</button>
+                <button class="slot-move-btn" data-swap-right="${idx}" type="button" title="สลับไปขวา" ${idx === count - 1 ? "disabled" : ""}>→</button>
+              </div>
+            </div>
+          `
+        )
+        .join("");
+    }
+
+    // Collage layout selector (shown when 2..6 photos)
+    if (el.collageLayoutWrap && el.collageLayoutButtons && window.BGEStoreTemplates) {
+      if (count < 2) {
+        el.collageLayoutWrap.hidden = true;
+      } else {
+        el.collageLayoutWrap.hidden = false;
+        const layouts = window.BGEStoreTemplates.getLayoutsForCount(count);
+        if (!layouts.some((l) => l.id === state.collageLayoutId)) {
+          state.collageLayoutId = layouts[0].id;
+        }
+        el.collageLayoutButtons.innerHTML = layouts
+          .map(
+            (l) => `
+              <button class="layout-chip-btn ${state.collageLayoutId === l.id ? "active" : ""}" data-layout-id="${l.id}" type="button">
+                ${renderLayoutMiniSvg(l.rects)}
+                <span>${escapeHtml(l.label)}</span>
+              </button>
+            `
+          )
+          .join("");
+      }
+    }
+  }
+
+  function swapPhotos(idxA, idxB) {
+    if (idxA === idxB || idxA < 0 || idxB < 0 || idxA >= state.photos.length || idxB >= state.photos.length) return;
+    const tmp = state.photos[idxA];
+    state.photos[idxA] = state.photos[idxB];
+    state.photos[idxB] = tmp;
+    renderCollageControls();
+    renderCanvas();
+    toast(`สลับตำแหน่งรูปที่ ${idxA + 1} ↔ ${idxB + 1} แล้ว!`);
+  }
+
+  function addPhotoEntry(img, src, replaceFirst = false) {
+    if (replaceFirst && state.photos.length > 0) {
+      state.photos[0] = { id: String(Date.now() + Math.random()), img, src };
+    } else if (state.photos.length < MAX_PHOTOS) {
+      state.photos.push({ id: String(Date.now() + Math.random()), img, src });
+    } else {
+      state.photos[MAX_PHOTOS - 1] = { id: String(Date.now() + Math.random()), img, src };
+      toast(`ครบสูงสุด ${MAX_PHOTOS} รูปแล้ว (แทนที่รูปที่ ${MAX_PHOTOS})`);
+    }
+    if (window.BGEStoreTemplates) {
+      const layouts = window.BGEStoreTemplates.getLayoutsForCount(state.photos.length);
+      if (!layouts.some((l) => l.id === state.collageLayoutId)) {
+        state.collageLayoutId = layouts[0].id;
+      }
+    }
+    el.sourceImageNotice.hidden = true;
+    renderCollageControls();
+    renderCanvas();
   }
 
   /* =====================================================
@@ -963,11 +1048,19 @@
     });
 
     const isFounder = pillar === "founder";
+    const isStore = pillar === "store";
     el.newsPickerWrap.hidden = pillar !== "news";
     el.cardEditorPanel.hidden = isFounder;
     el.canvasPreviewBox.hidden = isFounder;
     el.organicPreviewBox.hidden = !isFounder;
     el.cardPollOptionsGroup.hidden = pillar !== "poll";
+    if (el.storeTemplateSection) el.storeTemplateSection.hidden = !isStore;
+    if (el.cardInsetGroup) el.cardInsetGroup.hidden = isStore;
+    if (el.studioEditorTitle) {
+      el.studioEditorTitle.textContent = isStore
+        ? "แต่งโพสเกี่ยวกับร้าน (10 Templates · 1–6 รูป · 4:5)"
+        : "แต่งปก Editorial 2027 (1080 × 1350 · 4:5)";
+    }
     renderCanvas();
   }
 
@@ -997,13 +1090,11 @@
         el.insetDropLabel.textContent = `โหลดรูปเล็กจากข่าวแล้ว (${img.width}×${img.height})`;
         el.cardInsetClearBtn.hidden = false;
         toast("ใส่รูปข่าวเป็นรูปเล็ก (Inset) แล้ว!");
+      } else if (target === "add") {
+        addPhotoEntry(img, url, false);
+        toast(`เพิ่มรูปเข้า Collage แล้ว (${state.photos.length}/${MAX_PHOTOS})`);
       } else {
-        state.photoImg = img;
-        el.photoDropLabel.textContent = `โหลดภาพจากข่าวแล้ว (${img.width}×${img.height})`;
-        el.cardPhotoClearBtn.hidden = false;
-        el.photoAdjustRow.hidden = false;
-        el.photoZoomRange.value = "1";
-        el.photoOffsetYRange.value = "0";
+        addPhotoEntry(img, url, true);
         toast("ใส่ภาพจากข่าวเป็นภาพหลักแล้ว!");
       }
       renderCanvas();
@@ -1457,14 +1548,7 @@ ${refineBlock}
       new Promise((resolve, reject) => {
         const img = new Image();
         img.onload = () => {
-          state.photoImg = img;
-          el.photoDropLabel.textContent = `เจนภาพด้วย ${modelLabel} แล้ว (${img.width}×${img.height})`;
-          el.cardPhotoClearBtn.hidden = false;
-          el.photoAdjustRow.hidden = false;
-          el.photoZoomRange.value = "1";
-          el.photoOffsetYRange.value = "0";
-          el.sourceImageNotice.hidden = true;
-          renderCanvas();
+          addPhotoEntry(img, dataUrl, true);
           resolve();
         };
         img.onerror = reject;
@@ -1640,30 +1724,59 @@ ${refineBlock}
   /* =====================================================
      PHOTO & INSET FILE LOADERS
      ===================================================== */
-  function loadMainPhotoFile(file) {
+  function loadMainPhotoFiles(fileList) {
+    const files = Array.from(fileList || []).filter((f) => f && f.type && f.type.startsWith("image/"));
+    if (!files.length) return;
+
+    if (state.pillar === "founder") {
+      const reader = new FileReader();
+      reader.onload = (e) => {
+        el.organicPhotoPreview.innerHTML = `<img src="${e.target.result}" alt="Organic preview" /><input id="organicPhotoInput" type="file" accept="image/*" hidden />`;
+        el.organicPhotoInput = document.getElementById("organicPhotoInput");
+        el.organicPhotoInput.addEventListener("change", (ev) => loadMainPhotoFiles(ev.target.files));
+        toast("แสดงพรีวิวรูป Organic แล้ว (ไม่มีการครอบ Template)");
+      };
+      reader.readAsDataURL(files[0]);
+      return;
+    }
+
+    const remaining = Math.max(0, MAX_PHOTOS - state.photos.length);
+    const toLoad = remaining > 0 ? files.slice(0, remaining) : [files[0]];
+    const replaceMode = remaining === 0;
+
+    toLoad.forEach((file) => {
+      const reader = new FileReader();
+      reader.onload = (e) => {
+        const img = new Image();
+        img.onload = () => {
+          addPhotoEntry(img, e.target.result, replaceMode);
+        };
+        img.src = e.target.result;
+      };
+      reader.readAsDataURL(file);
+    });
+    toast(toLoad.length > 1 ? `เพิ่มรูปเข้า Collage ${toLoad.length} รูปแล้ว!` : "เพิ่มรูปลงโพสแล้ว!");
+  }
+
+  function loadCustomLogoFile(file) {
     if (!file || !file.type.startsWith("image/")) return;
     const reader = new FileReader();
     reader.onload = (e) => {
-      if (state.pillar === "founder") {
-        el.organicPhotoPreview.innerHTML = `<img src="${e.target.result}" alt="Organic preview" /><input id="organicPhotoInput" type="file" accept="image/*" hidden />`;
-        el.organicPhotoInput = document.getElementById("organicPhotoInput");
-        el.organicPhotoInput.addEventListener("change", (ev) => loadMainPhotoFile(ev.target.files?.[0]));
-        toast("แสดงพรีวิวรูป Organic แล้ว (ไม่มีการครอบ Template)");
-        return;
-      }
+      const dataUrl = e.target.result;
       const img = new Image();
       img.onload = () => {
-        state.photoImg = img;
-        el.photoDropLabel.textContent = `ใส่ภาพหลักแล้ว (${img.width}×${img.height})`;
-        el.cardPhotoClearBtn.hidden = false;
-        el.photoAdjustRow.hidden = false;
-        el.photoZoomRange.value = "1";
-        el.photoOffsetYRange.value = "0";
-        el.sourceImageNotice.hidden = true;
+        state.customLogoImg = img;
+        if (el.activeLogoPreview) el.activeLogoPreview.src = dataUrl;
+        if (el.resetLogoBtn) el.resetLogoBtn.hidden = false;
+        try {
+          localStorage.setItem(CUSTOM_LOGO_KEY, dataUrl);
+        } catch {
+          // ignore if image is too large for localStorage
+        }
         renderCanvas();
-        toast("ใส่ภาพหลักเต็มใบแล้ว!");
+        toast("เปลี่ยนโลโก้เทศกาลสำหรับโพสร้านแล้ว!");
       };
-      img.src = e.target.result;
+      img.src = dataUrl;
     };
     reader.readAsDataURL(file);
   }
@@ -1745,6 +1858,9 @@ ${refineBlock}
       el.cardHeadlineInput,
       el.cardSubhookInput,
       el.cardPollOptionsInput,
+      el.storeBadgeInput,
+      el.storePhotoTagsInput,
+      el.logoStyleSelect,
       el.cardInsetLabelInput,
       el.cardInsetShapeSelect,
       el.photoZoomRange,
@@ -1759,20 +1875,164 @@ ${refineBlock}
       node.addEventListener("change", renderCanvas);
     });
 
-    // Main photo dropzone
+    // Store 10-Template Picker
+    if (el.storeTemplateGrid) {
+      el.storeTemplateGrid.addEventListener("click", (e) => {
+        const btn = e.target.closest("[data-store-tpl]");
+        if (!btn) return;
+        state.storeTemplateId = btn.dataset.storeTpl;
+        renderStoreTemplatePicker();
+        renderCanvas();
+      });
+    }
+
+    // Custom Festival Logo upload / reset
+    if (el.uploadLogoBtn && el.customLogoInput) {
+      el.uploadLogoBtn.addEventListener("click", () => el.customLogoInput.click());
+      el.customLogoInput.addEventListener("change", (e) => loadCustomLogoFile(e.target.files?.[0]));
+    }
+    if (el.resetLogoBtn) {
+      el.resetLogoBtn.addEventListener("click", () => {
+        state.customLogoImg = null;
+        localStorage.removeItem(CUSTOM_LOGO_KEY);
+        if (el.activeLogoPreview) el.activeLogoPreview.src = "assets/bge-logo.png?v=20261226";
+        el.resetLogoBtn.hidden = true;
+        renderCanvas();
+        toast("รีเซ็ตกลับเป็นโลโก้หลัก Board Game Everyday แล้ว");
+      });
+    }
+
+    // Collage Layout Picker
+    if (el.collageLayoutButtons) {
+      el.collageLayoutButtons.addEventListener("click", (e) => {
+        const btn = e.target.closest("[data-layout-id]");
+        if (!btn) return;
+        state.collageLayoutId = btn.dataset.layoutId;
+        renderCollageControls();
+        renderCanvas();
+      });
+    }
+
+    // Photo Slots Strip: Drag-to-Swap + Arrow Move + Delete
+    if (el.photoSlotsList) {
+      el.photoSlotsList.addEventListener("click", (e) => {
+        const delBtn = e.target.closest("[data-del-slot]");
+        if (delBtn) {
+          const idx = Number(delBtn.dataset.delSlot);
+          state.photos.splice(idx, 1);
+          renderCollageControls();
+          renderCanvas();
+          return;
+        }
+        const leftBtn = e.target.closest("[data-swap-left]");
+        if (leftBtn) {
+          const idx = Number(leftBtn.dataset.swapLeft);
+          swapPhotos(idx, idx - 1);
+          return;
+        }
+        const rightBtn = e.target.closest("[data-swap-right]");
+        if (rightBtn) {
+          const idx = Number(rightBtn.dataset.swapRight);
+          swapPhotos(idx, idx + 1);
+        }
+      });
+
+      el.photoSlotsList.addEventListener("dragstart", (e) => {
+        const card = e.target.closest(".photo-slot-card");
+        if (!card) return;
+        state.stripDragSrcIdx = Number(card.dataset.slotIdx);
+        card.classList.add("is-dragging");
+        e.dataTransfer.effectAllowed = "move";
+      });
+      el.photoSlotsList.addEventListener("dragover", (e) => {
+        const card = e.target.closest(".photo-slot-card");
+        if (!card) return;
+        e.preventDefault();
+        el.photoSlotsList.querySelectorAll(".photo-slot-card").forEach((c) => c.classList.toggle("is-drag-target", c === card));
+      });
+      el.photoSlotsList.addEventListener("drop", (e) => {
+        const card = e.target.closest(".photo-slot-card");
+        if (!card) return;
+        e.preventDefault();
+        const targetIdx = Number(card.dataset.slotIdx);
+        swapPhotos(state.stripDragSrcIdx, targetIdx);
+        state.stripDragSrcIdx = -1;
+      });
+      el.photoSlotsList.addEventListener("dragend", () => {
+        state.stripDragSrcIdx = -1;
+        el.photoSlotsList.querySelectorAll(".photo-slot-card").forEach((c) => {
+          c.classList.remove("is-dragging", "is-drag-target");
+        });
+      });
+    }
+
+    // Direct Canvas Drag-to-Swap (Click & drag photo slot directly on preview!)
+    const hitSlotAt = (clientX, clientY) => {
+      const rect = el.canvas.getBoundingClientRect();
+      const cx = ((clientX - rect.left) / rect.width) * CANVAS_W;
+      const cy = ((clientY - rect.top) / rect.height) * CANVAS_H;
+      // Search top-most first (reverse order for overlapping Polaroids)
+      for (let i = state.activeHitboxes.length - 1; i >= 0; i--) {
+        const b = state.activeHitboxes[i];
+        if (cx >= b.x && cx <= b.x + b.w && cy >= b.y && cy <= b.y + b.h) {
+          return b.idx;
+        }
+      }
+      return -1;
+    };
+
+    el.canvas.addEventListener("pointerdown", (e) => {
+      if (state.photos.length < 2 || state.activeHitboxes.length < 2) return;
+      const idx = hitSlotAt(e.clientX, e.clientY);
+      if (idx === -1 || idx >= state.photos.length) return;
+      state.canvasDragSrcIdx = idx;
+      state.canvasDragOverIdx = idx;
+      el.canvas.classList.add("is-swapping");
+      try {
+        el.canvas.setPointerCapture(e.pointerId);
+      } catch {}
+      renderCanvas();
+    });
+    el.canvas.addEventListener("pointermove", (e) => {
+      if (state.canvasDragSrcIdx === -1) return;
+      const over = hitSlotAt(e.clientX, e.clientY);
+      if (over !== state.canvasDragOverIdx) {
+        state.canvasDragOverIdx = over;
+        renderCanvas();
+      }
+    });
+    const finishCanvasSwap = () => {
+      if (state.canvasDragSrcIdx === -1) return;
+      const src = state.canvasDragSrcIdx;
+      const dst = state.canvasDragOverIdx;
+      state.canvasDragSrcIdx = -1;
+      state.canvasDragOverIdx = -1;
+      el.canvas.classList.remove("is-swapping");
+      if (dst !== -1 && dst !== src && dst < state.photos.length) {
+        swapPhotos(src, dst);
+      } else {
+        renderCanvas();
+      }
+    };
+    el.canvas.addEventListener("pointerup", finishCanvasSwap);
+    el.canvas.addEventListener("pointercancel", finishCanvasSwap);
+
+    // Main photo dropzone (supports 1..6 multiple files)
     el.photoDropZone.addEventListener("focus", () => (state.pasteTarget = "main"));
     el.photoDropZone.addEventListener("click", (e) => {
       state.pasteTarget = "main";
       if (e.target === el.cardPhotoClearBtn) return;
       el.cardPhotoInput.click();
     });
-    el.cardPhotoInput.addEventListener("change", (e) => loadMainPhotoFile(e.target.files?.[0]));
-    el.cardPhotoClearBtn.addEventListener("click", () => {
-      state.photoImg = null;
+    el.cardPhotoInput.addEventListener("change", (e) => {
+      loadMainPhotoFiles(e.target.files);
       el.cardPhotoInput.value = "";
-      el.photoDropLabel.textContent = "คลิกเลือกรูป, ลากไฟล์มาวาง หรือกด Cmd+V";
-      el.cardPhotoClearBtn.hidden = true;
-      el.photoAdjustRow.hidden = true;
+    });
+    el.cardPhotoClearBtn.addEventListener("click", () => {
+      state.photos = [];
+      state.collageLayoutId = "";
+      el.cardPhotoInput.value = "";
+      renderCollageControls();
       renderCanvas();
     });
     el.photoDropZone.addEventListener("dragover", (e) => {
@@ -1783,7 +2043,7 @@ ${refineBlock}
     el.photoDropZone.addEventListener("drop", (e) => {
       e.preventDefault();
       el.photoDropZone.classList.remove("is-dragover");
-      loadMainPhotoFile(e.dataTransfer?.files?.[0]);
+      loadMainPhotoFiles(e.dataTransfer?.files);
     });
 
     // Inset portrait dropzone
@@ -1814,9 +2074,9 @@ ${refineBlock}
 
     // Organic photo preview
     el.organicPhotoPreview.addEventListener("click", () => el.organicPhotoInput?.click());
-    el.organicPhotoInput.addEventListener("change", (e) => loadMainPhotoFile(e.target.files?.[0]));
+    el.organicPhotoInput.addEventListener("change", (e) => loadMainPhotoFiles(e.target.files));
 
-    // Smart Cmd+V paste (routes to Inset if inset zone is focused, else Main Photo)
+    // Smart Cmd+V paste (routes to Inset if inset zone is focused, else appends to Main Collage)
     document.addEventListener("paste", (e) => {
       const studioView = document.getElementById("studioView");
       if (!studioView || studioView.hidden) return;
@@ -1824,29 +2084,26 @@ ${refineBlock}
       for (const item of items) {
         if (item.type && item.type.startsWith("image/")) {
           const isInsetFocused = document.activeElement === el.insetDropZone || state.pasteTarget === "inset";
-          if (isInsetFocused && state.pillar !== "founder") {
+          if (isInsetFocused && state.pillar !== "founder" && state.pillar !== "store") {
             loadInsetPhotoFile(item.getAsFile());
           } else {
-            loadMainPhotoFile(item.getAsFile());
+            loadMainPhotoFiles([item.getAsFile()]);
           }
           break;
         }
       }
     });
 
-    // Source image gallery click & target toggle
-    if (el.srcTargetMainBtn && el.srcTargetInsetBtn) {
-      el.srcTargetMainBtn.addEventListener("click", () => {
-        state.sourceImageTarget = "main";
-        el.srcTargetMainBtn.classList.add("active");
-        el.srcTargetInsetBtn.classList.remove("active");
-      });
-      el.srcTargetInsetBtn.addEventListener("click", () => {
-        state.sourceImageTarget = "inset";
-        el.srcTargetInsetBtn.classList.add("active");
-        el.srcTargetMainBtn.classList.remove("active");
-      });
-    }
+    // Source image gallery click & target toggle (Replace 1 / + Add to Collage / Inset)
+    const setSrcTarget = (mode) => {
+      state.sourceImageTarget = mode;
+      if (el.srcTargetMainBtn) el.srcTargetMainBtn.classList.toggle("active", mode === "main");
+      if (el.srcTargetAddBtn) el.srcTargetAddBtn.classList.toggle("active", mode === "add");
+      if (el.srcTargetInsetBtn) el.srcTargetInsetBtn.classList.toggle("active", mode === "inset");
+    };
+    if (el.srcTargetMainBtn) el.srcTargetMainBtn.addEventListener("click", () => setSrcTarget("main"));
+    if (el.srcTargetAddBtn) el.srcTargetAddBtn.addEventListener("click", () => setSrcTarget("add"));
+    if (el.srcTargetInsetBtn) el.srcTargetInsetBtn.addEventListener("click", () => setSrcTarget("inset"));
     if (el.sourceImagesGallery) {
       el.sourceImagesGallery.addEventListener("click", (e) => {
         const btn = e.target.closest(".src-thumb-btn");
@@ -2018,6 +2275,8 @@ ${refineBlock}
   function init() {
     initFilmGrain();
     syncAiSettingsUI();
+    renderStoreTemplatePicker();
+    renderCollageControls();
     bindEvents();
     renderTracker();
     loadLogo();
