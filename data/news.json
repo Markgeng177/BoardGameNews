@@ -1,7 +1,73 @@
 {
-  "updated_at": "2026-12-29T03:00:47.040698+00:00",
+  "updated_at": "2026-12-29T15:08:16.312678+00:00",
   "total_sources": 16,
   "articles": [
+    {
+      "id": "a1640434bba3",
+      "title_th": "เจาะลึกโลกบอร์ดเกมญี่ปุ่น: เส้นทางความหลงใหลจากวัฒนธรรมสู่โต๊ะเกม",
+      "original_title": "From the Board to Abroad – My Japanese Journey",
+      "category": "Design & Culture",
+      "score": 6,
+      "score_reason": "เป็นบทความเล่าเรื่องส่วนตัวที่น่าสนใจสำหรับคนรักเกมญี่ปุ่น แต่มุมมองในการนำไปทำคอนเทนต์วงกว้างค่อนข้างจำกัด",
+      "summary_bullets": [
+        "ผู้เขียนแบ่งปันประสบการณ์และความผูกพันที่มีต่อวัฒนธรรมญี่ปุ่นตั้งแต่เกม วิดีโอเกม จนถึงอนิเมะ",
+        "สะท้อนภาพความสนใจในบอร์ดเกมญี่ปุ่นที่เติบโตและเชื่อมโยงกับสื่ออื่นๆ",
+        "มีคำแนะนำและแนวทางในการหาซื้อบอร์ดเกมญี่ปุ่นมาเล่นในสหราชอาณาจักร"
+      ],
+      "talking_points": [
+        "ใครเคยลองเล่นบอร์ดเกมญี่ปุ่นบ้าง? ชอบกลไกหรือดีไซน์แนวไหนเป็นพิเศษ?",
+        "คิดว่าบอร์ดเกมญี่ปุ่นมีความแตกต่างจากฝั่งยูโรหรืออเมริกาอย่างไร?"
+      ],
+      "tags": [
+        "Japanese Board Games",
+        "Culture",
+        "Board Game Journey"
+      ],
+      "source_id": "punchboard",
+      "source_name": "Punchboard",
+      "url": "https://punchboard.co.uk/from-the-board-to-abroad-my-japanese-journey/",
+      "image_url": "",
+      "image_urls": [],
+      "published_at": "2026-12-29T13:05:40+00:00",
+      "fetched_at": "2026-12-29T15:08:16.259756+00:00"
+    },
+    {
+      "id": "1e4c9474b6a7",
+      "title_th": "จัดอันดับชุดการ์ด Magic: The Gathering ปี 2026: ชุดไหนปัง ชุดไหนพัง?",
+      "original_title": "Magic the Gathering's best and worst sets of 2026: the good, the bad, and the universes beyond",
+      "category": "New Release & Hype",
+      "score": 7,
+      "score_reason": "แม้จะเป็นการมองไปในปีอนาคต แต่เนื้อหาการจัดอันดับชุดการ์ดและพูดถึง Universes Beyond เรียกกระแสและความเห็นจากแฟนๆ ได้ดี",
+      "summary_bullets": [
+        "สรุปภาพรวมการออกชุดการ์ดหลักถึง 7 ชุดของ Magic: The Gathering ในปี 2026",
+        "ทำการจัดอันดับชุดการ์ดที่ทำผลงานได้ยอดเยี่ยมและชุดที่น่าผิดหวัง",
+        "พูดถึงกระแสและการตอบรับของชุดแนว Universes Beyond ที่แฟนๆ ให้ความสนใจ"
+      ],
+      "talking_points": [
+        "สำหรับแฟนๆ MTG ปีนี้ชุดไหนคือที่สุดในใจคุณ และชุดไหนที่คิดว่าไม่น่าประทับใจ?",
+        "คิดอย่างไรกับการที่ MTG ออกชุด Crossover (Universes Beyond) บ่อยขึ้น?"
+      ],
+      "tags": [
+        "Magic the Gathering",
+        "MTG 2026",
+        "Card Game",
+        "Universes Beyond"
+      ],
+      "source_id": "wargamer",
+      "source_name": "Wargamer",
+      "url": "https://www.wargamer.com/magic-the-gathering/2026-ranked",
+      "image_url": "https://www.wargamer.com/wp-content/sites/wargamer/2026/12/2026-mtg-ranked.jpg",
+      "image_urls": [
+        "https://www.wargamer.com/wp-content/sites/wargamer/2026/12/2026-mtg-ranked.jpg",
+        "https://www.wargamer.com/wp-content/sites/wargamer/2026/12/2026-mtg-ranked-550x309.jpg",
+        "https://www.wargamer.com/wp-content/sites/wargamer/2023/09/Matt_Bassil_WG-96x96.jpg",
+        "https://www.wargamer.com/wp-content/sites/wargamer/2026/12/magic-the-gathering-2026-ranked-hobbit-550x309.jpg",
+        "https://www.wargamer.com/wp-content/sites/wargamer/2026/12/magic-the-gathering-2026-ranked-marvel-550x309.jpg",
+        "https://www.wargamer.com/wp-content/sites/wargamer/2026/12/magic-the-gathering-2026-ranked-tmnt-550x309.jpg"
+      ],
+      "published_at": "2026-12-29T09:29:45+00:00",
+      "fetched_at": "2026-12-29T15:08:16.259756+00:00"
+    },
     {
       "id": "f3b087f9411b",
       "title_th": "เจาะลึกเสน่ห์แห่งการสัมผัส: บอร์ดเกมปี 2026 ที่เน้นฟีลลิ่งการหยิบจับชิ้นส่วนมากที่สุด",
