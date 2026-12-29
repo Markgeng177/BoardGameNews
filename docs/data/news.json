@@ -1,7 +1,44 @@
 {
-  "updated_at": "2026-12-28T16:50:50.440650+00:00",
+  "updated_at": "2026-12-29T03:00:47.040698+00:00",
   "total_sources": 16,
   "articles": [
+    {
+      "id": "f3b087f9411b",
+      "title_th": "เจาะลึกเสน่ห์แห่งการสัมผัส: บอร์ดเกมปี 2026 ที่เน้นฟีลลิ่งการหยิบจับชิ้นส่วนมากที่สุด",
+      "original_title": "Best Week 2026! Touch!",
+      "category": "New Release & Hype",
+      "score": 7,
+      "score_reason": "เป็นบทความรีวิวแนวคิดสร้างสรรค์ที่ชวนให้มองบอร์ดเกมในมุมมองเรื่อง Tactility (การสัมผัส) เหมาะทำคอนเทนต์แนะนำเกมแปลกใหม่",
+      "summary_bullets": [
+        "บทความจาก Space-Biff! คัดสรรบอร์ดเกมประจำปี 2026 ที่โดดเด่นเรื่องการสัมผัสและการใช้วัสดุ (Components)",
+        "ยกตัวอย่างเกม 'The Zach Attack! Scratch ‘n Solve Puzzle Pack' เกมพัซเซิลแบบขูดหวยที่ให้ผลลัพธ์ถาวรและแปลกใหม่",
+        "พูดถึงเกม 'Herd' ผลงานแนว Sokoban จาก Blaž Gracar ที่เน้นการทดลองและชิ้นส่วนอันเป็นเอกลักษณ์"
+      ],
+      "talking_points": [
+        "เพื่อนๆ ชอบบอร์ดเกมที่สัมผัสวัสดุแบบไหนมากที่สุดระหว่างไม้แท้, เมทัลนิตี้หนักๆ, หรือกระดาษการ์ดพรีเมียม?",
+        "คิดว่าเกมแนวใช้แล้วทิ้งหรือเกมขูด (Scratch-off) แบบนี้มีความน่าสนใจแค่ไหนในการซื้อมาเล่นซ้ำ?"
+      ],
+      "tags": [
+        "Board Game",
+        "Tactility",
+        "Puzzle",
+        "Space-Biff"
+      ],
+      "source_id": "space-biff",
+      "source_name": "Space-Biff!",
+      "url": "https://spacebiff.com/2026/12/28/best-week-2026-day-3/",
+      "image_url": "https://spacebiff.com/wp-content/uploads/2026/12/1.-best-week-2026-header.jpg?w=604",
+      "image_urls": [
+        "https://spacebiff.com/wp-content/uploads/2026/12/1.-best-week-2026-header.jpg?w=604",
+        "https://spacebiff.com/wp-content/uploads/2026/01/3.-task-force.jpg?w=604",
+        "https://spacebiff.com/wp-content/uploads/2026/02/3.-worse.jpg?w=604",
+        "https://spacebiff.com/wp-content/uploads/2026/09/5.-outro.jpg?w=604",
+        "https://spacebiff.com/wp-content/uploads/2026/07/8.-finished.jpg?w=604",
+        "https://spacebiff.com/wp-content/uploads/2026/06/6.-another-trap.jpg?w=604"
+      ],
+      "published_at": "2026-12-28T17:12:14+00:00",
+      "fetched_at": "2026-12-29T03:00:47.040651+00:00"
+    },
     {
       "id": "542712116828",
       "title_th": "Jamey Stegmaier ชวนมองอนาคต: คำถามสะท้อนตัวตนและการสร้างสรรค์ในวงการบอร์ดเกมสำหรับปี 2027",
@@ -147,6 +184,38 @@
       ],
       "published_at": "2026-12-28T14:00:00+00:00",
       "fetched_at": "2026-12-28T16:50:33.785762+00:00"
+    },
+    {
+      "id": "f7b4d71205b4",
+      "title_th": "เช็คลิสต์ความล่มจม: ทีมงาน BGQ รีวิวปณิธานการเล่นบอร์ดเกมปี 2026 ที่ตั้งไว้แล้วพังไม่เป็นท่า",
+      "original_title": "BGQ Staff Presents: 2026 Board Game Resolutions Review",
+      "category": "Design & Culture",
+      "score": 5,
+      "score_reason": "เป็นบทความเบาสองจิตสองใจแนวคุยเรื่อยเปื่อย สะท้อนพฤติกรรมเกมเมอร์ทั่วไป แต่อาจจะหาประเด็นต่อยอดในไลฟ์ได้ยากนิดนึง",
+      "summary_bullets": [
+        "ทีมงานเว็บไซต์ Board Game Quest มารีวิว 'Gaming Resolutions' หรือปณิธานการเล่นบอร์ดเกมที่เคยตั้งไว้ต้นปี",
+        "เปิดหัวด้วยมุกตลกเปรียบเปรยถึงเป้าหมายที่แตกกระซายไม่เป็นท่าเหมือนจานชีสที่ทำหล่นลมพัด",
+        "เป็นธรรมเนียมประจำปีของเหล่าเกมเนอร์ดที่มักจะเคลียร์กรุเกมเก่าไม่สำเร็จแต่ดันซื้อเกมใหม่เพิ่มเสมอ"
+      ],
+      "talking_points": [
+        "ปีนี้ตั้งปณิธานบอร์ดเกมอะไรไว้บ้าง เช่น จะเคลียร์ Unplayed Games หรือจะลดการซื้อกองดอง แล้วทำสำเร็จไหม?",
+        "ใครเคยซื้อเกมดองไว้จนรู้สึกผิดบ้าง มาแชร์มุมมองกันหน่อย"
+      ],
+      "tags": [
+        "Board Game Culture",
+        "BGQ",
+        "Gaming Resolutions",
+        "Board Game Quest"
+      ],
+      "source_id": "boardgamequest",
+      "source_name": "Board Game Quest",
+      "url": "https://www.boardgamequest.com/bgq-staff-presents-2026-board-game-resolutions-review/",
+      "image_url": "https://www.boardgamequest.com/wp-content/uploads/2026/12/Happy-New-Year-1024x620.jpg",
+      "image_urls": [
+        "https://www.boardgamequest.com/wp-content/uploads/2026/12/Happy-New-Year-1024x620.jpg"
+      ],
+      "published_at": "2026-12-28T12:59:39+00:00",
+      "fetched_at": "2026-12-29T03:00:47.040651+00:00"
     },
     {
       "id": "a6b145d37889",
