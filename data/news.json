@@ -1,7 +1,43 @@
 {
-  "updated_at": "2026-12-29T18:52:59.729063+00:00",
+  "updated_at": "2026-12-30T01:22:35.413386+00:00",
   "total_sources": 16,
   "articles": [
+    {
+      "id": "069bde94cf82",
+      "title_th": "รวมเกมแหวกแนวปี 2026 จาก Space-Biff!: เมื่อความเก๋าของ Small Box Games ยังคงเฉิดฉาย",
+      "original_title": "Best Week 2026! Boundaries!",
+      "category": "New Release & Hype",
+      "score": 8,
+      "score_reason": "คอลัมน์จัดอันดับเกมแหวกแนวจากบล็อกเกอร์ชื่อดัง มีประเด็นพูดถึงค่ายอินดี้ในตำนานที่น่าสนใจมาก",
+      "summary_bullets": [
+        "รีวิวเกม 'Scion' จาก Small Box Games ผลงานของ John Clowdus ผู้บุกเบิกเกมอินดี้รุ่นบุกเบิก",
+        "เกม Scion ใช้เวลาเล่นสั้นแค่ 15 นาที แต่เต็มไปด้วยการบลัฟ ชิงเหลี่ยม และการเมือง",
+        "แนะนำเกมสายทำลายสมองอย่าง 'Crafting Companions' จากค่าย Lunarpunk Games"
+      ],
+      "talking_points": [
+        "ใครคิดถึงบอร์ดเกมกล่องเล็กแบบ Coffin Box ยุคดั้งเดิมของ Small Box Games บ้าง?",
+        "ชอบเกมแนวสั้นๆ 15 นาทีที่ใส่ใจเรื่องการบลัฟและหักเหลี่ยมกันขนาดไหน?"
+      ],
+      "tags": [
+        "Space-Biff",
+        "Indie Publisher",
+        "Game Recommendations"
+      ],
+      "source_id": "space-biff",
+      "source_name": "Space-Biff!",
+      "url": "https://spacebiff.com/2026/12/29/best-week-2026-day-4/",
+      "image_url": "https://spacebiff.com/wp-content/uploads/2026/12/1.-best-week-2026-header.jpg?w=604",
+      "image_urls": [
+        "https://spacebiff.com/wp-content/uploads/2026/12/1.-best-week-2026-header.jpg?w=604",
+        "https://spacebiff.com/wp-content/uploads/2026/12/4.-scion-standing.jpg?w=604",
+        "https://spacebiff.com/wp-content/uploads/2026/11/8.-scrapbooking.jpg?w=604",
+        "https://spacebiff.com/wp-content/uploads/2026/02/4.-sexy-pose.jpg?w=604",
+        "https://spacebiff.com/wp-content/uploads/2026/05/2.-cards.jpg?w=604",
+        "https://spacebiff.com/wp-content/uploads/2026/04/4.-slipsies.jpg?w=604"
+      ],
+      "published_at": "2026-12-29T17:05:47+00:00",
+      "fetched_at": "2026-12-30T01:22:29.712489+00:00"
+    },
     {
       "id": "541787954eff",
       "title_th": "ประเด็นล่อเป้าเดือด! ชาวเน็ตตั้งคำถาม 'Oath ก็แค่ Munchkin ที่เพิ่มขั้นตอนให้ยุ่งยากขึ้นหรือเปล่า?' โดนทัวร์ลงยับ",
@@ -29,6 +65,39 @@
       "url": "https://www.reddit.com/r/boardgames/comments/1ywjpo6/is_oath_just_munchkin_with_extra_steps/",
       "published_at": "2026-12-29T16:05:34+00:00",
       "fetched_at": "2026-12-29T18:52:59.729063+00:00"
+    },
+    {
+      "id": "43ac9297b879",
+      "title_th": "เทรนด์บอร์ดเกมปี 2026: ถึงเวลาบอกลาเกมกล่องยักษ์ แล้วต้อนรับความมินิมอล?",
+      "original_title": "This year taught me the future of tabletop is lil'",
+      "category": "Design & Culture",
+      "score": 9,
+      "score_reason": "เป็นบทวิเคราะห์เทรนด์วงการที่สะท้อนภาพใหญ่ของงานเกมและพฤติกรรมผู้เล่นได้ดีมาก ชวนคุยได้ยาวในไลฟ์",
+      "summary_bullets": [
+        "สังเกตเห็นเทรนด์จากงานอีเวนต์ใหญ่ในปี 2026 ว่าบอร์ดเกมเริ่มมีขนาดเล็กลง",
+        "กระแสของ 'Big Box โมเดลพลาสติกอลังการ' เริ่มซาลงในงานแสดงสินค้า",
+        "ผู้เล่นเริ่มเหนื่อยหน่ายกับเกมแคมเปญหลายเดือนที่ใช้เวลาเรียนรู้กฎนานเกินไป"
+      ],
+      "talking_points": [
+        "คุณเห็นด้วยไหมว่ายุคนี้เกมกล่องใหญ่ อุปกรณ์ล้นกล่อง เริ่มเสื่อมความนิยม และคนหันมาเล่นเกมกล่องเล็กพกพาง่ายกันมากขึ้น?",
+        "ระหว่างเกมแคมเปญเนื้อเรื่องยาวๆ กับเกมกล่องเล็กจบไวเล่นซ้ำได้ ตอนนี้คุณอินกับอะไรมากกว่ากัน?"
+      ],
+      "tags": [
+        "Industry Trends",
+        "Board Game Culture",
+        "Tabletop"
+      ],
+      "source_id": "rascal-news",
+      "source_name": "Rascal News",
+      "url": "https://www.rascal.news/this-year-taught-me-the-future-of-tabletop-is-lil/",
+      "image_url": "https://storage.ghost.io/c/ef/f6/eff60224-32f0-4628-a535-9939a71e5a38/content/images/2026/12/IMG_0728-1.jpg",
+      "image_urls": [
+        "https://storage.ghost.io/c/ef/f6/eff60224-32f0-4628-a535-9939a71e5a38/content/images/2026/12/IMG_0728-1.jpg",
+        "https://storage.ghost.io/c/ef/f6/eff60224-32f0-4628-a535-9939a71e5a38/content/images/2026/12/image-32-1.png",
+        "https://storage.ghost.io/c/ef/f6/eff60224-32f0-4628-a535-9939a71e5a38/content/images/2026/12/IMG_0736-1.jpg"
+      ],
+      "published_at": "2026-12-29T16:02:28+00:00",
+      "fetched_at": "2026-12-30T01:22:29.712489+00:00"
     },
     {
       "id": "04bb5f589146",
@@ -60,6 +129,115 @@
       "fetched_at": "2026-12-29T18:52:59.729063+00:00"
     },
     {
+      "id": "cb048b50967b",
+      "title_th": "เจาะเบื้องหลัง Color Jam เกมกระดานแนวสมุดระบายสีจากเวิร์กช็อปสุดแหวกแนว",
+      "original_title": "Designer Diary: Color Jam",
+      "category": "New Release & Hype",
+      "score": 6,
+      "score_reason": "เป็นบทความเบื้องหลังการออกแบบที่ดีและมีความคิดสร้างสรรค์ แต่เจาะกลุ่มนีชเฉพาะคนสนใจการดีไซน์เกม",
+      "summary_bullets": [
+        "เล่าจุดเริ่มต้นจากความท้าทายในประกวดเกมดีไซน์ของ The Game Crafter",
+        "ไอเดียแรกเริ่มเป็นเกมแนว Spot the Difference แต่ติดข้อจำกัดเรื่องรูปเล่มหนังสือ",
+        "ร่วมมือกันพัฒนาจนเกิดเป็นกลไกการเปลี่ยนสี (Color-shifting) ที่แปลกใหม่ในสมุดระบายสี"
+      ],
+      "talking_points": [
+        "เพื่อนๆ คิดว่าเกมกระดานที่ผสมผสานกับงานอดิเรกอย่างสมุดระบายสีหรือสมุดทำมือ จะเวิร์คในตลาดบ้านเราไหม?",
+        "ใครเคยลองออกแบบเกมส่งประกวดตาม Jam ต่างๆ มาแชร์ประสบการณ์กันหน่อย"
+      ],
+      "tags": [
+        "Designer Diary",
+        "Indie Games",
+        "Game Design"
+      ],
+      "source_id": "bgg-news-blog",
+      "source_name": "BoardGameGeek News",
+      "url": "https://boardgamegeek.com/blog/1/blogpost/191816/designer-diary-color-jam",
+      "image_url": "https://cf.geekdo-images.com/f0KPNlSDOzF1llUaVBnxtA__small/img/Ima5PF4iu_9KgPMiZvEgjtBgFYs=/fit-in/200x150/filters:strip_icc()/pic9326810.jpg",
+      "image_urls": [
+        "https://cf.geekdo-images.com/f0KPNlSDOzF1llUaVBnxtA__small/img/Ima5PF4iu_9KgPMiZvEgjtBgFYs=/fit-in/200x150/filters:strip_icc()/pic9326810.jpg",
+        "https://cf.geekdo-images.com/_ySsTH9qX02bSj_YVNWgHA__small/img/yMBhQ0ZuBsYTxeXmGwsGXq4C4Bs=/fit-in/200x150/filters:strip_icc()/pic9803039.jpg",
+        "https://cf.geekdo-images.com/y3J1DGAHgj-xOFP7Z8dWTw__small/img/_h4CFUbbQpq-OTamk5dSZ6eDNUk=/fit-in/200x150/filters:strip_icc()/pic9842195.png",
+        "https://cf.geekdo-images.com/Hh8V1uwF725gRnh2DWa5zQ__small/img/-CG633BdknKUTIKpiEPi2zBWkxE=/fit-in/200x150/filters:strip_icc()/pic9846655.jpg",
+        "https://cf.geekdo-images.com/1_HVsIHx4Ai6seFx6aYEcQ__small/img/TWchxyQg6YRnt2zAHfu_lsTUdTE=/fit-in/200x150/filters:strip_icc()/pic9847143.jpg",
+        "https://cf.geekdo-images.com/53-PH5UjIojvDUCjwl4U2Q__small/img/YyxZWLbQt5pTrmwEO0jGTKTTy1Y=/fit-in/200x150/filters:strip_icc()/pic9847152.png"
+      ],
+      "published_at": "2026-12-29T15:00:01+00:00",
+      "fetched_at": "2026-12-30T01:22:29.712489+00:00"
+    },
+    {
+      "id": "ca72e673fa24",
+      "title_th": "สรุปวงการบอร์ดเกมปี 2026 โดย Rascal: ตั้งแต่ Larps สุดโต่งถึงสหภาพแรงงาน WotC",
+      "original_title": "2026 Wrapped: Lin Codega",
+      "category": "Industry & Business",
+      "score": 8,
+      "score_reason": "รวบรวมประเด็นใหญ่ทั้งฝั่งวัฒนธรรมการเล่นและเบื้องหลังแรงงานในอุตสาหกรรม เหมาะทำคลิปสรุปภาพรวม",
+      "summary_bullets": [
+        "มองย้อนโปรเจกต์ Larp สุดยิ่งใหญ่บน Discord ความยาวกว่า 50,000 คำ",
+        "ไฮไลต์ประเด็นสำคัญเรื่องการจัดตั้งสหภาพแรงงาน (Union) ที่ Wizards of the Coast",
+        "สะท้อนภาพความท้าทายของสื่ออิสระในวงการบอร์ดเกมและการรับมือกับกระแส AI"
+      ],
+      "talking_points": [
+        "ประเด็นเรื่องแรงงานและสหภาพในบริษัทบอร์ดเกมยักษ์ใหญ่ ส่งผลกระทบกับคนเล่นอย่างเราแค่ไหน?",
+        "การเล่นเกมแบบ Discord Larp หรือการเล่าเรื่องยาวๆ ข้ามเดือน แบบนี้ดึงดูดใจผู้เล่นยุคนี้ไหม?"
+      ],
+      "tags": [
+        "Industry News",
+        "Tabletop Culture",
+        "Wizards of the Coast"
+      ],
+      "source_id": "rascal-news",
+      "source_name": "Rascal News",
+      "url": "https://www.rascal.news/2026-wrapped-lin-codega/",
+      "image_url": "https://storage.ghost.io/c/ef/f6/eff60224-32f0-4628-a535-9939a71e5a38/content/images/2026/12/Rascal-Canva-Cover-1--3.png",
+      "image_urls": [
+        "https://storage.ghost.io/c/ef/f6/eff60224-32f0-4628-a535-9939a71e5a38/content/images/2026/12/Rascal-Canva-Cover-1--3.png",
+        "https://storage.ghost.io/c/ef/f6/eff60224-32f0-4628-a535-9939a71e5a38/content/images/2024/02/logo-1.webp",
+        "https://storage.ghost.io/c/ef/f6/eff60224-32f0-4628-a535-9939a71e5a38/content/images/size/w160/2024/02/Untitled-design--1--1.png",
+        "https://storage.ghost.io/c/ef/f6/eff60224-32f0-4628-a535-9939a71e5a38/content/images/size/w1200/2026/12/Rascal-Canva-Cover-1--3.png",
+        "https://storage.ghost.io/c/ef/f6/eff60224-32f0-4628-a535-9939a71e5a38/content/images/icon/Untitled-design--1--969ab204-c1a4-4b78-a2ad-61103b77c80b.png",
+        "https://storage.ghost.io/c/ef/f6/eff60224-32f0-4628-a535-9939a71e5a38/content/images/thumbnail/1-165c9f4c-485c-42df-9993-15e1c070d6a1.png"
+      ],
+      "published_at": "2026-12-29T15:00:00+00:00",
+      "fetched_at": "2026-12-30T01:22:29.712489+00:00"
+    },
+    {
+      "id": "dfa8cd0a68f2",
+      "title_th": "รีวิว Chronocritters: เกมยูโรธีมสัตว์ท่องเวลาที่ระบบดีเยี่ยมแต่สอนยากนรก",
+      "original_title": "Chronocritters Game Review",
+      "category": "New Release & Hype",
+      "score": 7,
+      "score_reason": "เป็นรีวิวเกมใหม่จากค่ายดังที่หยิบยกปัญหาคลาสสิกเรื่องการสอนเกมและอุปกรณ์มาถกกันได้สนุก",
+      "summary_bullets": [
+        "Chronocritters จากค่าย Delicious Games เป็นเกมแนวลูกเต๋าและ Worker Placement ผสมการย้อนเวลา",
+        "ตัวเกมมีชื่อเรียกที่ชวนสับสน กติกาเยอะถึง 12 แอคชั่นต่อเทิร์น และไม่มี Player Aid คอยช่วยเหลือ",
+        "แม้กฎจะสอนยากและไม่ค่อยอินทุยทีฟ แต่ระบบพัซเซิลและการเล่นคนเดียว (Solo Mode) ทำออกมาได้ยอดเยี่ยมมาก"
+      ],
+      "talking_points": [
+        "คุณคิดว่าเกมที่กติกาสลับซับซ้อนแต่ไม่มี Player Aid มาให้ ควรถูกหักคะแนนการออกแบบไหม?",
+        "เกมไหนในคลังของคุณที่ระบบดีแทบตาย แต่พกความยากในการสอนจนไม่กล้าชวนคนอื่นเล่นบ้าง?"
+      ],
+      "tags": [
+        "Chronocritters",
+        "Delicious Games",
+        "Board Game Review",
+        "Worker Placement"
+      ],
+      "source_id": "meeple-mountain",
+      "source_name": "Meeple Mountain",
+      "url": "https://www.meeplemountain.com/reviews/chronocritters/",
+      "image_url": "https://www.meeplemountain.com/wp-content/uploads/2026/12/Chronocritters-Sharing.jpeg",
+      "image_urls": [
+        "https://www.meeplemountain.com/wp-content/uploads/2026/12/Chronocritters-Sharing.jpeg",
+        "https://www.meeplemountain.com/wp-content/uploads/2026/12/Chronocritters-Sharing-600x338.jpeg?p=337107",
+        "https://b1803394.assetcdn.net/2.0/1803394/wp-content/uploads/2017/06/meeple-mountain-logo.png?lossy=1&strip=1&webp=1",
+        "https://b1803394.assetcdn.net/2.0/1803394/wp-content/uploads/2022/03/meeple-mountain-mini.png?lossy=1&strip=1&webp=1",
+        "https://b1803394.assetcdn.net/2.0/1803394/wp-content/uploads/2026/12/Chronocritters-Header-990x557.jpeg?lossy=1&strip=1&webp=1",
+        "https://b1803394.assetcdn.net/2.0/1803394/wp-content/uploads/2026/12/Chronocritters-1-1024x768.jpg?lossy=1&strip=1&webp=1"
+      ],
+      "published_at": "2026-12-29T14:00:48+00:00",
+      "fetched_at": "2026-12-30T01:22:34.616629+00:00"
+    },
+    {
       "id": "a1640434bba3",
       "title_th": "เจาะลึกโลกบอร์ดเกมญี่ปุ่น: เส้นทางความหลงใหลจากวัฒนธรรมสู่โต๊ะเกม",
       "original_title": "From the Board to Abroad – My Japanese Journey",
@@ -87,6 +265,38 @@
       "image_urls": [],
       "published_at": "2026-12-29T13:05:40+00:00",
       "fetched_at": "2026-12-29T15:08:16.259756+00:00"
+    },
+    {
+      "id": "273099da8c0c",
+      "title_th": "The Dice Tower พาเรกคาทิวศ 2026: สรุปเกมยอดเยี่ยม เกมแย่ และความประทับใจแห่งปี",
+      "original_title": "At The Table with The Dice Tower - Looking Back at 2026",
+      "category": "New Release & Hype",
+      "score": 8,
+      "score_reason": "คอนเทนต์สรุปภาพรวมปีจากช่องดัง เป็นประเด็นชวนคุยยอดฮิตที่คนในวงการชอบมาแชร์ลิสต์ของตัวเอง",
+      "summary_bullets": [
+        "The Dice Tower ปล่อยอีพีส่งท้ายปี สรุปไฮไลท์เกมเด่น เกมพกพา และเกมธีมต่างๆ ตลอดปี 2026",
+        "มีการพูดถึงเกมหลากหลายแนว ทั้งเกมครอบครัว เกมเซอร์ไพรส์ และเกมที่เป็น Guilty Pleasure",
+        "แง้มรายชื่อเกมที่น่าจับตามองและเตรียมวางจำหน่ายในปี 2027"
+      ],
+      "talking_points": [
+        "เกมบอร์ดเกมไหนในปี 2026 ที่คุณยกให้เป็นที่สุดในดวงใจ?",
+        "ปี 2026 มีเกมไหนที่คุณคาดหวังไว้สูงแต่สุดท้ายกลายเป็นความผิดหวัง (Thorns) บ้าง?"
+      ],
+      "tags": [
+        "The Dice Tower",
+        "Board Game Awards",
+        "2026 Highlights",
+        "Tabletop"
+      ],
+      "source_id": "dicetower",
+      "source_name": "The Dice Tower",
+      "url": "https://dicetower.com/podcast/dice-tower/episode/table-dice-tower-looking-back-2026",
+      "image_url": "https://dicetower.com/sites/default/files/styles/landscape_small/public/podcast_logos/the_dice_tower_logo.jpg?itok=vZ4Sa4zU",
+      "image_urls": [
+        "https://dicetower.com/sites/default/files/styles/landscape_small/public/podcast_logos/the_dice_tower_logo.jpg?itok=vZ4Sa4zU"
+      ],
+      "published_at": "2026-12-29T11:00:00+00:00",
+      "fetched_at": "2026-12-30T01:22:34.616629+00:00"
     },
     {
       "id": "1e4c9474b6a7",
@@ -124,6 +334,35 @@
       ],
       "published_at": "2026-12-29T09:29:45+00:00",
       "fetched_at": "2026-12-29T15:08:16.259756+00:00"
+    },
+    {
+      "id": "045ceed736a2",
+      "title_th": "รีวิวสั้น Mazescape: Versalles เดินเล่นในสวนพระราชวังแวร์ซายส์แบบพกพา",
+      "original_title": "Dale Yu: Review of Mazescape: Versalles",
+      "category": "New Release & Hype",
+      "score": 5,
+      "score_reason": "เป็นรีวิวเกมขนาดเล็กที่น่าสนใจ แต่เนื้อหาสั้นและข้อมูลภาพจำกัด เหมาะกับคนมองหาเกมเล่นคนเดียว",
+      "summary_bullets": [
+        "เป็นเกมสำหรับผู้เล่น 1 คนจากสำนักพิมพ์ Devir Games",
+        "ใช้เวลาเล่นสั้นกระชับประมาณ 10-45 นาที เหมาะกับอายุ 10 ปีขึ้นไป",
+        "พาผู้เล่นไปสำรวจและไขปริศนาในบรรยากาศสวนของพระราชวังแวร์ซายส์"
+      ],
+      "talking_points": [
+        "ใครชอบเกมแนว Solo Play แบบพกพาที่ใช้พื้นที่น้อยๆ แนะนำเกมไหนกันบ้าง?",
+        "เกมแนว Puzzle Maze แบบนี้ ดึงดูดให้คุณอยากซื้อมาเล่นแก้เบื่อไหม?"
+      ],
+      "tags": [
+        "Review",
+        "Solo Game",
+        "Devir Games"
+      ],
+      "source_id": "opinionated-gamers",
+      "source_name": "Opinionated Gamers",
+      "url": "https://opinionatedgamers.com/2026/12/29/dale-yu-review-of-mazescape-versalles/",
+      "image_url": "",
+      "image_urls": [],
+      "published_at": "2026-12-29T07:54:06+00:00",
+      "fetched_at": "2026-12-30T01:22:29.712489+00:00"
     },
     {
       "id": "f663be47436f",
