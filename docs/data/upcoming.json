@@ -1,7 +1,57 @@
 {
-  "updated_at": "2026-12-30T01:22:39.023413+00:00",
+  "updated_at": "2026-12-30T14:27:42.013437+00:00",
   "total_sources": 10,
   "items": [
+    {
+      "id": "283537e55f8a",
+      "title": "A Year of Games, A Decade of Restoration, and More to Come!",
+      "url": "https://restorationgames.com/a-year-of-games-a-decade-of-restoration/",
+      "source_id": "restoration-games",
+      "source_name": "Restoration Games",
+      "channel": "Publisher",
+      "published_at": "2026-12-30T14:00:00+00:00",
+      "snippet": "What a year it's been! 2026 brought plenty of new games, returning favorites, and exciting adventures to the table. And if you thought this year was busy, just wait until you see what's in store for 2027! Looking Back at 2026 This year, we welcomed some exciting new additions to the Restoration Games family. Thunder Road: Ignition brought a new on ramp to..."
+    },
+    {
+      "id": "cb89f7f90331",
+      "title": "Velvet Curfew: 10 pieces STL collection",
+      "url": "http://www.kicktraq.com/projects/826325079/velvet-curfew-10-pieces-stl-collection/",
+      "source_id": "kicktraq-hot",
+      "source_name": "Kicktraq Hot (Kickstarter)",
+      "channel": "Crowdfunding",
+      "published_at": "2026-12-30T13:27:21+00:00",
+      "snippet": "Ten figures and ten animal companions from a city that locks itself at midnight - [currently $0 (0%) of $95 goal]"
+    },
+    {
+      "id": "87cc3f1e37af",
+      "title": "AI AGENT",
+      "url": "http://www.kicktraq.com/projects/guru-game/ai-agent/",
+      "source_id": "kicktraq-hot",
+      "source_name": "Kicktraq Hot (Kickstarter)",
+      "channel": "Crowdfunding",
+      "published_at": "2026-12-30T12:39:34+00:00",
+      "snippet": "3 × 4 is coming your way. Play 2 × 6 to pass the attack on. A 45-card game of mental math and timing for 2–4 players. - [currently €0 (0%) of €50,000 goal]"
+    },
+    {
+      "id": "4df6d8a5ab44",
+      "title": "Goldfish Brain: a drawing memory game for silly billies",
+      "url": "http://www.kicktraq.com/projects/gamesbydrellen/goldfish-brain-a-drawing-memory-game-for-silly-billies/",
+      "source_id": "kicktraq-hot",
+      "source_name": "Kicktraq Hot (Kickstarter)",
+      "channel": "Crowdfunding",
+      "published_at": "2026-12-30T01:48:36+00:00",
+      "snippet": "Draw 15 things in 45 seconds. Trade sketches and bet on your friends. Ridiculous games inspired by real neuroscience. - [currently $0 (0%) of $12,000 goal]"
+    },
+    {
+      "id": "f106c8c69509",
+      "title": "Maidens of the Seventh Heaven",
+      "url": "http://www.kicktraq.com/projects/1987737372/maidens-of-the-seventh-heaven/",
+      "source_id": "kicktraq-hot",
+      "source_name": "Kicktraq Hot (Kickstarter)",
+      "channel": "Crowdfunding",
+      "published_at": "2026-12-30T01:33:31+00:00",
+      "snippet": "STL files for 3D printing - [currently MX$3,110 (115%) of MX$2,700 goal]"
+    },
     {
       "id": "8b56912f085c",
       "title": "Legions of Rome Ã¢ÂÂ 65+ Roman Miniatures & Military Camp STL",
@@ -10,7 +60,7 @@
       "source_name": "Kicktraq Hot (Kickstarter)",
       "channel": "Crowdfunding",
       "published_at": "2026-12-29T17:11:19+00:00",
-      "snippet": "Build your Roman legion with 32mm pre-supported STL miniatures, cavalry, commanders, supply wagons and a complete military camp. - [currently €2,427 (2427%) of €100 goal]"
+      "snippet": "Build your Roman legion with 32mm pre-supported STL miniatures, cavalry, commanders, supply wagons and a complete military camp. - [currently €3,730 (3730%) of €100 goal]"
     },
     {
       "id": "e562936318b1",
@@ -20,7 +70,7 @@
       "source_name": "Kicktraq Hot (Kickstarter)",
       "channel": "Crowdfunding",
       "published_at": "2026-12-29T16:00:21+00:00",
-      "snippet": "Five games hidden in elegant books. Five pocket-sized classics. One timeless collection, available as 3D-printable STL files and physic - [currently €501 (501%) of €100 goal]"
+      "snippet": "Five games hidden in elegant books. Five pocket-sized classics. One timeless collection, available as 3D-printable STL files and physic - [currently €520 (520%) of €100 goal]"
     },
     {
       "id": "ab6c00cd674a",
@@ -40,7 +90,7 @@
       "source_name": "Kicktraq Hot (Kickstarter)",
       "channel": "Crowdfunding",
       "published_at": "2026-12-29T13:13:59+00:00",
-      "snippet": "3D printable STL files from Wargame3D. WW2 Royal Hungarian Army (Eastern front, 1941–1942 (28mm STL Miniatures, scale 1:56) - [currently €2,871 (957%) of €300 goal]"
+      "snippet": "3D printable STL files from Wargame3D. WW2 Royal Hungarian Army (Eastern front, 1941–1942 (28mm STL Miniatures, scale 1:56) - [currently €3,334 (1111%) of €300 goal]"
     },
     {
       "id": "e9c1db6547a1",
@@ -60,7 +110,7 @@
       "source_name": "Kicktraq Hot (Kickstarter)",
       "channel": "Crowdfunding",
       "published_at": "2026-12-28T22:18:22+00:00",
-      "snippet": "MINIS TABLETOP RPG - STL FILES FOR 3D PRINTING - 32 mm, 75 mm & 120 mm - [currently MX$8,280 (259%) of MX$3,200 goal]"
+      "snippet": "MINIS TABLETOP RPG - STL FILES FOR 3D PRINTING - 32 mm, 75 mm & 120 mm - [currently MX$8,760 (274%) of MX$3,200 goal]"
     },
     {
       "id": "f7eedb57d64a",
@@ -80,7 +130,7 @@
       "source_name": "Kicktraq Hot (Kickstarter)",
       "channel": "Crowdfunding",
       "published_at": "2026-12-28T20:26:12+00:00",
-      "snippet": "3D Printable (STL Files) - 32mm, 75mm & 120 mm - [currently MX$4,900 (153%) of MX$3,200 goal]"
+      "snippet": "3D Printable (STL Files) - 32mm, 75mm & 120 mm - [currently MX$5,300 (166%) of MX$3,200 goal]"
     },
     {
       "id": "86a748a0ff92",
@@ -100,7 +150,7 @@
       "source_name": "Kicktraq Hot (Kickstarter)",
       "channel": "Crowdfunding",
       "published_at": "2026-12-28T19:56:18+00:00",
-      "snippet": "5 pin-up STL models in 32mm & 75mm, pre-supported and unsupported. Cowgirl, sporty girl, cat girl, school girl and police officer. - [currently $195 (130%) of $150 goal]"
+      "snippet": "5 pin-up STL models in 32mm & 75mm, pre-supported and unsupported. Cowgirl, sporty girl, cat girl, school girl and police officer. - [currently $260 (173%) of $150 goal]"
     },
     {
       "id": "2b84ae0d25a4",
@@ -110,7 +160,7 @@
       "source_name": "Kicktraq Hot (Kickstarter)",
       "channel": "Crowdfunding",
       "published_at": "2026-12-28T19:23:01+00:00",
-      "snippet": "A shattered crown, two sisters and 20 fantasy heroines with scenic bases. Digital STL files for 3D printing. - [currently $3,255 (326%) of $1,000 goal]"
+      "snippet": "A shattered crown, two sisters and 20 fantasy heroines with scenic bases. Digital STL files for 3D printing. - [currently $3,280 (328%) of $1,000 goal]"
     },
     {
       "id": "30fc102d625e",

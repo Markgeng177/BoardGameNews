@@ -1,7 +1,199 @@
 {
-  "updated_at": "2026-12-30T01:22:35.413386+00:00",
+  "updated_at": "2026-12-30T14:27:38.052641+00:00",
   "total_sources": 16,
   "articles": [
+    {
+      "id": "f3a6ca4f4de4",
+      "title_th": "Got Five!: Ghost Expansion รีวิวภาคเสริมที่พลิกโฉมเกมบลัฟและดีดักชันสุดฮิต",
+      "original_title": "Got Five!: Ghost Expansion Review",
+      "category": "New Release & Hype",
+      "score": 7,
+      "score_reason": "เกมหลักกำลังมาแรงและภาคเสริมตัวนี้ก็น่าสนใจสำหรับสายครอบครัวและแฟนเกมแนวดีดักชัน",
+      "summary_bullets": [
+        "Got Five! เป็นเกมดีดักชันยอดฮิตปี 2026 ที่เล่นง่ายและเหมาะสำหรับครอบครัว",
+        "จุดเด่นเดิมคือความรวดเร็วและเด็กๆ ก็มีโอกาสชนะผู้ใหญ่ได้เท่าเทียมกัน",
+        "ภาคเสริม Ghost เข้ามาปรับเปลี่ยนและเพิ่มมิติความลึกให้กับเกมหลักที่เคยเล่น"
+      ],
+      "talking_points": [
+        "ใครเคยเล่น Got Five! เกมหลักแล้วบ้าง ชอบระบบดีดักชันของมันแค่ไหน?",
+        "คิดว่าการใส่ภาคเสริมเข้ามาในเกมครอบครัวที่เล่นเร็วดوๆ จะทำให้เกมเสียเสน่ห์ความไวไปไหม?"
+      ],
+      "tags": [
+        "Got Five!",
+        "Expansion",
+        "Deduction"
+      ],
+      "source_id": "meeple-mountain",
+      "source_name": "Meeple Mountain",
+      "url": "https://www.meeplemountain.com/reviews/got-five-ghost/",
+      "image_url": "https://www.meeplemountain.com/wp-content/uploads/2026/12/got-five-ghost-review-sharing.jpg",
+      "image_urls": [
+        "https://www.meeplemountain.com/wp-content/uploads/2026/12/got-five-ghost-review-sharing.jpg",
+        "https://www.meeplemountain.com/wp-content/uploads/2026/12/got-five-ghost-review-sharing-600x338.jpg?p=337353",
+        "https://b1803394.assetcdn.net/2.0/1803394/wp-content/uploads/2017/06/meeple-mountain-logo.png?lossy=1&strip=1&webp=1",
+        "https://b1803394.assetcdn.net/2.0/1803394/wp-content/uploads/2022/03/meeple-mountain-mini.png?lossy=1&strip=1&webp=1",
+        "https://b1803394.assetcdn.net/2.0/1803394/wp-content/uploads/2026/12/got-five-ghost-review-header-1-990x557.jpg?lossy=1&strip=1&webp=1",
+        "https://b1803394.assetcdn.net/2.0/1803394/wp-content/uploads/2026/12/IMG_2772-1024x768.jpg?lossy=1&strip=1&webp=1"
+      ],
+      "published_at": "2026-12-30T14:00:45+00:00",
+      "fetched_at": "2026-12-30T14:27:25.692362+00:00"
+    },
+    {
+      "id": "f23555d46ebe",
+      "title_th": "Millimemory: เกมวัดกึ๋นสายกะระยะที่กลับมาสร้างความประทับใจอีกครั้งในเวอร์ชันใหม่",
+      "original_title": "Millimemory Game Review",
+      "category": "New Release & Hype",
+      "score": 6,
+      "score_reason": "เกมน่ารักและมีไอเดียการเล่นแปลกใหม่ แต่เป็นรีวิวเกมเฉพาะกลุ่มที่ไม่ค่อยมีประเด็นให้ถกเถียงลึกซึ้ง",
+      "summary_bullets": [
+        "Millimemory กลับมาอีกครั้งในเวอร์ชันใหม่จาก Arcane Wonders ที่เปิดตัวในงาน Spiel 2026",
+        "เกมใช้อุปกรณ์สไลด์กระดาษให้ผู้เล่นกะระยะขนาดของสิ่งของต่างๆ ตามโจทย์ที่กำหนด",
+        "มอบประสบการณ์ที่สนุก ชวนลุ้น และใช้ทักษะการกะระยะจากความทรงจำและกล้ามเนื้อ"
+      ],
+      "talking_points": [
+        "คุณมั่นใจแค่ไหนกับการกะระยะสิ่งของรอบตัวโดยไม่ต้องใช้ไม้บรรทัด?",
+        "เคยเจอเกมแนว Party หรือกะระยะเกมไหนที่เล่นแล้วฮาที่สุดไหม?"
+      ],
+      "tags": [
+        "Millimemory",
+        "Arcane Wonders",
+        "Spiel 2026"
+      ],
+      "source_id": "meeple-mountain",
+      "source_name": "Meeple Mountain",
+      "url": "https://www.meeplemountain.com/reviews/millimemory/",
+      "image_url": "https://www.meeplemountain.com/wp-content/uploads/2026/12/millimemory-review-sharing.jpg",
+      "image_urls": [
+        "https://www.meeplemountain.com/wp-content/uploads/2026/12/millimemory-review-sharing.jpg"
+      ],
+      "published_at": "2026-12-30T14:00:44+00:00",
+      "fetched_at": "2026-12-30T14:27:25.692362+00:00"
+    },
+    {
+      "id": "53978dd368fe",
+      "title_th": "Traveluencer รีวิวบอร์ดเกมตีแผ่ชีวิตอินฟลูเอนเซอร์สายเที่ยว",
+      "original_title": "Traveluencer Review",
+      "category": "Design & Culture",
+      "score": 6,
+      "score_reason": "ธีมเกมทันกระแสโซเชียลมีเดีย หยิบมาคุยเรื่องมุมมองอินฟลูเอนเซอร์ในบอร์ดเกมได้สนุกพอสมควร",
+      "summary_bullets": [
+        "หยิบยกธีมโซเชียลมีเดียอินฟลูเอนเซอร์มาทำเป็นบอร์ดเกม",
+        "จำลองชีวิตการทำงาน มุมกล้อง เซลฟี่สติก และแคปชันเด็ดๆ",
+        "สะท้อนมุมมองการตลาดผ่านบอร์ดเกมที่ใกล้ตัวยุคปัจจุบัน"
+      ],
+      "talking_points": [
+        "ถ้าคุณต้องออกแบบบอร์ดเกมธีม Influencer คุณอยากให้ระบบเกมเป็นแบบไหน?",
+        "เบื่อไหมกับเกมที่หยิบเอาเทรนด์โซเชียลมีเดียมาทำเป็นธีม?"
+      ],
+      "tags": [
+        "Traveluencer",
+        "Theme",
+        "Review"
+      ],
+      "source_id": "boardgamequest",
+      "source_name": "Board Game Quest",
+      "url": "https://www.boardgamequest.com/traveluencer-review/",
+      "image_url": "https://www.boardgamequest.com/wp-content/uploads/2026/11/Traveluencer-788x1024.jpg",
+      "image_urls": [
+        "https://www.boardgamequest.com/wp-content/uploads/2026/11/Traveluencer-788x1024.jpg"
+      ],
+      "published_at": "2026-12-30T13:38:39+00:00",
+      "fetched_at": "2026-12-30T14:27:25.692362+00:00"
+    },
+    {
+      "id": "9deaf8f94797",
+      "title_th": "เมื่อเกมสยองขวัญ Silent Hill f ถูกโยงไอเดียอยากทำเป็น Wargame",
+      "original_title": "I need a Silent Hill f wargame like I need a (gaping) hole in my head",
+      "category": "Design & Culture",
+      "score": 7,
+      "score_reason": "ไอเดียแปลกใหม่ในการนำวิดีโอเกมสยองขวัญมาปรับเป็นบอร์ดเกมแนว Wargamer ชวนให้ถกเถียงกันสนุก",
+      "summary_bullets": [
+        "ผู้เขียนอินกับเกม Silent Hill f บน Steam ช่วง Black Friday แบบสุดๆ",
+        "ความหลอนและบรรยากาศในเกมจุดประกายความคิดอยากเห็นบอร์ดเกม Wargame ธีมนี้",
+        "ตั้งคำถามถึงความเป็นไปได้และรูปแบบการเล่นที่เข้ากับบรรยากาศเมืองหมอก"
+      ],
+      "talking_points": [
+        "ถ้า Silent Hill f ถูกทำเป็นบอร์ดเกมแนว Wargame หรือ Miniatures Game มันจะเวิร์กไหม?",
+        "วีดิโอเกมแนวสยองขวัญเรื่องไหนที่คุณอยากให้เอามาทำเป็นบอร์ดเกมมากที่สุด"
+      ],
+      "tags": [
+        "Silent Hill",
+        "Wargame",
+        "Video Game Adaptation"
+      ],
+      "source_id": "wargamer",
+      "source_name": "Wargamer",
+      "url": "https://www.wargamer.com/miniature-wargames/silent-hill-f-wishlist",
+      "image_url": "https://www.wargamer.com/wp-content/sites/wargamer/2026/12/silent-hill-f-miniature-wargame.jpg",
+      "image_urls": [
+        "https://www.wargamer.com/wp-content/sites/wargamer/2026/12/silent-hill-f-miniature-wargame.jpg",
+        "https://www.wargamer.com/wp-content/sites/wargamer/2026/12/silent-hill-f-miniature-wargame-550x309.jpg",
+        "https://www.wargamer.com/wp-content/sites/wargamer/2023/09/Tim_Linward_WG-96x96.jpg",
+        "https://www.wargamer.com/wp-content/sites/wargamer/2026/12/silent-hill-f-corruption-550x309.jpg",
+        "https://www.wargamer.com/wp-content/sites/wargamer/2026/12/silent-hill-f-rice-paddies-550x309.jpg",
+        "https://www.wargamer.com/wp-content/sites/wargamer/2026/12/silent-hill-f-town-550x309.jpg"
+      ],
+      "published_at": "2026-12-30T09:30:18+00:00",
+      "fetched_at": "2026-12-30T14:27:37.933991+00:00"
+    },
+    {
+      "id": "55002f7bacc1",
+      "title_th": "รีวิว Nebular Colors เกมการ์ดสำหรับ 2 คนที่ได้แรงบันดาลใจจากเกมคลาสสิก",
+      "original_title": "Dale Yu: Review of Nebular Colors",
+      "category": "New Release & Hype",
+      "score": 5,
+      "score_reason": "เป็นรีวิวเกมการ์ด 2 คนทั่วไป เหมาะกับคนหาเกมเล่นคู่ แต่อาจไม่สร้างกระแสพูดคุยในวงกว้าง",
+      "summary_bullets": [
+        "Nebular Colors เป็นผลงานจากดีไซเนอร์ Marceline Leiman และจัดพิมพ์โดย Playte",
+        "ได้รับแรงบันดาลใจจากเกมการ์ดคลาสสิก 2 คนอย่าง Gin Rummy และ Koi-Koi",
+        "ใช้เวลาเล่นสั้นเพียง 30 นาที และรองรับผู้เล่น 2 คน"
+      ],
+      "talking_points": [
+        "คุณชอบเกมการ์ดแนว 2 คน (Two-player card game) แบบคลาสสิกเกมไหนมากที่สุด?",
+        "เกมแนวสั้นๆ 30 นาที มีเกมไหนในใจที่หยิบมาเล่นบ่อยที่สุดในช่วงนี้?"
+      ],
+      "tags": [
+        "Nebular Colors",
+        "Card Game",
+        "Review"
+      ],
+      "source_id": "opinionated-gamers",
+      "source_name": "Opinionated Gamers",
+      "url": "https://opinionatedgamers.com/2026/12/30/dale-yu-review-of-nebular-colors/",
+      "image_url": "",
+      "image_urls": [],
+      "published_at": "2026-12-30T08:35:37+00:00",
+      "fetched_at": "2026-12-30T14:27:25.692362+00:00"
+    },
+    {
+      "id": "75297531bdfc",
+      "title_th": "Lodge รีวิวเกมต่อกระเบื้องสายชิล บรรยากาศปาร์ตี้หลังเล่นสกี",
+      "original_title": "Lodge Review – an après-ski night on the tiles",
+      "category": "New Release & Hype",
+      "score": 5,
+      "score_reason": "เป็นเกมแนวเบาสองที่เล่นเพลินๆ แต่อาจจะเบาเกินไปสำหรับกลุ่มฮาร์ดคอร์เกมเมอร์",
+      "summary_bullets": [
+        "Lodge เป็นเกมแนวสะสมกระเบื้อง (Tile-collecting) และสร้างแท็บโลว์ (Tableau-building)",
+        "ผู้เล่นต้องสะสมห้อง รองรับแขก และสร้างเงื่อนไขการทำคะแนนส่วนตัว",
+        "เกมมีความสดใสและเล่นง่าย ไม่ได้ซับซ้อนมาก เหมาะกับคนชอบเกมเบาสอง"
+      ],
+      "talking_points": [
+        "เวลาเลือกเกมเบาๆ มาเล่นคั่นเวลา คุณชอบเกมแนวต่อกระเบื้องสไตล์ไหน?",
+        "เกมไหนที่เป็นเกมเบาสองในดวงใจที่คุณมักจะหยิบมาแนะนำคนหน้าใหม่?"
+      ],
+      "tags": [
+        "Lodge",
+        "Tile Placement",
+        "Tableau Building"
+      ],
+      "source_id": "punchboard",
+      "source_name": "Punchboard",
+      "url": "https://punchboard.co.uk/lodge-board-game-review/",
+      "image_url": "",
+      "image_urls": [],
+      "published_at": "2026-12-30T07:40:49+00:00",
+      "fetched_at": "2026-12-30T14:27:25.692362+00:00"
+    },
     {
       "id": "069bde94cf82",
       "title_th": "รวมเกมแหวกแนวปี 2026 จาก Space-Biff!: เมื่อความเก๋าของ Small Box Games ยังคงเฉิดฉาย",
@@ -265,6 +457,37 @@
       "image_urls": [],
       "published_at": "2026-12-29T13:05:40+00:00",
       "fetched_at": "2026-12-29T15:08:16.259756+00:00"
+    },
+    {
+      "id": "7c61d4a4aebb",
+      "title_th": "รีวิว Star Trek: Space Hunt เกมธีมยานอวกาศที่แฟนซีรีส์ต้องลอง",
+      "original_title": "Star Trek: Space Hunt Review",
+      "category": "New Release & Hype",
+      "score": 6,
+      "score_reason": "เป็นรีวิวเกมลิขสิทธิ์ดังที่น่าสนใจสำหรับแฟนเฉพาะกลุ่ม แต่อาจไม่สร้างกระแสวงกว้างในไทยเท่าไหร่",
+      "summary_bullets": [
+        "ผู้รีวิวเป็นแฟนตัวยงของเกมธีม Star Trek และเคยทำจัดอันดับ Top 10 ไว้",
+        "ไปพบเกมนี้เดินสะดุดตาในงาน Gen Con ปีนี้",
+        "หยิบมาเล่าความรู้สึกแรกและรีวิวหลังจากได้สัมผัสตัวเกมจริง"
+      ],
+      "talking_points": [
+        "ใครเคยลองเล่น Star Trek: Space Hunt แล้วบ้าง สนุกสมการรอคอยไหม?",
+        "เกมจาก IP ดังอย่าง Star Trek เรื่องไหนที่คุณคิดว่าทำเป็นบอร์ดเกมออกมาได้ดีที่สุด"
+      ],
+      "tags": [
+        "Star Trek",
+        "Board Game Review",
+        "Gen Con"
+      ],
+      "source_id": "boardgamequest",
+      "source_name": "Board Game Quest",
+      "url": "https://www.boardgamequest.com/star-trek-space-hunt-review/",
+      "image_url": "https://www.boardgamequest.com/wp-content/uploads/2026/12/Star-Trek-Space-Hunt.jpg",
+      "image_urls": [
+        "https://www.boardgamequest.com/wp-content/uploads/2026/12/Star-Trek-Space-Hunt.jpg"
+      ],
+      "published_at": "2026-12-29T12:35:49+00:00",
+      "fetched_at": "2026-12-30T14:27:37.933991+00:00"
     },
     {
       "id": "273099da8c0c",
@@ -909,6 +1132,38 @@
       "url": "https://www.reddit.com/r/boardgames/comments/1yv93nv/multiplayer_solitaire_games_are_more_consistently/",
       "published_at": "2026-12-28T01:46:40+00:00",
       "fetched_at": "2026-12-29T18:52:59.729063+00:00"
+    },
+    {
+      "id": "a1fc212ec20a",
+      "title_th": "จัดเต็มบอร์ดเกมสำหรับทุกเทศกาลตลอดทั้งปี ในพอดแคสต์ Tabletop Bellhop",
+      "original_title": "Board Games for Every Holiday: Celebrate All Year Round, Tabletop Bellhop Gaming Podcast Episode 321",
+      "category": "Design & Culture",
+      "score": 5,
+      "score_reason": "เป็นคอนเทนต์แนะนำเกมตามเทศกาลและรีวิวเกมทั่วไป เหมาะสำหรับเก็บเป็นไอเดียจัดปาร์ตี้มากกว่าประเด็นถกเถียง",
+      "summary_bullets": [
+        "พอดแคสต์ตอนล่าสุดพูดถึงการเลือกบอร์ดเกมให้เข้ากับทุกเทศกาลตลอดทั้งปี ไม่ใช่แค่วันหยุดฤดูหนาว",
+        "มีการแชร์ความรู้สึกแรกกับเกมใหม่ๆ เช่น No Loose Ends, Size Wise, และ Hints & Tints",
+        "มุ่งเน้นการช่วยยกระดับประสบการณ์การเล่นเกมในค่ำคืนพิเศษของคุณ"
+      ],
+      "talking_points": [
+        "เทศกาลไหนที่คุณรู้สึกว่าเข้ากับการตั้งวงเล่นบอร์ดเกมมากที่สุด?",
+        "มีเกมประจำเทศกาลไหนที่แก๊งเพื่อนต้องหยิบมาเล่นทุกปีบ้าง?"
+      ],
+      "tags": [
+        "Podcast",
+        "Holiday Gaming",
+        "Tabletop Bellhop"
+      ],
+      "source_id": "tabletop-bellhop",
+      "source_name": "Tabletop Bellhop",
+      "url": "https://tabletopbellhop.com/podcast/ep321/",
+      "image_url": "https://www.youtube.com/embed/v6U8rmdVdr0",
+      "image_urls": [
+        "https://www.youtube.com/embed/v6U8rmdVdr0",
+        "https://tabletopbellhop.com/wp-content/uploads/2026/12/A-Board-game-For-Every-Holiday.png"
+      ],
+      "published_at": "2026-12-27T21:28:29+00:00",
+      "fetched_at": "2026-12-30T14:27:37.933991+00:00"
     },
     {
       "id": "cc02c0eea02d",
