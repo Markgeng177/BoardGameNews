@@ -1,7 +1,158 @@
 {
-  "updated_at": "2026-12-31T01:05:46.845099+00:00",
+  "updated_at": "2026-12-31T14:39:04.213145+00:00",
   "total_sources": 16,
   "articles": [
+    {
+      "id": "05f0ab8994c6",
+      "title_th": "รีวิว Mazing: เกมพัซเซิลโซโล่/Co-op สุดท้าทายที่เล่นเพลินจนวางไม่ลง",
+      "original_title": "Mazing Game Review",
+      "category": "New Release & Hype",
+      "score": 6,
+      "score_reason": "เป็นรีวิวเกมพัซเซิลขนาดเล็กที่เหมาะกับสายเล่นคนเดียว แต่อาจจะไม่มีประเด็นดราม่าหรือประเด็นถกเถียงใหญ่",
+      "summary_bullets": [
+        "Mazing เป็นเกมแนวพัซเซิลที่เล่นได้ทั้งแบบคนเดียวหรือ Co-op 2 คน ผลงานจากค่าย inPatience",
+        "เป้าหมายคือการพาโทเค็นผู้ส่งสาร 4 ตัวเดินไปถึงเป้าหมาย แต่มีความยากตรงที่ต้องขยับชิ้นส่วนอื่นๆ อีกถึง 32 ชิ้นเพื่อเปิดทาง",
+        "ระบบการเล่นมีความท้าทายสูง พลาดได้ง่าย ทำให้เกิดอาการอยากแก้ตัวและเล่นซ้ำ (One more run) ได้เรื่อยๆ"
+      ],
+      "talking_points": [
+        "เวลาอยู่บ้านคนเดียว เพื่อนๆ ชอบหยิบเกมพัซเซิลแนวลากเส้น/จัดทางแบบนี้มาเล่นแก้เบื่อกันไหม?"
+      ],
+      "tags": [
+        "Solo Game",
+        "Puzzle",
+        "inPatience"
+      ],
+      "source_id": "meeple-mountain",
+      "source_name": "Meeple Mountain",
+      "url": "https://www.meeplemountain.com/reviews/mazing/",
+      "image_url": "",
+      "image_urls": [],
+      "published_at": "2026-12-31T14:00:16+00:00",
+      "fetched_at": "2026-12-31T14:39:04.213089+00:00"
+    },
+    {
+      "id": "fd1eecdb7f86",
+      "title_th": "รีวิว Quietbell: เกมแนวสืบสวนเล่าเรื่องในเมืองลึกลับที่ภาพสวยแต่น่าติดตามแค่ไหน?",
+      "original_title": "Quietbell Game Review",
+      "category": "New Release & Hype",
+      "score": 6,
+      "score_reason": "เป็นรีวิวเกมแนว Narrative Mystery ที่น่าสนใจสำหรับสายเสพเนื้อเรื่อง แต่เนื้อหากลุ่มผู้เล่นอาจจะเฉพาะเจาะจงไปนิด",
+      "summary_bullets": [
+        "Quietbell เป็นเกมแนว Narrative Mystery ที่ให้ผู้เล่นสวมบทบาทเป็นจิตรกรรับจ้างวาดภาพพอร์ตเทรตในเมืองเล็กๆ บรรยากาศสุดหลอน",
+        "จุดเด่นที่สุดคือภาพประกอบ (Artwork) จากศิลปินที่สวยงามและดึงดูดใจผู้เล่นตั้งแต่วินาทีแรกที่เปิดกล่อง",
+        "รูปแบบการเล่นเน้นการเดินหมากตัวละครไปตามสถานที่ต่างๆ เพื่อพูดคุยกับชาวบ้านและไขปริศนาเหนือธรรมชาติในเวลา 4 วัน"
+      ],
+      "talking_points": [
+        "เกมแนวสืบสวนเล่าเรื่องที่ต้องอ่านการ์ดเยอะๆ แบบนี้ เป็นแนวที่เพื่อนๆ ชอบเปิดตี้ลุยกันไหม หรือเบื่อความเวิ่นเว้อ?"
+      ],
+      "tags": [
+        "Narrative Game",
+        "Mystery",
+        "Meeple Mountain"
+      ],
+      "source_id": "meeple-mountain",
+      "source_name": "Meeple Mountain",
+      "url": "https://www.meeplemountain.com/reviews/quietbell/",
+      "image_url": "",
+      "image_urls": [],
+      "published_at": "2026-12-31T13:59:14+00:00",
+      "fetched_at": "2026-12-31T14:39:04.213089+00:00"
+    },
+    {
+      "id": "9cded20c5e30",
+      "title_th": "Stonemaier Games เผยแผนงานล่วงหน้าปี 2027: มีทั้ง Finspan แอดดอนใหม่, Bird Bundle ของ Wingspan และแพ็กปรับสมดุล Scythe",
+      "original_title": "Previewing the Full 2027 Stonemaier Games Lineup",
+      "category": "New Release & Hype",
+      "score": 8,
+      "score_reason": "เป็นข่าวใหญ่จากค่ายดังระดับท็อปที่มีแฟนๆ ติดตามมหาศาล เหมาะเอามาทำคอนเทนต์ไฮypeเกมใหม่ๆ",
+      "summary_bullets": [
+        "เผยรายชื่อสินค้าและตารางเวลาคร่าวๆ ของปี 2027 ล่วงหน้า เพื่อให้เห็นภาพโรดแมป 3 ปีของค่าย",
+        "ช่วงต้น Q2 เตรียมพบกับ Finspan Lakes & Rivers ภาคเสริมใหม่ที่เพิ่มระบบนิเวศน้ำจืดและสัตว์น้ำ",
+        "ออกชุด Wingspan New Bird Bundle 2 รวมการ์ดนกใหม่ 100 แบบจาก 4 ธีมยอดฮิตโดยไม่นับเป็นภาคเสริมหลัก",
+        "ปลาย Q2 เตรียมปล่อย Scythe Balance Pack เพื่อปรับความสมดุลของFactionต่างๆ ให้แข่งขันกันได้สูสีขึ้น"
+      ],
+      "talking_points": [
+        "เพื่อนๆ ตื่นเต้นกับตัวไหนมากที่สุดระหว่าง Finspan ภาคเสริมน้ำจืด กับชุดการ์ดนกใหม่ของ Wingspan?",
+        "คิดว่าการออก Balance Pack มาแก้เกมเก่าอย่าง Scythe จะช่วยยืดอายุเกมและดึงคนกลับมาเล่นได้แค่ไหน?"
+      ],
+      "tags": [
+        "Stonemaier Games",
+        "Finspan",
+        "Wingspan",
+        "Scythe"
+      ],
+      "source_id": "stonemaier",
+      "source_name": "Stonemaier Games Blog",
+      "url": "https://stonemaiergames.com/previewing-the-full-2027-stonemaier-games-lineup/",
+      "image_url": "https://stonemaiergames.com/wp-content/uploads/2026/12/3d-finspan-lakesrivers-231x300.png",
+      "image_urls": [
+        "https://stonemaiergames.com/wp-content/uploads/2026/12/3d-finspan-lakesrivers-231x300.png",
+        "https://stonemaiergames.com/wp-content/uploads/2026/12/3d-wingspan-fanpack2-300x283.png",
+        "https://stonemaiergames.com/wp-content/uploads/2026/12/2026-12-29_17-05-56-300x165.png",
+        "https://stonemaiergames.com/wp-content/uploads/2026/12/3d-cavernous-236x300.webp",
+        "https://stonemaiergames.com/wp-content/uploads/2026/12/2026-12-22_14-01-49-207x300.png"
+      ],
+      "published_at": "2026-12-31T13:54:59+00:00",
+      "fetched_at": "2026-12-31T14:39:04.213089+00:00"
+    },
+    {
+      "id": "d2a0b2171418",
+      "title_th": "ประสบการณ์แปลกๆ เมื่อต้องเล่น Vampire: The Masquerade ทั้งที่ยังไม่รู้ว่าแวมไพร์มีจริง",
+      "original_title": "I played Vampire the Masquerade for a whole year without knowing vampires were real",
+      "category": "Design & Culture",
+      "score": 4,
+      "score_reason": "บทความเล่าเรื่องส่วนตัว (Personal Essay) ที่เนื้อหาออกไปทางเรื่องเล่าชีวิตและทหาร ไม่ค่อยเกี่ยวข้องกับเนื้อหาหลักของบอร์ดเกมหรือ TRPG เท่าที่ควร",
+      "summary_bullets": [
+        "บทความบอกเล่าเรื่องราวของ Sadia Armstead อดีตทหารที่ผันตัวมาเป็นเทรนเนอร์ส่วนตัวเพื่อระบายความเครียด",
+        "สะท้อนมุมมองชีวิตส่วนตัว การใช้ชีวิตร่วมกับภรรยา และการกลับไปพบปะกับเพื่อนเก่าสมัยอยู่ในกองทัพ",
+        "เป็นการเล่าเรื่องเชิงประสบการณ์ชีวิตที่มีฉากหลังเกี่ยวข้องกับวงการเกมหรือป๊อปคัลเจอร์"
+      ],
+      "talking_points": [
+        "ใครเคยมีประสบการณ์แปลกๆ ตอนเริ่มเล่นเกมแนวสืบสวนหรือสวมบทบาท (RPG) ครั้งแรกบ้าง มาแชร์กัน"
+      ],
+      "tags": [
+        "Vampire the Masquerade",
+        "TRPG",
+        "Personal Story"
+      ],
+      "source_id": "wargamer",
+      "source_name": "Wargamer",
+      "url": "https://www.wargamer.com/vampire-the-masquerade/normal-men",
+      "image_url": "https://www.wargamer.com/wp-content/sites/wargamer/2026/12/vampire-the-masquerade-normal-men-1.jpg",
+      "image_urls": [
+        "https://www.wargamer.com/wp-content/sites/wargamer/2026/12/vampire-the-masquerade-normal-men-1.jpg"
+      ],
+      "published_at": "2026-12-31T09:30:29+00:00",
+      "fetched_at": "2026-12-31T14:39:04.213089+00:00"
+    },
+    {
+      "id": "2bd28371df3a",
+      "title_th": "รีวิว Familiar Feat: เกมสำหรับเล่นคนเดียวผลงานใหม่จาก Friedemann Friese",
+      "original_title": "Dale Yu: Review of Familiar Feat",
+      "category": "New Release & Hype",
+      "score": 5,
+      "score_reason": "เป็นรีวิวเกมโซโล่เฉพาะกลุ่ม ข้อมูลในบทย่อค่อนข้างสั้นและเป็นแนวรีวิวทั่วไป",
+      "summary_bullets": [
+        "Familiar Feat เป็นผลงานเกมสำหรับผู้เล่นคนเดียว (Solo Game) จากดีไซเนอร์ชื่อดัง Friedemann Friese",
+        "จัดจำหน่ายโดยสำนักพิมพ์ Deep Print Games ใช้เวลาเล่นสั้นๆ ประมาณ 20-30 นาที",
+        "ธีมของเกมคือการออกเดินทางไปปราบเหล่ามอนสเตอร์ที่เข้ายึดครองปราสาทในเทพนิยาย"
+      ],
+      "talking_points": [
+        "ใครเคยลองเกมโซโล่ของ Friedemann Friese บ้าง? ปกติชอบระบบการออกแบบของเขากันไหม?"
+      ],
+      "tags": [
+        "Friedemann Friese",
+        "Deep Print Games",
+        "Solo Game"
+      ],
+      "source_id": "opinionated-gamers",
+      "source_name": "Opinionated Gamers",
+      "url": "https://opinionatedgamers.com/2026/12/31/dale-yu-review-of-familiar-feat/",
+      "image_url": "",
+      "image_urls": [],
+      "published_at": "2026-12-31T06:48:36+00:00",
+      "fetched_at": "2026-12-31T14:39:04.213089+00:00"
+    },
     {
       "id": "82a00677d69c",
       "title_th": "รีวิว Endeavor Deep Sea: การรีดีไซน์ครั้งใหญ่สู่เกมธีมอนุรักษ์ใต้ท้องทะเลที่เล่นได้ทั้งแข่งกันและร่วมมือ",
