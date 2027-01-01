@@ -1,7 +1,108 @@
 {
-  "updated_at": "2026-12-31T14:39:04.213145+00:00",
+  "updated_at": "2027-01-01T01:26:14.099732+00:00",
   "total_sources": 16,
   "articles": [
+    {
+      "id": "8788439b7a21",
+      "title_th": "สรุปภาพรวมบอร์ดเกมปี 2026: ปีแห่งการฉีกกฎและทลายขีดจำกัดเดิมๆ",
+      "original_title": "Best Week 2026! The Index!",
+      "category": "Design & Culture",
+      "score": 7,
+      "score_reason": "เป็นบทความสรุปเทรนด์ภาพรวมประจำปีที่ชวนมองย้อนพัฒนาการของดีไซน์บอร์ดเกมได้น่าสนใจ",
+      "summary_bullets": [
+        "มองย้อนกลับไปปี 2026 ถือเป็นปีแห่งการผลักดันขอบเขตและท้าทายข้อสมมติเดิมของบอร์ดเกม",
+        "เนื้อหาแบ่งออกเป็น 5 มิติหลัก ได้แก่ รูปแบบ (Formats), รูปทรง (Shapes), การสัมผัส (Touch), ขอบเขต (Boundaries) และพื้นที่ (Space)",
+        "สะท้อนให้เห็นว่าวงการบอร์ดเกมมีการกลายพันธุ์และทดลองอะไรใหม่ๆ มากกว่ายุคไหนๆ"
+      ],
+      "talking_points": [
+        "ปี 2026 ที่ผ่านมา ทุกคนรู้สึกว่าบอร์ดเกมมีนัดออกแบบหรือกิมมิคอะไรที่แปลกใหม่หลุดกรอบไปจากเดิมบ้างไหม?",
+        "ถ้าให้เลือกบอร์ดเกม 1 เกมจากปี 2026 ที่กล้าฉีกกฎเดิมมากที่สุดในสายตาคุณ คือเกมอะไร?"
+      ],
+      "tags": [
+        "Design Trends",
+        "Board Game 2026",
+        "Game Design"
+      ],
+      "source_id": "space-biff",
+      "source_name": "Space-Biff!",
+      "url": "https://spacebiff.com/2026/12/31/best-week-2026-index/",
+      "image_url": "https://spacebiff.com/wp-content/uploads/2026/12/1.-best-week-2026-header.jpg?w=604",
+      "image_urls": [
+        "https://spacebiff.com/wp-content/uploads/2026/12/1.-best-week-2026-header.jpg?w=604",
+        "https://spacebiff.com/wp-content/uploads/2026/12/2.-day-one-formats.jpg?w=604",
+        "https://spacebiff.com/wp-content/uploads/2026/12/3.-day-two-shapes.jpg?w=604",
+        "https://spacebiff.com/wp-content/uploads/2026/12/4.-day-three-touch.jpg?w=604",
+        "https://spacebiff.com/wp-content/uploads/2026/12/5.-day-four-boundaries.jpg?w=604",
+        "https://spacebiff.com/wp-content/uploads/2026/12/6.-day-five-space.jpg?w=604"
+      ],
+      "published_at": "2026-12-31T18:02:18+00:00",
+      "fetched_at": "2027-01-01T01:26:13.811691+00:00"
+    },
+    {
+      "id": "af910df90ae7",
+      "title_th": "จัดอันดับ 10 บอร์ดเกมยอดเยี่ยมแห่งปี 2026 โดย Board Game Quest",
+      "original_title": "Top 10 Board Games of 2026",
+      "category": "New Release & Hype",
+      "score": 8,
+      "score_reason": "ลิสต์เกมยอดเยี่ยมประจำปีเป็นคอนเทนต์ยอดฮิตที่คนในคอมมูนิตี้ชอบเอามาถกเถียงและจัดอันดับตาม",
+      "summary_bullets": [
+        "Board Game Quest ปล่อยบทความจัดอันดับ Top 10 บอร์ดเกมยอดเยี่ยมประจำปี 2026 ส่งท้ายปีเก่า",
+        "เป็นการร่วมมือกันจัดอันดับระหว่างรีวิวเวอร์หลักสองคน เพื่อความหลากหลายและมุมมองที่กว้างขึ้น",
+        "เป็นไกด์ไลน์ชั้นดีสำหรับผู้เล่นที่อยากตามเก็บเกมเด็ดในปีที่ผ่านมา"
+      ],
+      "talking_points": [
+        "ในลิสต์บอร์ดเกมปี 2026 ของคุณ เกมไหนคือเบอร์หนึ่งในใจที่ขาดไม่ได้?",
+        "คิดว่าเกมฮิตปีนี้เกมไหนจะยืนระยะกลายเป็นเกมคลาสสิกในอนาคตบ้าง?"
+      ],
+      "tags": [
+        "Top 10 Games",
+        "Board Game Quest",
+        "Year in Review"
+      ],
+      "source_id": "boardgamequest",
+      "source_name": "Board Game Quest",
+      "url": "https://www.boardgamequest.com/top-10-board-games-of-2026/",
+      "image_url": "https://www.boardgamequest.com/wp-content/uploads/2026/08/Camp-Grizzly-Second-Edition-Gameplay-1024x768.jpg",
+      "image_urls": [
+        "https://www.boardgamequest.com/wp-content/uploads/2026/08/Camp-Grizzly-Second-Edition-Gameplay-1024x768.jpg",
+        "https://www.boardgamequest.com/wp-content/uploads/2026/08/Camp-Grizzly-Second-Edition-Gameplay.jpg",
+        "https://www.boardgamequest.com/wp-content/uploads/2025/12/Header-Logo.png",
+        "https://www.boardgamequest.com/wp-content/uploads/2025/12/Header-Logo-Mobile.png",
+        "https://www.boardgamequest.com/wp-content/uploads/2026/08/Camp-Grizzly-Second-Edition-Gameplay-180x135.jpg",
+        "https://www.boardgamequest.com/wp-content/uploads/2026/06/Toy-Battle-Gameplay-180x135.jpg"
+      ],
+      "published_at": "2026-12-31T17:02:11+00:00",
+      "fetched_at": "2027-01-01T01:26:13.811691+00:00"
+    },
+    {
+      "id": "96002ae057be",
+      "title_th": "รีวิว Schadenfreude: เกมแนว Trick-taking จากญี่ปุ่นที่ต้องคว้าอันดับ 2 ถึงจะชนะ",
+      "original_title": "Schadenfreude Review – A trick-taking race to second place",
+      "category": "New Release & Hype",
+      "score": 6,
+      "score_reason": "เหมาะสำหรับสายชอบเกมแนว Trick-taking และเกมอินดี้ญี่ปุ่น แต่กลุ่มเป้าหมายอาจจะเฉพาะเจาะจงระดับหนึ่ง",
+      "summary_bullets": [
+        "Schadenfreude เกมการ์ดแนว Trick-taking ชื่อดังจากญี่ปุ่น กลับมารีปริ้นต์ใหม่โดยสำนักพิมพ์ Office Dog ทำให้หาซื้อได้ง่ายขึ้น",
+        "รองรับผู้เล่น 3-5 คน ใช้เวลาเล่นสั้นเพียง 15-20 นาที",
+        "จุดเด่นคือกลไกการแข่งกันเข้าเส้นชัยใน 'อันดับสอง' ซึ่งสร้างความปั่นป่วนและกลยุทธ์ที่แปลกใหม่ในการเล่น"
+      ],
+      "talking_points": [
+        "ใครเคยลองเกม Trick-taking สไตล์ญี่ปุ่นแปลกๆ แบบนี้บ้าง มันมีความต่างจากเกมยุโรปหรืออเมริกาตรงไหน?",
+        "กลไกการบังคับให้เราห้ามชนะที่ 1 แต่ต้องไปลุ้นที่ 2 ฟังดูน่าสนุกหรือน่าปวดหัวมากกว่ากัน?"
+      ],
+      "tags": [
+        "Trick-taking",
+        "Card Game",
+        "Office Dog"
+      ],
+      "source_id": "punchboard",
+      "source_name": "Punchboard",
+      "url": "https://punchboard.co.uk/schadenfreude-review/",
+      "image_url": "",
+      "image_urls": [],
+      "published_at": "2026-12-31T16:23:25+00:00",
+      "fetched_at": "2027-01-01T01:26:13.811691+00:00"
+    },
     {
       "id": "05f0ab8994c6",
       "title_th": "รีวิว Mazing: เกมพัซเซิลโซโล่/Co-op สุดท้าทายที่เล่นเพลินจนวางไม่ลง",

@@ -1,7 +1,67 @@
 {
-  "updated_at": "2026-12-31T14:39:08.971343+00:00",
+  "updated_at": "2027-01-01T01:26:18.863576+00:00",
   "total_sources": 10,
   "items": [
+    {
+      "id": "fb6b4b7aa609",
+      "title": "Make a Wish - Daruma Coin 2027 - MAKE 100",
+      "url": "http://www.kicktraq.com/projects/1209449280/make-a-wish-daruma-coin-2027-make-100/",
+      "source_id": "kicktraq-hot",
+      "source_name": "Kicktraq Hot (Kickstarter)",
+      "channel": "Crowdfunding",
+      "published_at": "2026-12-31T23:14:21+00:00",
+      "snippet": "Another year, another DARUMA Wishmaker Coin - [currently €210 (42%) of €500 goal]"
+    },
+    {
+      "id": "70fc6dd10654",
+      "title": "Mesdames of the Sunken Temple",
+      "url": "http://www.kicktraq.com/projects/anvil-wargames/mesdames-of-the-sunken-temple/",
+      "source_id": "kicktraq-hot",
+      "source_name": "Kicktraq Hot (Kickstarter)",
+      "channel": "Crowdfunding",
+      "published_at": "2026-12-31T21:29:45+00:00",
+      "snippet": "32 mm, 75 mm & 120 mm Miniatures STL files for Tabletop RPGs - [currently MX$2,240 (72%) of MX$3,100 goal]"
+    },
+    {
+      "id": "8e4fd8a904a9",
+      "title": "The Ash Planet Outpost Ã¢ÂÂ Two Battlefields, One Board",
+      "url": "http://www.kicktraq.com/projects/rickrickell/the-ash-planet-outpost-two-battlefields-one-board/",
+      "source_id": "kicktraq-hot",
+      "source_name": "Kicktraq Hot (Kickstarter)",
+      "channel": "Crowdfunding",
+      "published_at": "2026-12-31T20:37:49+00:00",
+      "snippet": "A fully modular, 3D-printable sci-fi battlefield featuring a devastated volcanic surface and playable underground facility. - [currently £250 (7%) of £3,500 goal]"
+    },
+    {
+      "id": "b0d5c648218c",
+      "title": "Deep, Abandoned: The Roll And Write Dungeon Crawler",
+      "url": "http://www.kicktraq.com/projects/nuggetsdungeons/deep-abandoned-the-roll-and-write-dungeon-crawler/",
+      "source_id": "kicktraq-hot",
+      "source_name": "Kicktraq Hot (Kickstarter)",
+      "channel": "Crowdfunding",
+      "published_at": "2026-12-31T19:49:20+00:00",
+      "snippet": "A solo, dungeon delving puzzler set in the world of Deep, Abandoned. - [currently $0 (0%) of $100 goal]"
+    },
+    {
+      "id": "bdf52e63c5f2",
+      "title": "Realmforge Studio Ã¢ÂÂ The Epic RPG & 3D Printing Creator",
+      "url": "http://www.kicktraq.com/projects/99713195/realmforge-studio-the-epic-rpg-and-3d-printing-creator/",
+      "source_id": "kicktraq-hot",
+      "source_name": "Kicktraq Hot (Kickstarter)",
+      "channel": "Crowdfunding",
+      "published_at": "2026-12-31T19:30:54+00:00",
+      "snippet": "35 powerful tools, 100,000+ 3D model variants. Build worlds, design dungeons, create RPG adventures, 3D print and sell your creations. - [currently €743 (15%) of €5,000 goal]"
+    },
+    {
+      "id": "15a5a3670e2b",
+      "title": "BackRoad Outlaws The Great Run",
+      "url": "http://www.kicktraq.com/projects/785270010/backroad-outlaws-the-great-run/",
+      "source_id": "kicktraq-hot",
+      "source_name": "Kicktraq Hot (Kickstarter)",
+      "channel": "Crowdfunding",
+      "published_at": "2026-12-31T19:28:16+00:00",
+      "snippet": "A strategic Board game Loosely based on the hit movie Smokey and the Bandit The Coors Run - [currently $0 (0%) of $5,000 goal]"
+    },
     {
       "id": "829d8dec093b",
       "title": "1,000 Support-Free 3D Printable Miniatures | STL Collection",
@@ -10,7 +70,7 @@
       "source_name": "Kicktraq Hot (Kickstarter)",
       "channel": "Crowdfunding",
       "published_at": "2026-12-31T14:15:37+00:00",
-      "snippet": "10 themes. 1,000 flat silhouettes. Fast, affordable FDM printing for tabletop RPGs, wargames and everyday encounters. - [currently £10 (2%) of £500 goal]"
+      "snippet": "10 themes. 1,000 flat silhouettes. Fast, affordable FDM printing for tabletop RPGs, wargames and everyday encounters. - [currently £340 (68%) of £500 goal]"
     },
     {
       "id": "3001b9636997",
@@ -20,7 +80,7 @@
       "source_name": "Kicktraq Hot (Kickstarter)",
       "channel": "Crowdfunding",
       "published_at": "2026-12-31T13:00:55+00:00",
-      "snippet": "A mighty Orc Warlord. A fearsome Wyvern. One epic Physical miniature for classic tabletop wargames and RPGs. - [currently €1,896 (126%) of €1,500 goal]"
+      "snippet": "A mighty Orc Warlord. A fearsome Wyvern. One epic Physical miniature for classic tabletop wargames and RPGs. - [currently €4,771 (318%) of €1,500 goal]"
     },
     {
       "id": "3f3abbd716e1",
@@ -30,7 +90,7 @@
       "source_name": "Kicktraq Hot (Kickstarter)",
       "channel": "Crowdfunding",
       "published_at": "2026-12-31T12:15:21+00:00",
-      "snippet": "A Trading Card Game with a chess-like game board , for 1 to 4 players, as well as PVE! Also available in Tabletop Simulator - [currently €0 (0%) of €4,000 goal]"
+      "snippet": "A Trading Card Game with a chess-like game board , for 1 to 4 players, as well as PVE! Also available in Tabletop Simulator - [currently €300 (8%) of €4,000 goal]"
     },
     {
       "id": "d8b4ca6c1211",
@@ -40,7 +100,7 @@
       "source_name": "Kicktraq Hot (Kickstarter)",
       "channel": "Crowdfunding",
       "published_at": "2026-12-31T11:08:49+00:00",
-      "snippet": "The third building in The Town of Gablewatch. Print a watchhouse with a lift-off roof, twin stairs and a raised timber gallery. - [currently HK$683 (68%) of HK$1,000 goal]"
+      "snippet": "The third building in The Town of Gablewatch. Print a watchhouse with a lift-off roof, twin stairs and a raised timber gallery. - [currently HK$1,250 (125%) of HK$1,000 goal]"
     },
     {
       "id": "273985ad6f82",
@@ -50,7 +110,7 @@
       "source_name": "Kicktraq Hot (Kickstarter)",
       "channel": "Crowdfunding",
       "published_at": "2026-12-31T04:10:07+00:00",
-      "snippet": "A foldable 27 × 27-inch playmat for trading card games, with a plush velvet surface, stitched edges and genuine leather corners. - [currently $165 (2%) of $9,000 goal]"
+      "snippet": "A foldable 27 × 27-inch playmat for trading card games, with a plush velvet surface, stitched edges and genuine leather corners. - [currently $2,730 (30%) of $9,000 goal]"
     },
     {
       "id": "4d97492d571a",
@@ -60,7 +120,7 @@
       "source_name": "Kicktraq Hot (Kickstarter)",
       "channel": "Crowdfunding",
       "published_at": "2026-12-30T23:54:18+00:00",
-      "snippet": "STL FILES FOR 3D PRINTING - MINIS FOR TABLETOP RPG - [currently MX$3,420 (95%) of MX$3,600 goal]"
+      "snippet": "STL FILES FOR 3D PRINTING - MINIS FOR TABLETOP RPG - [currently MX$4,250 (118%) of MX$3,600 goal]"
     },
     {
       "id": "e9ea64f73f8d",
@@ -70,7 +130,7 @@
       "source_name": "Kicktraq Hot (Kickstarter)",
       "channel": "Crowdfunding",
       "published_at": "2026-12-30T23:17:05+00:00",
-      "snippet": "32 mm, 75 mm & 120 mm Miniatures STL files - [currently MX$1,960 (73%) of MX$2,700 goal]"
+      "snippet": "32 mm, 75 mm & 120 mm Miniatures STL files - [currently MX$2,920 (108%) of MX$2,700 goal]"
     },
     {
       "id": "283537e55f8a",
@@ -100,7 +160,7 @@
       "source_name": "Kicktraq Hot (Kickstarter)",
       "channel": "Crowdfunding",
       "published_at": "2026-12-30T12:39:34+00:00",
-      "snippet": "3 × 4 is coming your way. Play 2 × 6 to pass the attack on. A 45-card game of mental math and timing for 2–4 players. - [currently €0 (0%) of €50,000 goal]"
+      "snippet": "3 × 4 is coming your way. Play 2 × 6 to pass the attack on. A 45-card game of mental math and timing for 2–4 players. - [currently €20 (0%) of €50,000 goal]"
     },
     {
       "id": "4df6d8a5ab44",
