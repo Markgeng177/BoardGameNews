@@ -1,7 +1,63 @@
 {
-  "updated_at": "2027-01-01T01:26:14.099732+00:00",
+  "updated_at": "2027-01-01T06:29:37.952966+00:00",
   "total_sources": 16,
   "articles": [
+    {
+      "id": "764562196a96",
+      "title_th": "โมเดลธุรกิจสุดแปลก! ทำไมไพ่นกกระจอกอเมริกัน (American Mahjong) ถึงบังคับให้ผู้เล่น 'ทุกคนต้องซื้อการ์ดกติกาใหม่ทุกปี'?",
+      "original_title": "ELI5: Requiring Mahjong Rules Cards for individuals?",
+      "category": "Industry & Business",
+      "score": 8,
+      "score_reason": "เกร็ดธุรกิจและวัฒนธรรมเกมโต๊ะที่คนไทยส่วนใหญ่อาจไม่เคยรู้มาก่อน เมื่อองค์กรเจ้าของเกมเปลี่ยนกติกาแต้มทุกปีเพื่อขายการ์ดรายปีให้ผู้เล่นทุกคน",
+      "summary_bullets": [
+        "เจ้าของกระทู้สงสัยหนักหลังพ่อแม่ที่เพิ่งหัดเล่นไพ่นกกระจอกฝากสั่งพรีออเดอร์ 'การ์ดกติกา' ถึง 2 ใบ โดยยืนยันว่าห้ามแชร์กันใช้และต้องซื้อใบใหม่ทุกปี ต่างจากบอร์ดเกมทั่วไปที่ซื้อกล่องเดียวใช้คู่มือร่วมกันได้",
+        "คอมเมนต์เฉลยว่านี่คือวัฒนธรรมของ 'American Mah Jongg' ซึ่งบริหารโดยองค์กรแสวงหากำไรชื่อ National Mah Jongg League (NMJL) ที่จะอัปเดตชุดมือที่ชนะ (Winning Hands) ใหม่ทั้งหมดทุกปี",
+        "สาเหตุที่ห้ามแชร์การ์ดเพราะผู้เล่นต้องก้มดูตารางชุดไพ่ลับๆ ตลอดทั้งเกมเพื่อไม่ให้คู่แข่งเดาทางได้ว่ากำลังรอไพ่ชุดไหน และการบังคับให้ทุกคนซื้อการ์ดรายปีคือโมเดลทำเงินหลักขององค์กร"
+      ],
+      "talking_points": [
+        "คุณคิดยังไงกับโมเดล 'อัปเดตกติกา/ชุดแต้มใหม่ทุกปีแล้วบังคับให้ผู้เล่นทุกคนซื้อการ์ดใหม่' แบบ American Mahjong?",
+        "ถ้ามีบอร์ดเกมสมัยใหม่กล้าทำโมเดล Subscription ขายการ์ดเมต้ารายปีแบบนี้ คิดว่าคนเล่นจะยอมจ่ายหรือโดนด่ายับ?"
+      ],
+      "tags": [
+        "American Mahjong",
+        "Business Model",
+        "NMJL",
+        "Culture"
+      ],
+      "source_id": "reddit-boardgames",
+      "source_name": "Reddit r/boardgames",
+      "url": "https://www.reddit.com/r/boardgames/comments/1yyg5ly/eli5_requiring_mahjong_rules_cards_for_individuals/",
+      "published_at": "2026-12-31T22:50:39+00:00",
+      "fetched_at": "2027-01-01T06:29:37.952966+00:00"
+    },
+    {
+      "id": "8901eaa8eaf1",
+      "title_th": "โดนของปลอมเต็มๆ! ซื้อ Terraforming Mars ราคาเต็ม $100 บน Walmart เจอก๊อปจีนกล่องยับ แต่ชาวเน็ตแซว 'คุณภาพต่างจากของแท้นิดเดียว'",
+      "original_title": "Bootleg Terraforming Mars",
+      "category": "Industry & Business",
+      "score": 8,
+      "score_reason": "เตือนภัยการซื้อบอร์ดเกมจากพ่อค้าคนกลาง (3rd-Party Marketplace) ที่ขายของปลอมในราคาเต็ม แถมมีมุกจิกกัดคุณภาพอุปกรณ์แท้ของ Terraforming Mars สุดฮา",
+      "summary_bullets": [
+        "ผู้ซื้อโพสต์ภาพ Terraforming Mars ของปลอมสภาพกล่องยับเยินและคิวบ์หยาบๆ หลังยอมจ่ายราคาเต็ม 100 ดอลลาร์ผ่าน Walmart (ร้านค้า 3rd-party ชื่อ Cosmug) โดยนึกว่าเป็นของแท้ โชคดีที่ขอคืนเงินได้และ Walmart ลบลิสต์สินค้าออกแล้ว",
+        "คอมเมนต์เตือนผู้เล่นทุกคนให้หลีกเลี่ยงการซื้อบอร์ดเกมจากมาร์เก็ตเพลสรวมอย่าง Walmart หรือ Amazon ที่ปะปนร้านค้าเถื่อน และควรอุดหนุนร้านบอร์ดเกมท้องถิ่น (FLGS) หรือร้านออนไลน์เฉพาะทางแทน",
+        "อย่างไรก็ตาม คอมเมนต์ยอดโหวตสูงสุด (112 โหวต) กลับพลิกมุมแซวตัวเกมต้นฉบับอย่างแสบสันว่า 'น่าทึ่งที่ของปลอมคุณภาพแย่กว่าของแท้นิดเดียวเอง!' เพราะขึ้นชื่อเรื่องอุปกรณ์ภาคหลักที่ดูเรียบและบางอยู่แล้ว"
+      ],
+      "talking_points": [
+        "เดี๋ยวนี้ของปลอมบางร้านตั้งราคาเกือบเท่าของแท้เพื่อตบตาคนซื้อ คุณมีวิธีเช็กร้านออนไลน์ยังไงให้มั่นใจว่าได้ของแท้?",
+        "จริงไหมที่ Terraforming Mars คือเกมเทพตลอดกาลที่ 'คุณภาพอุปกรณ์ภาคหลัก' สวนทางกับความสนุกของเกมมากที่สุด?"
+      ],
+      "tags": [
+        "Counterfeit",
+        "Terraforming Mars",
+        "Walmart",
+        "Consumer Alert"
+      ],
+      "source_id": "reddit-boardgames",
+      "source_name": "Reddit r/boardgames",
+      "url": "https://www.reddit.com/r/boardgames/comments/1yydees/bootleg_terraforming_mars/",
+      "published_at": "2026-12-31T20:30:59+00:00",
+      "fetched_at": "2027-01-01T06:29:37.952966+00:00"
+    },
     {
       "id": "8788439b7a21",
       "title_th": "สรุปภาพรวมบอร์ดเกมปี 2026: ปีแห่งการฉีกกฎและทลายขีดจำกัดเดิมๆ",
@@ -37,6 +93,34 @@
       ],
       "published_at": "2026-12-31T18:02:18+00:00",
       "fetched_at": "2027-01-01T01:26:13.811691+00:00"
+    },
+    {
+      "id": "3bfa3b3fc23f",
+      "title_th": "ไอเดียดีไซน์สุดแปลก! ทำไมวงการบอร์ดเกมถึงยังไม่มี 'เกมธีมจัดงานแต่งงาน' ทั้งที่เหมาะทำ Eurogame สุดๆ?",
+      "original_title": "Why is there no wedding themed board game?",
+      "category": "Design & Culture",
+      "score": 7,
+      "score_reason": "จุดประกายไอเดียธีมบอร์ดเกมนอกกรอบ (79 คอมเมนต์) ที่ชวนคุยเรื่องการเอาชีวิตจริงสุดวุ่นวายมาทำเกมบริหารทรัพยากร พร้อมลิสต์เกมใกล้เคียงน่าสนใจ",
+      "summary_bullets": [
+        "เจ้าของกระทู้ที่กำลังหาบอร์ดเกมเป็นของขวัญวันหมั้นสงสัยว่า ทำไมวงการนี้ถึงยังไม่มีเกมธีม 'วางแผนจัดงานแต่งงาน' จริงๆ จังๆ ทั้งที่การจองสถานที่ จัดโต๊ะแขก เลือกอาหาร และคุมงบเหมาะทำเกม Euro บริหารทรัพยากรมาก",
+        "คอมเมนต์ช่วยกันแนะนำเกมที่ธีมใกล้เคียงที่สุดในตลาดตอนนี้ ได้แก่ Obsession (ปั้นคฤหาสน์ผู้ดีอังกฤษเพื่อแย่งแต่งงานเข้าตระกูลใหญ่), Fog of Love (จำลองความสัมพันธ์คู่รักที่มีทั้งแต่งงานและหย่าร้าง), Ladies & Gentlemen และ Liebe & Intrige",
+        "กระทู้นี้จุดกระแสให้สายออกแบบเกมหลายคนเห็นด้วยว่าธีมชีวิตประจำวันที่มีดราม่าและความกดดันสูงแบบ 'Wedding Planner' ยังเป็นช่องว่างตลาดที่น่าหยิบมาสร้างเกมมาก"
+      ],
+      "talking_points": [
+        "ถ้ามี Eurogame ธีม 'ออแกไนซ์จัดงานแต่งงาน' (คุมงบ จัดโต๊ะไม่ให้ญาติตีกัน รับมือเจ้าบ่าวเจ้าสาววีน) คุณจะอยากลองเล่นไหม?",
+        "มีธีมอะไรในชีวิตจริงอีกบ้างที่คุณรู้สึกว่า 'แปลกดี ทำไมยังไม่มีใครเอามาทำบอร์ดเกมสักที'?"
+      ],
+      "tags": [
+        "Game Design",
+        "Themes",
+        "Obsession",
+        "Fog of Love"
+      ],
+      "source_id": "reddit-boardgames",
+      "source_name": "Reddit r/boardgames",
+      "url": "https://www.reddit.com/r/boardgames/comments/1yy9t20/why_is_there_no_wedding_themed_board_game/",
+      "published_at": "2026-12-31T17:47:11+00:00",
+      "fetched_at": "2027-01-01T06:29:37.952966+00:00"
     },
     {
       "id": "af910df90ae7",
@@ -197,6 +281,64 @@
       "fetched_at": "2026-12-31T14:39:04.213089+00:00"
     },
     {
+      "id": "52680741f4a1",
+      "title_th": "เปิดสถิติประวัติศาสตร์ BGG ตั้งแต่ปี 2000! รวมทุกเกมที่เคยแตะ Geek Rating 8.000+ สะท้อนการเปลี่ยนผ่านรสนิยมวงการ 26 ปี",
+      "original_title": "Highest-ever \"Geek Rating\" and overall rank for games on BGG, since its launch in 2000",
+      "category": "Industry & Business",
+      "score": 9,
+      "score_reason": "บทวิเคราะห์ข้อมูลประวัติศาสตร์ BoardGameGeek ที่หาดูยาก ชี้ให้เห็นทั้งความอมตะของเกมยุคทองและการร่วงลงของเกมคลาสสิกเมื่อตลาดเปลี่ยนยุค",
+      "summary_bullets": [
+        "ผู้ใช้ Reddit รวบรวมตารางประวัติศาสตร์ของบอร์ดเกมทุกกล่องที่เคยทำคะแนน 'Geek Rating' บน BGG ทะลุ 8.000+ นับตั้งแต่เปิดเว็บในปี 2000 เทียบคะแนนสูงสุดกับอันดับปัจจุบัน",
+        "หัวตารางคะแนนสูงสุดตลอดกาลนำโดย Gloomhaven (8.626), Pandemic Legacy: Season 1 (8.503), Puerto Rico (8.460), Brass: Birmingham (8.434), Ark Nova (8.357), Agricola (8.340) และ Dune: Imperium – Uprising (8.288)",
+        "คอมเมนต์ยอดนิยม (150 โหวต) ชมว่าแม้หลายคนจะชอบบ่นสูตรคำนวณของ BGG แต่เมื่อดูรายชื่อทั้งหมดแล้วแทบทุกเกมคือ 'ของจริงระดับตำนาน' พิสูจน์ว่าพลังโหวตมหาชน (Wisdom of the Crowd) ยังเชื่อถือได้",
+        "จุดที่คนฮือฮามากคือการร่วงหนักของอดีตเบอร์ 1 อย่าง Puerto Rico, Agricola และเกมธีม 'ค้าขายแถบเมดิเตอร์เรเนียน' ยุคเก่า เช่น Princes of Florence รวมถึงการพุ่งทะยานเกินคาดของ Slay the Spire"
+      ],
+      "talking_points": [
+        "การที่อดีตเบอร์ 1 อย่าง Puerto Rico หรือ Agricola คะแนนร่วงลงมาไกล เกิดจากเกมยุคใหม่ 'ออกแบบเก่งกว่าเดิม' หรือแค่ 'รสนิยมและอาร์ตไดเรกชันของคนรุ่นใหม่เปลี่ยนไป'?",
+        "ในลิสต์เกมระดับ Geek Rating 8.0+ ตลอดกาล เกมไหนที่คุณคิดว่าสมควรเป็นเบอร์ 1 ตลอดกาลจริงๆ?"
+      ],
+      "tags": [
+        "BGG Rankings",
+        "Board Game History",
+        "Data Analysis",
+        "Industry"
+      ],
+      "source_id": "reddit-boardgames",
+      "source_name": "Reddit r/boardgames",
+      "url": "https://www.reddit.com/r/boardgames/comments/1yy2yvw/highestever_geek_rating_and_overall_rank_for/",
+      "published_at": "2026-12-31T12:30:25+00:00",
+      "fetched_at": "2027-01-01T06:29:37.952966+00:00"
+    },
+    {
+      "id": "245738f00365",
+      "title_th": "760+ คอมเมนต์เดือด! บอร์ดเกมไหนที่ 'กระแสอวยหนักสุด แต่พอเล่นจริงกลับผิดหวังที่สุด' (Hype-to-Letdown)?",
+      "original_title": "Which is your biggest hype-to-letdown game?",
+      "category": "Hot Debate",
+      "score": 9,
+      "score_reason": "กระทู้ชวนคุยระดับไวรัลรับสิ้นปี (764 คอมเมนต์) ที่กล้าแตะเกมลูกรักของวงการอย่าง Scythe, Arnak, Spirit Island และ Earthborne Rangers เปิดไลฟ์แล้วแชตไหลแน่นอน",
+      "summary_bullets": [
+        "เจ้าของกระทู้เปิดประเด็นชวนแชร์เกมที่ 'กระแสไฮป์แรงสุดๆ แต่พอเล่นจริงกลับผิดหวังที่สุด' โดยเลือก Earthborne Rangers เป็นเกมอันดับ 1 ในใจที่ทำให้ผิดหวัง",
+        "คอมเมนต์ยอดโหวตสูงสุด (183 โหวต) ชี้เป้าไปที่ Scythe โดยสับสั้นๆ แสบๆ ว่า 'ง่วงสุดๆ ดีแค่ความอลังการบนโต๊ะ' ตามมาด้วย Lost Ruins of Arnak (123 โหวต) ที่คะแนนรีวิวพุ่งแต่เล่นจริงกลับไม่คลิก",
+        "แม้แต่เกมสาย Co-op ระดับท็อป BGG อย่าง Spirit Island ก็ติดโผโดนโหวตสูงเช่นกัน เพราะหลายคนตั้งความหวังไว้สูงลิ่วตามคำอวยแต่พอเจอระบบจริงกลับไม่ถูกจริต",
+        "ในขณะเดียวกัน แฟนคลับของ Earthborne Rangers และเกมอื่นๆ ก็เข้ามาถามหาเหตุผลและแลกเปลี่ยนมุมมองกันอย่างคึกคัก สะท้อนว่า 'เกมคะแนนสูง' ไม่ได้แปลว่าจะเหมาะกับทุกคน"
+      ],
+      "talking_points": [
+        "บอร์ดเกมกล่องไหนในชีวิตที่คุณซื้อมาเพราะ 'โดนป้ายยา/คะแนน BGG สูงปรี๊ด' แต่พอเล่นจริงกลับผิดหวังที่สุด?",
+        "คิดว่ากระแส Hype บนโซเชียลและ YouTube ทุกวันนี้ทำให้เราตั้งความคาดหวังกับเกมใหม่สูงเกินจริงจนสนุกน้อยลงไหม?"
+      ],
+      "tags": [
+        "Overhyped Games",
+        "Scythe",
+        "Earthborne Rangers",
+        "Hot Debate"
+      ],
+      "source_id": "reddit-boardgames",
+      "source_name": "Reddit r/boardgames",
+      "url": "https://www.reddit.com/r/boardgames/comments/1yy1o2x/which_is_your_biggest_hypetoletdown_game/",
+      "published_at": "2026-12-31T11:12:45+00:00",
+      "fetched_at": "2027-01-01T06:29:37.952966+00:00"
+    },
+    {
       "id": "d2a0b2171418",
       "title_th": "ประสบการณ์แปลกๆ เมื่อต้องเล่น Vampire: The Masquerade ทั้งที่ยังไม่รู้ว่าแวมไพร์มีจริง",
       "original_title": "I played Vampire the Masquerade for a whole year without knowing vampires were real",
@@ -255,6 +397,62 @@
       "fetched_at": "2026-12-31T14:39:04.213089+00:00"
     },
     {
+      "id": "ce943e2b35dc",
+      "title_th": "520+ โหวตการันตี! รีวิวชู 'Liar's Dice' (เกมทอยเต๋าโกหก) คือปาร์ตี้เกมที่สนุก ถูก และเข้าถึงง่ายที่สุดตลอดกาล",
+      "original_title": "Review: Liar's dice is the best, most fun and cheapest / most accessible party game ever",
+      "category": "Design & Culture",
+      "score": 7,
+      "score_reason": "รีวิวไวรัลที่ปลุกกระแสเกมคลาสสิกไร้ลิขสิทธิ์ซึ่งใช้งบแค่ลูกเต๋ากับแก้ว แถมคอมเมนต์ยังโยงถึงวัฒนธรรมเกมดื่มในบาร์เอเชียที่คนไทยคุ้นเคยดี",
+      "summary_bullets": [
+        "เจ้าของกระทู้เขียนรีวิวยกย่อง Liar's Dice (หรือ Perudo) ว่าเป็นปาร์ตี้เกมที่ดีที่สุดและคุ้มค่าที่สุดในโลก เพราะใช้แค่ลูกเต๋าคนละ 5 ลูกกับแก้วครอบ ก็สร้างความตึงเครียดจากการบลัฟฟ์และจับโกหกได้ไม่รู้จบ",
+        "คอมเมนต์ยอดนิยมกว่า 315 โหวตยืนยันว่าพกกล่องลูกเต๋า 24 ลูกติดตัวไว้ชุดเดียวเล่นได้ทุกที่ และชมว่าเกมผสมผสานทั้งดวง คณิตศาสตร์ความน่าจะเป็น การอ่านใจ และการบลัฟฟ์ได้อย่างลงตัว",
+        "ชาวเน็ตที่เคยอยู่เอเชียเสริมว่านี่คือเกมประจำร้านเหล้าและบาร์ทั่วเอเชียที่ทุกโต๊ะมีแก้วเขย่าลูกเต๋าเตรียมไว้ให้เล่นกันเป็นเรื่องปกติ"
+      ],
+      "talking_points": [
+        "ระหว่างบอร์ดเกมปาร์ตี้กล่องละพัน กับเกมคลาสสิกงบหลักร้อยอย่าง Liar's Dice หรือไพ่ป๊อก คุณคิดว่าอะไรทำวงแตกได้สนุกกว่ากัน?",
+        "มีเกมแนว 'ใช้อุปกรณ์พื้นฐาน (ลูกเต๋า/ไพ่มาตรฐาน)' เกมไหนอีกบ้างที่คุณยกให้สนุกไม่แพ้บอร์ดเกมสมัยใหม่?"
+      ],
+      "tags": [
+        "Liar's Dice",
+        "Party Games",
+        "Bluffing",
+        "Classic Games"
+      ],
+      "source_id": "reddit-boardgames",
+      "source_name": "Reddit r/boardgames",
+      "url": "https://www.reddit.com/r/boardgames/comments/1yxstoz/review_liars_dice_is_the_best_most_fun_and/",
+      "published_at": "2026-12-31T02:42:15+00:00",
+      "fetched_at": "2027-01-01T06:29:37.952966+00:00"
+    },
+    {
+      "id": "fb9d82235bee",
+      "title_th": "ส่องโผเกมใหม่และภาคเสริมน่าจับตาปี 2027! ชาว Reddit แห่ป้ายยา Arydia, Arkham Horror Remastered, Flamecraft Party และ LotR ภาคใหม่",
+      "original_title": "what are some brand new & upcoming games and expansions that you are looking forward to playing in 2027?",
+      "category": "New Release & Hype",
+      "score": 8,
+      "score_reason": "ลิสต์รวมเกมใหม่และภาคเสริมที่คนในวงการตั้งตารอมากที่สุดในปี 2027 เหมาะมากสำหรับเปิดไลฟ์ต้อนรับปีใหม่และทำเช็กลิสต์เกมน่าเก็บ",
+      "summary_bullets": [
+        "กระทู้ต้อนรับปีใหม่ชวนชาวบอร์ดเกมแชร์เกมและภาคเสริมที่จะออกในปี 2027 ที่ตั้งตารอมากที่สุด โดยเจ้าของกระทู้เปิดลิสต์น่าสนใจเพียบ เช่น Arkham Horror: Remastered, LotR: Return of the King Trick-Taking Game, Flamecraft Party & Flamebound และ Blood Hunt (ภาคต่อ Dracula vs. Van Helsing)",
+        "ในฝั่งคอมเมนต์ เกมและภาคเสริมที่ถูกพูดถึงแรงมาก ได้แก่ การรอรับกล่องเกมผจญภัยฟอร์มยักษ์ Arydia, ภาคเสริมใหม่ของ Moon Colony, Leviathan Wilds: Shattered Wilds และคอนเทนต์ใหม่ของ Elder Scrolls: Betrayal และ Arcs",
+        "นอกจากนี้เกมที่เพิ่งประกาศสดๆ ร้อนๆ อย่าง Wyrmspan Pocket ของ Stonemaier ก็ติดโผถูกพูดถึงทันทีเช่นกัน"
+      ],
+      "talking_points": [
+        "ต้อนรับปี 2027 นี้ มีบอร์ดเกมออกใหม่หรือภาคเสริมกล่องไหนที่อยู่ใน Wishlist อันดับ 1 ของคุณบ้าง?",
+        "เกมรีมาสเตอร์อย่าง Arkham Horror: Remastered หรือเกมภาคต่อแนว Trick-Taking ของ LotR น่าซื้อเก็บแค่ไหน?"
+      ],
+      "tags": [
+        "Upcoming 2027",
+        "New Releases",
+        "Arkham Horror",
+        "Arydia"
+      ],
+      "source_id": "reddit-boardgames",
+      "source_name": "Reddit r/boardgames",
+      "url": "https://www.reddit.com/r/boardgames/comments/1yxsgof/what_are_some_brand_new_upcoming_games_and/",
+      "published_at": "2026-12-31T02:24:16+00:00",
+      "fetched_at": "2027-01-01T06:29:37.952966+00:00"
+    },
+    {
       "id": "82a00677d69c",
       "title_th": "รีวิว Endeavor Deep Sea: การรีดีไซน์ครั้งใหญ่สู่เกมธีมอนุรักษ์ใต้ท้องทะเลที่เล่นได้ทั้งแข่งกันและร่วมมือ",
       "original_title": "Endeavor Deep Sea Review, A game about conservation that plays both competitively and cooperatively",
@@ -285,6 +483,35 @@
       ],
       "published_at": "2026-12-30T22:07:30+00:00",
       "fetched_at": "2026-12-31T01:05:46.710296+00:00"
+    },
+    {
+      "id": "2620443db538",
+      "title_th": "Stonemaier Games เปิด Roadmap ปี 2027! เตรียมส่งเกมใหม่ 'Cavernous', 'Wyrmspan Pocket', ภาคเสริม Finspan และแพ็กปรับสมดุล Scythe",
+      "original_title": "2027 Stonemaier release announcement",
+      "category": "New Release & Hype",
+      "score": 9,
+      "score_reason": "ข่าวประกาศไลน์อัปทั้งปี 2027 ของค่ายบอร์ดเกมขวัญใจมหาชนอย่าง Stonemaier Games ที่มีทั้งเกมใหม่จากดีไซเนอร์ดัง ภาคเสริมตระกูล Span และแพ็กปรับสมดุล Scythe ให้แฟนคลับคุยกันยาว",
+      "summary_bullets": [
+        "Jamey Stegmaier ประกาศแผนออกเกมปี 2027 ผ่านไลฟ์สตรีม เปิดไตรมาส 2 ด้วยภาคเสริมแรกของ Finspan ชื่อ 'Lakes and Rivers' และชุดการ์ดนกชุดใหม่ 'Wingspan: New Birds Bundle 2'",
+        "ช่วงเดือน มิ.ย.–ก.ค. 2027 เตรียมปล่อย 'Scythe: Balance Pack' ที่พัฒนาร่วมกับผู้เล่นระดับโปรและทีมเทสต์หลักเพื่อปรับสมดุลเกมระดับตำนาน",
+        "ครึ่งปีหลังจัดหนักในไตรมาส 3 ด้วยเกมใหม่แกะกล่อง 'Cavernous' ฝีมือดีไซเนอร์ Connie Vogelmann (ผู้สร้าง Apiary และ Wyrmspan) วาดภาพโดย Hiromi Gibbs และปิดท้ายไตรมาส 4 ด้วย 'Wyrmspan Pocket'",
+        "คอมเมนต์ส่วนใหญ่ชื่นชมความโปร่งใสของ Jamey ที่กล้าเปิดเผยแผนล่วงหน้าทั้งปี แม้บางส่วนจะมองว่าเป็นปีที่ค่อนข้างเบาเมื่อเทียบกับปีก่อน และแฟน Wyrmspan แอบบ่นว่าอยากได้ภาคเสริมเต็มมากกว่าเวอร์ชัน Pocket"
+      ],
+      "talking_points": [
+        "ในไลน์อัปปี 2027 ของ Stonemaier Games ชิ้นไหนที่คุณตั้งตารอมากที่สุด — Cavernous, Wyrmspan Pocket, ภาคเสริม Finspan หรือ Scythe Balance Pack?",
+        "การออก Balance Pack ให้เกมเก่าอายุกว่า 10 ปีอย่าง Scythe เป็นเรื่องดีที่ค่ายดูแลเกมเก่า หรือทำให้รู้สึกว่าของเดิมไม่สมบูรณ์?"
+      ],
+      "tags": [
+        "Stonemaier Games",
+        "2027 Roadmap",
+        "Wyrmspan",
+        "Scythe"
+      ],
+      "source_id": "reddit-boardgames",
+      "source_name": "Reddit r/boardgames",
+      "url": "https://www.reddit.com/r/boardgames/comments/1yxfdeg/2027_stonemaier_release_announcement/",
+      "published_at": "2026-12-30T17:04:16+00:00",
+      "fetched_at": "2027-01-01T06:29:37.952966+00:00"
     },
     {
       "id": "15f447124458",
@@ -455,6 +682,34 @@
       "fetched_at": "2026-12-30T14:27:25.692362+00:00"
     },
     {
+      "id": "297ebf8a188c",
+      "title_th": "เทียบชัด Twilight Struggle vs World Order! ชาวเน็ตเบรกมือใหม่ที่คิดจะกระโดดจาก Risk มาเกมการเมืองระดับโหด",
+      "original_title": "Twilight Struggle verses World Order with Diplomacy extension",
+      "category": "Design & Culture",
+      "score": 6,
+      "score_reason": "ให้ข้อมูลเปรียบเทียบเกมการเมืองระดับตำนานกับเกมภูมิรัฐศาสตร์ออกใหม่อย่าง World Order พร้อมคำเตือนเรื่องจำนวนผู้เล่นและระดับความซับซ้อน",
+      "summary_bullets": [
+        "ผู้เล่นที่ปกติเล่นเกมคลาสสิกอย่าง Risk, Monopoly และ Catan กับกลุ่มเพื่อน 2-3 คน โพสต์ถามความเห็นว่าจะเลือกซื้อ Twilight Struggle หรือ World Order (พร้อมภาคเสริม Diplomacy) ไปเล่นช่วงวันหยุดดี",
+        "คอมเมนต์ยอดนิยมรีบเบรกเรื่องจำนวนผู้เล่นทันที: Twilight Struggle เป็นเกมระดับตำนานแต่เล่นได้เฉพาะ '2 คนเท่านั้น' ส่วน World Order เล่น 3 คนได้แต่ดีที่สุดที่ 4 คน แถมกระแสรีวิวของ World Order ยังออกมาค่อนข้างก้ำกึ่งไปทางลบ",
+        "ชาวเน็ตยังเตือนอย่างสุภาพว่าทั้งสองเกมมีความซับซ้อนกระโดดจาก Risk และ Catan ไกลมาก พร้อมแนะนำทางเลือกที่เหมาะกับวง 3 คนหรือมือใหม่สายเกมสงครามมากกว่า เช่น Churchill หรือ 1775: Rebellion"
+      ],
+      "talking_points": [
+        "ถ้าเพื่อนที่เพิ่งเล่นแต่ Catan กับ Risk มาขอให้แนะนำเกมสงคราม/การเมืองกล่องแรก คุณจะแนะนำเกมอะไรที่ไม่ทำให้เขาช็อกจนเลิกเล่น?",
+        "มีใครได้ลองเล่น World Order บ้างแล้วครับ กระแสตอบรับจริงเป็นยังไงเมื่อเทียบกับ Hegemony จากทีมผู้สร้างเดียวกัน?"
+      ],
+      "tags": [
+        "Twilight Struggle",
+        "World Order",
+        "Wargames",
+        "Recommendations"
+      ],
+      "source_id": "reddit-boardgames",
+      "source_name": "Reddit r/boardgames",
+      "url": "https://www.reddit.com/r/boardgames/comments/1yx7zvh/twilight_struggle_verses_world_order_with/",
+      "published_at": "2026-12-30T11:30:43+00:00",
+      "fetched_at": "2027-01-01T06:29:37.952966+00:00"
+    },
+    {
       "id": "9deaf8f94797",
       "title_th": "เมื่อเกมสยองขวัญ Silent Hill f ถูกโยงไอเดียอยากทำเป็น Wargame",
       "original_title": "I need a Silent Hill f wargame like I need a (gaping) hole in my head",
@@ -520,6 +775,35 @@
       "fetched_at": "2026-12-30T14:27:25.692362+00:00"
     },
     {
+      "id": "7416c7cb1fdc",
+      "title_th": "ทัวร์ลงโฆษณา AI! ชั้นวางบอร์ดเกม BoxKing (BoxThrone) โดนจับโป๊ะใช้ภาพ AI ทำกล่อง Gloomhaven เล็กเท่า Codenames",
+      "original_title": "Anyone here use a BoxKing shelf? Thinking about getting this one",
+      "category": "Drama & Controversy",
+      "score": 8,
+      "score_reason": "ดราม่าแบรนด์อุปกรณ์เสริมบอร์ดเกมชื่อดังที่โดนสับทั้งเรื่องใช้ภาพ AI โฆษณาแบบไม่เนียนและเรื่องความคุ้มค่าเมื่อเทียบกับชั้น IKEA Kallax",
+      "summary_bullets": [
+        "ผู้เล่นโพสต์ถามรีวิวชั้นวางบอร์ดเกมปรับระดับได้ของ BoxKing (BoxThrone) พร้อมแนบภาพโฆษณาของแบรนด์ที่เผยให้เห็นความผิดปกติชัดเจนว่าสร้างด้วย AI เพราะกล่อง Gloomhaven, Scythe, Wingspan, Catan และ Codenames ถูกเรนเดอร์ให้ขนาดเท่ากันเป๊ะทุกกล่อง",
+        "คอมเมนต์ยอดนิยมกว่า 220 โหวตแซวเจ็บว่า 'ภาพ AI ทำลายจุดขายของตัวเองชัดๆ' เพราะจุดเด่นของชั้นนี้คือปรับความสูงตามขนาดกล่องที่ต่างกัน แต่ดันเจนรูปให้ทุกกล่องเท่ากันหมด",
+        "ผู้ซื้อจำนวนมากประกาศไม่ขออุดหนุนแบรนด์เฟอร์นิเจอร์ที่มักง่ายใช้ภาพ AI มาหลอกขายของจริงแทนที่จะถ่ายรูปสินค้าจริงให้ดู",
+        "นอกจากประเด็น AI อดีตเจ้าของชั้นวางหลายคนยังวิจารณ์เรื่องความคุ้มค่า โดยชี้ว่าต้องจ่ายราว 750 ดอลลาร์เพื่อให้ได้พื้นที่จุเท่าชั้น IKEA Kallax ราคาประหยัด"
+      ],
+      "talking_points": [
+        "ถ้าแบรนด์บอร์ดเกมหรืออุปกรณ์เสริมใช้ภาพ AI โฆษณาสินค้าแทนภาพถ่ายของจริง คุณยังกล้ากดสั่งซื้อไหม?",
+        "สำหรับคนสะสมบอร์ดเกม คุณเลือกชั้นวางสายเฉพาะทางราคาแพง หรือจบที่ IKEA Kallax ก็เหลือเฟือแล้ว?"
+      ],
+      "tags": [
+        "BoxKing",
+        "AI Art",
+        "Board Game Storage",
+        "Drama"
+      ],
+      "source_id": "reddit-boardgames",
+      "source_name": "Reddit r/boardgames",
+      "url": "https://www.reddit.com/r/boardgames/comments/1yx4mx6/anyone_here_use_a_boxking_shelf_thinking_about/",
+      "published_at": "2026-12-30T08:00:43+00:00",
+      "fetched_at": "2027-01-01T06:29:37.952966+00:00"
+    },
+    {
       "id": "75297531bdfc",
       "title_th": "Lodge รีวิวเกมต่อกระเบื้องสายชิล บรรยากาศปาร์ตี้หลังเล่นสกี",
       "original_title": "Lodge Review – an après-ski night on the tiles",
@@ -547,6 +831,119 @@
       "image_urls": [],
       "published_at": "2026-12-30T07:40:49+00:00",
       "fetched_at": "2026-12-30T14:27:25.692362+00:00"
+    },
+    {
+      "id": "39bb02fcc085",
+      "title_th": "เวลาเล่นข้างกล่องเชื่อได้แค่ไหน? ผู้เล่นงง Wingspan Pocket ระบุ 25-35 นาที แต่เล่นจริงปาไป 1.5 ชั่วโมงทุกตา!",
+      "original_title": "Wingspan pocket play time?",
+      "category": "Hot Debate",
+      "score": 7,
+      "score_reason": "กระทู้เสียงแตกเกี่ยวกับเกมออกใหม่อย่าง Wingspan Pocket ที่ลุกลามไปสู่มุกจริงสุดคลาสสิกของวงการว่า 'เวลาเล่นบนหน้ากล่องบอร์ดเกมคือเรื่องโกหก'",
+      "summary_bullets": [
+        "ผู้เล่นซื้อ Wingspan Pocket มาเล่นกับครอบครัวโดยหวังจะจบไวตามหน้ากล่องที่ระบุ 25-35 นาที แต่เล่นไป 4 รอบกลับใช้เวลาไม่ต่ำกว่า 1.5 ชั่วโมงทุกรอบจนสงสัยว่าคนอื่นเป็นเหมือนกันไหม",
+        "คอมเมนต์ยอดนิยมยืนยันว่าปกติเกมนี้เล่น 5 คนก็จบในราว 40 นาที (หรือ 15-20 นาทีสำหรับ 2 คน) ชี้ว่าสาเหตุที่ยืดเยื้อน่าจะมาจากคนในวงคิดนานหรือไม่มีใครเร่งจังหวะจบเกม",
+        "ชาวเน็ตแนะนำวิธีแก้เผ็ดสุดแสบว่า 'ตาหน้าให้เร่งลงนกครบ 6 ตัวปิดเกมเร็วไปเลย จะได้กระตุ้นให้คนอื่นเลิกคิดนาน' ขณะที่อีกคอมเมนต์สรุปสัจธรรมวงการว่า 'เวลาเล่นที่พิมพ์ข้างกล่องบอร์ดเกมทุกกล่องคือเรื่องโกหก'"
+      ],
+      "talking_points": [
+        "ปกติเวลาดู 'เวลาเล่นข้างกล่องบอร์ดเกม' คุณต้องคูณเผื่อไปอีกกี่เท่าถึงจะตรงกับเวลาเล่นจริงของวงคุณ?",
+        "เกมไหนที่คุณเคยโดนตัวเลขเวลาเล่นข้างกล่อง 'แกงหนักที่สุด' (เขียนว่า 60 นาที แต่เล่นจริงลากไป 3 ชั่วโมง)?"
+      ],
+      "tags": [
+        "Wingspan Pocket",
+        "Play Time",
+        "Stonemaier Games",
+        "Hot Debate"
+      ],
+      "source_id": "reddit-boardgames",
+      "source_name": "Reddit r/boardgames",
+      "url": "https://www.reddit.com/r/boardgames/comments/1yx3dis/wingspan_pocket_play_time/",
+      "published_at": "2026-12-30T06:44:22+00:00",
+      "fetched_at": "2027-01-01T06:29:37.952966+00:00"
+    },
+    {
+      "id": "bfb063c8af25",
+      "title_th": "340+ คอมเมนต์สรุปปี! เปิดโผ 'Top 3 บอร์ดเกมที่เพิ่งได้ลองเล่นครั้งแรกในปี 2026' ของชาว Reddit",
+      "original_title": "What are your 3 top games of 2026? (New to you)",
+      "category": "Design & Culture",
+      "score": 7,
+      "score_reason": "กระทู้สรุปเทรนด์ปลายปี 2026 จากคอมเมนต์กว่า 340 เสียง เห็นชัดว่าเกมไหนที่คนเพิ่งได้ลองแล้วตกหลุมรักมากที่สุดในปีที่ผ่านมา",
+      "summary_bullets": [
+        "กระทู้ส่งท้ายปีชวนชาวบอร์ดเกมคัด Top 3 เกมที่ 'เพิ่งได้ลองเล่นครั้งแรกในปี 2026' (ไม่จำเป็นต้องออกปี 2026) โดยเจ้าของกระทู้ยกให้ Slay the Spire, Regicide และ Take Time",
+        "เกมยุคใหม่ที่ถูกพูดถึงซ้ำบ่อยในคอมเมนต์ยอดนิยม ได้แก่ Slay the Spire, Old King's Crown, Unstoppable, Revive, Toy Battle และ The Lord of the Rings: Duel for Middle-Earth",
+        "ขณะเดียวกัน เกมคลาสสิกตลอดกาลอย่าง Pax Pamir, Inis, El Grande, Castles of Burgundy และ The Quest for El Dorado ก็ยังคงติดท็อป 3 ของผู้เล่นที่เพิ่งได้ลองในปี 2026 อย่างเหนียวแน่น"
+      ],
+      "talking_points": [
+        "Top 3 บอร์ดเกมที่คุณ 'เพิ่งได้ลองเล่นครั้งแรกในปี 2026' แล้วประทับใจที่สุดคือเกมอะไรบ้างครับ?",
+        "ในปี 2026 ที่ผ่านมา คุณประทับใจเกมออกใหม่ หรือประทับใจเกมเก่าคลาสสิกที่เพิ่งมีโอกาสได้ลองมากกว่ากัน?"
+      ],
+      "tags": [
+        "Top Games 2026",
+        "Year in Review",
+        "Slay the Spire",
+        "Community"
+      ],
+      "source_id": "reddit-boardgames",
+      "source_name": "Reddit r/boardgames",
+      "url": "https://www.reddit.com/r/boardgames/comments/1ywuaxz/what_are_your_3_top_games_of_2026_new_to_you/",
+      "published_at": "2026-12-29T23:16:03+00:00",
+      "fetched_at": "2027-01-01T06:29:37.952966+00:00"
+    },
+    {
+      "id": "5262b00e18d1",
+      "title_th": "จัดอันดับ 15 บอร์ดเกม Co-op สำหรับ 2 คนที่เพิ่งลองในปี 2026! Slay the Spire คว้าแชมป์เบียด LOTR: Fate of the Fellowship",
+      "original_title": "15 New-to-Me 2P Co-op games of 2026 - Ranked!",
+      "category": "Design & Culture",
+      "score": 7,
+      "score_reason": "รีวิวจัดอันดับ 15 เกม Co-op 2 คนที่ผ่านการเล่นจริงจังตลอดปี 2026 เหมาะมากสำหรับคนหาเกมเล่นกับแฟนหรือคู่หู",
+      "summary_bullets": [
+        "ผู้เล่นที่เล่นเกมร่วมมือ (Co-op) กับภรรยาตลอดปี 2026 มารีวิวจัดอันดับ 15 เกมที่เพิ่งลองใหม่แบบละเอียดยิบพร้อมจำนวนรอบที่เล่นจริง",
+        "Top 5 อันดับสูงสุด ได้แก่ #1 Slay the Spire (23 รอบ — รักมากจนยอมแลกเกมอื่นมาเก็บ), #2 The Lord of the Rings: Fate of the Fellowship (13 รอบ), #3 Keep the Heroes Out! (23 รอบ), #4 Sleeping Gods: Distant Skies และ #5 Dungeon Crawler Carl: Unstoppable",
+        "เกมกระแสแรงปี 2026 อย่าง Cozy Stickerville และ Eternal Decks ทำผลงานได้ดีติดช่วงกลาง-บน ส่วนเกมอย่าง Everdell Duo หลุดไปอยู่ท้ายตาราง โดยคอมเมนต์เห็นพ้องว่าการดัดแปลงเกม Engine Builder แข่งขันมาเป็น Co-op 2 คนแบบบีบเวลานั้นทำให้ออกมาดีได้ยาก"
+      ],
+      "talking_points": [
+        "สำหรับสายเล่นบอร์ดเกม Co-op 2 คนกับแฟนหรือเพื่อนสนิท เกมอันดับ 1 ในใจคุณตอนนี้คือเกมอะไร?",
+        "Slay the Spire ฉบับบอร์ดเกมที่ราคาค่อนข้างสูง คุณคิดว่ามันคุ้มค่ากว่าการเล่นเวอร์ชันวิดีโอเกมไหม?"
+      ],
+      "tags": [
+        "2-Player Games",
+        "Co-op",
+        "Slay the Spire",
+        "2026 Ranking"
+      ],
+      "source_id": "reddit-boardgames",
+      "source_name": "Reddit r/boardgames",
+      "url": "https://www.reddit.com/r/boardgames/comments/1ywpsy4/15_newtome_2p_coop_games_of_2026_ranked/",
+      "published_at": "2026-12-29T20:05:25+00:00",
+      "fetched_at": "2027-01-01T06:29:37.952966+00:00"
+    },
+    {
+      "id": "c1621a7ff64a",
+      "title_th": "280+ คอมเมนต์ร่วมแชร์! 'แนวบอร์ดเกมแบบไหน' ที่แทบไม่เคยได้กางบนโต๊ะในวงของคุณเลย?",
+      "original_title": "What's a genre of boardgame that doesn't get played at your table?",
+      "category": "Hot Debate",
+      "score": 8,
+      "score_reason": "โพลสำรวจรสนิยมของวงบอร์ดเกม (289 คอมเมนต์) ที่ชี้ให้เห็นแนวเกมที่คนเบื่อหรือเล่นไม่ได้จริง รวมถึงมุมมอง Accessibility ที่น่าสนใจมาก",
+      "summary_bullets": [
+        "เจ้าของกระทู้เปิดประเด็นว่าวงของตนแทบไม่เล่นเกม Co-op เลยเพราะชอบแข่งขันกันมากกว่า ก่อนชวนชาวเน็ตแชร์แนวเกมที่ 'ไม่มีวันได้ลงโต๊ะ' ในกลุ่มตัวเอง",
+        "อันดับ 1 ที่โดนโหวตยี้สูงสุดเกือบ 300 โหวต คือ 'เกมปาร์ตี้ตัดสินแต้มตามใจกรรมการ' สไตล์ Cards Against Humanity ตามมาด้วยเกมแนว Social Deduction (119 โหวต) ที่บางวงเกลียดการโกหกและจับผิดกัน",
+        "คอมเมนต์ที่สะท้อนมุมมองสำคัญด้าน Accessibility (73 โหวต) คือผู้เล่นที่มีความบกพร่องทางการได้ยินเล่าว่าเกมแนว 'เจรจา (Negotiation)' ที่ทุกคนพูดแทรกกันวุ่นวายคือฝันร้ายสำหรับพวกเขา",
+        "นอกจากนี้ยังมีคนแชร์ความเศร้าว่าชอบแนว Deck-Builder อย่าง Dominion มากแต่เพื่อนในวงไม่มีใครยอมเล่นด้วย"
+      ],
+      "talking_points": [
+        "แนวบอร์ดเกมแบบไหนที่ 'ไม่มีวันได้กาง' ในวงประจำของคุณ — Social Deduction, Co-op, Wargame หรือแนวทายใจ?",
+        "เวลาเพื่อนในวงเกลียดแนวเกมที่เราชอบมากที่สุด (เช่น เราอิน Deck-Builder แต่วงไม่เล่น) คุณแก้ปัญหายังไง?"
+      ],
+      "tags": [
+        "Board Game Genres",
+        "Accessibility",
+        "Social Deduction",
+        "Hot Debate"
+      ],
+      "source_id": "reddit-boardgames",
+      "source_name": "Reddit r/boardgames",
+      "url": "https://www.reddit.com/r/boardgames/comments/1ywoni0/whats_a_genre_of_boardgame_that_doesnt_get_played/",
+      "published_at": "2026-12-29T19:20:08+00:00",
+      "fetched_at": "2027-01-01T06:29:37.952966+00:00"
     },
     {
       "id": "069bde94cf82",
