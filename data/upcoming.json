@@ -1,7 +1,47 @@
 {
-  "updated_at": "2027-01-01T01:26:18.863576+00:00",
+  "updated_at": "2027-01-01T15:02:50.886750+00:00",
   "total_sources": 10,
   "items": [
+    {
+      "id": "2bf473dfbb55",
+      "title": "Domi-Fold",
+      "url": "http://www.kicktraq.com/projects/clarissb/domi-fold/",
+      "source_id": "kicktraq-hot",
+      "source_name": "Kicktraq Hot (Kickstarter)",
+      "channel": "Crowdfunding",
+      "published_at": "2027-01-01T13:52:00+00:00",
+      "snippet": "A portable magnetic domino set with a foldable playing surface that turns its case into a game board - [currently €0 (0%) of €10,705 goal]"
+    },
+    {
+      "id": "ab199123efcb",
+      "title": "Zen Chess Set 3D Printable modern chess Japanese style",
+      "url": "http://www.kicktraq.com/projects/kataforma/zen-chess-set-a-3d-printable-modern-chess-japanese-style/",
+      "source_id": "kicktraq-hot",
+      "source_name": "Kicktraq Hot (Kickstarter)",
+      "channel": "Crowdfunding",
+      "published_at": "2027-01-01T10:40:52+00:00",
+      "snippet": "STL files for A Japanese inspired 3D Printable Chess Set than can also decorate your home board game - [currently €87 (87%) of €100 goal]"
+    },
+    {
+      "id": "7d285c1fa3df",
+      "title": "Woke to Broke: The Board Game Where Everybody Loses",
+      "url": "http://www.kicktraq.com/projects/tsh84/woke-to-broke-the-board-game-where-everybody-loses/",
+      "source_id": "kicktraq-hot",
+      "source_name": "Kicktraq Hot (Kickstarter)",
+      "channel": "Crowdfunding",
+      "published_at": "2027-01-01T07:13:25+00:00",
+      "snippet": "A handmade satirical party game about bills, committees and other people’s money. 2–6 players. Somebody wins about 1 game in 4. - [currently $0 (0%) of $15,500 goal]"
+    },
+    {
+      "id": "9228b3043551",
+      "title": "Bomber Pig",
+      "url": "http://www.kicktraq.com/projects/bomberpig/bomber-pig/",
+      "source_id": "kicktraq-hot",
+      "source_name": "Kicktraq Hot (Kickstarter)",
+      "channel": "Crowdfunding",
+      "published_at": "2027-01-01T05:33:29+00:00",
+      "snippet": "A party card game played like UNO where players use cards to control the Bomber Pig and single out the loser. - [currently $0 (0%) of $50,000 goal]"
+    },
     {
       "id": "fb6b4b7aa609",
       "title": "Make a Wish - Daruma Coin 2027 - MAKE 100",
@@ -10,7 +50,7 @@
       "source_name": "Kicktraq Hot (Kickstarter)",
       "channel": "Crowdfunding",
       "published_at": "2026-12-31T23:14:21+00:00",
-      "snippet": "Another year, another DARUMA Wishmaker Coin - [currently €210 (42%) of €500 goal]"
+      "snippet": "Another year, another DARUMA Wishmaker Coin - [currently €294 (59%) of €500 goal]"
     },
     {
       "id": "70fc6dd10654",
@@ -20,7 +60,7 @@
       "source_name": "Kicktraq Hot (Kickstarter)",
       "channel": "Crowdfunding",
       "published_at": "2026-12-31T21:29:45+00:00",
-      "snippet": "32 mm, 75 mm & 120 mm Miniatures STL files for Tabletop RPGs - [currently MX$2,240 (72%) of MX$3,100 goal]"
+      "snippet": "32 mm, 75 mm & 120 mm Miniatures STL files for Tabletop RPGs - [currently MX$2,920 (94%) of MX$3,100 goal]"
     },
     {
       "id": "8e4fd8a904a9",
@@ -30,7 +70,7 @@
       "source_name": "Kicktraq Hot (Kickstarter)",
       "channel": "Crowdfunding",
       "published_at": "2026-12-31T20:37:49+00:00",
-      "snippet": "A fully modular, 3D-printable sci-fi battlefield featuring a devastated volcanic surface and playable underground facility. - [currently £250 (7%) of £3,500 goal]"
+      "snippet": "A fully modular, 3D-printable sci-fi battlefield featuring a devastated volcanic surface and playable underground facility. - [currently £450 (13%) of £3,500 goal]"
     },
     {
       "id": "b0d5c648218c",
@@ -40,7 +80,7 @@
       "source_name": "Kicktraq Hot (Kickstarter)",
       "channel": "Crowdfunding",
       "published_at": "2026-12-31T19:49:20+00:00",
-      "snippet": "A solo, dungeon delving puzzler set in the world of Deep, Abandoned. - [currently $0 (0%) of $100 goal]"
+      "snippet": "A solo, dungeon delving puzzler set in the world of Deep, Abandoned. - [currently $16 (16%) of $100 goal]"
     },
     {
       "id": "bdf52e63c5f2",
@@ -50,7 +90,7 @@
       "source_name": "Kicktraq Hot (Kickstarter)",
       "channel": "Crowdfunding",
       "published_at": "2026-12-31T19:30:54+00:00",
-      "snippet": "35 powerful tools, 100,000+ 3D model variants. Build worlds, design dungeons, create RPG adventures, 3D print and sell your creations. - [currently €743 (15%) of €5,000 goal]"
+      "snippet": "35 powerful tools, 100,000+ 3D model variants. Build worlds, design dungeons, create RPG adventures, 3D print and sell your creations. - [currently €1,060 (21%) of €5,000 goal]"
     },
     {
       "id": "15a5a3670e2b",
@@ -70,7 +110,7 @@
       "source_name": "Kicktraq Hot (Kickstarter)",
       "channel": "Crowdfunding",
       "published_at": "2026-12-31T14:15:37+00:00",
-      "snippet": "10 themes. 1,000 flat silhouettes. Fast, affordable FDM printing for tabletop RPGs, wargames and everyday encounters. - [currently £340 (68%) of £500 goal]"
+      "snippet": "10 themes. 1,000 flat silhouettes. Fast, affordable FDM printing for tabletop RPGs, wargames and everyday encounters. - [currently £415 (83%) of £500 goal]"
     },
     {
       "id": "3001b9636997",
@@ -80,7 +120,7 @@
       "source_name": "Kicktraq Hot (Kickstarter)",
       "channel": "Crowdfunding",
       "published_at": "2026-12-31T13:00:55+00:00",
-      "snippet": "A mighty Orc Warlord. A fearsome Wyvern. One epic Physical miniature for classic tabletop wargames and RPGs. - [currently €4,771 (318%) of €1,500 goal]"
+      "snippet": "A mighty Orc Warlord. A fearsome Wyvern. One epic Physical miniature for classic tabletop wargames and RPGs. - [currently €5,261 (351%) of €1,500 goal]"
     },
     {
       "id": "3f3abbd716e1",
@@ -100,7 +140,7 @@
       "source_name": "Kicktraq Hot (Kickstarter)",
       "channel": "Crowdfunding",
       "published_at": "2026-12-31T11:08:49+00:00",
-      "snippet": "The third building in The Town of Gablewatch. Print a watchhouse with a lift-off roof, twin stairs and a raised timber gallery. - [currently HK$1,250 (125%) of HK$1,000 goal]"
+      "snippet": "The third building in The Town of Gablewatch. Print a watchhouse with a lift-off roof, twin stairs and a raised timber gallery. - [currently HK$1,348 (135%) of HK$1,000 goal]"
     },
     {
       "id": "273985ad6f82",
@@ -110,7 +150,7 @@
       "source_name": "Kicktraq Hot (Kickstarter)",
       "channel": "Crowdfunding",
       "published_at": "2026-12-31T04:10:07+00:00",
-      "snippet": "A foldable 27 × 27-inch playmat for trading card games, with a plush velvet surface, stitched edges and genuine leather corners. - [currently $2,730 (30%) of $9,000 goal]"
+      "snippet": "A foldable 27 × 27-inch playmat for trading card games, with a plush velvet surface, stitched edges and genuine leather corners. - [currently $2,880 (32%) of $9,000 goal]"
     },
     {
       "id": "4d97492d571a",

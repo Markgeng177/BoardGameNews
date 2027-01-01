@@ -1,7 +1,171 @@
 {
-  "updated_at": "2027-01-01T06:29:37.952966+00:00",
+  "updated_at": "2027-01-01T15:02:41.560960+00:00",
   "total_sources": 16,
   "articles": [
+    {
+      "id": "d42abef1a8e0",
+      "title_th": "เจาะลึกเบื้องหลัง Class of '89: เมื่อไอเดียเกมสุดแหวกแนวเริ่มต้นจากการเปิด Google ค้นคำว่า 'Stuff'",
+      "original_title": "Designer Diary: Class of '89",
+      "category": "Design & Culture",
+      "score": 7,
+      "score_reason": "บทความ Designer Diary ที่เล่ากระบวนการคิดงานสร้างสรรค์น่าสนใจ เหมาะกับคนชอบฟังเบื้องหลังการออกแบบเกม",
+      "summary_bullets": [
+        "Kory Jordan ดีไซเนอร์เกม Class of '89 เริ่มต้นหาไอเดียโดยการพิมพ์คำว่า 'Stuff' ใน Google แล้วเลื่อนดูภาพไปเรื่อยๆ จนกว่าจะได้แรงบันดาลใจ",
+        "ภาพสเปรดหนังสือรุ่นโรงเรียน (Yearbook) สะดุดตาเขาเพราะมีความเป็นระเบียบ สร้างสรรค์ และมีความ nostalgic แบบ layout puzzle",
+        "ช่วงแรกเขาตั้งใจทำเป็นเกม Roll-and-write จัดเรียงชื่อนักเรียนตามลำดับตัวอักษร A-Z แต่ก็พบปัญหาความท้าทายในการออกแบบระบบทันที"
+      ],
+      "talking_points": [
+        "ปกติเวลาเพื่อนๆ บอร์ดเกมเมอร์หรือดีไซเนอร์หาไอเดียใหม่ๆ มักจะเริ่มจากธีมหรือแมกการิซึมก่อน? ลองแชร์วิธีหาเรฟเฟอเรนซ์แปลกๆ กันดู",
+        "คิดว่าธีม 'หนังสือรุ่นโรงเรียน' เอามาทำเป็นบอร์ดเกมแนว Puzzle จะเวิร์กและน่าสนใจแค่ไหน?"
+      ],
+      "tags": [
+        "Designer Diary",
+        "Game Design",
+        "Class of 89"
+      ],
+      "source_id": "bgg-news-blog",
+      "source_name": "BoardGameGeek News",
+      "url": "https://boardgamegeek.com/blog/1/blogpost/195338/designer-diary-class-of-89",
+      "image_url": "https://cf.geekdo-images.com/vmm2TEZOMEfyqNcHbbXfZQ__small/img/qYR761wNffQZKfLAcLxcgdLqO9A=/fit-in/200x150/filters:strip_icc()/pic9741100.jpg",
+      "image_urls": [
+        "https://cf.geekdo-images.com/vmm2TEZOMEfyqNcHbbXfZQ__small/img/qYR761wNffQZKfLAcLxcgdLqO9A=/fit-in/200x150/filters:strip_icc()/pic9741100.jpg",
+        "https://cf.geekdo-images.com/esipDpwZqnmAxE2gxYlDPg__small/img/DiBg0vyLehf-JQLhFBdJG10VrUg=/fit-in/200x150/filters:strip_icc()/pic9995561.jpg",
+        "https://cf.geekdo-images.com/c-xRBjU8Cgn5g5cBV0fe8g__small/img/TBCLV3BFddnKIVA1TobIU1w6BgA=/fit-in/200x150/filters:strip_icc()/pic9995564.jpg",
+        "https://cf.geekdo-images.com/TqQMz7uwRKNMb4S9EfC_Mw__small/img/oecAhT9ALe9-96JsUKYSCUB3H0U=/fit-in/200x150/filters:strip_icc()/pic9995565.jpg",
+        "https://cf.geekdo-images.com/_2BDtiM-puy6yCtReRXiqg__small/img/XfqWQ5LOdGL2NUpx6coqtIQcwX0=/fit-in/200x150/filters:strip_icc()/pic9995568.jpg",
+        "https://cf.geekdo-images.com/QQC45gIiEaAszc_4RuM4yQ__small/img/XXhRjXeW1Y-jo_s0fHYi-peOLUk=/fit-in/200x150/filters:strip_icc()/pic9995569.jpg"
+      ],
+      "published_at": "2027-01-01T15:00:02+00:00",
+      "fetched_at": "2027-01-01T15:02:41.417408+00:00"
+    },
+    {
+      "id": "20af69c66e0c",
+      "title_th": "Meeple Mountain สรุปสถิติปี 2026: ผลงานรีวิวทะลุ 350 บทความ พร้อมเผยเกมนอกกระแสที่คนอ่านคลิกดูมากที่สุด",
+      "original_title": "Meeple Mountain Year in Review – 2026",
+      "category": "Industry & Business",
+      "score": 7,
+      "score_reason": "รายงานสรุปประจำปีของสื่อดัง ช่วยให้เห็นภาพรวมเทรนด์และความสนใจของคนในวงการบอร์ดเกมได้ดี",
+      "summary_bullets": [
+        "ในปี 2026 เว็บไซต์รีวิวบอร์ดเกมชื่อดัง Meeple Mountain ผลิตคอนเทนต์รวมกันถึง 446 ชิ้น แม้จะเป็นทีมงานอาสาสมัครทั้งหมด",
+        "เน้นรีวิวเกมตัวใหม่ๆ ที่ทีมงานไปตระเวนหามาจากงาน Essen SPIEL ในยุโรป ทำให้ปล่อยรีวิวได้รวดเร็วกว่าเว็บไซต์อื่น",
+        "บทความรีวิวที่มีคนคลิกอ่านสูงสุดได้แก่ Board.fun family device, Heimlich & Co. (รีวิวเก่าปี 2020 ที่กลับมาฮิต) และ Magical Athlete"
+      ],
+      "talking_points": [
+        "เซอร์ไพรส์ไหมที่เกมเก่าอย่าง Heimlich & Co. กลับมาได้รับความนิยมพุ่งกระฉูดในปีนี้?",
+        "ปกติเวลาเพื่อนๆ หาข้อมูลรีวิวบอร์ดเกม มักจะตามอ่านจากเว็บต่างประเทศสำนักไหนกันบ้าง?"
+      ],
+      "tags": [
+        "Meeple Mountain",
+        "Board Game Media",
+        "Industry Trends"
+      ],
+      "source_id": "meeple-mountain",
+      "source_name": "Meeple Mountain",
+      "url": "https://www.meeplemountain.com/articles/meeple-mountain-2026-year-in-review/",
+      "image_url": "https://www.meeplemountain.com/wp-content/uploads/2026/12/yir-2025-sharing.jpg",
+      "image_urls": [
+        "https://www.meeplemountain.com/wp-content/uploads/2026/12/yir-2025-sharing.jpg",
+        "https://www.meeplemountain.com/wp-content/uploads/2026/12/review-headers-1024x575.jpg"
+      ],
+      "published_at": "2027-01-01T14:00:28+00:00",
+      "fetched_at": "2027-01-01T15:02:41.417408+00:00"
+    },
+    {
+      "id": "5bf04c194bf2",
+      "title_th": "รีวิวสั้น Quick Peaks: ส่องความพังของ Bring Your Own Book เกมปาร์ตี้ที่อ่านหนังสือหาคำตอบจนน่าเบื่อ",
+      "original_title": "Quick Peaks – Bring Your Own Book, I C E (Second Edition), Pet Quartet, Music Nonsense, Crescendo",
+      "category": "New Release & Hype",
+      "score": 6,
+      "score_reason": "รีวิวตามตรงแบบโนสนโนแคร์เกี่ยวกับเกมปาร์ตี้ที่เล่นแล้วไม่สนุก ชวนให้ถกเถียงถึงรสนิยมเกมแนวนี้",
+      "summary_bullets": [
+        "Bring Your Own Book เป็นเกมปาร์ตี้แนว Prompt และ Submissions คล้าย Apples to Apples แต่เปลี่ยนมาให้ผู้เล่นหยิบหนังสือเล่มใกล้ตัวเพื่อหาคำตอบที่ฮาที่สุด",
+        "รีวิวจาก Meeple Mountain ให้ความเห็นในแง่ลบ มองว่าเกมใช้เวลานานเกินไป มุกไม่ค่อยตลก และการตัดสินของกรรมการมีความตามอำเภอใจสูง",
+        "ผู้รีวิวถึงกับระบุว่าเล่นไปแค่ 4-5 โจทย์ก็ต้องขอพัก และให้คะแนนความอยากกลับมาเล่นซ้ำเพียง 1 ดาวเท่านั้น"
+      ],
+      "talking_points": [
+        "เพื่อนๆ ชอบเกมปาร์ตี้แนวหาคำตอบ/เทียบการ์ด (Cards Against Humanity, Apples to Apples) แบบนี้ไหม หรือคิดว่ามันน่าเบื่อ?",
+        "เคยมีประสบการณ์ซื้อเกมปาร์ตี้มาเล่นแล้วกลุ่มเพื่อนส่ายหัวเลิกเล่นกลางคันไหม มาแชร์กัน!"
+      ],
+      "tags": [
+        "Review",
+        "Party Game",
+        "Quick Peaks"
+      ],
+      "source_id": "meeple-mountain",
+      "source_name": "Meeple Mountain",
+      "url": "https://www.meeplemountain.com/articles/quick-peaks-january-01-2027/",
+      "image_url": "https://www.meeplemountain.com/wp-content/uploads/2027/01/quick-peaks-2027-01-01-sharing.jpg",
+      "image_urls": [
+        "https://www.meeplemountain.com/wp-content/uploads/2027/01/quick-peaks-2027-01-01-sharing.jpg"
+      ],
+      "published_at": "2027-01-01T13:59:04+00:00",
+      "fetched_at": "2027-01-01T15:02:41.417408+00:00"
+    },
+    {
+      "id": "5c42fe03e074",
+      "title_th": "ดราม่าส่งท้ายปี Warhammer 40k 11th Edition: เมื่อการบาลานซ์สายแข่งและสายเนื้อเรื่องทำให้ Meta พังยับ",
+      "original_title": "Warhammer 40k 11th edition year-end review - who is this game for?",
+      "category": "Hot Debate",
+      "score": 9,
+      "score_reason": "ประเด็นถกเถียงร้อนแรงในหมู่คอมมูนิตี้ wargame เกี่ยวกับทิศทางกฎของเกมและการบาลานซ์ที่ล้มเหลว",
+      "summary_bullets": [
+        "Warhammer 40k ฉบับ 11th Edition เปิดตัวด้วยความตั้งใจที่จะเชื่อมโยงผู้เล่นสายแข่งขัน (Competitive) และสายเนื้อเรื่อง (Narrative) เข้าด้วยกัน",
+        "การปรับเปลี่ยนกฎและสเตตส์ส่งผลให้เกิด Meta การแข่งขันที่ย่ำแย่ที่สุดในรอบหลายปี โดยในการแข่งขัน World Championship 12 อันดับแรกตกเป็นของ Space Marines ทั้งหมด",
+        "ส่งผลให้เกิดคำถามใหญ่ในหมู่แฟนๆ ช่วงปลายปี 2026 ว่าตกลงแล้วเกมนี้ถูกออกแบบมาเพื่อให้ใครเล่นกันแน่"
+      ],
+      "talking_points": [
+        "คิดว่าเกมแนว Miniature Wargame สามารถบาลานซ์ให้ตอบโจทย์ทั้งสายจริงจัง (Meta) และสายเสพเนื้อเรื่องพร้อมกันได้จริงๆ หรือไม่?",
+        "ถ้า faction เดียวเหมาหมด Top 12 การแข่งขัน จะแก้เกมอย่างไรให้คนยังอยากเล่นต่อ?"
+      ],
+      "tags": [
+        "Warhammer 40k",
+        "Hot Debate",
+        "Wargame"
+      ],
+      "source_id": "wargamer",
+      "source_name": "Wargamer",
+      "url": "https://www.wargamer.com/warhammer-40k/2026-year-in-review",
+      "image_url": "https://www.wargamer.com/wp-content/sites/wargamer/2026/12/warhammer-40k-11th-edition-carnifex.jpg",
+      "image_urls": [
+        "https://www.wargamer.com/wp-content/sites/wargamer/2026/12/warhammer-40k-11th-edition-carnifex.jpg",
+        "https://www.wargamer.com/wp-content/sites/wargamer/2026/12/warhammer-40k-11th-edition-carnifex-550x309.jpg",
+        "https://www.wargamer.com/wp-content/sites/wargamer/2023/09/Tim_Linward_WG-96x96.jpg",
+        "https://www.wargamer.com/wp-content/sites/wargamer/2026/12/warhammer-40k-11th-edition-competitive.jpg",
+        "https://www.wargamer.com/wp-content/sites/wargamer/2026/12/warhammer-40k-11th-edition-battle.jpg",
+        "https://www.wargamer.com/wp-content/sites/wargamer/2026/12/warhammer-40k-11th-edition-templars.jpg"
+      ],
+      "published_at": "2027-01-01T09:30:12+00:00",
+      "fetched_at": "2027-01-01T15:02:41.417408+00:00"
+    },
+    {
+      "id": "80b0d37fa429",
+      "title_th": "รีวิว Timespan: เกมแนว Civilization แบบกระชับ เป็นมิตร และเล่นได้หลากหลายจากผู้สร้าง Automania",
+      "original_title": "Dale Yu: Review of Timespan – Revisited",
+      "category": "New Release & Hype",
+      "score": 6,
+      "score_reason": "บทความรีวิวเกมแนว Civilisation ตัวน่าสนใจ เหมาะสำหรับแนะนำบอร์ดเกมใหม่ๆ ให้คอมมูนิตี้",
+      "summary_bullets": [
+        "Timespan เป็นเกมแนวสร้างอารยธรรม (Civilization) ที่ออกแบบโดย Kenneth Minde และ Kristian Amundsen Østby จากค่าย Alion",
+        "จุดเด่นคือมีความคล่องตัวสูง เข้าถึงง่าย และมีความหลากหลายในการเล่นสูง รองรับผู้เล่น 1-5 คน ใช้เวลาประมาณ 90 นาที",
+        "เป็นผลงานจากทีมดีไซเนอร์ผู้เคยฝากผลงานไว้อย่าง Automania ทำให้มีความน่าสนใจในหมู่แฟนเกมแนว Eurogame"
+      ],
+      "talking_points": [
+        "ใครชอบเกมแนว Civilization ที่ใช้เวลาไม่นานเกิน 2 ชั่วโมงบ้าง? มาแชร์เกมโปรดกัน",
+        "เกมแนว Civ ตัวไหนที่เพื่อนๆ คิดว่าเข้าถึงง่ายที่สุดสำหรับผู้เล่นใหม่?"
+      ],
+      "tags": [
+        "Review",
+        "Eurogame",
+        "Civilization"
+      ],
+      "source_id": "opinionated-gamers",
+      "source_name": "Opinionated Gamers",
+      "url": "https://opinionatedgamers.com/2027/01/01/dale-yu-review-of-timespan-revisited/",
+      "image_url": "",
+      "image_urls": [],
+      "published_at": "2027-01-01T06:11:46+00:00",
+      "fetched_at": "2027-01-01T15:02:41.417408+00:00"
+    },
     {
       "id": "764562196a96",
       "title_th": "โมเดลธุรกิจสุดแปลก! ทำไมไพ่นกกระจอกอเมริกัน (American Mahjong) ถึงบังคับให้ผู้เล่น 'ทุกคนต้องซื้อการ์ดกติกาใหม่ทุกปี'?",
