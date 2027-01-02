@@ -1,7 +1,57 @@
 {
-  "updated_at": "2027-01-01T15:02:50.886750+00:00",
+  "updated_at": "2027-01-02T01:14:25.121309+00:00",
   "total_sources": 10,
   "items": [
+    {
+      "id": "b23ab9f018e1",
+      "title": "The Forsaken Front",
+      "url": "http://www.kicktraq.com/projects/grmunderhive28/the-forsaken-front/",
+      "source_id": "kicktraq-hot",
+      "source_name": "Kicktraq Hot (Kickstarter)",
+      "channel": "Crowdfunding",
+      "published_at": "2027-01-02T00:47:25+00:00",
+      "snippet": "A modular, 3D-printable trench system inspired by WW1, with bunkers, ruins and plenty of grimdark terrain to build your own battlefield - [currently £0 (0%) of £900 goal]"
+    },
+    {
+      "id": "01faf694f28b",
+      "title": "Modular RPG Trap Bridge - 6 Working Traps, 5 Themes, 3D STLs",
+      "url": "http://www.kicktraq.com/projects/bhsgroup/modular-rpg-trap-bridge-6-working-traps-5-themes-3d-stls/",
+      "source_id": "kicktraq-hot",
+      "source_name": "Kicktraq Hot (Kickstarter)",
+      "channel": "Crowdfunding",
+      "published_at": "2027-01-01T22:54:00+00:00",
+      "snippet": "Swinging hammer, trapdoor, spinning disc, drop plank and gate. Dwarven, Dungeon, Steampunk, Egyptian & Cyberpunk. Print-ready plates. - [currently $488 (488%) of $100 goal]"
+    },
+    {
+      "id": "60280479c214",
+      "title": "Absolute Guff: The Football Banter Card Game",
+      "url": "http://www.kicktraq.com/projects/absoluteguff/absolute-guff-the-football-banter-card-game/",
+      "source_id": "kicktraq-hot",
+      "source_name": "Kicktraq Hot (Kickstarter)",
+      "channel": "Crowdfunding",
+      "published_at": "2027-01-01T18:35:40+00:00",
+      "snippet": "Turn your mates into football phone-in legends. Defend ridiculous takes, call out absolute guff and win the show. - [currently £0 (0%) of £5,000 goal]"
+    },
+    {
+      "id": "e2ef16bba5b7",
+      "title": "Fizzwip's Treasury of Absurd Curiosities Volume 4",
+      "url": "http://www.kicktraq.com/projects/calltoadventure/fizzwips-treasury-of-absurd-curiosities-volume-4/",
+      "source_id": "kicktraq-hot",
+      "source_name": "Kicktraq Hot (Kickstarter)",
+      "channel": "Crowdfunding",
+      "published_at": "2027-01-01T18:14:32+00:00",
+      "snippet": "More uniquely odd magic items for D&D and Daggerheart - [currently $2,387 (95%) of $2,500 goal]"
+    },
+    {
+      "id": "7bba63bcb14f",
+      "title": "Meeple Peak 2027: Six Years Strong!",
+      "url": "http://www.kicktraq.com/projects/meeplepeak/meeple-peak-2027-six-years-strong/",
+      "source_id": "kicktraq-hot",
+      "source_name": "Kicktraq Hot (Kickstarter)",
+      "channel": "Crowdfunding",
+      "published_at": "2027-01-01T16:59:13+00:00",
+      "snippet": "Six Years Strong, One Tabletop Family — Help Us Bring Our Gaming Community Together for Another Epic Year! April 2nd through the 4th. - [currently $1,539 (59%) of $2,600 goal]"
+    },
     {
       "id": "2bf473dfbb55",
       "title": "Domi-Fold",
@@ -20,7 +70,7 @@
       "source_name": "Kicktraq Hot (Kickstarter)",
       "channel": "Crowdfunding",
       "published_at": "2027-01-01T10:40:52+00:00",
-      "snippet": "STL files for A Japanese inspired 3D Printable Chess Set than can also decorate your home board game - [currently €87 (87%) of €100 goal]"
+      "snippet": "STL files for A Japanese inspired 3D Printable Chess Set than can also decorate your home board game - [currently €305 (305%) of €100 goal]"
     },
     {
       "id": "7d285c1fa3df",
@@ -30,7 +80,7 @@
       "source_name": "Kicktraq Hot (Kickstarter)",
       "channel": "Crowdfunding",
       "published_at": "2027-01-01T07:13:25+00:00",
-      "snippet": "A handmade satirical party game about bills, committees and other people’s money. 2–6 players. Somebody wins about 1 game in 4. - [currently $0 (0%) of $15,500 goal]"
+      "snippet": "A handmade satirical party game about bills, committees and other people’s money. 2–6 players. Somebody wins about 1 game in 4. - [currently $71 (0%) of $15,500 goal]"
     },
     {
       "id": "9228b3043551",
@@ -40,7 +90,7 @@
       "source_name": "Kicktraq Hot (Kickstarter)",
       "channel": "Crowdfunding",
       "published_at": "2027-01-01T05:33:29+00:00",
-      "snippet": "A party card game played like UNO where players use cards to control the Bomber Pig and single out the loser. - [currently $0 (0%) of $50,000 goal]"
+      "snippet": "A party card game played like UNO where players use cards to control the Bomber Pig and single out the loser. - [currently $89 (0%) of $50,000 goal]"
     },
     {
       "id": "fb6b4b7aa609",
@@ -50,7 +100,7 @@
       "source_name": "Kicktraq Hot (Kickstarter)",
       "channel": "Crowdfunding",
       "published_at": "2026-12-31T23:14:21+00:00",
-      "snippet": "Another year, another DARUMA Wishmaker Coin - [currently €294 (59%) of €500 goal]"
+      "snippet": "Another year, another DARUMA Wishmaker Coin - [currently €336 (67%) of €500 goal]"
     },
     {
       "id": "70fc6dd10654",
@@ -60,7 +110,7 @@
       "source_name": "Kicktraq Hot (Kickstarter)",
       "channel": "Crowdfunding",
       "published_at": "2026-12-31T21:29:45+00:00",
-      "snippet": "32 mm, 75 mm & 120 mm Miniatures STL files for Tabletop RPGs - [currently MX$2,920 (94%) of MX$3,100 goal]"
+      "snippet": "32 mm, 75 mm & 120 mm Miniatures STL files for Tabletop RPGs - [currently MX$3,990 (129%) of MX$3,100 goal]"
     },
     {
       "id": "8e4fd8a904a9",
@@ -70,7 +120,7 @@
       "source_name": "Kicktraq Hot (Kickstarter)",
       "channel": "Crowdfunding",
       "published_at": "2026-12-31T20:37:49+00:00",
-      "snippet": "A fully modular, 3D-printable sci-fi battlefield featuring a devastated volcanic surface and playable underground facility. - [currently £450 (13%) of £3,500 goal]"
+      "snippet": "A fully modular, 3D-printable sci-fi battlefield featuring a devastated volcanic surface and playable underground facility. - [currently £550 (16%) of £3,500 goal]"
     },
     {
       "id": "b0d5c648218c",
@@ -80,7 +130,7 @@
       "source_name": "Kicktraq Hot (Kickstarter)",
       "channel": "Crowdfunding",
       "published_at": "2026-12-31T19:49:20+00:00",
-      "snippet": "A solo, dungeon delving puzzler set in the world of Deep, Abandoned. - [currently $16 (16%) of $100 goal]"
+      "snippet": "A solo, dungeon delving puzzler set in the world of Deep, Abandoned. - [currently $45 (45%) of $100 goal]"
     },
     {
       "id": "bdf52e63c5f2",
@@ -90,7 +140,7 @@
       "source_name": "Kicktraq Hot (Kickstarter)",
       "channel": "Crowdfunding",
       "published_at": "2026-12-31T19:30:54+00:00",
-      "snippet": "35 powerful tools, 100,000+ 3D model variants. Build worlds, design dungeons, create RPG adventures, 3D print and sell your creations. - [currently €1,060 (21%) of €5,000 goal]"
+      "snippet": "35 powerful tools, 100,000+ 3D model variants. Build worlds, design dungeons, create RPG adventures, 3D print and sell your creations. - [currently €1,099 (22%) of €5,000 goal]"
     },
     {
       "id": "15a5a3670e2b",
