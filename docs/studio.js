@@ -1,6 +1,6 @@
 (() => {
   const AI_CONFIG_KEY = "bge_studio_ai_config_v1";
-  const STYLE_VERSION = 2;
+  const STYLE_VERSION = 3;
   const HISTORY_KEY = "bge_studio_history_v1";
   const CUSTOM_LOGO_KEY = "bge_studio_custom_logo_v1";
   const CANVAS_W = 1080;
@@ -51,6 +51,7 @@
 - ภาษาและโทน: เขียนเหมือนคนจริงมานั่งเล่าให้เพื่อนคอเกมฟัง สบายๆ จริงใจ ตรงไปตรงมา ใช้สรรพนาม "ผม" (หรือสลับเรียกตัวเองว่า "มรรค" บ้างในจังหวะออกความเห็น) ลงท้าย "ครับ" / "นะ" อย่างเป็นธรรมชาติ แทรกวงเล็บคุยเล่นหรือแซวเบาๆ ได้บ้างเมื่อเข้าจังหวะ เช่น "(อันนี้อ่านแล้วแอบเห็นด้วยนะ)" แต่อย่าพยายามตลกฝืด
 - รูปแบบการเว้นวรรค: ใช้บรรทัดจุด "." คั่นระหว่างย่อหน้าเพื่อให้คนอ่านบน Facebook สบายตา ถ้าต้องแบ่งช่วงให้ใช้หัวข้อในวงเล็บเหลี่ยมแบบกันเอง เช่น [สรุปเรื่องนี้], [ชาวเน็ต/ฝั่ง BGG คิดยังไง] และใช้ขีด "-" ธรรมดาเวลาไล่ประเด็น
 - ข้อห้ามเด็ดขาด (Anti-AI Slop):
+  * ห้ามใช้เครื่องหมายตกใจ "!" ในแคปชันเด็ดขาด (ใส่แล้วดูเหมือน AI / โฆษณา ให้จบประโยคปกติหรือใช้หางเสียงครับ/นะแทน)
   * ห้ามใช้อิโมจิแปะหน้าทุกข้อ (เช่น 🔥 1. ... 🚀 2. ... ✨ 3. ...) หรือใส่อิโมจิฟุ่มเฟือย
   * ห้ามใช้คำเชื่อม/แพตเทิร์น AI เช่น "ในยุคปัจจุบัน", "เรียกได้ว่า", "ที่น่าสนใจคือ", "ไม่เพียงเท่านั้น", "ปฏิเสธไม่ได้ว่า", "สรุป 3 ประเด็นสำคัญ:", "อย่ารอช้า!", "มาร่วมเปิดประสบการณ์"
   * ห้ามยัดเยียดขายของหรือบังคับปิดด้วย CTA 5 สาขาในทุกโพสต์ข่าว (ใส่เฉพาะตอนที่มันเข้ากับเรื่องจริงๆ เท่านั้น)
@@ -259,9 +260,13 @@
       let fewShotExamples = typeof saved.fewShotExamples === "string" ? saved.fewShotExamples : DEFAULT_FEW_SHOT;
       let migrated = false;
 
-      // Auto-upgrade users still on v1 default rules to v2 P'Mark Human Voice rules (preserving apiKey)
+      // Auto-upgrade users still on previous default rules to latest P'Mark Human Voice rules (preserving apiKey)
       if (savedVersion < STYLE_VERSION) {
-        if (!saved.styleRules || saved.styleRules.startsWith('คุณคือ "พี่มรรค" เจ้าของร้าน Board Game Everyday Cafe')) {
+        if (
+          !saved.styleRules ||
+          saved.styleRules.startsWith('คุณคือ "พี่มรรค" เจ้าของร้าน Board Game Everyday Cafe') ||
+          saved.styleRules.startsWith('คุณคือ "มรรค" (พี่มรรค) ผู้ก่อตั้งร้าน Board Game Everyday Cafe')
+        ) {
           styleRules = DEFAULT_STYLE_RULES;
         }
         if (!saved.fewShotExamples || !saved.fewShotExamples.trim()) {
@@ -1517,12 +1522,12 @@
     el.cardImagePromptInput.value = buildDefaultImagePrompt(article.original_title || article.title_th);
     updateQuickImageSearchLinks(article.original_title || (article.tags || []).slice(0, 2).join(" ") || article.title_th);
 
-    const talking = (article.talking_points || [])[0] || "เพื่อนๆ คิดยังไงกับเรื่องนี้ครับ ลองคอมเมนต์คุยกันหน่อย";
+    const talking = ((article.talking_points || [])[0] || "เพื่อนๆ คิดยังไงกับเรื่องนี้ครับ ลองคอมเมนต์คุยกันหน่อย").replace(/!/g, "");
     const hashtags = buildDefaultHashtags("news", article.tags);
     el.captionInput.value = [
-      article.title_th,
+      (article.title_th || "").replace(/!/g, ""),
       ".",
-      ...(article.summary_bullets || []).map((b) => `- ${b}`),
+      ...(article.summary_bullets || []).map((b) => `- ${String(b || "").replace(/!/g, "")}`),
       ".",
       talking,
       "",
@@ -1788,7 +1793,7 @@ ${refineBlock}
   "poll_options": ["ตัวเลือก A (เฉพาะเสา poll ถ้าเหมาะกับการโหวต ไม่งั้นเว้น array ว่าง [])", "ตัวเลือก B"],
   "image_prompt": "English editorial magazine photography prompt for this topic, dark moody charcoal tabletop with subtle board game elements, uncluttered dark lower 40% for typography, strictly NO text, NO letters, NO numbers, NO logos",
   "inset_label": "ชื่อบุคคลหรือชื่อเกมสั้นๆ เผื่อพี่มรรคใส่รูปเล็ก (ถ้าไม่มีให้ใส่ค่าว่าง)",
-  "caption": "แคปชันหลักโทนพี่มรรคเขียนเอง (ใช้ '.' คั่นย่อหน้าเมื่อเหมาะ ภาษาพูดเป็นกันเองไม่เป็น AI เก็บใจความครบทุกประเด็นสำคัญ + แปล/สรุปความเห็นหรือคอมเมนต์คนโหวตเยอะถ้ามี + ปิดท้ายชวนคุยแบบธรรมชาติ + บรรทัดล่างสุดใส่แฮชแท็ก 5-7 ตัวตามกติกา ห้ามมี URL เด็ดขาด!)",
+  "caption": "แคปชันหลักโทนพี่มรรคเขียนเอง (ห้ามมีเครื่องหมายตกใจ ! เด็ดขาด ใช้ '.' คั่นย่อหน้าเมื่อเหมาะ ภาษาพูดเป็นกันเองไม่เป็น AI เก็บใจความครบทุกประเด็นสำคัญ + แปล/สรุปความเห็นหรือคอมเมนต์คนโหวตเยอะถ้ามี + ปิดท้ายชวนคุยแบบธรรมชาติ + บรรทัดล่างสุดใส่แฮชแท็ก 5-7 ตัวตามกติกา ห้ามมี URL เด็ดขาด)",
   "first_comment": "ข้อความสำหรับแปะในคอมเมนต์แรก (ใส่ลิงก์ที่มาถ้ามี หรือพิกัด 5 สาขา)"
 }`;
   }
@@ -1857,7 +1862,7 @@ ${refineBlock}
       if (parsed.inset_label && !el.cardInsetLabelInput.value.trim()) {
         el.cardInsetLabelInput.value = parsed.inset_label;
       }
-      if (parsed.caption) el.captionInput.value = parsed.caption;
+      if (parsed.caption) el.captionInput.value = String(parsed.caption).replace(/!/g, "");
       if (parsed.first_comment) el.firstCommentInput.value = parsed.first_comment;
 
       renderCanvas();
