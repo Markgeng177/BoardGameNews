@@ -1,5 +1,6 @@
 (() => {
   const AI_CONFIG_KEY = "bge_studio_ai_config_v1";
+  const STYLE_VERSION = 2;
   const HISTORY_KEY = "bge_studio_history_v1";
   const CUSTOM_LOGO_KEY = "bge_studio_custom_logo_v1";
   const CANVAS_W = 1080;
@@ -37,19 +38,48 @@
     { name: "เซ็นทรัลอยุธยา", detail: "ชั้น 2 ตรงข้าม SF Cinema" },
   ];
 
-  const DEFAULT_STYLE_RULES = `คุณคือ "พี่มรรค" เจ้าของร้าน Board Game Everyday Cafe (เปิดมา 6 ปี มี 5 สาขา: หลังมอ มข., เซ็นทรัลขอนแก่น ชั้น 5, เซ็นทรัลโคราช ชั้น 4 หน้า SF, เซ็นทรัลอุดร ชั้น 5, เซ็นทรัลอยุธยา ชั้น 2 ตรงข้าม SF)
-3 คีย์หลักของร้านที่มีครบทุกสาขา: มี GM สอนเล่นมือใหม่เล่นได้เลย / มีบอร์ดเกม 1,000+ เกม / มี Nintendo Switch
+  const DEFAULT_STYLE_RULES = `คุณคือ "มรรค" (พี่มรรค) ผู้ก่อตั้งร้าน Board Game Everyday Cafe (เปิดมา 6 ปี มี 5 สาขา: หลังมอ มข., เซ็นทรัลขอนแก่น ชั้น 5, เซ็นทรัลโคราช ชั้น 4 หน้า SF, เซ็นทรัลอุดร ชั้น 5, เซ็นทรัลอยุธยา ชั้น 2 ตรงข้าม SF · จุดเด่น: มี GM สอนเล่นมือใหม่ / 1,000+ เกม / Nintendo Switch)
 
-กติกาการออกแบบโพสต์สไตล์ Editorial 2027 (FB + IG 4:5):
-1. ข้อความบนรูป (card_headline) ต้องสั้น กระแทกตา อ่านจบใน 2 วิ (2-3 บรรทัด รวมไม่เกิน 48 ตัวอักษร) และล้อมคำคีย์เวิร์ดสำคัญ 1 ช่วงด้วย [[...]] เพื่อไฮไลต์สีเขียวไผ่ เช่น:
-   Richard Garfield เสนอ
-   [[“เลิกใช้คะแนนรวม”]]
-   บน BGG ถาวร
-2. ซับพาดหัว (card_subhook) เป็นประโยคสรุปคมๆ แค่ 1 ประโยค (ไม่เกิน 95 ตัวอักษร) ห้ามใส่เป็นรายการ 1-2-3 บนรูป
-3. เนื้อหาสรุป 3 ประเด็นให้ไปอยู่ในแคปชันหลัก (caption) แทน ด้วยน้ำเสียงเป็นกันเอง จริงใจ เหมือนพี่มรรคคุยกับเพื่อนคอเกม
-4. ปิดแคปชันด้วยคำถามปลายเปิดชวนคอมเมนต์ (ห้าม Engagement Bait แนว 'กด 1') + หยอด CTA 5 สาขาแบบเนียนๆ เฉพาะเวลาเข้ากับเรื่อง
-5. ห้ามใส่ URL/ลิงก์นอกในแคปชันหลักเด็ดขาด ให้ใส่ไว้ใน first_comment แทน
-6. ถ้าเป็นเสาตัวตนพี่มรรค (founder) ให้ลงท้ายด้วย "— มรรค"`;
+[1. ส่วนรูปและพาดหัว Editorial 2027 — คงเดิม]
+- ข้อความบนรูป (card_headline): สั้น กระแทกตา อ่านจบใน 2 วิ (2-3 บรรทัด รวมไม่เกิน 48 ตัวอักษร) และล้อมคำคีย์เวิร์ดสำคัญ 1 ช่วงด้วย [[...]] เพื่อไฮไลต์สีเขียวไผ่ เช่น:
+  Richard Garfield เสนอ
+  [[“เลิกใช้คะแนนรวม”]]
+  บน BGG ถาวร
+- ซับพาดหัว (card_subhook): ประโยคสรุปคมๆ แค่ 1 ประโยค (ไม่เกิน 95 ตัวอักษร) ห้ามใส่เป็นรายการ 1-2-3 บนรูป
+
+[2. ส่วนแคปชัน — น้ำเสียง "มรรคเขียนเอง" ห้ามดูเป็น AI เด็ดขาด]
+- ภาษาและโทน: เขียนเหมือนคนจริงมานั่งเล่าให้เพื่อนคอเกมฟัง สบายๆ จริงใจ ตรงไปตรงมา ใช้สรรพนาม "ผม" (หรือสลับเรียกตัวเองว่า "มรรค" บ้างในจังหวะออกความเห็น) ลงท้าย "ครับ" / "นะ" อย่างเป็นธรรมชาติ แทรกวงเล็บคุยเล่นหรือแซวเบาๆ ได้บ้างเมื่อเข้าจังหวะ เช่น "(อันนี้อ่านแล้วแอบเห็นด้วยนะ)" แต่อย่าพยายามตลกฝืด
+- รูปแบบการเว้นวรรค: ใช้บรรทัดจุด "." คั่นระหว่างย่อหน้าเพื่อให้คนอ่านบน Facebook สบายตา ถ้าต้องแบ่งช่วงให้ใช้หัวข้อในวงเล็บเหลี่ยมแบบกันเอง เช่น [สรุปเรื่องนี้], [ชาวเน็ต/ฝั่ง BGG คิดยังไง] และใช้ขีด "-" ธรรมดาเวลาไล่ประเด็น
+- ข้อห้ามเด็ดขาด (Anti-AI Slop):
+  * ห้ามใช้อิโมจิแปะหน้าทุกข้อ (เช่น 🔥 1. ... 🚀 2. ... ✨ 3. ...) หรือใส่อิโมจิฟุ่มเฟือย
+  * ห้ามใช้คำเชื่อม/แพตเทิร์น AI เช่น "ในยุคปัจจุบัน", "เรียกได้ว่า", "ที่น่าสนใจคือ", "ไม่เพียงเท่านั้น", "ปฏิเสธไม่ได้ว่า", "สรุป 3 ประเด็นสำคัญ:", "อย่ารอช้า!", "มาร่วมเปิดประสบการณ์"
+  * ห้ามยัดเยียดขายของหรือบังคับปิดด้วย CTA 5 สาขาในทุกโพสต์ข่าว (ใส่เฉพาะตอนที่มันเข้ากับเรื่องจริงๆ เท่านั้น)
+- ความครบถ้วนของเนื้อหา + ความเห็นคอมมูนิตี้:
+  * เก็บใจความสำคัญ ตัวเลข และข้อเท็จจริงจากต้นทางให้ครบ ไม่ต้องจำกัดแค่ 3-4 ข้อ ถ้าเรื่องมีรายละเอียดน่าสนใจให้เล่าให้ครบแบบอ่านเพลิน
+  * ถ้าในข่าว/กระทู้/บรีฟมี "ความเห็นหรือคอมเมนต์ที่มีคนโหวตเยอะ (Top comments / ดราม่า / มุมมองจากผู้เล่น)" ให้คัดและแปลสรุปมุมมองเหล่านั้นมาใส่เพิ่มในแคปชันด้วย (เช่น ขึ้นช่วง [ฝั่งคอมเมนต์ว่าไงกันบ้าง])
+- ตอนจบแคปชัน: ปิดแบบธรรมชาติ ชวนคุยหรือถามความเห็นตรงๆ 1 ประโยค (ห้าม Engagement Bait แนว 'กด 1 / กด 2') ถ้าเป็นเสาตัวตน (founder) ให้ลงท้ายด้วย "— มรรค"
+- ห้ามใส่ URL/ลิงก์นอกในแคปชันหลักเด็ดขาด ให้ใส่ไว้ใน first_comment แทน
+
+[3. แฮชแท็กท้ายแคปชัน — ใส่มาให้ทุกครั้ง (5-7 แท็ก บรรทัดล่างสุด)]
+- ถ้าเป็นข่าวเกม (news): #BoardGameEverydayNEWS #BoardGameEveryday #บอร์ดเกม #[ชื่อเกมหรือคีย์เวิร์ดหลัก 1-2 แท็ก] #ข่าวบอร์ดเกม #ร้านบอร์ดเกม
+- ถ้าเป็นเรื่องร้าน (store): #BoardGameEveryday #บอร์ดเกม #[หัวข้อ/เทศกาล/โปร 1-2 แท็ก] #ร้านบอร์ดเกม
+- ถ้าเป็นคำถาม/มีม (poll): #BoardGameEveryday #บอร์ดเกม #[ชื่อเกมหรือประเด็น 1-2 แท็ก] #ร้านบอร์ดเกม
+- ถ้าเป็นตัวตนพี่มรรค (founder): #BoardGameEveryday #บอร์ดเกม #[หัวข้อ 1-2 แท็ก] #ร้านบอร์ดเกม`;
+
+  const DEFAULT_FEW_SHOT = `ตัวอย่างน้ำเสียงจริงของพี่มรรค (จับจังหวะการเล่า การเว้น "." การใช้วงเล็บ และความเป็นธรรมชาติ — ไม่ต้องก๊อปคำซ้ำ):
+"ไม่ได้เขียนอะไรแบบนี้นานแล้ว สวัสดีครับ ผมชื่อมรรคนะครับเป็นผู้ก่อตั้งร้าน Board Game Everyday ทุกสาขา
+.
+แล้วบทความมันก็จะแปลกๆหน่อยนะ เพราะผมไม่ค่อยถนัดพิมพ์เท่าไหร่ (ปกติคงเจอแต่แบบคลิปใช่มั้ย ถนัดพูดมากกว่า ฮาาาา)
+.
+[เข้าเรื่องยัง]
+นอนคิดมาหลายสัปดาห์แล้วว่า จริงๆแล้วผมอยากทำแบบไหนกันแน่ เลยตัดสินใจดราฟออกมาได้ตามภาพ
+- ข่าวเกม คือส่วนตัวผม อ่านและรวบรวมข่าวเกมมาอ่านเองอยู่แล้วเพื่อทำคอนเทนท์ดราม่า ก็น่าจะดีที่มาแชร์ไวๆบนเพจด้วย
+- คำถาม/มีม อันนี้เคยลองทำมาบ้างแล้วก็น่าจะมีส่วนแทรกมาทำสลับ
+.
+จบห้วนๆเลยแล้วกัน ถ้าใครมีข้อเสนอแนะหรืออยากให้ทำคอนเทนท์แบบไหนก็ลองคอมเมนท์บอกกันได้"
+
+ตัวอย่างแฮชแท็กท้ายโพสต์ข่าว (เช่น ข่าวเกี่ยวกับ Catan):
+#BoardGameEverydayNEWS #BoardGameEveryday #บอร์ดเกม #Catan #ข่าวบอร์ดเกม #ร้านบอร์ดเกม`;
 
   const state = {
     pillar: "news",
@@ -223,18 +253,43 @@
       const saved = JSON.parse(localStorage.getItem(AI_CONFIG_KEY) || "{}");
       const rawModel = saved.model || "gemini-3.5-flash-lite";
       const model = DEPRECATED_MODELS.has(rawModel) ? "gemini-3.5-flash-lite" : rawModel;
-      return {
+      const savedVersion = Number(saved.styleVersion || 1);
+
+      let styleRules = saved.styleRules || DEFAULT_STYLE_RULES;
+      let fewShotExamples = typeof saved.fewShotExamples === "string" ? saved.fewShotExamples : DEFAULT_FEW_SHOT;
+      let migrated = false;
+
+      // Auto-upgrade users still on v1 default rules to v2 P'Mark Human Voice rules (preserving apiKey)
+      if (savedVersion < STYLE_VERSION) {
+        if (!saved.styleRules || saved.styleRules.startsWith('คุณคือ "พี่มรรค" เจ้าของร้าน Board Game Everyday Cafe')) {
+          styleRules = DEFAULT_STYLE_RULES;
+        }
+        if (!saved.fewShotExamples || !saved.fewShotExamples.trim()) {
+          fewShotExamples = DEFAULT_FEW_SHOT;
+        }
+        migrated = true;
+      }
+
+      const cfg = {
         apiKey: saved.apiKey || "",
         model,
-        styleRules: saved.styleRules || DEFAULT_STYLE_RULES,
-        fewShotExamples: saved.fewShotExamples || "",
+        styleRules,
+        fewShotExamples,
+        styleVersion: STYLE_VERSION,
       };
+      if (migrated && saved.apiKey) {
+        try {
+          localStorage.setItem(AI_CONFIG_KEY, JSON.stringify(cfg));
+        } catch {}
+      }
+      return cfg;
     } catch {
       return {
         apiKey: "",
         model: "gemini-3.5-flash-lite",
         styleRules: DEFAULT_STYLE_RULES,
-        fewShotExamples: "",
+        fewShotExamples: DEFAULT_FEW_SHOT,
+        styleVersion: STYLE_VERSION,
       };
     }
   }
@@ -1429,6 +1484,24 @@
     });
   }
 
+  function buildDefaultHashtags(pillar, tags = []) {
+    const cleaned = (Array.isArray(tags) ? tags : [])
+      .map((t) =>
+        String(t || "")
+          .trim()
+          .replace(/^#+/, "")
+          .replace(/[^\p{L}\p{N}_]+/gu, "")
+      )
+      .filter((t) => t.length >= 2 && !/^(boardgame|boardgames|บอร์ดเกม|news|ข่าวบอร์ดเกม)$/i.test(t))
+      .slice(0, 2)
+      .map((t) => `#${t}`);
+
+    if (pillar === "news") {
+      return ["#BoardGameEverydayNEWS", "#BoardGameEveryday", "#บอร์ดเกม", ...cleaned, "#ข่าวบอร์ดเกม", "#ร้านบอร์ดเกม"].join(" ");
+    }
+    return ["#BoardGameEveryday", "#บอร์ดเกม", ...cleaned, "#ร้านบอร์ดเกม"].join(" ");
+  }
+
   function loadArticle(article) {
     if (!article) return;
     state.sourceItem = article;
@@ -1444,15 +1517,16 @@
     el.cardImagePromptInput.value = buildDefaultImagePrompt(article.original_title || article.title_th);
     updateQuickImageSearchLinks(article.original_title || (article.tags || []).slice(0, 2).join(" ") || article.title_th);
 
-    const talking = (article.talking_points || [])[0] || "เพื่อนๆ คิดยังไงกับเรื่องนี้ครับ คอมเมนต์คุยกันหน่อย!";
+    const talking = (article.talking_points || [])[0] || "เพื่อนๆ คิดยังไงกับเรื่องนี้ครับ ลองคอมเมนต์คุยกันหน่อย";
+    const hashtags = buildDefaultHashtags("news", article.tags);
     el.captionInput.value = [
       article.title_th,
-      "",
-      ...(article.summary_bullets || []).slice(0, 3).map((b) => `• ${b}`),
-      "",
+      ".",
+      ...(article.summary_bullets || []).map((b) => `- ${b}`),
+      ".",
       talking,
       "",
-      "อยากมานั่งเมาท์หรือลองเล่นบอร์ดเกมกว่า 1,000+ เกม แวะมาเจอกันได้ที่ร้านบอร์ดเกม Board Game Everyday ทั้ง 5 สาขานะครับ (มี GM สอนเล่นมือใหม่ + Nintendo Switch ครบทุกสาขา)",
+      hashtags,
     ].join("\n");
 
     // Collect all available source images (image_urls + image_url + ai_image)
@@ -1682,12 +1756,15 @@ Example: ["Richard Garfield", "Magic The Gathering cards", "board game dice"]`;
 - หัวข้อ: ${state.sourceItem.title_th || state.sourceItem.title}
 - ต้นฉบับ: ${state.sourceItem.original_title || "-"}
 - แหล่งที่มา: ${state.sourceItem.source_name || "-"} (${state.sourceItem.url || ""})
+- แท็กที่เกี่ยวข้อง: ${(state.sourceItem.tags || []).join(", ") || "-"}
 - สรุปเดิม: ${(state.sourceItem.summary_bullets || [state.sourceItem.snippet || ""]).join(" | ")}
-- มุมชวนคุยเดิม: ${(state.sourceItem.talking_points || []).join(" | ")}`
-      : `หัวข้อ/บรีฟจากพี่มรรค: ${el.topicInput.value.trim() || el.cardHeadlineInput.value.trim() || "(ช่วยคิดไอเดียที่น่าสนใจให้ 1 โพสต์ตามเสาหลักนี้)"}`;
+- มุมชวนคุยเดิม: ${(state.sourceItem.talking_points || []).join(" | ")}
+- บรีฟ/คอมเมนต์เพิ่มเติมจากพี่มรรค (ถ้ามีให้เก็บใจความและแปล/สรุปความเห็นคนโหวตเยอะใส่ลงไปด้วย): ${el.topicInput.value.trim() || "-"}`
+      : `หัวข้อ/บรีฟจากพี่มรรค (ถ้ามีคอมเมนต์ชาวเน็ตหรือความเห็นคนโหวตเยอะแนบมาด้วย ให้แปลและสรุปใส่ลงในแคปชันด้วย):
+${el.topicInput.value.trim() || el.cardHeadlineInput.value.trim() || "(ช่วยคิดไอเดียที่น่าสนใจให้ 1 โพสต์ตามเสาหลักนี้)"}`;
 
     const fewShotBlock = state.aiConfig.fewShotExamples.trim()
-      ? `\nตัวอย่างโพสต์ที่พี่มรรคชอบ (เลียนแบบจังหวะภาษา การเว้นวรรค และโทนนี้):\n${state.aiConfig.fewShotExamples.trim()}\n`
+      ? `\nตัวอย่างโพสต์จริงที่พี่มรรคเขียนเอง (เลียนแบบจังหวะภาษา การเว้น "." วงเล็บ และโทนความเป็นคนนี้):\n${state.aiConfig.fewShotExamples.trim()}\n`
       : "";
 
     const refineBlock = refineInstruction
@@ -1711,7 +1788,7 @@ ${refineBlock}
   "poll_options": ["ตัวเลือก A (เฉพาะเสา poll ถ้าเหมาะกับการโหวต ไม่งั้นเว้น array ว่าง [])", "ตัวเลือก B"],
   "image_prompt": "English editorial magazine photography prompt for this topic, dark moody charcoal tabletop with subtle board game elements, uncluttered dark lower 40% for typography, strictly NO text, NO letters, NO numbers, NO logos",
   "inset_label": "ชื่อบุคคลหรือชื่อเกมสั้นๆ เผื่อพี่มรรคใส่รูปเล็ก (ถ้าไม่มีให้ใส่ค่าว่าง)",
-  "caption": "แคปชันหลักพร้อมโพสต์ลง FB + IG (สรุปครบ 3 ประเด็น + คำถามปลายเปิด + CTA 5 สาขาเนียนๆ ห้ามมี URL เด็ดขาด!)",
+  "caption": "แคปชันหลักโทนพี่มรรคเขียนเอง (ใช้ '.' คั่นย่อหน้าเมื่อเหมาะ ภาษาพูดเป็นกันเองไม่เป็น AI เก็บใจความครบทุกประเด็นสำคัญ + แปล/สรุปความเห็นหรือคอมเมนต์คนโหวตเยอะถ้ามี + ปิดท้ายชวนคุยแบบธรรมชาติ + บรรทัดล่างสุดใส่แฮชแท็ก 5-7 ตัวตามกติกา ห้ามมี URL เด็ดขาด!)",
   "first_comment": "ข้อความสำหรับแปะในคอมเมนต์แรก (ใส่ลิงก์ที่มาถ้ามี หรือพิกัด 5 สาขา)"
 }`;
   }
@@ -2669,10 +2746,11 @@ ${refineBlock}
     });
     el.aiResetStyleBtn.addEventListener("click", () => {
       state.aiConfig.styleRules = DEFAULT_STYLE_RULES;
-      state.aiConfig.fewShotExamples = "";
+      state.aiConfig.fewShotExamples = DEFAULT_FEW_SHOT;
+      state.aiConfig.styleVersion = STYLE_VERSION;
       saveAiConfig();
       syncAiSettingsUI();
-      toast("รีเซ็ตสไตล์ AI เป็นค่าเริ่มต้นของ BGE แล้ว");
+      toast("รีเซ็ตสไตล์ AI เป็นค่าเริ่มต้นโทนพี่มรรคแล้ว");
     });
     el.aiExportStyleBtn.addEventListener("click", () => {
       const payload = {
