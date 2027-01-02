@@ -1,7 +1,69 @@
 {
-  "updated_at": "2027-01-01T15:02:41.560960+00:00",
+  "updated_at": "2027-01-02T13:50:09.023421+00:00",
   "total_sources": 16,
   "articles": [
+    {
+      "id": "a1b0246c9144",
+      "title_th": "เจาะลึก Warhammer: The Horus Heresy Legions Imperialis สตาร์ทเตอร์เซ็ตใหม่ปรับปรุงอะไรบ้าง",
+      "original_title": "Warhammer: The Horus Heresy Legions Imperialis revised starter set review - small changes to an epic game",
+      "category": "New Release & Hype",
+      "score": 6,
+      "score_reason": "เนื้อหาเจาะลึก Wargame เฉพาะกลุ่ม เหมาะสำหรับแฟนๆ Warhammer แต่คนนอกกลุ่มอาจเข้าถึงยาก",
+      "summary_bullets": [
+        "รีวิวกล่องเริ่มต้น (Starter Set) ใหม่ของ Legions Imperialis ที่มาพร้อมกฎการเล่นที่ได้รับการปรับปรุง",
+        "เกมนำเสนอสงครามสเกลใหญ่ยักษ์ที่เป็นเอกลักษณ์ของจักรวาล Warhammer 40k",
+        "ชุดนี้เหมาะมากสำหรับผู้เล่นใหม่ที่อยากเริ่มต้น แต่อาจไม่มีความจำเป็นสำหรับผู้เล่นเก่าที่มีของครบแล้ว"
+      ],
+      "talking_points": [
+        "ใครเป็นแฟน Warhammer สาย Epic Scale บ้าง กล่องรีไวส์เซ็ตนี้แก้ปัญหาจุดเดิมได้ดีแค่ไหน?",
+        "ระหว่างเกมกระดานทั่วไปกับ Wargame สเกลใหญ่แบบนี้ คุณชอบความท้าทายแบบไหนมากกว่ากัน?"
+      ],
+      "tags": [
+        "Warhammer",
+        "Legions Imperialis",
+        "Wargame",
+        "Miniatures"
+      ],
+      "source_id": "wargamer",
+      "source_name": "Wargamer",
+      "url": "https://www.wargamer.com/warhammer-legions-imperialis/revised-review",
+      "image_url": "https://www.wargamer.com/wp-content/sites/wargamer/2027/01/legions-imperialis-revised-starter-set-review.jpg",
+      "image_urls": [
+        "https://www.wargamer.com/wp-content/sites/wargamer/2027/01/legions-imperialis-revised-starter-set-review.jpg"
+      ],
+      "published_at": "2027-01-02T10:00:04+00:00",
+      "fetched_at": "2027-01-02T13:50:09.023378+00:00"
+    },
+    {
+      "id": "e46a8db7f3fc",
+      "title_th": "รีวิว Green City เกมแนวแก้ปัญหาผังเมืองจากผู้ออกแบบมือฉกาจ",
+      "original_title": "Dale Yu: Review of Green City",
+      "category": "New Release & Hype",
+      "score": 6,
+      "score_reason": "เป็นรีวิวเกมใหม่ที่น่าสนใจสำหรับสายยูโร แต่อาจไม่ใช่ประเด็นที่สร้างกระแสถกเถียงในวงกว้าง",
+      "summary_bullets": [
+        "Green City เป็นผลงานการออกแบบของ Fabio Lopiano และ Mandela Fernandez-Grandon จัดพิมพ์ໂດຍ SYNKA Games",
+        "รองรับผู้เล่น 2-6 คน ใช้เวลาเล่นประมาณ 45 นาที เหมาะสำหรับผู้เล่นอายุ 15 ปีขึ้นไป",
+        "ธีมหลักคือการแก้ปัญหาการจราจรติดขัดและจัดการผังเมืองให้มีประสิทธิภาพ"
+      ],
+      "talking_points": [
+        "ใครเคยลองผลงานเก่าๆ ของ Fabio Lopiano มาก่อนบ้าง เกมนี้ระบบแน่นเหมือนเดิมไหม?",
+        "เกมแนวจัดการเมืองหรือบล็อกถนนแบบนี้ สเปก 45 นาทีถือว่ากำลังดีสำหรับคุณหรือเปล่า?"
+      ],
+      "tags": [
+        "Green City",
+        "Board Game Review",
+        "Eurogame",
+        "SYNKA Games"
+      ],
+      "source_id": "opinionated-gamers",
+      "source_name": "Opinionated Gamers",
+      "url": "https://opinionatedgamers.com/2027/01/02/dale-yu-review-of-green-city/",
+      "image_url": "",
+      "image_urls": [],
+      "published_at": "2027-01-02T06:07:10+00:00",
+      "fetched_at": "2027-01-02T13:50:09.023378+00:00"
+    },
     {
       "id": "d42abef1a8e0",
       "title_th": "เจาะลึกเบื้องหลัง Class of '89: เมื่อไอเดียเกมสุดแหวกแนวเริ่มต้นจากการเปิด Google ค้นคำว่า 'Stuff'",
